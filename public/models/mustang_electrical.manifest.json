@@ -1,0 +1,1513 @@
+{
+  "asset": "mustang_electrical",
+  "blender": "4.2.23 LTS",
+  "units": "metres",
+  "axes": "glTF: +Y up, +Z vehicle front, +X vehicle left (driver side)",
+  "totals": {
+    "nodes": 185,
+    "meshNodes": 183,
+    "uniqueMeshes": 175,
+    "trianglesDrawn": 67544,
+    "materials": 24
+  },
+  "nodes": [
+    {
+      "id": "elec",
+      "kind": "assembly",
+      "label": "Electrical",
+      "parent": null
+    },
+    {
+      "id": "elec.ac_breaker",
+      "kind": "unit",
+      "label": "A/C circuit breaker",
+      "parent": "elec",
+      "mesh": "elec_ac_breaker",
+      "tris": 128
+    },
+    {
+      "id": "elec.ac_mode_switch",
+      "kind": "unit",
+      "label": "A/C mode switch",
+      "parent": "elec",
+      "mesh": "elec_ac_mode_switch",
+      "tris": 68
+    },
+    {
+      "id": "elec.backup_switch",
+      "kind": "unit",
+      "label": "Back-up lamp switch, on the transmission",
+      "parent": "elec",
+      "mesh": "elec_backup_switch",
+      "tris": 268
+    },
+    {
+      "id": "elec.battery",
+      "kind": "unit",
+      "label": "Battery",
+      "parent": "elec",
+      "mesh": "elec_battery",
+      "tris": 2032
+    },
+    {
+      "id": "elec.battery_clamp",
+      "kind": "part",
+      "label": "Battery hold-down clamp and hook bolts",
+      "parent": "elec",
+      "mesh": "elec_battery_clamp",
+      "tris": 472
+    },
+    {
+      "id": "elec.battery_clamp.nut.01",
+      "kind": "fastener",
+      "label": "Battery hold-down nut 1",
+      "parent": "elec.battery_clamp",
+      "group": "elec.battery_clamp.nut",
+      "seq": 1,
+      "mesh": "nut_washer_1-4_af0.438_steel_black_oxide",
+      "tris": 366
+    },
+    {
+      "id": "elec.battery_clamp.nut.02",
+      "kind": "fastener",
+      "label": "Battery hold-down nut 2",
+      "parent": "elec.battery_clamp",
+      "group": "elec.battery_clamp.nut",
+      "seq": 2,
+      "mesh": "nut_washer_1-4_af0.438_steel_black_oxide",
+      "tris": 366
+    },
+    {
+      "id": "elec.battery_tray",
+      "kind": "part",
+      "label": "Battery tray",
+      "parent": "elec",
+      "mesh": "elec_battery_tray",
+      "tris": 368
+    },
+    {
+      "id": "elec.battery_tray.bolt.01",
+      "kind": "fastener",
+      "label": "Battery tray bolt 1",
+      "parent": "elec.battery_tray",
+      "group": "elec.battery_tray.bolt",
+      "seq": 1,
+      "mesh": "bolt_flange_5-16x0.75_af0.500_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "elec.battery_tray.bolt.02",
+      "kind": "fastener",
+      "label": "Battery tray bolt 2",
+      "parent": "elec.battery_tray",
+      "group": "elec.battery_tray.bolt",
+      "seq": 2,
+      "mesh": "bolt_flange_5-16x0.75_af0.500_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "elec.battery_tray.bolt.03",
+      "kind": "fastener",
+      "label": "Battery tray bolt 3",
+      "parent": "elec.battery_tray",
+      "group": "elec.battery_tray.bolt",
+      "seq": 3,
+      "mesh": "bolt_flange_5-16x0.75_af0.500_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "elec.battery_tray.bolt.04",
+      "kind": "fastener",
+      "label": "Battery tray bolt 4",
+      "parent": "elec.battery_tray",
+      "group": "elec.battery_tray.bolt",
+      "seq": 4,
+      "mesh": "bolt_flange_5-16x0.75_af0.500_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "elec.blower_switch",
+      "kind": "unit",
+      "label": "A/C blower switch",
+      "parent": "elec",
+      "mesh": "elec_blower_switch",
+      "tris": 44
+    },
+    {
+      "id": "elec.brake_switch",
+      "kind": "unit",
+      "label": "Brake light switch",
+      "parent": "elec",
+      "mesh": "elec_brake_switch",
+      "tris": 104
+    },
+    {
+      "id": "elec.c1",
+      "kind": "connector",
+      "label": "Firewall plug C1, engine half",
+      "parent": "elec",
+      "mesh": "elec_c1",
+      "tris": 252
+    },
+    {
+      "id": "elec.c10",
+      "kind": "connector",
+      "label": "Turn signal plug C10",
+      "parent": "elec",
+      "mesh": "elec_c10",
+      "tris": 80
+    },
+    {
+      "id": "elec.c11",
+      "kind": "connector",
+      "label": "Start and back-up plug C11",
+      "parent": "elec",
+      "mesh": "elec_c11",
+      "tris": 68
+    },
+    {
+      "id": "elec.c12",
+      "kind": "connector",
+      "label": "Wiper switch plug C12",
+      "parent": "elec",
+      "mesh": "elec_c12",
+      "tris": 68
+    },
+    {
+      "id": "elec.c13",
+      "kind": "connector",
+      "label": "Wiper motor plug C13",
+      "parent": "elec",
+      "mesh": "elec_c13",
+      "tris": 68
+    },
+    {
+      "id": "elec.c14",
+      "kind": "connector",
+      "label": "Yellow accessory plug C14",
+      "parent": "elec",
+      "mesh": "elec_c14",
+      "tris": 68
+    },
+    {
+      "id": "elec.c15",
+      "kind": "connector",
+      "label": "A/C feed plug C15",
+      "parent": "elec",
+      "mesh": "elec_c15",
+      "tris": 68
+    },
+    {
+      "id": "elec.c16",
+      "kind": "connector",
+      "label": "Blower switch plug C16",
+      "parent": "elec",
+      "mesh": "elec_c16",
+      "tris": 68
+    },
+    {
+      "id": "elec.c17",
+      "kind": "connector",
+      "label": "Blower resistor plug C17",
+      "parent": "elec",
+      "mesh": "elec_c17",
+      "tris": 68
+    },
+    {
+      "id": "elec.c18",
+      "kind": "connector",
+      "label": "A/C clutch bullet C18",
+      "parent": "elec",
+      "mesh": "elec_c18",
+      "tris": 224
+    },
+    {
+      "id": "elec.c19",
+      "kind": "connector",
+      "label": "Compressor clutch bullet C19",
+      "parent": "elec",
+      "mesh": "elec_c19",
+      "tris": 224
+    },
+    {
+      "id": "elec.c1_dash",
+      "kind": "connector",
+      "label": "Firewall plug C1, inside half",
+      "parent": "elec",
+      "mesh": "elec_c1_dash",
+      "tris": 192
+    },
+    {
+      "id": "elec.c2",
+      "kind": "connector",
+      "label": "Alternator plug C2",
+      "parent": "elec",
+      "mesh": "elec_c2",
+      "tris": 68
+    },
+    {
+      "id": "elec.c20",
+      "kind": "connector",
+      "label": "Speed control jumper C20",
+      "parent": "elec",
+      "mesh": "elec_c20",
+      "tris": 68
+    },
+    {
+      "id": "elec.c21",
+      "kind": "connector",
+      "label": "Speed control regulator plug C21",
+      "parent": "elec",
+      "mesh": "elec_c21",
+      "tris": 68
+    },
+    {
+      "id": "elec.c22",
+      "kind": "connector",
+      "label": "Speed control lever plug C22",
+      "parent": "elec",
+      "mesh": "elec_c22",
+      "tris": 68
+    },
+    {
+      "id": "elec.c23",
+      "kind": "connector",
+      "label": "Tail harness plug C23",
+      "parent": "elec",
+      "mesh": "elec_c23",
+      "tris": 124
+    },
+    {
+      "id": "elec.c24",
+      "kind": "connector",
+      "label": "Left outer headlamp plug C24",
+      "parent": "elec",
+      "mesh": "elec_c24",
+      "tris": 104
+    },
+    {
+      "id": "elec.c25",
+      "kind": "connector",
+      "label": "Left inner headlamp plug C25",
+      "parent": "elec",
+      "mesh": "elec_c25",
+      "tris": 104
+    },
+    {
+      "id": "elec.c26",
+      "kind": "connector",
+      "label": "Right outer headlamp plug C26",
+      "parent": "elec",
+      "mesh": "elec_c26",
+      "tris": 104
+    },
+    {
+      "id": "elec.c27",
+      "kind": "connector",
+      "label": "Right inner headlamp plug C27",
+      "parent": "elec",
+      "mesh": "elec_c27",
+      "tris": 104
+    },
+    {
+      "id": "elec.c28",
+      "kind": "connector",
+      "label": "Brake light switch plug C28",
+      "parent": "elec",
+      "mesh": "elec_c28",
+      "tris": 68
+    },
+    {
+      "id": "elec.c29",
+      "kind": "connector",
+      "label": "Fuel sender terminal C29",
+      "parent": "elec",
+      "mesh": "elec_c29",
+      "tris": 68
+    },
+    {
+      "id": "elec.c3",
+      "kind": "connector",
+      "label": "Regulator plug C3",
+      "parent": "elec",
+      "mesh": "elec_c3",
+      "tris": 68
+    },
+    {
+      "id": "elec.c4",
+      "kind": "connector",
+      "label": "Engine gauge feed plug C4",
+      "parent": "elec",
+      "mesh": "elec_c4",
+      "tris": 68
+    },
+    {
+      "id": "elec.c5",
+      "kind": "connector",
+      "label": "Cluster plug C5",
+      "parent": "elec",
+      "mesh": "elec_c5",
+      "tris": 68
+    },
+    {
+      "id": "elec.c6",
+      "kind": "connector",
+      "label": "Tachometer plug C6",
+      "parent": "elec",
+      "mesh": "elec_c6",
+      "tris": 68
+    },
+    {
+      "id": "elec.c7",
+      "kind": "connector",
+      "label": "Ignition switch plug C7",
+      "parent": "elec",
+      "mesh": "elec_c7",
+      "tris": 156
+    },
+    {
+      "id": "elec.c8",
+      "kind": "connector",
+      "label": "Headlight switch plug C8",
+      "parent": "elec",
+      "mesh": "elec_c8",
+      "tris": 68
+    },
+    {
+      "id": "elec.c9",
+      "kind": "connector",
+      "label": "Dimmer plug C9",
+      "parent": "elec",
+      "mesh": "elec_c9",
+      "tris": 68
+    },
+    {
+      "id": "elec.capacitor",
+      "kind": "unit",
+      "label": "Radio noise capacitor",
+      "parent": "elec",
+      "mesh": "elec_capacitor",
+      "tris": 368
+    },
+    {
+      "id": "elec.deice_switch",
+      "kind": "unit",
+      "label": "De-icing switch",
+      "parent": "elec",
+      "mesh": "elec_deice_switch",
+      "tris": 160
+    },
+    {
+      "id": "elec.dimmer_switch",
+      "kind": "unit",
+      "label": "Headlight dimmer switch",
+      "parent": "elec",
+      "mesh": "elec_dimmer_switch",
+      "tris": 428
+    },
+    {
+      "id": "elec.fuse_panel",
+      "kind": "part",
+      "label": "Fuse panel",
+      "parent": "elec",
+      "mesh": "elec_fuse_panel",
+      "tris": 668
+    },
+    {
+      "id": "elec.fuse_panel.fuse_1",
+      "kind": "part",
+      "label": "Fuse, position 1",
+      "parent": "elec.fuse_panel",
+      "mesh": "elec_fuse_panel_fuse_1",
+      "tris": 280
+    },
+    {
+      "id": "elec.fuse_panel.fuse_2",
+      "kind": "part",
+      "label": "Fuse, position 2",
+      "parent": "elec.fuse_panel",
+      "mesh": "elec_fuse_panel_fuse_2",
+      "tris": 280
+    },
+    {
+      "id": "elec.fuse_panel.fuse_3",
+      "kind": "part",
+      "label": "Fuse, position 3",
+      "parent": "elec.fuse_panel",
+      "mesh": "elec_fuse_panel_fuse_3",
+      "tris": 280
+    },
+    {
+      "id": "elec.fuse_panel.fuse_5",
+      "kind": "part",
+      "label": "Fuse, position 5",
+      "parent": "elec.fuse_panel",
+      "mesh": "elec_fuse_panel_fuse_5",
+      "tris": 280
+    },
+    {
+      "id": "elec.fuse_panel.fuse_6",
+      "kind": "part",
+      "label": "Fuse, position 6",
+      "parent": "elec.fuse_panel",
+      "mesh": "elec_fuse_panel_fuse_6",
+      "tris": 280
+    },
+    {
+      "id": "elec.fuse_panel.fuse_7",
+      "kind": "part",
+      "label": "Fuse, position 7",
+      "parent": "elec.fuse_panel",
+      "mesh": "elec_fuse_panel_fuse_7",
+      "tris": 280
+    },
+    {
+      "id": "elec.gauge_feed_grommet",
+      "kind": "part",
+      "label": "Firewall grommet, engine gauge feed",
+      "parent": "elec",
+      "mesh": "elec_gauge_feed_grommet",
+      "tris": 480
+    },
+    {
+      "id": "elec.gauge_feed_strap",
+      "kind": "part",
+      "label": "Gauge feed jumper strap",
+      "parent": "elec",
+      "mesh": "elec_gauge_feed_strap",
+      "tris": 168
+    },
+    {
+      "id": "elec.gauge_limiter",
+      "kind": "unit",
+      "label": "Instrument voltage limiter, behind the cluster",
+      "parent": "elec",
+      "mesh": "elec_gauge_limiter",
+      "tris": 128
+    },
+    {
+      "id": "elec.harness",
+      "kind": "assembly",
+      "label": "Harness: wires and cables",
+      "parent": "elec"
+    },
+    {
+      "id": "elec.harness.ac_blower_ground",
+      "kind": "wire",
+      "label": "Blower ground",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_ac_blower_ground",
+      "tris": 512
+    },
+    {
+      "id": "elec.harness.ac_clutch",
+      "kind": "wire",
+      "label": "Clutch lead (circuit 348)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_ac_clutch",
+      "tris": 292
+    },
+    {
+      "id": "elec.harness.ac_w257",
+      "kind": "wire",
+      "label": "Blower switch feed (circuit 257)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_ac_w257",
+      "tris": 248
+    },
+    {
+      "id": "elec.harness.ac_w257a",
+      "kind": "wire",
+      "label": "A/C feed to the breaker (circuit 257A)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_ac_w257a",
+      "tris": 120
+    },
+    {
+      "id": "elec.harness.ac_w268",
+      "kind": "wire",
+      "label": "Blower low (circuit 268)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_ac_w268",
+      "tris": 140
+    },
+    {
+      "id": "elec.harness.ac_w269",
+      "kind": "wire",
+      "label": "Blower medium (circuit 269)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_ac_w269",
+      "tris": 128
+    },
+    {
+      "id": "elec.harness.ac_w270",
+      "kind": "wire",
+      "label": "Blower high (circuit 270)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_ac_w270",
+      "tris": 140
+    },
+    {
+      "id": "elec.harness.ac_w297b",
+      "kind": "wire",
+      "label": "A/C feed (circuit 297B)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_ac_w297b",
+      "tris": 92
+    },
+    {
+      "id": "elec.harness.ac_w348",
+      "kind": "wire",
+      "label": "Clutch feed, blower switch (circuit 348)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_ac_w348",
+      "tris": 144
+    },
+    {
+      "id": "elec.harness.ac_w348a",
+      "kind": "wire",
+      "label": "Clutch feed, mode switch (circuit 348A)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_ac_w348a",
+      "tris": 172
+    },
+    {
+      "id": "elec.harness.ac_w348b",
+      "kind": "wire",
+      "label": "Clutch feed, de-icing switch (circuit 348B)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_ac_w348b",
+      "tris": 240
+    },
+    {
+      "id": "elec.harness.ac_w913",
+      "kind": "wire",
+      "label": "Blower motor feed (circuit 913)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_ac_w913",
+      "tris": 380
+    },
+    {
+      "id": "elec.harness.acc_w137",
+      "kind": "wire",
+      "label": "Radio feed (circuit 137)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_acc_w137",
+      "tris": 252
+    },
+    {
+      "id": "elec.harness.acc_w40",
+      "kind": "wire",
+      "label": "Lighter feed (circuit 40)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_acc_w40",
+      "tris": 252
+    },
+    {
+      "id": "elec.harness.acc_w54_clock",
+      "kind": "wire",
+      "label": "Clock feed (circuit 54)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_acc_w54_clock",
+      "tris": 276
+    },
+    {
+      "id": "elec.harness.chg_w152",
+      "kind": "wire",
+      "label": "Regulator battery wire (circuit 152)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_chg_w152",
+      "tris": 128
+    },
+    {
+      "id": "elec.harness.chg_w152a",
+      "kind": "wire",
+      "label": "Capacitor lead (circuit 152A)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_chg_w152a",
+      "tris": 192
+    },
+    {
+      "id": "elec.harness.chg_w26",
+      "kind": "wire",
+      "label": "Regulator ground (circuit 26)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_chg_w26",
+      "tris": 568
+    },
+    {
+      "id": "elec.harness.chg_w30_lamp",
+      "kind": "wire",
+      "label": "ALT lamp feed (circuit 30)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_chg_w30_lamp",
+      "tris": 80
+    },
+    {
+      "id": "elec.harness.chg_w35",
+      "kind": "wire",
+      "label": "Field wire (circuit 35)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_chg_w35",
+      "tris": 296
+    },
+    {
+      "id": "elec.harness.chg_w38",
+      "kind": "wire",
+      "label": "Alternator output (circuit 38)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_chg_w38",
+      "tris": 604
+    },
+    {
+      "id": "elec.harness.chg_w4",
+      "kind": "wire",
+      "label": "Stator wire (circuit 4)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_chg_w4",
+      "tris": 296
+    },
+    {
+      "id": "elec.harness.chg_w643",
+      "kind": "wire",
+      "label": "ALT lamp wire, inside (circuit 643)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_chg_w643",
+      "tris": 200
+    },
+    {
+      "id": "elec.harness.chg_w904",
+      "kind": "wire",
+      "label": "ALT lamp wire, underhood (circuit 904)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_chg_w904",
+      "tris": 752
+    },
+    {
+      "id": "elec.harness.gauge_w19",
+      "kind": "wire",
+      "label": "Cluster lighting (circuit 19)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_gauge_w19",
+      "tris": 304
+    },
+    {
+      "id": "elec.harness.gauge_w29",
+      "kind": "wire",
+      "label": "Fuel gauge wire (circuit 29)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_gauge_w29",
+      "tris": 1076
+    },
+    {
+      "id": "elec.harness.gauge_w30_resistor",
+      "kind": "wire",
+      "label": "Gauge limiter resistance wire (circuit 30)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_gauge_w30_resistor",
+      "tris": 80
+    },
+    {
+      "id": "elec.harness.gauge_w31_dash",
+      "kind": "wire",
+      "label": "Oil lamp wire, inside (circuit 31)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_gauge_w31_dash",
+      "tris": 224
+    },
+    {
+      "id": "elec.harness.gauge_w31_engine",
+      "kind": "wire",
+      "label": "Oil lamp wire, engine (circuit 31)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_gauge_w31_engine",
+      "tris": 396
+    },
+    {
+      "id": "elec.harness.gauge_w34",
+      "kind": "wire",
+      "label": "High beam lamp wire (circuit 34)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_gauge_w34",
+      "tris": 308
+    },
+    {
+      "id": "elec.harness.gauge_w39_dash",
+      "kind": "wire",
+      "label": "Temperature wire, inside (circuit 39)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_gauge_w39_dash",
+      "tris": 224
+    },
+    {
+      "id": "elec.harness.gauge_w39_engine",
+      "kind": "wire",
+      "label": "Temperature wire, engine (circuit 39)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_gauge_w39_engine",
+      "tris": 264
+    },
+    {
+      "id": "elec.harness.gauge_w57",
+      "kind": "wire",
+      "label": "Cluster ground (circuit 57)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_gauge_w57",
+      "tris": 248
+    },
+    {
+      "id": "elec.harness.gauge_w640",
+      "kind": "wire",
+      "label": "Warning lamp feed (circuit 640)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_gauge_w640",
+      "tris": 80
+    },
+    {
+      "id": "elec.harness.gauge_w977",
+      "kind": "wire",
+      "label": "BRAKE lamp wire (circuit 977)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_gauge_w977",
+      "tris": 520
+    },
+    {
+      "id": "elec.harness.gnd_dash",
+      "kind": "wire",
+      "label": "Inside ground (circuit 57)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_gnd_dash",
+      "tris": 248
+    },
+    {
+      "id": "elec.harness.gnd_engine_body",
+      "kind": "wire",
+      "label": "Engine ground strap",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_gnd_engine_body",
+      "tris": 396
+    },
+    {
+      "id": "elec.harness.gnd_front",
+      "kind": "wire",
+      "label": "Front ground (circuit 57)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_gnd_front",
+      "tris": 1136
+    },
+    {
+      "id": "elec.harness.gnd_rear",
+      "kind": "wire",
+      "label": "Rear ground (circuit 57)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_gnd_rear",
+      "tris": 212
+    },
+    {
+      "id": "elec.harness.horn_feed",
+      "kind": "wire",
+      "label": "Horn relay feed (circuit 10)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_horn_feed",
+      "tris": 548
+    },
+    {
+      "id": "elec.harness.horn_out",
+      "kind": "wire",
+      "label": "Horn feed",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_horn_out",
+      "tris": 664
+    },
+    {
+      "id": "elec.harness.horn_w460",
+      "kind": "wire",
+      "label": "Rim switch ground (circuit 460)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_horn_w460",
+      "tris": 284
+    },
+    {
+      "id": "elec.harness.horn_w482",
+      "kind": "wire",
+      "label": "Horn relay control (circuit 482)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_horn_w482",
+      "tris": 548
+    },
+    {
+      "id": "elec.harness.ign_points",
+      "kind": "wire",
+      "label": "Points lead",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_ign_points",
+      "tris": 272
+    },
+    {
+      "id": "elec.harness.ign_w16_coil",
+      "kind": "wire",
+      "label": "Coil feed on the engine (circuit 16)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_ign_w16_coil",
+      "tris": 308
+    },
+    {
+      "id": "elec.harness.ign_w16_pink",
+      "kind": "wire",
+      "label": "Pink resistance wire (circuit 16A)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_ign_w16_pink",
+      "tris": 236
+    },
+    {
+      "id": "elec.harness.ign_w16_switch",
+      "kind": "wire",
+      "label": "Coil feed, switch to tachometer (circuit 16)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_ign_w16_switch",
+      "tris": 188
+    },
+    {
+      "id": "elec.harness.ign_w262_dash",
+      "kind": "wire",
+      "label": "Cranking bypass, inside (circuit 262)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_ign_w262_dash",
+      "tris": 272
+    },
+    {
+      "id": "elec.harness.ign_w262_relay",
+      "kind": "wire",
+      "label": "Cranking bypass, relay to firewall (circuit 262)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_ign_w262_relay",
+      "tris": 828
+    },
+    {
+      "id": "elec.harness.light_marker",
+      "kind": "wire",
+      "label": "Front side markers",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_light_marker",
+      "tris": 352
+    },
+    {
+      "id": "elec.harness.light_w10",
+      "kind": "wire",
+      "label": "Brake light switch feed (circuit 10)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_light_w10",
+      "tris": 272
+    },
+    {
+      "id": "elec.harness.light_w11",
+      "kind": "wire",
+      "label": "Parking lamps (circuit 11)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_light_w11",
+      "tris": 1068
+    },
+    {
+      "id": "elec.harness.light_w12",
+      "kind": "wire",
+      "label": "High beam (circuit 12)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_light_w12",
+      "tris": 1456
+    },
+    {
+      "id": "elec.harness.light_w13",
+      "kind": "wire",
+      "label": "Low beam (circuit 13)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_light_w13",
+      "tris": 1272
+    },
+    {
+      "id": "elec.harness.light_w14",
+      "kind": "wire",
+      "label": "Tail lamps (circuit 14)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_light_w14",
+      "tris": 1796
+    },
+    {
+      "id": "elec.harness.light_w140",
+      "kind": "wire",
+      "label": "Back-up lamps (circuit 140)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_light_w140",
+      "tris": 1900
+    },
+    {
+      "id": "elec.harness.light_w140_feed",
+      "kind": "wire",
+      "label": "Back-up switch feed (circuit 140)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_light_w140_feed",
+      "tris": 608
+    },
+    {
+      "id": "elec.harness.light_w15",
+      "kind": "wire",
+      "label": "Headlamp feed to the dimmer (circuit 15)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_light_w15",
+      "tris": 296
+    },
+    {
+      "id": "elec.harness.light_w19_switch",
+      "kind": "wire",
+      "label": "Instrument lighting to the fuse (circuit 19)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_light_w19_switch",
+      "tris": 188
+    },
+    {
+      "id": "elec.harness.light_w511",
+      "kind": "wire",
+      "label": "Stop lamp signal (circuit 511)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_light_w511",
+      "tris": 304
+    },
+    {
+      "id": "elec.harness.light_w53",
+      "kind": "wire",
+      "label": "Courtesy lamps, switched (circuit 53)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_light_w53",
+      "tris": 1300
+    },
+    {
+      "id": "elec.harness.light_w54",
+      "kind": "wire",
+      "label": "Courtesy lamp feed (circuit 54)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_light_w54",
+      "tris": 388
+    },
+    {
+      "id": "elec.harness.loom_ac",
+      "kind": "part",
+      "label": "Harness tape, A/C clutch lead",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_loom_ac",
+      "tris": 284
+    },
+    {
+      "id": "elec.harness.loom_alternator",
+      "kind": "part",
+      "label": "Harness tape, alternator harness",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_loom_alternator",
+      "tris": 164
+    },
+    {
+      "id": "elec.harness.loom_column",
+      "kind": "part",
+      "label": "Harness tape, steering column branch",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_loom_column",
+      "tris": 44
+    },
+    {
+      "id": "elec.harness.loom_dash",
+      "kind": "part",
+      "label": "Harness tape, behind the dash",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_loom_dash",
+      "tris": 404
+    },
+    {
+      "id": "elec.harness.loom_front",
+      "kind": "part",
+      "label": "Harness tape, underhood, firewall plug to the regulator",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_loom_front",
+      "tris": 1268
+    },
+    {
+      "id": "elec.harness.loom_gauge_feed",
+      "kind": "part",
+      "label": "Harness tape, engine gauge feed",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_loom_gauge_feed",
+      "tris": 236
+    },
+    {
+      "id": "elec.harness.loom_lamps_lh",
+      "kind": "part",
+      "label": "Harness tape, left front lamps",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_loom_lamps_lh",
+      "tris": 236
+    },
+    {
+      "id": "elec.harness.loom_lamps_rh",
+      "kind": "part",
+      "label": "Harness tape, right front lamps",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_loom_lamps_rh",
+      "tris": 236
+    },
+    {
+      "id": "elec.harness.loom_speed",
+      "kind": "part",
+      "label": "Harness tape, speed control",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_loom_speed",
+      "tris": 644
+    },
+    {
+      "id": "elec.harness.loom_tail",
+      "kind": "part",
+      "label": "Harness tape, left sill to the trunk",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_loom_tail",
+      "tris": 1944
+    },
+    {
+      "id": "elec.harness.pwr_w21",
+      "kind": "wire",
+      "label": "Ignition switch feed (circuit 21)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_pwr_w21",
+      "tris": 224
+    },
+    {
+      "id": "elec.harness.pwr_w25",
+      "kind": "wire",
+      "label": "Headlight switch feed (circuit 25)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_pwr_w25",
+      "tris": 200
+    },
+    {
+      "id": "elec.harness.pwr_w297",
+      "kind": "wire",
+      "label": "Accessory feed (circuit 297)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_pwr_w297",
+      "tris": 224
+    },
+    {
+      "id": "elec.harness.pwr_w37_main",
+      "kind": "wire",
+      "label": "Main feed, relay to firewall (circuit 37)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_pwr_w37_main",
+      "tris": 944
+    },
+    {
+      "id": "elec.harness.pwr_w37a",
+      "kind": "wire",
+      "label": "Fuse panel battery feed (circuit 37A)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_pwr_w37a",
+      "tris": 128
+    },
+    {
+      "id": "elec.harness.speed_feed",
+      "kind": "wire",
+      "label": "Speed control feed",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_speed_feed",
+      "tris": 312
+    },
+    {
+      "id": "elec.harness.speed_run",
+      "kind": "wire",
+      "label": "Speed control power",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_speed_run",
+      "tris": 444
+    },
+    {
+      "id": "elec.harness.speed_w592",
+      "kind": "wire",
+      "label": "Speed control, cut-off (circuit 592)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_speed_w592",
+      "tris": 432
+    },
+    {
+      "id": "elec.harness.speed_w914",
+      "kind": "wire",
+      "label": "Speed control, brake signal (circuit 914)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_speed_w914",
+      "tris": 216
+    },
+    {
+      "id": "elec.harness.speed_w923",
+      "kind": "wire",
+      "label": "Speed control, violet (circuit 923)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_speed_w923",
+      "tris": 380
+    },
+    {
+      "id": "elec.harness.speed_w924",
+      "kind": "wire",
+      "label": "Speed control, red (circuit 924)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_speed_w924",
+      "tris": 392
+    },
+    {
+      "id": "elec.harness.speed_w925",
+      "kind": "wire",
+      "label": "Speed control, white (circuit 925)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_speed_w925",
+      "tris": 392
+    },
+    {
+      "id": "elec.harness.start_cable_battery",
+      "kind": "wire",
+      "label": "Battery cable",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_start_cable_battery",
+      "tris": 292
+    },
+    {
+      "id": "elec.harness.start_cable_ground",
+      "kind": "wire",
+      "label": "Battery ground cable",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_start_cable_ground",
+      "tris": 340
+    },
+    {
+      "id": "elec.harness.start_cable_starter",
+      "kind": "wire",
+      "label": "Starter cable",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_start_cable_starter",
+      "tris": 540
+    },
+    {
+      "id": "elec.harness.start_w32_relay",
+      "kind": "wire",
+      "label": "Start wire, plug C11 to relay (circuit 32)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_start_w32_relay",
+      "tris": 992
+    },
+    {
+      "id": "elec.harness.start_w32_switch",
+      "kind": "wire",
+      "label": "Start wire, switch to plug C11 (circuit 32)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_start_w32_switch",
+      "tris": 272
+    },
+    {
+      "id": "elec.harness.turn_hood_lh",
+      "kind": "wire",
+      "label": "Left hood indicator",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_turn_hood_lh",
+      "tris": 152
+    },
+    {
+      "id": "elec.harness.turn_hood_rh",
+      "kind": "wire",
+      "label": "Right hood indicator",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_turn_hood_rh",
+      "tris": 164
+    },
+    {
+      "id": "elec.harness.turn_w2",
+      "kind": "wire",
+      "label": "Right front turn (circuit 2)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_turn_w2",
+      "tris": 892
+    },
+    {
+      "id": "elec.harness.turn_w3",
+      "kind": "wire",
+      "label": "Left front turn (circuit 3)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_turn_w3",
+      "tris": 688
+    },
+    {
+      "id": "elec.harness.turn_w383",
+      "kind": "wire",
+      "label": "Hazard flasher feed (circuit 383)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_turn_w383",
+      "tris": 180
+    },
+    {
+      "id": "elec.harness.turn_w385",
+      "kind": "wire",
+      "label": "Hazard flasher output (circuit 385)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_turn_w385",
+      "tris": 336
+    },
+    {
+      "id": "elec.harness.turn_w44",
+      "kind": "wire",
+      "label": "Turn flasher output (circuit 44)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_turn_w44",
+      "tris": 348
+    },
+    {
+      "id": "elec.harness.turn_w49",
+      "kind": "wire",
+      "label": "Right turn indicator (circuit 49)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_turn_w49",
+      "tris": 104
+    },
+    {
+      "id": "elec.harness.turn_w5",
+      "kind": "wire",
+      "label": "Right rear stop and turn (circuit 5)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_turn_w5",
+      "tris": 1340
+    },
+    {
+      "id": "elec.harness.turn_w50",
+      "kind": "wire",
+      "label": "Left turn indicator (circuit 50)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_turn_w50",
+      "tris": 92
+    },
+    {
+      "id": "elec.harness.turn_w8",
+      "kind": "wire",
+      "label": "Turn flasher feed (circuit 8)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_turn_w8",
+      "tris": 192
+    },
+    {
+      "id": "elec.harness.turn_w9",
+      "kind": "wire",
+      "label": "Left rear stop and turn (circuit 9)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_turn_w9",
+      "tris": 1064
+    },
+    {
+      "id": "elec.harness.wiper_feed",
+      "kind": "wire",
+      "label": "Wiper feed",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_wiper_feed",
+      "tris": 212
+    },
+    {
+      "id": "elec.harness.wiper_w28",
+      "kind": "wire",
+      "label": "Wiper ground (circuit 28)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_wiper_w28",
+      "tris": 200
+    },
+    {
+      "id": "elec.harness.wiper_w56",
+      "kind": "wire",
+      "label": "Wiper high (circuit 56)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_wiper_w56",
+      "tris": 200
+    },
+    {
+      "id": "elec.harness.wiper_w58",
+      "kind": "wire",
+      "label": "Wiper low (circuit 58)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_wiper_w58",
+      "tris": 212
+    },
+    {
+      "id": "elec.harness.wiper_w63",
+      "kind": "wire",
+      "label": "Wiper park (circuit 63)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_wiper_w63",
+      "tris": 224
+    },
+    {
+      "id": "elec.harness.wiper_washer",
+      "kind": "wire",
+      "label": "Washer pump feed",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_wiper_washer",
+      "tris": 508
+    },
+    {
+      "id": "elec.hazard_flasher",
+      "kind": "unit",
+      "label": "Hazard flasher",
+      "parent": "elec",
+      "mesh": "elec_hazard_flasher",
+      "tris": 516
+    },
+    {
+      "id": "elec.horn_lh",
+      "kind": "unit",
+      "label": "Left horn",
+      "parent": "elec",
+      "mesh": "elec_horn_lh",
+      "tris": 1220
+    },
+    {
+      "id": "elec.horn_relay",
+      "kind": "unit",
+      "label": "Horn relay",
+      "parent": "elec",
+      "mesh": "elec_horn_relay",
+      "tris": 140
+    },
+    {
+      "id": "elec.horn_rh",
+      "kind": "unit",
+      "label": "Right horn",
+      "parent": "elec",
+      "mesh": "elec_horn_rh",
+      "tris": 1220
+    },
+    {
+      "id": "elec.ignition_switch",
+      "kind": "unit",
+      "label": "Ignition switch",
+      "parent": "elec",
+      "mesh": "elec_ignition_switch",
+      "tris": 420
+    },
+    {
+      "id": "elec.light_switch",
+      "kind": "unit",
+      "label": "Headlight switch",
+      "parent": "elec",
+      "mesh": "elec_light_switch",
+      "tris": 184
+    },
+    {
+      "id": "elec.regulator",
+      "kind": "unit",
+      "label": "Voltage regulator",
+      "parent": "elec",
+      "mesh": "elec_regulator",
+      "tris": 348
+    },
+    {
+      "id": "elec.regulator.screw.01",
+      "kind": "fastener",
+      "label": "Voltage regulator screw 1",
+      "parent": "elec.regulator",
+      "group": "elec.regulator.screw",
+      "seq": 1,
+      "mesh": "tapping_0.3125x0.4_zinc_plated",
+      "tris": 240
+    },
+    {
+      "id": "elec.regulator.screw.02",
+      "kind": "fastener",
+      "label": "Voltage regulator screw 2",
+      "parent": "elec.regulator",
+      "group": "elec.regulator.screw",
+      "seq": 2,
+      "mesh": "tapping_0.3125x0.4_zinc_plated",
+      "tris": 240
+    },
+    {
+      "id": "elec.regulator.screw.03",
+      "kind": "fastener",
+      "label": "Voltage regulator screw 3",
+      "parent": "elec.regulator",
+      "group": "elec.regulator.screw",
+      "seq": 3,
+      "mesh": "tapping_0.3125x0.4_zinc_plated",
+      "tris": 240
+    },
+    {
+      "id": "elec.regulator_shield",
+      "kind": "part",
+      "label": "Regulator splash shield",
+      "parent": "elec",
+      "mesh": "elec_regulator_shield",
+      "tris": 12
+    },
+    {
+      "id": "elec.speed_relay",
+      "kind": "unit",
+      "label": "Speed control brake release relay",
+      "parent": "elec",
+      "mesh": "elec_speed_relay",
+      "tris": 140
+    },
+    {
+      "id": "elec.speed_switch",
+      "kind": "unit",
+      "label": "Speed control on-off switch",
+      "parent": "elec",
+      "mesh": "elec_speed_switch",
+      "tris": 264
+    },
+    {
+      "id": "elec.starter_relay",
+      "kind": "unit",
+      "label": "Starter relay",
+      "parent": "elec",
+      "mesh": "elec_starter_relay",
+      "tris": 944
+    },
+    {
+      "id": "elec.starter_relay.screw.01",
+      "kind": "fastener",
+      "label": "Starter relay screw 1",
+      "parent": "elec.starter_relay",
+      "group": "elec.starter_relay.screw",
+      "seq": 1,
+      "mesh": "tapping_0.3125x0.4_zinc_plated",
+      "tris": 240
+    },
+    {
+      "id": "elec.starter_relay.screw.02",
+      "kind": "fastener",
+      "label": "Starter relay screw 2",
+      "parent": "elec.starter_relay",
+      "group": "elec.starter_relay.screw",
+      "seq": 2,
+      "mesh": "tapping_0.3125x0.4_zinc_plated",
+      "tris": 240
+    },
+    {
+      "id": "elec.turn_flasher",
+      "kind": "unit",
+      "label": "Turn signal flasher",
+      "parent": "elec",
+      "mesh": "elec_turn_flasher",
+      "tris": 516
+    },
+    {
+      "id": "elec.wiper_motor",
+      "kind": "unit",
+      "label": "Wiper motor",
+      "parent": "elec",
+      "mesh": "elec_wiper_motor",
+      "tris": 652
+    },
+    {
+      "id": "elec.wiper_switch",
+      "kind": "unit",
+      "label": "Wiper switch",
+      "parent": "elec",
+      "mesh": "elec_wiper_switch",
+      "tris": 116
+    }
+  ]
+}

@@ -1,0 +1,4337 @@
+{
+ "id": "dana44_ttb",
+ "parts": [
+  {
+   "under": null,
+   "node": {
+    "id": "faxle",
+    "label": "Front axle, suspension and steering linkage",
+    "material": null,
+    "children": [
+     {
+      "id": "faxle.arm_lh",
+      "label": "Left axle arm",
+      "material": "paint_chassis_black",
+      "children": []
+     },
+     {
+      "id": "faxle.arm_rh",
+      "label": "Right axle arm",
+      "material": "paint_chassis_black",
+      "children": []
+     },
+     {
+      "id": "faxle.pivot_bracket_rh",
+      "label": "Right axle pivot bracket",
+      "material": "paint_chassis_black",
+      "children": []
+     },
+     {
+      "id": "faxle.diff",
+      "label": "Differential",
+      "material": null,
+      "children": [
+       {
+        "id": "faxle.diff.carrier",
+        "label": "Carrier housing",
+        "material": "cast_iron",
+        "children": []
+       },
+       {
+        "id": "faxle.diff.case",
+        "label": "Differential case",
+        "material": "cast_iron_machined",
+        "children": []
+       },
+       {
+        "id": "faxle.diff.ring_gear",
+        "label": "Ring gear",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "faxle.diff.pinion",
+        "label": "Drive pinion",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "faxle.diff.pinion_bearings",
+        "label": "Drive pinion bearings and seal (not itemised in any source read)",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "faxle.diff.yoke",
+        "label": "Pinion flange",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "faxle.diff.bearing_cap_lh",
+        "label": "Left bearing cap",
+        "material": "cast_iron_machined",
+        "children": []
+       },
+       {
+        "id": "faxle.diff.bearing_cap_rh",
+        "label": "Right bearing cap",
+        "material": "cast_iron_machined",
+        "children": []
+       },
+       {
+        "id": "faxle.diff.side_bearing_lh",
+        "label": "Left side bearing and shims",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "faxle.diff.side_bearing_rh",
+        "label": "Right side bearing and shims",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "faxle.diff.gear_set",
+        "label": "Differential side gears, pinion gears and shaft (not itemised in any source read)",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "faxle.diff.stub_shaft",
+        "label": "Right slip yoke and stub shaft",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "faxle.diff.stub_snap_ring",
+        "label": "Stub shaft snap ring",
+        "material": "steel_black_oxide",
+        "children": []
+       },
+       {
+        "id": "faxle.diff.stub_bearing",
+        "label": "Stub shaft needle bearing and seal",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "faxle.diff.shaft_boot",
+        "label": "Right axle shaft slip joint boot",
+        "material": "rubber_black",
+        "children": []
+       },
+       {
+        "id": "faxle.diff.shaft_boot_clamp",
+        "label": "Boot clamp, crimped",
+        "material": "steel_stamped",
+        "children": [],
+        "count": 2
+       },
+       {
+        "id": "faxle.diff.fill_plug",
+        "label": "Filler plug",
+        "material": "zinc_plated",
+        "children": [],
+        "threaded": true
+       },
+       {
+        "id": "faxle.diff.vent",
+        "label": "Vent fitting and tube",
+        "material": "rubber_black",
+        "children": []
+       }
+      ]
+     },
+     {
+      "id": "faxle.lh",
+      "label": "Left front wheel end",
+      "material": null,
+      "children": [
+       {
+        "id": "faxle.lh.wheel",
+        "label": "Wheel and tire",
+        "material": "paint_argent",
+        "children": []
+       },
+       {
+        "id": "faxle.lh.hub_cap",
+        "label": "Locking hub cap",
+        "material": "aluminum_machined",
+        "children": []
+       },
+       {
+        "id": "faxle.lh.shaft_snap_ring",
+        "label": "Axle shaft snap ring",
+        "material": "steel_black_oxide",
+        "children": []
+       },
+       {
+        "id": "faxle.lh.lock_ring",
+        "label": "Hub lock ring",
+        "material": "steel_black_oxide",
+        "children": []
+       },
+       {
+        "id": "faxle.lh.hub_body",
+        "label": "Locking hub body",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "faxle.lh.outer_bearing",
+        "label": "Outer wheel bearing",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "faxle.lh.hub_rotor",
+        "label": "Hub and rotor",
+        "material": "cast_iron_machined",
+        "children": []
+       },
+       {
+        "id": "faxle.lh.inner_bearing",
+        "label": "Inner wheel bearing",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "faxle.lh.grease_seal",
+        "label": "Hub grease seal",
+        "material": "rubber_black",
+        "children": []
+       },
+       {
+        "id": "faxle.lh.caliper",
+        "label": "Brake caliper",
+        "material": "cast_iron",
+        "children": []
+       },
+       {
+        "id": "faxle.lh.bleeder_screw",
+        "label": "Caliper bleeder screw",
+        "material": "zinc_plated",
+        "children": [],
+        "threaded": true
+       },
+       {
+        "id": "faxle.lh.pad_outer",
+        "label": "Outer brake pad",
+        "material": "friction_lining",
+        "children": []
+       },
+       {
+        "id": "faxle.lh.pad_inner",
+        "label": "Inner brake pad and anti-rattle clip",
+        "material": "friction_lining",
+        "children": []
+       },
+       {
+        "id": "faxle.lh.brake_hose",
+        "label": "Brake hose",
+        "material": "rubber_black",
+        "children": [],
+        "kind": "hose"
+       },
+       {
+        "id": "faxle.lh.spindle",
+        "label": "Spindle with needle bearing and seal",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "faxle.lh.splash_shield",
+        "label": "Splash shield",
+        "material": "steel_stamped",
+        "children": []
+       },
+       {
+        "id": "faxle.lh.axle_shaft",
+        "label": "Axle shaft and joint",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "faxle.lh.shaft_seal_stack",
+        "label": "Thrust washer, slinger, V-seal and plastic spacer on the shaft",
+        "material": "plastic_black",
+        "children": []
+       },
+       {
+        "id": "faxle.lh.knuckle",
+        "label": "Steering knuckle",
+        "material": "cast_iron",
+        "children": []
+       },
+       {
+        "id": "faxle.lh.upper_ball_joint",
+        "label": "Upper ball joint",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "faxle.lh.lower_ball_joint",
+        "label": "Lower ball joint",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "faxle.lh.lower_ball_joint_snap_ring",
+        "label": "Lower ball joint snap ring, if fitted",
+        "material": "steel_black_oxide",
+        "children": []
+       },
+       {
+        "id": "faxle.lh.steering_stop",
+        "label": "Steering stop screw and jam nut",
+        "material": "zinc_plated",
+        "children": []
+       },
+       {
+        "id": "faxle.lh.camber_adjuster",
+        "label": "Camber adjuster",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "faxle.lh.coil_spring",
+        "label": "Coil spring",
+        "material": "paint_chassis_black",
+        "children": []
+       },
+       {
+        "id": "faxle.lh.spring_retainer_upper",
+        "label": "Spring upper retainer",
+        "material": "steel_stamped",
+        "children": []
+       },
+       {
+        "id": "faxle.lh.spring_retainer_lower",
+        "label": "Spring lower retainer",
+        "material": "steel_stamped",
+        "children": []
+       },
+       {
+        "id": "faxle.lh.spring_seat",
+        "label": "Lower spring seat and insulator",
+        "material": "steel_stamped",
+        "children": []
+       },
+       {
+        "id": "faxle.lh.spring_tower",
+        "label": "Spring and shock bracket (upper seat)",
+        "material": "paint_chassis_black",
+        "children": []
+       },
+       {
+        "id": "faxle.lh.jounce_bumper",
+        "label": "Jounce bumper",
+        "material": "rubber_black",
+        "children": []
+       },
+       {
+        "id": "faxle.lh.shock",
+        "label": "Shock absorber",
+        "material": "paint_chassis_black",
+        "children": [],
+        "kind": "unit"
+       },
+       {
+        "id": "faxle.lh.shock_bracket",
+        "label": "Shock lower bracket",
+        "material": "steel_stamped",
+        "children": []
+       },
+       {
+        "id": "faxle.lh.radius_arm",
+        "label": "Radius arm",
+        "material": "paint_chassis_black",
+        "children": []
+       },
+       {
+        "id": "faxle.lh.radius_arm_axle_bracket",
+        "label": "Radius arm bracket at the axle tube",
+        "material": "steel_stamped",
+        "children": []
+       },
+       {
+        "id": "faxle.lh.radius_arm_insulators",
+        "label": "Radius arm insulators, spacer and washers",
+        "material": "rubber_black",
+        "children": []
+       },
+       {
+        "id": "faxle.lh.radius_arm_bracket",
+        "label": "Radius arm frame bracket",
+        "material": "paint_chassis_black",
+        "children": []
+       }
+      ]
+     },
+     {
+      "id": "faxle.rh",
+      "label": "Right front wheel end",
+      "material": null,
+      "children": [
+       {
+        "id": "faxle.rh.wheel",
+        "label": "Wheel and tire",
+        "material": "paint_argent",
+        "children": []
+       },
+       {
+        "id": "faxle.rh.hub_cap",
+        "label": "Locking hub cap",
+        "material": "aluminum_machined",
+        "children": []
+       },
+       {
+        "id": "faxle.rh.shaft_snap_ring",
+        "label": "Axle shaft snap ring",
+        "material": "steel_black_oxide",
+        "children": []
+       },
+       {
+        "id": "faxle.rh.lock_ring",
+        "label": "Hub lock ring",
+        "material": "steel_black_oxide",
+        "children": []
+       },
+       {
+        "id": "faxle.rh.hub_body",
+        "label": "Locking hub body",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "faxle.rh.outer_bearing",
+        "label": "Outer wheel bearing",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "faxle.rh.hub_rotor",
+        "label": "Hub and rotor",
+        "material": "cast_iron_machined",
+        "children": []
+       },
+       {
+        "id": "faxle.rh.inner_bearing",
+        "label": "Inner wheel bearing",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "faxle.rh.grease_seal",
+        "label": "Hub grease seal",
+        "material": "rubber_black",
+        "children": []
+       },
+       {
+        "id": "faxle.rh.caliper",
+        "label": "Brake caliper",
+        "material": "cast_iron",
+        "children": []
+       },
+       {
+        "id": "faxle.rh.bleeder_screw",
+        "label": "Caliper bleeder screw",
+        "material": "zinc_plated",
+        "children": [],
+        "threaded": true
+       },
+       {
+        "id": "faxle.rh.pad_outer",
+        "label": "Outer brake pad",
+        "material": "friction_lining",
+        "children": []
+       },
+       {
+        "id": "faxle.rh.pad_inner",
+        "label": "Inner brake pad and anti-rattle clip",
+        "material": "friction_lining",
+        "children": []
+       },
+       {
+        "id": "faxle.rh.brake_hose",
+        "label": "Brake hose",
+        "material": "rubber_black",
+        "children": [],
+        "kind": "hose"
+       },
+       {
+        "id": "faxle.rh.spindle",
+        "label": "Spindle with needle bearing and seal",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "faxle.rh.splash_shield",
+        "label": "Splash shield",
+        "material": "steel_stamped",
+        "children": []
+       },
+       {
+        "id": "faxle.rh.axle_shaft",
+        "label": "Axle shaft and joint",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "faxle.rh.shaft_seal_stack",
+        "label": "Thrust washer, slinger, V-seal and plastic spacer on the shaft",
+        "material": "plastic_black",
+        "children": []
+       },
+       {
+        "id": "faxle.rh.knuckle",
+        "label": "Steering knuckle",
+        "material": "cast_iron",
+        "children": []
+       },
+       {
+        "id": "faxle.rh.upper_ball_joint",
+        "label": "Upper ball joint",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "faxle.rh.lower_ball_joint",
+        "label": "Lower ball joint",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "faxle.rh.lower_ball_joint_snap_ring",
+        "label": "Lower ball joint snap ring, if fitted",
+        "material": "steel_black_oxide",
+        "children": []
+       },
+       {
+        "id": "faxle.rh.steering_stop",
+        "label": "Steering stop screw and jam nut",
+        "material": "zinc_plated",
+        "children": []
+       },
+       {
+        "id": "faxle.rh.camber_adjuster",
+        "label": "Camber adjuster",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "faxle.rh.coil_spring",
+        "label": "Coil spring",
+        "material": "paint_chassis_black",
+        "children": []
+       },
+       {
+        "id": "faxle.rh.spring_retainer_upper",
+        "label": "Spring upper retainer",
+        "material": "steel_stamped",
+        "children": []
+       },
+       {
+        "id": "faxle.rh.spring_retainer_lower",
+        "label": "Spring lower retainer",
+        "material": "steel_stamped",
+        "children": []
+       },
+       {
+        "id": "faxle.rh.spring_seat",
+        "label": "Lower spring seat and insulator",
+        "material": "steel_stamped",
+        "children": []
+       },
+       {
+        "id": "faxle.rh.spring_tower",
+        "label": "Spring and shock bracket (upper seat)",
+        "material": "paint_chassis_black",
+        "children": []
+       },
+       {
+        "id": "faxle.rh.jounce_bumper",
+        "label": "Jounce bumper",
+        "material": "rubber_black",
+        "children": []
+       },
+       {
+        "id": "faxle.rh.shock",
+        "label": "Shock absorber",
+        "material": "paint_chassis_black",
+        "children": [],
+        "kind": "unit"
+       },
+       {
+        "id": "faxle.rh.shock_bracket",
+        "label": "Shock lower bracket",
+        "material": "steel_stamped",
+        "children": []
+       },
+       {
+        "id": "faxle.rh.radius_arm",
+        "label": "Radius arm",
+        "material": "paint_chassis_black",
+        "children": []
+       },
+       {
+        "id": "faxle.rh.radius_arm_axle_bracket",
+        "label": "Radius arm bracket at the axle tube",
+        "material": "steel_stamped",
+        "children": []
+       },
+       {
+        "id": "faxle.rh.radius_arm_insulators",
+        "label": "Radius arm insulators, spacer and washers",
+        "material": "rubber_black",
+        "children": []
+       },
+       {
+        "id": "faxle.rh.radius_arm_bracket",
+        "label": "Radius arm frame bracket",
+        "material": "paint_chassis_black",
+        "children": []
+       }
+      ]
+     },
+     {
+      "id": "faxle.steering",
+      "label": "Steering linkage",
+      "material": null,
+      "children": [
+       {
+        "id": "faxle.steering.drag_link",
+        "label": "Drag link",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "faxle.steering.tie_rod",
+        "label": "Tie rod",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "faxle.steering.sleeve_drag",
+        "label": "Drag link adjusting sleeve",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "faxle.steering.sleeve_tie",
+        "label": "Tie rod adjusting sleeve",
+        "material": "steel_machined",
+        "children": []
+       }
+      ]
+     }
+    ],
+    "asset": "dana44_ttb"
+   }
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "faxle.arm_lh.pivot_bolt",
+   "label": "Left axle arm pivot bolt and nut",
+   "section": "Front axle, suspension and steering linkage (Dana 44 TTB) > Fasteners",
+   "qty": 1,
+   "size": "Not published",
+   "torque": "120–150 ft-lb",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "A",
+   "src": [
+    "S601",
+    "S602",
+    "S205"
+   ],
+   "torqueRange": {
+    "min": 120,
+    "max": 150,
+    "unit": "ft-lb"
+   },
+   "notes": "Tighten with the axle at normal ride load."
+  },
+  {
+   "id": "faxle.arm_rh.pivot_bolt",
+   "label": "Right axle arm pivot bolt and nut",
+   "section": "Front axle, suspension and steering linkage (Dana 44 TTB) > Fasteners",
+   "qty": 1,
+   "size": "Not published",
+   "torque": "120–150 ft-lb",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "A",
+   "src": [
+    "S601",
+    "S602",
+    "S205"
+   ],
+   "torqueRange": {
+    "min": 120,
+    "max": 150,
+    "unit": "ft-lb"
+   },
+   "notes": "Tighten with the axle at normal ride load."
+  },
+  {
+   "id": "faxle.pivot_bracket_rh.bolt",
+   "label": "Right pivot bracket to crossmember bolts",
+   "section": "Front axle, suspension and steering linkage (Dana 44 TTB) > Fasteners",
+   "qty": 4,
+   "size": "Not published",
+   "torque": "77–110 ft-lb",
+   "torqueStandard": false,
+   "order": "sequence",
+   "conf": "B",
+   "src": [
+    "S602",
+    "S603"
+   ],
+   "torqueRange": {
+    "min": 77,
+    "max": 110,
+    "unit": "ft-lb"
+   },
+   "notes": "1987 factory text and Chilton's 1984–86 row. The two rear bolts are vertical, heads next to the oil pan."
+  },
+  {
+   "id": "faxle.lh.wheel.lug_nut",
+   "label": "Left front wheel lug nuts",
+   "section": "Front axle, suspension and steering linkage (Dana 44 TTB) > Fasteners",
+   "qty": 5,
+   "size": "1/2-20, 60 degree cone seat. Ford's hex size not found: one replacement nut listed for the truck has a 13/16 in hex, others 3/4 and 7/8 in.",
+   "torque": "90–110 ft-lb",
+   "torqueStandard": false,
+   "order": "sequence",
+   "conf": "B",
+   "src": [
+    "S603",
+    "S602",
+    "S717"
+   ],
+   "torqueRange": {
+    "min": 90,
+    "max": 110,
+    "unit": "ft-lb"
+   },
+   "notes": "Chilton's 1986 row. The 1987 factory figure is 100 ft-lb. Clean, dry threads; recheck at 500 miles."
+  },
+  {
+   "id": "faxle.rh.wheel.lug_nut",
+   "label": "Right front wheel lug nuts",
+   "section": "Front axle, suspension and steering linkage (Dana 44 TTB) > Fasteners",
+   "qty": 5,
+   "size": "1/2-20, 60 degree cone seat. Ford's hex size not found: one replacement nut listed for the truck has a 13/16 in hex, others 3/4 and 7/8 in.",
+   "torque": "90–110 ft-lb",
+   "torqueStandard": false,
+   "order": "sequence",
+   "conf": "B",
+   "src": [
+    "S603",
+    "S602",
+    "S717"
+   ],
+   "torqueRange": {
+    "min": 90,
+    "max": 110,
+    "unit": "ft-lb"
+   },
+   "notes": "Chilton's 1986 row. The 1987 factory figure is 100 ft-lb. Clean, dry threads; recheck at 500 miles."
+  },
+  {
+   "id": "faxle.lh.hub_cap.screw",
+   "label": "Left hub cap capscrews",
+   "section": "Front axle, suspension and steering linkage (Dana 44 TTB) > Fasteners",
+   "qty": 6,
+   "size": "Socket head; key size not published",
+   "torque": "40–60 in-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S602",
+    "S603",
+    "S205",
+    "S605"
+   ],
+   "torqueRange": {
+    "min": 40,
+    "max": 60,
+    "unit": "in-lb"
+   },
+   "notes": "Disputed: 40–60 in-lb is Chilton's 1986 row and the 1987 factory inch figure; Haynes prints 35–55, the service data 35–53 and 35–45, and Chilton's 1983–85 row 35–55. Do not pack the cap with grease.",
+   "disputed": true
+  },
+  {
+   "id": "faxle.rh.hub_cap.screw",
+   "label": "Right hub cap capscrews",
+   "section": "Front axle, suspension and steering linkage (Dana 44 TTB) > Fasteners",
+   "qty": 6,
+   "size": "Socket head; key size not published",
+   "torque": "40–60 in-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S602",
+    "S603",
+    "S205",
+    "S605"
+   ],
+   "torqueRange": {
+    "min": 40,
+    "max": 60,
+    "unit": "in-lb"
+   },
+   "notes": "Disputed: 40–60 in-lb is Chilton's 1986 row and the 1987 factory inch figure; Haynes prints 35–55, the service data 35–53 and 35–45, and Chilton's 1983–85 row 35–55. Do not pack the cap with grease.",
+   "disputed": true
+  },
+  {
+   "id": "faxle.lh.hub_rotor.bearing_nut",
+   "label": "Left wheel bearing adjusting nut",
+   "section": "Front axle, suspension and steering linkage (Dana 44 TTB) > Fasteners",
+   "qty": 1,
+   "size": "One-piece self-locking nut; four-slot spanner",
+   "torque": "Seat at 50–60 ft-lb while rotating the hub, back off, then 15 ft-lb",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "B",
+   "src": [
+    "S602",
+    "S603",
+    "S606"
+   ],
+   "torqueRange": {
+    "min": 15,
+    "max": 15,
+    "unit": "ft-lb"
+   },
+   "notes": "Disputed: the seat torque prints as 50, 50–60 and 70 ft-lb and the back-off as 45, 60, 90 and 180 degrees. The final 15 ft-lb and 0.000–0.006 in end play are not disputed. Stamped face inboard, key in the spindle keyway.",
+   "disputed": true
+  },
+  {
+   "id": "faxle.rh.hub_rotor.bearing_nut",
+   "label": "Right wheel bearing adjusting nut",
+   "section": "Front axle, suspension and steering linkage (Dana 44 TTB) > Fasteners",
+   "qty": 1,
+   "size": "One-piece self-locking nut; four-slot spanner",
+   "torque": "Seat at 50–60 ft-lb while rotating the hub, back off, then 15 ft-lb",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "B",
+   "src": [
+    "S602",
+    "S603",
+    "S606"
+   ],
+   "torqueRange": {
+    "min": 15,
+    "max": 15,
+    "unit": "ft-lb"
+   },
+   "notes": "Disputed: the seat torque prints as 50, 50–60 and 70 ft-lb and the back-off as 45, 60, 90 and 180 degrees. The final 15 ft-lb and 0.000–0.006 in end play are not disputed. Stamped face inboard, key in the spindle keyway.",
+   "disputed": true
+  },
+  {
+   "id": "faxle.lh.caliper.pin",
+   "label": "Left caliper pins",
+   "section": "Front axle, suspension and steering linkage (Dana 44 TTB) > Fasteners",
+   "qty": 2,
+   "size": "Driven pin, not threaded; driven out with a punch of about 7/16 in",
+   "torque": "No torque: driven fit",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S602",
+    "S603",
+    "S605"
+   ],
+   "notes": "Use new pins. Tap in from the outboard end until the tabs touch the spindle face."
+  },
+  {
+   "id": "faxle.rh.caliper.pin",
+   "label": "Right caliper pins",
+   "section": "Front axle, suspension and steering linkage (Dana 44 TTB) > Fasteners",
+   "qty": 2,
+   "size": "Driven pin, not threaded; driven out with a punch of about 7/16 in",
+   "torque": "No torque: driven fit",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S602",
+    "S603",
+    "S605"
+   ],
+   "notes": "Use new pins. Tap in from the outboard end until the tabs touch the spindle face."
+  },
+  {
+   "id": "faxle.lh.brake_hose.bolt",
+   "label": "Left brake hose to caliper bolt",
+   "section": "Front axle, suspension and steering linkage (Dana 44 TTB) > Fasteners",
+   "qty": 1,
+   "size": "Not published",
+   "torque": "17–25 ft-lb",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "B",
+   "src": [
+    "S602",
+    "S603"
+   ],
+   "torqueRange": {
+    "min": 17,
+    "max": 25,
+    "unit": "ft-lb"
+   },
+   "notes": "New copper washer."
+  },
+  {
+   "id": "faxle.rh.brake_hose.bolt",
+   "label": "Right brake hose to caliper bolt",
+   "section": "Front axle, suspension and steering linkage (Dana 44 TTB) > Fasteners",
+   "qty": 1,
+   "size": "Not published",
+   "torque": "17–25 ft-lb",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "B",
+   "src": [
+    "S602",
+    "S603"
+   ],
+   "torqueRange": {
+    "min": 17,
+    "max": 25,
+    "unit": "ft-lb"
+   },
+   "notes": "New copper washer."
+  },
+  {
+   "id": "faxle.lh.spindle.nut",
+   "label": "Left spindle-to-knuckle nuts",
+   "section": "Front axle, suspension and steering linkage (Dana 44 TTB) > Fasteners",
+   "qty": 6,
+   "size": "3/8-24 lock nuts on studs in the knuckle (thread from the stud maker's data)",
+   "torque": "50–60 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S601",
+    "S602",
+    "S620",
+    "S717"
+   ],
+   "torqueRange": {
+    "min": 50,
+    "max": 60,
+    "unit": "ft-lb"
+   },
+   "notes": "Disputed. 50–60 is the 1985 and 1987 axle sections; the 1987 wheel section prints 20–30 for the F-150, Chilton 60 and Haynes 35–40. Count: the parts catalog prints 12 studs and 12 lock nuts per axle for the 1986 axle lists, six a side. The 1987 exploded view shows five, and the catalog's lists for earlier axles print 16 per axle. Use new nuts.",
+   "disputed": true
+  },
+  {
+   "id": "faxle.rh.spindle.nut",
+   "label": "Right spindle-to-knuckle nuts",
+   "section": "Front axle, suspension and steering linkage (Dana 44 TTB) > Fasteners",
+   "qty": 6,
+   "size": "3/8-24 lock nuts on studs in the knuckle (thread from the stud maker's data)",
+   "torque": "50–60 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S601",
+    "S602",
+    "S620",
+    "S717"
+   ],
+   "torqueRange": {
+    "min": 50,
+    "max": 60,
+    "unit": "ft-lb"
+   },
+   "notes": "Disputed. 50–60 is the 1985 and 1987 axle sections; the 1987 wheel section prints 20–30 for the F-150, Chilton 60 and Haynes 35–40. Count: the parts catalog prints 12 studs and 12 lock nuts per axle for the 1986 axle lists, six a side. The 1987 exploded view shows five, and the catalog's lists for earlier axles print 16 per axle. Use new nuts.",
+   "disputed": true
+  },
+  {
+   "id": "faxle.lh.knuckle.lower_ball_joint_nut",
+   "label": "Left lower ball joint nut",
+   "section": "Front axle, suspension and steering linkage (Dana 44 TTB) > Fasteners",
+   "qty": 1,
+   "size": "Not published",
+   "torque": "90–110 ft-lb",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "A",
+   "src": [
+    "S601",
+    "S602"
+   ],
+   "torqueRange": {
+    "min": 90,
+    "max": 110,
+    "unit": "ft-lb"
+   },
+   "notes": "Disputed, the order only: in 1985 both nuts go on finger tight, then the lower to 90–110, then the upper. In 1987 the lower goes to 80 ft-lb, the upper to 100 and on to the cotter pin hole, then the lower to 90–110. New nut.",
+   "disputed": true
+  },
+  {
+   "id": "faxle.rh.knuckle.lower_ball_joint_nut",
+   "label": "Right lower ball joint nut",
+   "section": "Front axle, suspension and steering linkage (Dana 44 TTB) > Fasteners",
+   "qty": 1,
+   "size": "Not published",
+   "torque": "90–110 ft-lb",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "A",
+   "src": [
+    "S601",
+    "S602"
+   ],
+   "torqueRange": {
+    "min": 90,
+    "max": 110,
+    "unit": "ft-lb"
+   },
+   "notes": "Disputed, the order only: in 1985 both nuts go on finger tight, then the lower to 90–110, then the upper. In 1987 the lower goes to 80 ft-lb, the upper to 100 and on to the cotter pin hole, then the lower to 90–110. New nut.",
+   "disputed": true
+  },
+  {
+   "id": "faxle.lh.knuckle.upper_ball_joint_nut",
+   "label": "Left upper ball joint nut, castellated, with cotter pin",
+   "section": "Front axle, suspension and steering linkage (Dana 44 TTB) > Fasteners",
+   "qty": 1,
+   "size": "Not published",
+   "torque": "100 ft-lb minimum, then advance to the next cotter pin hole",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "A",
+   "src": [
+    "S601",
+    "S602"
+   ],
+   "torqueRange": {
+    "min": 100,
+    "max": 100,
+    "unit": "ft-lb"
+   },
+   "notes": "Never back the nut off to fit the cotter pin."
+  },
+  {
+   "id": "faxle.rh.knuckle.upper_ball_joint_nut",
+   "label": "Right upper ball joint nut, castellated, with cotter pin",
+   "section": "Front axle, suspension and steering linkage (Dana 44 TTB) > Fasteners",
+   "qty": 1,
+   "size": "Not published",
+   "torque": "100 ft-lb minimum, then advance to the next cotter pin hole",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "A",
+   "src": [
+    "S601",
+    "S602"
+   ],
+   "torqueRange": {
+    "min": 100,
+    "max": 100,
+    "unit": "ft-lb"
+   },
+   "notes": "Never back the nut off to fit the cotter pin."
+  },
+  {
+   "id": "faxle.lh.spring_retainer_upper.screw",
+   "label": "Left spring upper retainer screw",
+   "section": "Front axle, suspension and steering linkage (Dana 44 TTB) > Fasteners",
+   "qty": 1,
+   "size": "Not published",
+   "torque": "13–18 ft-lb",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "B",
+   "src": [
+    "S601",
+    "S602",
+    "S603"
+   ],
+   "torqueRange": {
+    "min": 13,
+    "max": 18,
+    "unit": "ft-lb"
+   },
+   "notes": "One is drawn; the text says \"screws\". The torque agrees across all three sources."
+  },
+  {
+   "id": "faxle.rh.spring_retainer_upper.screw",
+   "label": "Right spring upper retainer screw",
+   "section": "Front axle, suspension and steering linkage (Dana 44 TTB) > Fasteners",
+   "qty": 1,
+   "size": "Not published",
+   "torque": "13–18 ft-lb",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "B",
+   "src": [
+    "S601",
+    "S602",
+    "S603"
+   ],
+   "torqueRange": {
+    "min": 13,
+    "max": 18,
+    "unit": "ft-lb"
+   },
+   "notes": "One is drawn; the text says \"screws\". The torque agrees across all three sources."
+  },
+  {
+   "id": "faxle.lh.spring_retainer_lower.nut",
+   "label": "Left spring lower retainer nut, inside the coil",
+   "section": "Front axle, suspension and steering linkage (Dana 44 TTB) > Fasteners",
+   "qty": 1,
+   "size": "Not published",
+   "torque": "70 ft-lb",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "B",
+   "src": [
+    "S602",
+    "S603",
+    "S601"
+   ],
+   "torqueRange": {
+    "min": 70,
+    "max": 70,
+    "unit": "ft-lb"
+   },
+   "notes": "Disputed: 70–100 in Chilton's 1983–86 row and the 1987 suspension section; 30–70 in the 1985 and 1987 axle sections. 70 satisfies both. One is drawn; the text says \"nuts\".",
+   "disputed": true
+  },
+  {
+   "id": "faxle.rh.spring_retainer_lower.nut",
+   "label": "Right spring lower retainer nut, inside the coil",
+   "section": "Front axle, suspension and steering linkage (Dana 44 TTB) > Fasteners",
+   "qty": 1,
+   "size": "Not published",
+   "torque": "70 ft-lb",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "B",
+   "src": [
+    "S602",
+    "S603",
+    "S601"
+   ],
+   "torqueRange": {
+    "min": 70,
+    "max": 70,
+    "unit": "ft-lb"
+   },
+   "notes": "Disputed: 70–100 in Chilton's 1983–86 row and the 1987 suspension section; 30–70 in the 1985 and 1987 axle sections. 70 satisfies both. One is drawn; the text says \"nuts\".",
+   "disputed": true
+  },
+  {
+   "id": "faxle.lh.shock.upper_nut",
+   "label": "Left shock upper stud nut",
+   "section": "Front axle, suspension and steering linkage (Dana 44 TTB) > Fasteners",
+   "qty": 1,
+   "size": "Not published",
+   "torque": "25 ft-lb",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "B",
+   "src": [
+    "S603",
+    "S602",
+    "S601"
+   ],
+   "torqueRange": {
+    "min": 25,
+    "max": 25,
+    "unit": "ft-lb"
+   },
+   "notes": "Disputed: 25–35 in Chilton's 1986 row and the 1987 manual; 15–25 on the 1985 figure. 25 satisfies both.",
+   "disputed": true
+  },
+  {
+   "id": "faxle.rh.shock.upper_nut",
+   "label": "Right shock upper stud nut",
+   "section": "Front axle, suspension and steering linkage (Dana 44 TTB) > Fasteners",
+   "qty": 1,
+   "size": "Not published",
+   "torque": "25 ft-lb",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "B",
+   "src": [
+    "S603",
+    "S602",
+    "S601"
+   ],
+   "torqueRange": {
+    "min": 25,
+    "max": 25,
+    "unit": "ft-lb"
+   },
+   "notes": "Disputed: 25–35 in Chilton's 1986 row and the 1987 manual; 15–25 on the 1985 figure. 25 satisfies both.",
+   "disputed": true
+  },
+  {
+   "id": "faxle.lh.shock.lower_bolt",
+   "label": "Left shock lower bolt and nut",
+   "section": "Front axle, suspension and steering linkage (Dana 44 TTB) > Fasteners",
+   "qty": 1,
+   "size": "Not published",
+   "torque": "48–60 ft-lb",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "B",
+   "src": [
+    "S603",
+    "S602",
+    "S601"
+   ],
+   "torqueRange": {
+    "min": 48,
+    "max": 60,
+    "unit": "ft-lb"
+   },
+   "notes": "Disputed: 40–60 in Chilton and the 1987 figure and table; 48–65 in the 1985 text and the 1987 spring-installation text. 48–60 satisfies both. Bolt head toward the tire.",
+   "disputed": true
+  },
+  {
+   "id": "faxle.rh.shock.lower_bolt",
+   "label": "Right shock lower bolt and nut",
+   "section": "Front axle, suspension and steering linkage (Dana 44 TTB) > Fasteners",
+   "qty": 1,
+   "size": "Not published",
+   "torque": "48–60 ft-lb",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "B",
+   "src": [
+    "S603",
+    "S602",
+    "S601"
+   ],
+   "torqueRange": {
+    "min": 48,
+    "max": 60,
+    "unit": "ft-lb"
+   },
+   "notes": "Disputed: 40–60 in Chilton and the 1987 figure and table; 48–65 in the 1985 text and the 1987 spring-installation text. 48–60 satisfies both. Bolt head toward the tire.",
+   "disputed": true
+  },
+  {
+   "id": "faxle.lh.shock_bracket.nut",
+   "label": "Left shock lower bracket to radius arm",
+   "section": "Front axle, suspension and steering linkage (Dana 44 TTB) > Fasteners",
+   "qty": null,
+   "size": "Not published",
+   "torque": "27–37 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "A",
+   "src": [
+    "S601",
+    "S602"
+   ],
+   "torqueRange": {
+    "min": 27,
+    "max": 37,
+    "unit": "ft-lb"
+   }
+  },
+  {
+   "id": "faxle.rh.shock_bracket.nut",
+   "label": "Right shock lower bracket to radius arm",
+   "section": "Front axle, suspension and steering linkage (Dana 44 TTB) > Fasteners",
+   "qty": null,
+   "size": "Not published",
+   "torque": "27–37 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "A",
+   "src": [
+    "S601",
+    "S602"
+   ],
+   "torqueRange": {
+    "min": 27,
+    "max": 37,
+    "unit": "ft-lb"
+   }
+  },
+  {
+   "id": "faxle.lh.jounce_bumper.screw",
+   "label": "Left jounce bumper screw",
+   "section": "Front axle, suspension and steering linkage (Dana 44 TTB) > Fasteners",
+   "qty": 1,
+   "size": "Not published",
+   "torque": "18 ft-lb",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "B",
+   "src": [
+    "S602",
+    "S601"
+   ],
+   "torqueRange": {
+    "min": 18,
+    "max": 18,
+    "unit": "ft-lb"
+   },
+   "notes": "Disputed: 13–18 in the 1987 manual, 18–22 on the 1985 figure. 18 satisfies both. Count as drawn.",
+   "disputed": true
+  },
+  {
+   "id": "faxle.rh.jounce_bumper.screw",
+   "label": "Right jounce bumper screw",
+   "section": "Front axle, suspension and steering linkage (Dana 44 TTB) > Fasteners",
+   "qty": 1,
+   "size": "Not published",
+   "torque": "18 ft-lb",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "B",
+   "src": [
+    "S602",
+    "S601"
+   ],
+   "torqueRange": {
+    "min": 18,
+    "max": 18,
+    "unit": "ft-lb"
+   },
+   "notes": "Disputed: 13–18 in the 1987 manual, 18–22 on the 1985 figure. 18 satisfies both. Count as drawn.",
+   "disputed": true
+  },
+  {
+   "id": "faxle.lh.spring_tower.bolt",
+   "label": "Left spring and shock bracket to frame",
+   "section": "Front axle, suspension and steering linkage (Dana 44 TTB) > Fasteners",
+   "qty": null,
+   "size": "Not published",
+   "torque": "Standard Grade 5/8 fastener torque by diameter",
+   "torqueStandard": true,
+   "order": "any",
+   "conf": "C",
+   "src": [
+    "S607",
+    "S601"
+   ],
+   "notes": "The parts catalog view for the single-shock truck draws three bolts and three nuts (M10 × 1.5 × 35); the shop manual figures do not agree with each other. Count them on the truck."
+  },
+  {
+   "id": "faxle.rh.spring_tower.bolt",
+   "label": "Right spring and shock bracket to frame",
+   "section": "Front axle, suspension and steering linkage (Dana 44 TTB) > Fasteners",
+   "qty": null,
+   "size": "Not published",
+   "torque": "Standard Grade 5/8 fastener torque by diameter",
+   "torqueStandard": true,
+   "order": "any",
+   "conf": "C",
+   "src": [
+    "S607",
+    "S601"
+   ],
+   "notes": "The parts catalog view for the single-shock truck draws three bolts and three nuts (M10 × 1.5 × 35); the shop manual figures do not agree with each other. Count them on the truck."
+  },
+  {
+   "id": "faxle.lh.radius_arm.rear_nut",
+   "label": "Left radius arm rear nut",
+   "section": "Front axle, suspension and steering linkage (Dana 44 TTB) > Fasteners",
+   "qty": 1,
+   "size": "Not published",
+   "torque": "80–100 ft-lb",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "A",
+   "src": [
+    "S601",
+    "S602",
+    "S603"
+   ],
+   "torqueRange": {
+    "min": 80,
+    "max": 100,
+    "unit": "ft-lb"
+   },
+   "notes": "Disputed, the upper limit only: 80–120 in the 1985 manual and the 1987 text and table; 80–100 on the 1987 figure and in Chilton's 1981–86 row. 80–100 satisfies both.",
+   "disputed": true
+  },
+  {
+   "id": "faxle.rh.radius_arm.rear_nut",
+   "label": "Right radius arm rear nut",
+   "section": "Front axle, suspension and steering linkage (Dana 44 TTB) > Fasteners",
+   "qty": 1,
+   "size": "Not published",
+   "torque": "80–100 ft-lb",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "A",
+   "src": [
+    "S601",
+    "S602",
+    "S603"
+   ],
+   "torqueRange": {
+    "min": 80,
+    "max": 100,
+    "unit": "ft-lb"
+   },
+   "notes": "Disputed, the upper limit only: 80–120 in the 1985 manual and the 1987 text and table; 80–100 on the 1987 figure and in Chilton's 1981–86 row. 80–100 satisfies both.",
+   "disputed": true
+  },
+  {
+   "id": "faxle.lh.radius_arm.upper_stud",
+   "label": "Left radius arm to axle arm stud",
+   "section": "Front axle, suspension and steering linkage (Dana 44 TTB) > Fasteners",
+   "qty": 1,
+   "size": "Not published",
+   "torque": "240 ft-lb",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "B",
+   "src": [
+    "S601",
+    "S602"
+   ],
+   "torqueRange": {
+    "min": 240,
+    "max": 240,
+    "unit": "ft-lb"
+   },
+   "notes": "Disputed: 180–240 ft-lb in the 1985 and 1987 axle sections, 240–260 by hand in the 1987 suspension section. 240 satisfies both. Use a new stud, or clean it and apply thread-locking compound.",
+   "disputed": true
+  },
+  {
+   "id": "faxle.rh.radius_arm.upper_stud",
+   "label": "Right radius arm to axle arm stud",
+   "section": "Front axle, suspension and steering linkage (Dana 44 TTB) > Fasteners",
+   "qty": 1,
+   "size": "Not published",
+   "torque": "240 ft-lb",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "B",
+   "src": [
+    "S601",
+    "S602"
+   ],
+   "torqueRange": {
+    "min": 240,
+    "max": 240,
+    "unit": "ft-lb"
+   },
+   "notes": "Disputed: 180–240 ft-lb in the 1985 and 1987 axle sections, 240–260 by hand in the 1987 suspension section. 240 satisfies both. Use a new stud, or clean it and apply thread-locking compound.",
+   "disputed": true
+  },
+  {
+   "id": "faxle.lh.radius_arm.lower_bolt",
+   "label": "Left radius arm to axle arm lower bolt",
+   "section": "Front axle, suspension and steering linkage (Dana 44 TTB) > Fasteners",
+   "qty": 1,
+   "size": "Not published",
+   "torque": "180–240 ft-lb",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "B",
+   "src": [
+    "S601",
+    "S602"
+   ],
+   "torqueRange": {
+    "min": 180,
+    "max": 240,
+    "unit": "ft-lb"
+   },
+   "notes": "Disputed: this is the 1985 and 1987 axle-section figure; the 1987 suspension section prints 320–340 by hand, and the 1985 figure itself carries a second note, \"240–260 ft-lb hand torque\". Needs the 1986 manual to settle. New bolt, installed in the direction shown in the factory figure.",
+   "disputed": true
+  },
+  {
+   "id": "faxle.rh.radius_arm.lower_bolt",
+   "label": "Right radius arm to axle arm lower bolt",
+   "section": "Front axle, suspension and steering linkage (Dana 44 TTB) > Fasteners",
+   "qty": 1,
+   "size": "Not published",
+   "torque": "180–240 ft-lb",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "B",
+   "src": [
+    "S601",
+    "S602"
+   ],
+   "torqueRange": {
+    "min": 180,
+    "max": 240,
+    "unit": "ft-lb"
+   },
+   "notes": "Disputed: this is the 1985 and 1987 axle-section figure; the 1987 suspension section prints 320–340 by hand, and the 1985 figure itself carries a second note, \"240–260 ft-lb hand torque\". Needs the 1986 manual to settle. New bolt, installed in the direction shown in the factory figure.",
+   "disputed": true
+  },
+  {
+   "id": "faxle.lh.radius_arm_axle_bracket.screw",
+   "label": "Left radius arm bracket to axle tube screws",
+   "section": "Front axle, suspension and steering linkage (Dana 44 TTB) > Fasteners",
+   "qty": 2,
+   "size": "Not published",
+   "torque": "20–26 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S602"
+   ],
+   "torqueRange": {
+    "min": 20,
+    "max": 26,
+    "unit": "ft-lb"
+   },
+   "notes": "1987 factory only. Tightened after the rear nut and before the stud and lower bolt."
+  },
+  {
+   "id": "faxle.rh.radius_arm_axle_bracket.screw",
+   "label": "Right radius arm bracket to axle tube screws",
+   "section": "Front axle, suspension and steering linkage (Dana 44 TTB) > Fasteners",
+   "qty": 2,
+   "size": "Not published",
+   "torque": "20–26 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S602"
+   ],
+   "torqueRange": {
+    "min": 20,
+    "max": 26,
+    "unit": "ft-lb"
+   },
+   "notes": "1987 factory only. Tightened after the rear nut and before the stud and lower bolt."
+  },
+  {
+   "id": "faxle.lh.radius_arm_bracket.bolt",
+   "label": "Left radius arm frame bracket bolts",
+   "section": "Front axle, suspension and steering linkage (Dana 44 TTB) > Fasteners",
+   "qty": 1,
+   "size": "M12-1.75 × 30 with nut",
+   "torque": "77–110 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S602",
+    "S603",
+    "S607"
+   ],
+   "torqueRange": {
+    "min": 77,
+    "max": 110,
+    "unit": "ft-lb"
+   },
+   "notes": "From 12-3-79 each bracket is held to the frame by two rivets and one bolt with a nut: the parts catalog view draws each with its own leader, and the shop manual figure agrees. Earlier brackets used two bolts. The rivets are drawn as part of the bracket, not as fasteners."
+  },
+  {
+   "id": "faxle.rh.radius_arm_bracket.bolt",
+   "label": "Right radius arm frame bracket bolts",
+   "section": "Front axle, suspension and steering linkage (Dana 44 TTB) > Fasteners",
+   "qty": 1,
+   "size": "M12-1.75 × 30 with nut",
+   "torque": "77–110 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S602",
+    "S603",
+    "S607"
+   ],
+   "torqueRange": {
+    "min": 77,
+    "max": 110,
+    "unit": "ft-lb"
+   },
+   "notes": "From 12-3-79 each bracket is held to the frame by two rivets and one bolt with a nut: the parts catalog view draws each with its own leader, and the shop manual figure agrees. Earlier brackets used two bolts. The rivets are drawn as part of the bracket, not as fasteners."
+  },
+  {
+   "id": "faxle.diff.carrier.bolt",
+   "label": "Carrier to left axle arm bolts",
+   "section": "Front axle, suspension and steering linkage (Dana 44 TTB) > Fasteners",
+   "qty": 10,
+   "size": "Not published",
+   "torque": "30–40 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S601",
+    "S602",
+    "S603",
+    "S620"
+   ],
+   "torqueRange": {
+    "min": 30,
+    "max": 40,
+    "unit": "ft-lb"
+   },
+   "notes": "New bolts, or clean them and apply thread-locking compound. Work round in one direction on two guide pins. One bolt holds the ratio tag. Count: the parts catalog lists ten of one carrier bolt and two of a second, and the 1985 exploded view draws ten holes in this joint. Where the other two go is not printed. The rating is for the count; the torque is Ford's."
+  },
+  {
+   "id": "faxle.diff.carrier.support_bolt",
+   "label": "Support arm tab bolts to the carrier",
+   "section": "Front axle, suspension and steering linkage (Dana 44 TTB) > Fasteners",
+   "qty": null,
+   "size": "Not published",
+   "torque": "85–100 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S602",
+    "S603",
+    "S620"
+   ],
+   "torqueRange": {
+    "min": 85,
+    "max": 100,
+    "unit": "ft-lb"
+   },
+   "notes": "1987 factory and Chilton. The parts catalog lists two carrier bolts under a second part number, which may be these; it does not say."
+  },
+  {
+   "id": "faxle.diff.bearing_cap_lh.bolt",
+   "label": "Left differential bearing cap bolts",
+   "section": "Front axle, suspension and steering linkage (Dana 44 TTB) > Fasteners",
+   "qty": 2,
+   "size": "1/2-13 × 2-1/4 in",
+   "torque": "80–90 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "A",
+   "src": [
+    "S601",
+    "S602",
+    "S620"
+   ],
+   "torqueRange": {
+    "min": 80,
+    "max": 90,
+    "unit": "ft-lb"
+   },
+   "notes": "Caps are marked to the carrier and are not interchangeable. The parts catalog lists four bolts per axle, which is two for each of the two caps."
+  },
+  {
+   "id": "faxle.diff.bearing_cap_rh.bolt",
+   "label": "Right differential bearing cap bolts",
+   "section": "Front axle, suspension and steering linkage (Dana 44 TTB) > Fasteners",
+   "qty": 2,
+   "size": "1/2-13 × 2-1/4 in",
+   "torque": "80–90 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "A",
+   "src": [
+    "S601",
+    "S602",
+    "S620"
+   ],
+   "torqueRange": {
+    "min": 80,
+    "max": 90,
+    "unit": "ft-lb"
+   },
+   "notes": "Caps are marked to the carrier and are not interchangeable. The parts catalog lists four bolts per axle, which is two for each of the two caps."
+  },
+  {
+   "id": "faxle.diff.ring_gear.bolt",
+   "label": "Ring gear bolts",
+   "section": "Front axle, suspension and steering linkage (Dana 44 TTB) > Fasteners",
+   "qty": 10,
+   "size": "3/8-24 × 15/16 in",
+   "torque": "50–60 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "A",
+   "src": [
+    "S601",
+    "S602",
+    "S620",
+    "S717"
+   ],
+   "torqueRange": {
+    "min": 50,
+    "max": 60,
+    "unit": "ft-lb"
+   },
+   "notes": "Disputed, the lower limit only: the 1985 manual prints 45–60 in two places and 50–60 in a third; 1987 prints 50–60. 50–60 satisfies both. New bolts, tightened alternately and evenly. Ten in the parts catalog and in the axle maker's data for the ring gear and case.",
+   "disputed": true
+  },
+  {
+   "id": "faxle.diff.yoke.nut",
+   "label": "Pinion nut and washer",
+   "section": "Front axle, suspension and steering linkage (Dana 44 TTB) > Fasteners",
+   "qty": 1,
+   "size": "3/4-16, with a washer 3/4 in inside, 1-1/2 in outside and 1/8 in thick",
+   "torque": "200–220 ft-lb",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "A",
+   "src": [
+    "S601",
+    "S602",
+    "S205",
+    "S620"
+   ],
+   "torqueRange": {
+    "min": 200,
+    "max": 220,
+    "unit": "ft-lb"
+   },
+   "notes": "New nut."
+  },
+  {
+   "id": "faxle.steering.drag_link.stud_nut",
+   "label": "Drag link ball stud nuts, castellated, with cotter pins",
+   "section": "Front axle, suspension and steering linkage (Dana 44 TTB) > Fasteners",
+   "qty": 2,
+   "size": "Not published",
+   "torque": "52–74 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S603",
+    "S602"
+   ],
+   "torqueRange": {
+    "min": 52,
+    "max": 74,
+    "unit": "ft-lb"
+   },
+   "notes": "Disputed: 50–75 in Chilton's 1980–86 row, 52–74 in the 1987 manual. 52–74 satisfies both. At the Pitman arm and the right knuckle. Seat the studs in the tapers first; new cotter pins.",
+   "disputed": true
+  },
+  {
+   "id": "faxle.steering.tie_rod.stud_nut",
+   "label": "Tie rod ball stud nuts, castellated, with cotter pins",
+   "section": "Front axle, suspension and steering linkage (Dana 44 TTB) > Fasteners",
+   "qty": 2,
+   "size": "Not published",
+   "torque": "50–75 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S603",
+    "S602"
+   ],
+   "torqueRange": {
+    "min": 50,
+    "max": 75,
+    "unit": "ft-lb"
+   },
+   "notes": "At the drag link and the left knuckle."
+  },
+  {
+   "id": "faxle.steering.sleeve_drag.clamp_nut",
+   "label": "Adjusting sleeve clamp nuts, drag link",
+   "section": "Front axle, suspension and steering linkage (Dana 44 TTB) > Fasteners",
+   "qty": 2,
+   "size": "Not published",
+   "torque": "30–42 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S603",
+    "S602"
+   ],
+   "torqueRange": {
+    "min": 30,
+    "max": 42,
+    "unit": "ft-lb"
+   },
+   "notes": "Clamps positioned within 45 degrees of the factory figure."
+  },
+  {
+   "id": "faxle.steering.sleeve_tie.clamp_nut",
+   "label": "Adjusting sleeve clamp nuts, tie rod",
+   "section": "Front axle, suspension and steering linkage (Dana 44 TTB) > Fasteners",
+   "qty": 2,
+   "size": "Not published",
+   "torque": "30–42 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S603",
+    "S602"
+   ],
+   "torqueRange": {
+    "min": 30,
+    "max": 42,
+    "unit": "ft-lb"
+   },
+   "notes": "Clamps positioned within 45 degrees of the factory figure."
+  }
+ ],
+ "torqueSpecs": {
+  "threadedParts": [
+   {
+    "id": "faxle.diff.fill_plug",
+    "section": "Front axle, suspension and steering linkage (Dana 44 TTB) > Fasteners",
+    "size": "3/4-14, square head",
+    "torque": "20–30 ft-lb",
+    "torqueStandard": false,
+    "conf": "B",
+    "src": [
+     "S205",
+     "S620"
+    ],
+    "torqueRange": {
+     "min": 20,
+     "max": 30,
+     "unit": "ft-lb"
+    },
+    "notes": "Thread and head from the parts catalog. Torque from Haynes only."
+   },
+   {
+    "id": "faxle.lh.bleeder_screw",
+    "section": "Front axle, suspension and steering linkage (Dana 44 TTB) > Fasteners",
+    "size": "7/16-20 on a replacement caliper listed for the truck; Ford's own figure not found",
+    "torque": "No published torque",
+    "torqueStandard": false,
+    "conf": "B",
+    "src": [
+     "S717"
+    ],
+    "notes": "Left caliper. No torque is printed in any source read."
+   },
+   {
+    "id": "faxle.rh.bleeder_screw",
+    "section": "Front axle, suspension and steering linkage (Dana 44 TTB) > Fasteners",
+    "size": "7/16-20 on a replacement caliper listed for the truck; Ford's own figure not found",
+    "torque": "No published torque",
+    "torqueStandard": false,
+    "conf": "B",
+    "src": [
+     "S717"
+    ],
+    "notes": "Right caliper. No torque is printed in any source read."
+   }
+  ],
+  "sequences": {
+   "faxle.pivot_bracket_rh.bolt": {
+    "positions": "1 and 2 are the forward bolts; 3 and 4 are the rear vertical bolts through the top of the crossmember",
+    "tighten": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "steps": [
+     "Forward two first",
+     "Then the rear two"
+    ]
+   },
+   "faxle.lh.wheel.lug_nut": {
+    "positions": "numbered clockwise from the top stud",
+    "tighten": [
+     1,
+     3,
+     5,
+     2,
+     4
+    ],
+    "steps": [
+     "Snug in this star order",
+     "Final torque in the same order with the wheel on the ground"
+    ]
+   },
+   "faxle.rh.wheel.lug_nut": {
+    "positions": "numbered clockwise from the top stud",
+    "tighten": [
+     1,
+     3,
+     5,
+     2,
+     4
+    ],
+    "steps": [
+     "Snug in this star order",
+     "Final torque in the same order with the wheel on the ground"
+    ]
+   }
+  }
+ },
+ "wiringCircuits": {
+  "wires": [],
+  "connectors": [],
+  "modulePinout": []
+ },
+ "vacuumLines": [],
+ "serviceJobs": [
+  {
+   "id": "front_wheel_bearings_lh",
+   "title": "Front wheel bearings, left",
+   "search": [
+    "front wheel bearings",
+    "wheel bearing",
+    "front hub",
+    "repack bearings",
+    "front bearings",
+    "hub and rotor",
+    "rotor",
+    "brake rotor"
+   ],
+   "src": [
+    "S602",
+    "S603"
+   ],
+   "basis": "Front axle, suspension and steering linkage (Dana 44 TTB) > Procedures > Locking hub; Hub and rotor; Wheel bearing adjustment",
+   "section": "Service jobs > Jobs: front axle and suspension",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "faxle.lh.wheel.lug_nut",
+      "faxle.lh.wheel"
+     ],
+     "text": "wheel"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "faxle.lh.caliper.pin",
+      "faxle.lh.caliper"
+     ],
+     "text": "brake caliper"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "faxle.lh.hub_cap.screw",
+      "faxle.lh.hub_cap"
+     ],
+     "text": "locking hub cap"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "faxle.lh.shaft_snap_ring",
+      "faxle.lh.lock_ring",
+      "faxle.lh.hub_body"
+     ],
+     "text": "snap ring, lock ring and hub body"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "faxle.lh.hub_rotor.bearing_nut",
+      "faxle.lh.hub_rotor"
+     ],
+     "text": "hub and rotor"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "faxle.lh.grease_seal",
+      "faxle.lh.inner_bearing"
+     ],
+     "text": "seal and inner bearing"
+    }
+   ],
+   "order": 60
+  },
+  {
+   "id": "front_wheel_bearings_rh",
+   "title": "Front wheel bearings, right",
+   "search": [
+    "front wheel bearings",
+    "wheel bearing",
+    "front hub",
+    "repack bearings",
+    "front bearings",
+    "hub and rotor",
+    "rotor",
+    "brake rotor"
+   ],
+   "src": [
+    "S602",
+    "S603"
+   ],
+   "basis": "Front axle, suspension and steering linkage (Dana 44 TTB) > Procedures > Locking hub; Hub and rotor; Wheel bearing adjustment",
+   "section": "Service jobs > Jobs: front axle and suspension",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "faxle.rh.wheel.lug_nut",
+      "faxle.rh.wheel"
+     ],
+     "text": "wheel"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "faxle.rh.caliper.pin",
+      "faxle.rh.caliper"
+     ],
+     "text": "brake caliper"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "faxle.rh.hub_cap.screw",
+      "faxle.rh.hub_cap"
+     ],
+     "text": "locking hub cap"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "faxle.rh.shaft_snap_ring",
+      "faxle.rh.lock_ring",
+      "faxle.rh.hub_body"
+     ],
+     "text": "snap ring, lock ring and hub body"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "faxle.rh.hub_rotor.bearing_nut",
+      "faxle.rh.hub_rotor"
+     ],
+     "text": "hub and rotor"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "faxle.rh.grease_seal",
+      "faxle.rh.inner_bearing"
+     ],
+     "text": "seal and inner bearing"
+    }
+   ],
+   "order": 61
+  },
+  {
+   "id": "locking_hub_lh",
+   "title": "Locking hub, left",
+   "search": [
+    "locking hub",
+    "locking hubs",
+    "manual hub",
+    "hub lock",
+    "4wd hub"
+   ],
+   "src": [
+    "S602"
+   ],
+   "basis": "Front axle, suspension and steering linkage (Dana 44 TTB) > Procedures > Locking hub",
+   "section": "Service jobs > Jobs: front axle and suspension",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "faxle.lh.hub_cap.screw",
+      "faxle.lh.hub_cap"
+     ],
+     "text": "hub cap"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "faxle.lh.shaft_snap_ring"
+     ],
+     "text": "snap ring"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "faxle.lh.lock_ring"
+     ],
+     "text": "lock ring"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "faxle.lh.hub_body"
+     ],
+     "text": "hub body"
+    }
+   ],
+   "order": 62
+  },
+  {
+   "id": "locking_hub_rh",
+   "title": "Locking hub, right",
+   "search": [
+    "locking hub",
+    "locking hubs",
+    "manual hub",
+    "hub lock",
+    "4wd hub"
+   ],
+   "src": [
+    "S602"
+   ],
+   "basis": "Front axle, suspension and steering linkage (Dana 44 TTB) > Procedures > Locking hub",
+   "section": "Service jobs > Jobs: front axle and suspension",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "faxle.rh.hub_cap.screw",
+      "faxle.rh.hub_cap"
+     ],
+     "text": "hub cap"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "faxle.rh.shaft_snap_ring"
+     ],
+     "text": "snap ring"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "faxle.rh.lock_ring"
+     ],
+     "text": "lock ring"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "faxle.rh.hub_body"
+     ],
+     "text": "hub body"
+    }
+   ],
+   "order": 63
+  },
+  {
+   "id": "front_axle_shaft_lh",
+   "title": "Front axle shaft, left",
+   "search": [
+    "front axle shaft",
+    "front u-joint",
+    "axle u-joint",
+    "spindle",
+    "spindle bearing",
+    "front cv"
+   ],
+   "src": [
+    "S602",
+    "S603"
+   ],
+   "basis": "Front axle, suspension and steering linkage (Dana 44 TTB) > Procedures > Spindle and axle shafts",
+   "section": "Service jobs > Jobs: front axle and suspension",
+   "steps": [
+    {
+     "action": "after",
+     "ids": [
+      "front_wheel_bearings_lh"
+     ],
+     "text": "hub and bearings"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "faxle.lh.spindle.nut",
+      "faxle.lh.spindle",
+      "faxle.lh.splash_shield"
+     ],
+     "text": "spindle and splash shield"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "faxle.lh.axle_shaft"
+     ],
+     "text": "axle shaft"
+    }
+   ],
+   "order": 64
+  },
+  {
+   "id": "front_axle_shaft_rh",
+   "title": "Front axle shaft, right",
+   "search": [
+    "front axle shaft",
+    "front u-joint",
+    "axle u-joint",
+    "spindle",
+    "spindle bearing",
+    "front cv"
+   ],
+   "src": [
+    "S602",
+    "S603"
+   ],
+   "basis": "Front axle, suspension and steering linkage (Dana 44 TTB) > Procedures > Spindle and axle shafts",
+   "section": "Service jobs > Jobs: front axle and suspension",
+   "steps": [
+    {
+     "action": "after",
+     "ids": [
+      "front_wheel_bearings_rh"
+     ],
+     "text": "hub and bearings"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "faxle.rh.spindle.nut",
+      "faxle.rh.spindle",
+      "faxle.rh.splash_shield"
+     ],
+     "text": "spindle and splash shield"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "faxle.diff.shaft_boot_clamp"
+     ],
+     "text": "boot clamps"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "faxle.rh.axle_shaft"
+     ],
+     "text": "axle shaft",
+     "install": "The splines only go together one way."
+    }
+   ],
+   "order": 65
+  },
+  {
+   "id": "ball_joints_lh",
+   "title": "Ball joints, left",
+   "search": [
+    "ball joints",
+    "ball joint",
+    "steering knuckle",
+    "king pin"
+   ],
+   "src": [
+    "S601",
+    "S602"
+   ],
+   "basis": "Front axle, suspension and steering linkage (Dana 44 TTB) > Procedures > Knuckle and ball joints",
+   "section": "Service jobs > Jobs: front axle and suspension",
+   "steps": [
+    {
+     "action": "after",
+     "ids": [
+      "front_axle_shaft_lh"
+     ],
+     "text": "axle shaft"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "faxle.steering.tie_rod.stud_nut"
+     ],
+     "text": "tie rod nuts"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "faxle.lh.knuckle.upper_ball_joint_nut",
+      "faxle.lh.knuckle.lower_ball_joint_nut",
+      "faxle.lh.steering_stop",
+      "faxle.lh.knuckle"
+     ],
+     "text": "steering knuckle",
+     "install": "Lower nut first, then upper."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "faxle.lh.lower_ball_joint_snap_ring",
+      "faxle.lh.lower_ball_joint",
+      "faxle.lh.upper_ball_joint"
+     ],
+     "text": "ball joints, lower one first"
+    }
+   ],
+   "order": 66
+  },
+  {
+   "id": "ball_joints_rh",
+   "title": "Ball joints, right",
+   "search": [
+    "ball joints",
+    "ball joint",
+    "steering knuckle",
+    "king pin"
+   ],
+   "src": [
+    "S601",
+    "S602"
+   ],
+   "basis": "Front axle, suspension and steering linkage (Dana 44 TTB) > Procedures > Knuckle and ball joints",
+   "section": "Service jobs > Jobs: front axle and suspension",
+   "steps": [
+    {
+     "action": "after",
+     "ids": [
+      "front_axle_shaft_rh"
+     ],
+     "text": "axle shaft"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "faxle.steering.drag_link.stud_nut"
+     ],
+     "text": "drag link nuts"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "faxle.rh.knuckle.upper_ball_joint_nut",
+      "faxle.rh.knuckle.lower_ball_joint_nut",
+      "faxle.rh.steering_stop",
+      "faxle.rh.knuckle"
+     ],
+     "text": "steering knuckle",
+     "install": "Lower nut first, then upper."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "faxle.rh.lower_ball_joint_snap_ring",
+      "faxle.rh.lower_ball_joint",
+      "faxle.rh.upper_ball_joint"
+     ],
+     "text": "ball joints, lower one first"
+    }
+   ],
+   "order": 67
+  },
+  {
+   "id": "front_coil_spring_lh",
+   "title": "Front coil spring, left",
+   "search": [
+    "coil spring",
+    "front spring",
+    "sagging front end",
+    "front suspension spring",
+    "lift kit"
+   ],
+   "src": [
+    "S603",
+    "S602"
+   ],
+   "basis": "Front axle, suspension and steering linkage (Dana 44 TTB) > Procedures > Coil spring",
+   "section": "Service jobs > Jobs: front axle and suspension",
+   "steps": [
+    {
+     "action": "note",
+     "ids": [],
+     "text": "Support the frame on stands and the axle on a jack.",
+     "install": "Remove the jack and stands."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "faxle.lh.shock.lower_bolt"
+     ],
+     "text": "shock lower bolt"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "faxle.lh.spring_retainer_lower.nut",
+      "faxle.lh.spring_retainer_lower",
+      "faxle.lh.spring_retainer_upper.screw",
+      "faxle.lh.spring_retainer_upper"
+     ],
+     "text": "spring retainers"
+    },
+    {
+     "action": "note",
+     "ids": [],
+     "text": "Lower the axle until the spring is free. Do not hang it by the hose.",
+     "install": "Raise the axle to seat the spring."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "faxle.lh.coil_spring"
+     ],
+     "text": "coil spring"
+    }
+   ],
+   "order": 68
+  },
+  {
+   "id": "front_coil_spring_rh",
+   "title": "Front coil spring, right",
+   "search": [
+    "coil spring",
+    "front spring",
+    "sagging front end",
+    "front suspension spring",
+    "lift kit"
+   ],
+   "src": [
+    "S603",
+    "S602"
+   ],
+   "basis": "Front axle, suspension and steering linkage (Dana 44 TTB) > Procedures > Coil spring",
+   "section": "Service jobs > Jobs: front axle and suspension",
+   "steps": [
+    {
+     "action": "note",
+     "ids": [],
+     "text": "Support the frame on stands and the axle on a jack.",
+     "install": "Remove the jack and stands."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "faxle.rh.shock.lower_bolt"
+     ],
+     "text": "shock lower bolt"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "faxle.rh.spring_retainer_lower.nut",
+      "faxle.rh.spring_retainer_lower",
+      "faxle.rh.spring_retainer_upper.screw",
+      "faxle.rh.spring_retainer_upper"
+     ],
+     "text": "spring retainers"
+    },
+    {
+     "action": "note",
+     "ids": [],
+     "text": "Lower the axle until the spring is free. Do not hang it by the hose.",
+     "install": "Raise the axle to seat the spring."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "faxle.rh.coil_spring"
+     ],
+     "text": "coil spring"
+    }
+   ],
+   "order": 69
+  },
+  {
+   "id": "front_shock_lh",
+   "title": "Front shock, left",
+   "search": [
+    "front shock",
+    "shocks",
+    "shock absorber",
+    "front shocks"
+   ],
+   "src": [
+    "S602",
+    "S603"
+   ],
+   "basis": "Front axle, suspension and steering linkage (Dana 44 TTB) > Fasteners (no printed procedure)",
+   "section": "Service jobs > Jobs: front axle and suspension",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "faxle.lh.shock.upper_nut",
+      "faxle.lh.shock.lower_bolt",
+      "faxle.lh.shock"
+     ],
+     "text": "shock absorber"
+    }
+   ],
+   "order": 70
+  },
+  {
+   "id": "front_shock_rh",
+   "title": "Front shock, right",
+   "search": [
+    "front shock",
+    "shocks",
+    "shock absorber",
+    "front shocks"
+   ],
+   "src": [
+    "S602",
+    "S603"
+   ],
+   "basis": "Front axle, suspension and steering linkage (Dana 44 TTB) > Fasteners (no printed procedure)",
+   "section": "Service jobs > Jobs: front axle and suspension",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "faxle.rh.shock.upper_nut",
+      "faxle.rh.shock.lower_bolt",
+      "faxle.rh.shock"
+     ],
+     "text": "shock absorber"
+    }
+   ],
+   "order": 71
+  },
+  {
+   "id": "radius_arm_lh",
+   "title": "Radius arm, left",
+   "search": [
+    "radius arm",
+    "radius arm bushing",
+    "radius arm bushings",
+    "front end clunk"
+   ],
+   "src": [
+    "S602"
+   ],
+   "basis": "Front axle, suspension and steering linkage (Dana 44 TTB) > Procedures > Radius arm",
+   "section": "Service jobs > Jobs: front axle and suspension",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "faxle.lh.shock.lower_bolt"
+     ],
+     "text": "shock lower bolt"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "faxle.lh.spring_retainer_lower.nut",
+      "faxle.lh.spring_retainer_lower"
+     ],
+     "text": "spring lower retainer"
+    },
+    {
+     "action": "note",
+     "ids": [],
+     "text": "Loosen the axle pivot bolt.",
+     "install": "Tighten the axle pivot bolt at ride height: 120–150 ft-lb."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "faxle.lh.radius_arm.rear_nut",
+      "faxle.lh.radius_arm_insulators",
+      "faxle.lh.radius_arm_axle_bracket.screw",
+      "faxle.lh.radius_arm.upper_stud",
+      "faxle.lh.radius_arm.lower_bolt",
+      "faxle.lh.radius_arm"
+     ],
+     "text": "radius arm",
+     "install": "Tighten the rear nut first, then the bracket screws, lower bolt and stud."
+    }
+   ],
+   "order": 72
+  },
+  {
+   "id": "radius_arm_rh",
+   "title": "Radius arm, right",
+   "search": [
+    "radius arm",
+    "radius arm bushing",
+    "radius arm bushings",
+    "front end clunk"
+   ],
+   "src": [
+    "S602"
+   ],
+   "basis": "Front axle, suspension and steering linkage (Dana 44 TTB) > Procedures > Radius arm",
+   "section": "Service jobs > Jobs: front axle and suspension",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "faxle.rh.shock.lower_bolt"
+     ],
+     "text": "shock lower bolt"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "faxle.rh.spring_retainer_lower.nut",
+      "faxle.rh.spring_retainer_lower"
+     ],
+     "text": "spring lower retainer"
+    },
+    {
+     "action": "note",
+     "ids": [],
+     "text": "Loosen the axle pivot bolt.",
+     "install": "Tighten the axle pivot bolt at ride height: 120–150 ft-lb."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "faxle.rh.radius_arm.rear_nut",
+      "faxle.rh.radius_arm_insulators",
+      "faxle.rh.radius_arm_axle_bracket.screw",
+      "faxle.rh.radius_arm.upper_stud",
+      "faxle.rh.radius_arm.lower_bolt",
+      "faxle.rh.radius_arm"
+     ],
+     "text": "radius arm",
+     "install": "Tighten the rear nut first, then the bracket screws, lower bolt and stud."
+    }
+   ],
+   "order": 73
+  },
+  {
+   "id": "tie_rod",
+   "title": "Tie rod",
+   "search": [
+    "tie rod",
+    "tie rod end",
+    "front end alignment",
+    "loose steering",
+    "toe"
+   ],
+   "src": [
+    "S601",
+    "S602"
+   ],
+   "basis": "Front axle, suspension and steering linkage (Dana 44 TTB) > Fasteners (no printed procedure)",
+   "section": "Service jobs > Jobs: front axle and suspension",
+   "steps": [
+    {
+     "action": "note",
+     "ids": [],
+     "text": "-",
+     "install": "Set the toe."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "faxle.steering.tie_rod.stud_nut",
+      "faxle.steering.sleeve_tie.clamp_nut",
+      "faxle.steering.sleeve_tie",
+      "faxle.steering.tie_rod"
+     ],
+     "text": "tie rod"
+    }
+   ],
+   "order": 74
+  },
+  {
+   "id": "drag_link",
+   "title": "Drag link",
+   "search": [
+    "drag link",
+    "steering linkage",
+    "loose steering",
+    "wander"
+   ],
+   "src": [
+    "S601",
+    "S602"
+   ],
+   "basis": "Front axle, suspension and steering linkage (Dana 44 TTB) > Fasteners (no printed procedure)",
+   "section": "Service jobs > Jobs: front axle and suspension",
+   "steps": [
+    {
+     "action": "note",
+     "ids": [],
+     "text": "-",
+     "install": "Set the toe."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "faxle.steering.tie_rod.stud_nut",
+      "faxle.steering.sleeve_tie.clamp_nut",
+      "faxle.steering.sleeve_tie",
+      "faxle.steering.tie_rod"
+     ],
+     "text": "tie rod"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "faxle.steering.drag_link.stud_nut",
+      "faxle.steering.sleeve_drag.clamp_nut",
+      "faxle.steering.sleeve_drag",
+      "faxle.steering.drag_link"
+     ],
+     "text": "drag link"
+    }
+   ],
+   "order": 75
+  },
+  {
+   "id": "front_differential",
+   "title": "Front differential carrier",
+   "search": [
+    "front differential",
+    "front diff",
+    "dana 44",
+    "front axle seal",
+    "front ring and pinion",
+    "front diff fluid"
+   ],
+   "src": [
+    "S602"
+   ],
+   "basis": "Front axle, suspension and steering linkage (Dana 44 TTB) > Procedures > Carrier and right stub shaft",
+   "section": "Service jobs > Jobs: front axle and suspension",
+   "steps": [
+    {
+     "action": "note",
+     "ids": [],
+     "text": "-",
+     "install": "Refill with 3.9 US pt of gear oil."
+    },
+    {
+     "action": "after",
+     "ids": [
+      "front_driveshaft"
+     ],
+     "text": "front driveshaft"
+    },
+    {
+     "action": "after",
+     "ids": [
+      "front_axle_shaft_lh"
+     ],
+     "text": "left axle shaft"
+    },
+    {
+     "action": "after",
+     "ids": [
+      "front_axle_shaft_rh"
+     ],
+     "text": "right axle shaft"
+    },
+    {
+     "action": "note",
+     "ids": [],
+     "text": "Support the carrier on a jack. It drains as it comes off.",
+     "install": "Remove the jack."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "faxle.diff.carrier.support_bolt",
+      "faxle.diff.carrier.bolt",
+      "faxle.diff.carrier"
+     ],
+     "text": "carrier",
+     "install": "RTV sealant. Fit within five minutes."
+    }
+   ],
+   "order": 76
+  },
+  {
+   "id": "wheels",
+   "title": "Wheels and tires, all four",
+   "search": [
+    "wheels",
+    "tires",
+    "tire rotation",
+    "lug nuts",
+    "flat tire",
+    "tire change"
+   ],
+   "src": [
+    "S602"
+   ],
+   "basis": "Front axle, suspension and steering linkage (Dana 44 TTB) > Fasteners",
+   "section": "Service jobs > Jobs: rear axle and suspension",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "faxle.lh.wheel.lug_nut",
+      "faxle.lh.wheel"
+     ],
+     "text": "left front wheel"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "faxle.rh.wheel.lug_nut",
+      "faxle.rh.wheel"
+     ],
+     "text": "right front wheel"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "raxle.rh.wheel.lug_nut",
+      "raxle.rh.wheel"
+     ],
+     "text": "right rear wheel"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "raxle.lh.wheel.lug_nut",
+      "raxle.lh.wheel"
+     ],
+     "text": "left rear wheel"
+    }
+   ],
+   "order": 88
+  },
+  {
+   "id": "front_brake_pads_lh",
+   "title": "Front brake pads, left",
+   "search": [
+    "front brakes",
+    "brake pads",
+    "front pads",
+    "disc brakes"
+   ],
+   "src": [
+    "S602",
+    "S603"
+   ],
+   "basis": "Front axle, suspension and steering linkage (Dana 44 TTB) > Procedures > Caliper and pads",
+   "section": "Service jobs > Jobs: brakes",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "faxle.lh.wheel.lug_nut",
+      "faxle.lh.wheel"
+     ],
+     "text": "wheel"
+    },
+    {
+     "action": "note",
+     "ids": [],
+     "text": "Bottom the piston with a C-clamp.",
+     "install": "Pump the brake pedal and top up the fluid."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "faxle.lh.caliper.pin",
+      "faxle.lh.caliper"
+     ],
+     "text": "caliper"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "faxle.lh.pad_outer",
+      "faxle.lh.pad_inner"
+     ],
+     "text": "brake pads"
+    }
+   ],
+   "order": 89
+  },
+  {
+   "id": "front_brake_pads_rh",
+   "title": "Front brake pads, right",
+   "search": [
+    "front brakes",
+    "brake pads",
+    "front pads",
+    "disc brakes"
+   ],
+   "src": [
+    "S602",
+    "S603"
+   ],
+   "basis": "Front axle, suspension and steering linkage (Dana 44 TTB) > Procedures > Caliper and pads",
+   "section": "Service jobs > Jobs: brakes",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "faxle.rh.wheel.lug_nut",
+      "faxle.rh.wheel"
+     ],
+     "text": "wheel"
+    },
+    {
+     "action": "note",
+     "ids": [],
+     "text": "Bottom the piston with a C-clamp.",
+     "install": "Pump the brake pedal and top up the fluid."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "faxle.rh.caliper.pin",
+      "faxle.rh.caliper"
+     ],
+     "text": "caliper"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "faxle.rh.pad_outer",
+      "faxle.rh.pad_inner"
+     ],
+     "text": "brake pads"
+    }
+   ],
+   "order": 90
+  },
+  {
+   "id": "front_caliper_lh",
+   "title": "Front brake caliper, left",
+   "search": [
+    "caliper",
+    "brake caliper",
+    "sticking caliper",
+    "seized caliper"
+   ],
+   "src": [
+    "S602",
+    "S603"
+   ],
+   "basis": "Front axle, suspension and steering linkage (Dana 44 TTB) > Procedures > Caliper and pads",
+   "section": "Service jobs > Jobs: brakes",
+   "steps": [
+    {
+     "action": "note",
+     "ids": [],
+     "text": "-",
+     "install": "Bleed the brakes."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "faxle.lh.wheel.lug_nut",
+      "faxle.lh.wheel"
+     ],
+     "text": "wheel"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "faxle.lh.brake_hose.bolt",
+      "faxle.lh.brake_hose"
+     ],
+     "text": "brake hose"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "faxle.lh.caliper.pin",
+      "faxle.lh.caliper"
+     ],
+     "text": "caliper"
+    }
+   ],
+   "order": 91
+  },
+  {
+   "id": "front_caliper_rh",
+   "title": "Front brake caliper, right",
+   "search": [
+    "caliper",
+    "brake caliper",
+    "sticking caliper",
+    "seized caliper"
+   ],
+   "src": [
+    "S602",
+    "S603"
+   ],
+   "basis": "Front axle, suspension and steering linkage (Dana 44 TTB) > Procedures > Caliper and pads",
+   "section": "Service jobs > Jobs: brakes",
+   "steps": [
+    {
+     "action": "note",
+     "ids": [],
+     "text": "-",
+     "install": "Bleed the brakes."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "faxle.rh.wheel.lug_nut",
+      "faxle.rh.wheel"
+     ],
+     "text": "wheel"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "faxle.rh.brake_hose.bolt",
+      "faxle.rh.brake_hose"
+     ],
+     "text": "brake hose"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "faxle.rh.caliper.pin",
+      "faxle.rh.caliper"
+     ],
+     "text": "caliper"
+    }
+   ],
+   "order": 92
+  },
+  {
+   "id": "pitman_arm",
+   "title": "Pitman arm",
+   "search": [
+    "pitman arm",
+    "pitman"
+   ],
+   "src": [
+    "S807"
+   ],
+   "basis": "Steering gear and column > Steering gear",
+   "section": "Service jobs > Jobs: steering",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "faxle.steering.drag_link.stud_nut"
+     ],
+     "text": "drag link nuts"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "steering.pitman_arm.nut",
+      "steering.pitman_arm"
+     ],
+     "text": "Pitman arm",
+     "install": "Wheels straight ahead."
+    }
+   ],
+   "order": 103
+  }
+ ],
+ "blockers": {
+  "faxle.lh.shaft_snap_ring": {
+   "first": [
+    "faxle.lh.hub_cap"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Locking hub: cap off, then the snap ring on the shaft",
+   "conf": "B",
+   "src": [
+    "S602"
+   ]
+  },
+  "faxle.rh.shaft_snap_ring": {
+   "first": [
+    "faxle.rh.hub_cap"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Locking hub: cap off, then the snap ring on the shaft",
+   "conf": "B",
+   "src": [
+    "S602"
+   ]
+  },
+  "faxle.lh.lock_ring": {
+   "first": [
+    "faxle.lh.shaft_snap_ring"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Locking hub",
+   "conf": "B",
+   "src": [
+    "S602"
+   ]
+  },
+  "faxle.rh.lock_ring": {
+   "first": [
+    "faxle.rh.shaft_snap_ring"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Locking hub",
+   "conf": "B",
+   "src": [
+    "S602"
+   ]
+  },
+  "faxle.lh.hub_body": {
+   "first": [
+    "faxle.lh.lock_ring"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Locking hub",
+   "conf": "B",
+   "src": [
+    "S602"
+   ]
+  },
+  "faxle.rh.hub_body": {
+   "first": [
+    "faxle.rh.lock_ring"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Locking hub",
+   "conf": "B",
+   "src": [
+    "S602"
+   ]
+  },
+  "faxle.lh.caliper": {
+   "first": [
+    "faxle.lh.wheel"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Caliper and pads: wheel off",
+   "conf": "B",
+   "src": [
+    "S602"
+   ]
+  },
+  "faxle.rh.caliper": {
+   "first": [
+    "faxle.rh.wheel"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Caliper and pads: wheel off",
+   "conf": "B",
+   "src": [
+    "S602"
+   ]
+  },
+  "faxle.lh.pad_outer": {
+   "first": [
+    "faxle.lh.caliper"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Caliper and pads: the pads come out after the caliper",
+   "conf": "B",
+   "src": [
+    "S602"
+   ]
+  },
+  "faxle.lh.pad_inner": {
+   "first": [
+    "faxle.lh.caliper"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Caliper and pads: the pads come out after the caliper",
+   "conf": "B",
+   "src": [
+    "S602"
+   ]
+  },
+  "faxle.rh.pad_outer": {
+   "first": [
+    "faxle.rh.caliper"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Caliper and pads: the pads come out after the caliper",
+   "conf": "B",
+   "src": [
+    "S602"
+   ]
+  },
+  "faxle.rh.pad_inner": {
+   "first": [
+    "faxle.rh.caliper"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Caliper and pads: the pads come out after the caliper",
+   "conf": "B",
+   "src": [
+    "S602"
+   ]
+  },
+  "faxle.lh.hub_rotor": {
+   "first": [
+    "faxle.lh.hub_body",
+    "faxle.lh.caliper",
+    "faxle.lh.wheel"
+   ],
+   "truck": [],
+   "carries": [
+    "faxle.lh.outer_bearing"
+   ],
+   "why": "Hub and rotor: caliper and locking hub off, the nut off, then hub and rotor slide off with the outer bearing",
+   "conf": "B",
+   "src": [
+    "S602",
+    "S603"
+   ]
+  },
+  "faxle.rh.hub_rotor": {
+   "first": [
+    "faxle.rh.hub_body",
+    "faxle.rh.caliper",
+    "faxle.rh.wheel"
+   ],
+   "truck": [],
+   "carries": [
+    "faxle.rh.outer_bearing"
+   ],
+   "why": "Hub and rotor: caliper and locking hub off, the nut off, then hub and rotor slide off with the outer bearing",
+   "conf": "B",
+   "src": [
+    "S602",
+    "S603"
+   ]
+  },
+  "faxle.lh.grease_seal": {
+   "first": [
+    "faxle.lh.hub_rotor"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Out of the hub afterwards",
+   "conf": "B",
+   "src": [
+    "S602"
+   ]
+  },
+  "faxle.rh.grease_seal": {
+   "first": [
+    "faxle.rh.hub_rotor"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Out of the hub afterwards",
+   "conf": "B",
+   "src": [
+    "S602"
+   ]
+  },
+  "faxle.lh.inner_bearing": {
+   "first": [
+    "faxle.lh.hub_rotor",
+    "faxle.lh.grease_seal"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Out of the hub afterwards, behind the seal",
+   "conf": "B",
+   "src": [
+    "S602"
+   ]
+  },
+  "faxle.rh.inner_bearing": {
+   "first": [
+    "faxle.rh.hub_rotor",
+    "faxle.rh.grease_seal"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Out of the hub afterwards, behind the seal",
+   "conf": "B",
+   "src": [
+    "S602"
+   ]
+  },
+  "faxle.lh.spindle": {
+   "first": [
+    "faxle.lh.hub_rotor",
+    "faxle.lh.inner_bearing",
+    "faxle.lh.grease_seal"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Spindle and axle shafts",
+   "conf": "B",
+   "src": [
+    "S602"
+   ]
+  },
+  "faxle.rh.spindle": {
+   "first": [
+    "faxle.rh.hub_rotor",
+    "faxle.rh.inner_bearing",
+    "faxle.rh.grease_seal"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Spindle and axle shafts",
+   "conf": "B",
+   "src": [
+    "S602"
+   ]
+  },
+  "faxle.lh.splash_shield": {
+   "first": [
+    "faxle.lh.spindle"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Spindle and axle shafts",
+   "conf": "B",
+   "src": [
+    "S602"
+   ]
+  },
+  "faxle.rh.splash_shield": {
+   "first": [
+    "faxle.rh.spindle"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Spindle and axle shafts",
+   "conf": "B",
+   "src": [
+    "S602"
+   ]
+  },
+  "faxle.lh.axle_shaft": {
+   "first": [
+    "faxle.lh.spindle",
+    "faxle.lh.splash_shield"
+   ],
+   "truck": [],
+   "carries": [
+    "faxle.lh.shaft_seal_stack"
+   ],
+   "why": "Left side: the shaft and joint pull out through the knuckle",
+   "conf": "B",
+   "src": [
+    "S602",
+    "S603"
+   ]
+  },
+  "faxle.rh.axle_shaft": {
+   "first": [
+    "faxle.rh.spindle",
+    "faxle.rh.splash_shield",
+    "faxle.diff.shaft_boot_clamp"
+   ],
+   "truck": [],
+   "carries": [
+    "faxle.rh.shaft_seal_stack"
+   ],
+   "why": "Right side: the boot clamps cut, the shaft pulled off the stub shaft",
+   "conf": "B",
+   "src": [
+    "S602",
+    "S603"
+   ]
+  },
+  "faxle.diff.carrier": {
+   "first": [
+    "driveline.front_shaft",
+    "faxle.lh.axle_shaft",
+    "faxle.rh.axle_shaft"
+   ],
+   "truck": [],
+   "carries": [
+    "faxle.diff.case",
+    "faxle.diff.ring_gear",
+    "faxle.diff.pinion",
+    "faxle.diff.pinion_bearings",
+    "faxle.diff.yoke",
+    "faxle.diff.bearing_cap_lh",
+    "faxle.diff.bearing_cap_rh",
+    "faxle.diff.side_bearing_lh",
+    "faxle.diff.side_bearing_rh",
+    "faxle.diff.gear_set",
+    "faxle.diff.stub_shaft",
+    "faxle.diff.stub_snap_ring",
+    "faxle.diff.stub_bearing",
+    "faxle.diff.shaft_boot",
+    "faxle.diff.fill_plug",
+    "faxle.diff.vent"
+   ],
+   "why": "Carrier: driveshaft off the flange and both axle shafts out; the gears and the stub shaft come away in it",
+   "conf": "B",
+   "src": [
+    "S602"
+   ]
+  },
+  "faxle.lh.coil_spring": {
+   "first": [
+    "faxle.lh.shock.lower_bolt",
+    "faxle.lh.spring_retainer_lower",
+    "faxle.lh.spring_retainer_upper"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Coil spring: shock lower bolt and both retainers first",
+   "conf": "B",
+   "src": [
+    "S603",
+    "S602"
+   ]
+  },
+  "faxle.rh.coil_spring": {
+   "first": [
+    "faxle.rh.shock.lower_bolt",
+    "faxle.rh.spring_retainer_lower",
+    "faxle.rh.spring_retainer_upper"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Coil spring: shock lower bolt and both retainers first",
+   "conf": "B",
+   "src": [
+    "S603",
+    "S602"
+   ]
+  }
+ },
+ "dimensions": [
+  {
+   "id": "faxle.width",
+   "label": "Width over the two wheel mounting faces (said of the F-150 and Bronco axle in general, no year)",
+   "text": "65 in",
+   "conf": "C",
+   "src": [
+    "S613"
+   ],
+   "value": 65,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.kingpin_angle",
+   "label": "King pin angle, from the alignment table for the Bronco and F-150 4x4 (year not printed)",
+   "text": "13 deg",
+   "conf": "B",
+   "src": [
+    "S614"
+   ],
+   "value": 13,
+   "unit": "deg"
+  },
+  {
+   "id": "faxle.ring_gear_diameter",
+   "label": "Ring gear diameter, reverse cut",
+   "text": "8.5 in",
+   "conf": "B",
+   "src": [
+    "S717",
+    "S610"
+   ],
+   "value": 8.5,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.pinion_shaft_diameter",
+   "label": "Drive pinion shaft diameter",
+   "text": "1.377 in",
+   "conf": "B",
+   "src": [
+    "S717"
+   ],
+   "value": 1.377,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.pinion_splines",
+   "label": "Drive pinion splines",
+   "text": "26 teeth",
+   "conf": "B",
+   "src": [
+    "S717",
+    "S610"
+   ],
+   "value": 26,
+   "unit": "teeth"
+  },
+  {
+   "id": "faxle.pinion_yoke_hub_length",
+   "label": "Pinion flange, centre of the joint to the end of the hub (Dana's 1330F U-bolt flange; whether this truck has the 1310 or the 1330F flange is not resolved)",
+   "text": "3.000 in",
+   "conf": "C",
+   "src": [
+    "S717"
+   ],
+   "value": 3,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.pinion_yoke_hub_diameter",
+   "label": "Pinion flange hub diameter (same flange)",
+   "text": "1.562 in",
+   "conf": "C",
+   "src": [
+    "S717"
+   ],
+   "value": 1.562,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.pinion_joint_cap_diameter",
+   "label": "Bearing cap diameter of the driveshaft joint at the front axle",
+   "text": "1.125 in",
+   "conf": "B",
+   "src": [
+    "S717"
+   ],
+   "value": 1.125,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.side_gear_splines",
+   "label": "Splines at the differential end of the left shaft and of the right stub shaft",
+   "text": "30 teeth",
+   "conf": "B",
+   "src": [
+    "S612",
+    "S610"
+   ],
+   "value": 30,
+   "unit": "teeth"
+  },
+  {
+   "id": "faxle.inner_shaft_diameter",
+   "label": "Shaft diameter at those splines",
+   "text": "1.31 in",
+   "conf": "B",
+   "src": [
+    "S612",
+    "S610"
+   ],
+   "value": 1.31,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.shaft_neck_diameter",
+   "label": "Smallest diameter of the axle shafts",
+   "text": "1.10 in",
+   "conf": "C",
+   "src": [
+    "S610"
+   ],
+   "value": 1.1,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.outer_shaft_splines",
+   "label": "Splines at the hub end of each outer shaft",
+   "text": "19 teeth",
+   "conf": "B",
+   "src": [
+    "S717"
+   ],
+   "value": 19,
+   "unit": "teeth"
+  },
+  {
+   "id": "faxle.outer_shaft_diameter",
+   "label": "Outer shaft diameter at the hub splines (the same site also prints 1.25 in)",
+   "text": "1.21 in",
+   "conf": "C",
+   "src": [
+    "S610",
+    "S611"
+   ],
+   "value": 1.21,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.outer_shaft_length",
+   "label": "Outer shaft, joint centre to the hub end",
+   "text": "9.920 in",
+   "conf": "B",
+   "src": [
+    "S717"
+   ],
+   "value": 9.92,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.left_inner_shaft_length",
+   "label": "Left inner shaft, joint centre to the differential end",
+   "text": "15.77 in",
+   "conf": "B",
+   "src": [
+    "S610",
+    "S717"
+   ],
+   "value": 15.77,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.right_inner_shaft_length",
+   "label": "Right inner shaft, joint centre to the slip-joint end",
+   "text": "24.77 in",
+   "conf": "B",
+   "src": [
+    "S610",
+    "S717"
+   ],
+   "value": 24.77,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.stub_and_yoke_length",
+   "label": "Right stub shaft with its slip yoke, overall",
+   "text": "15.39 in",
+   "conf": "C",
+   "src": [
+    "S611"
+   ],
+   "value": 15.39,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.slip_yoke_length",
+   "label": "Slip yoke length, 1984–96",
+   "text": "5.062 in",
+   "conf": "C",
+   "src": [
+    "S610"
+   ],
+   "value": 5.062,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.slip_splines",
+   "label": "Slip joint splines",
+   "text": "31 teeth",
+   "conf": "C",
+   "src": [
+    "S611"
+   ],
+   "value": 31,
+   "unit": "teeth"
+  },
+  {
+   "id": "faxle.slip_spline_diameter",
+   "label": "Right inner shaft diameter at the slip joint",
+   "text": "1.37 in",
+   "conf": "C",
+   "src": [
+    "S611"
+   ],
+   "value": 1.37,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.joint_span",
+   "label": "Axle shaft universal joint, width over the snap ring grooves (Spicer 5-760X, three used)",
+   "text": "2.188 in",
+   "conf": "B",
+   "src": [
+    "S612",
+    "S717"
+   ],
+   "value": 2.188,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.joint_cap_diameter",
+   "label": "Axle shaft universal joint bearing cap diameter",
+   "text": "1.188 in",
+   "conf": "B",
+   "src": [
+    "S612",
+    "S717"
+   ],
+   "value": 1.188,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.side_bearing_bore",
+   "label": "Differential side bearing bore, cone 25590 (45.618 mm)",
+   "text": "1.796 in",
+   "conf": "B",
+   "src": [
+    "S717"
+   ],
+   "value": 1.796,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.side_bearing_od",
+   "label": "Differential side bearing outside diameter, cup 25523 (82.931 mm)",
+   "text": "3.265 in",
+   "conf": "B",
+   "src": [
+    "S717"
+   ],
+   "value": 3.265,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.side_bearing_width",
+   "label": "Differential side bearing cone width (25.4 mm)",
+   "text": "1.000 in",
+   "conf": "B",
+   "src": [
+    "S717"
+   ],
+   "value": 1,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.pinion_inner_bearing_od",
+   "label": "Inner (gear end) pinion bearing outside diameter, cup 31520 (76.2 mm). Timken lists a different cup, HM88610, for the same place.",
+   "text": "3.000 in",
+   "conf": "C",
+   "src": [
+    "S717"
+   ],
+   "value": 3,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.pinion_inner_bearing_width",
+   "label": "Inner pinion bearing cup width (23.812 mm)",
+   "text": "0.9375 in",
+   "conf": "C",
+   "src": [
+    "S717"
+   ],
+   "value": 0.9375,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.pinion_outer_bearing_bore",
+   "label": "Outer (flange end) pinion bearing bore, cone 02872 (28.575 mm)",
+   "text": "1.125 in",
+   "conf": "B",
+   "src": [
+    "S717"
+   ],
+   "value": 1.125,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.pinion_outer_bearing_width",
+   "label": "Outer pinion bearing cone width (22.225 mm)",
+   "text": "0.875 in",
+   "conf": "B",
+   "src": [
+    "S717"
+   ],
+   "value": 0.875,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.stub_bearing_bore",
+   "label": "Right stub shaft needle bearing bore (35.60 mm)",
+   "text": "1.402 in",
+   "conf": "B",
+   "src": [
+    "S717"
+   ],
+   "value": 1.402,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.stub_bearing_od",
+   "label": "Right stub shaft needle bearing outside diameter (57.2 mm)",
+   "text": "2.252 in",
+   "conf": "B",
+   "src": [
+    "S717"
+   ],
+   "value": 2.252,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.stub_bearing_width",
+   "label": "Right stub shaft needle bearing width (17.7 mm)",
+   "text": "0.697 in",
+   "conf": "B",
+   "src": [
+    "S717"
+   ],
+   "value": 0.697,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.rotor_diameter",
+   "label": "Rotor outside diameter",
+   "text": "11.72 in",
+   "conf": "B",
+   "src": [
+    "S717"
+   ],
+   "value": 11.72,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.rotor_thickness",
+   "label": "Rotor thickness, new, in an early printing of Ford's disc brake section (replacement rotors print 1.185 and 1.195 in)",
+   "text": "1.190 in",
+   "conf": "B",
+   "src": [
+    "S615"
+   ],
+   "value": 1.19,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.rotor_height",
+   "label": "Rotor overall height, hat mounting face to the inboard braking face",
+   "text": "2.704 in",
+   "conf": "B",
+   "src": [
+    "S717"
+   ],
+   "value": 2.704,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.rotor_centre_hole",
+   "label": "Rotor centre hole",
+   "text": "3.88 in",
+   "conf": "B",
+   "src": [
+    "S717"
+   ],
+   "value": 3.88,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.rotor_hat_outside_diameter",
+   "label": "Rotor hat outside diameter (186 mm)",
+   "text": "7.32 in",
+   "conf": "B",
+   "src": [
+    "S717"
+   ],
+   "value": 7.32,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.rotor_hat_inside_diameter",
+   "label": "Rotor hat inside diameter (166 mm)",
+   "text": "6.54 in",
+   "conf": "B",
+   "src": [
+    "S717"
+   ],
+   "value": 6.54,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.hub_rotor_height",
+   "label": "Hub and rotor assembly overall height (relayed by the reading tool, not quoted)",
+   "text": "7.110 in",
+   "conf": "C",
+   "src": [
+    "S612"
+   ],
+   "value": 7.11,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.outer_bearing_bore",
+   "label": "Outer wheel bearing bore (LM501349 cone, LM501310 cup)",
+   "text": "1.6250 in",
+   "conf": "A",
+   "src": [
+    "S718",
+    "S717"
+   ],
+   "value": 1.625,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.outer_bearing_od",
+   "label": "Outer wheel bearing cup outside diameter",
+   "text": "2.8910 in",
+   "conf": "A",
+   "src": [
+    "S718",
+    "S717"
+   ],
+   "value": 2.891,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.outer_bearing_width",
+   "label": "Outer wheel bearing assembled width",
+   "text": "0.77 in",
+   "conf": "A",
+   "src": [
+    "S718",
+    "S717"
+   ],
+   "value": 0.77,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.inner_bearing_bore",
+   "label": "Inner wheel bearing bore (LM603049 cone, LM603011 cup)",
+   "text": "1.7812 in",
+   "conf": "A",
+   "src": [
+    "S718",
+    "S717"
+   ],
+   "value": 1.7812,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.inner_bearing_od",
+   "label": "Inner wheel bearing cup outside diameter",
+   "text": "3.0625 in",
+   "conf": "A",
+   "src": [
+    "S718",
+    "S717"
+   ],
+   "value": 3.0625,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.inner_bearing_width",
+   "label": "Inner wheel bearing assembled width",
+   "text": "0.7812 in",
+   "conf": "A",
+   "src": [
+    "S718",
+    "S717"
+   ],
+   "value": 0.7812,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.hub_seal_od",
+   "label": "Hub grease seal outside diameter",
+   "text": "3.307 in",
+   "conf": "B",
+   "src": [
+    "S717"
+   ],
+   "value": 3.307,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.hub_seal_shaft",
+   "label": "Spindle diameter under the hub grease seal",
+   "text": "2.500 in",
+   "conf": "B",
+   "src": [
+    "S717"
+   ],
+   "value": 2.5,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.hub_seal_width",
+   "label": "Hub grease seal width",
+   "text": "0.465 in",
+   "conf": "B",
+   "src": [
+    "S717"
+   ],
+   "value": 0.465,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.spindle_bearing_bore",
+   "label": "Spindle needle bearing bore",
+   "text": "1.3125 in",
+   "conf": "B",
+   "src": [
+    "S717"
+   ],
+   "value": 1.3125,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.spindle_bearing_od",
+   "label": "Spindle needle bearing outside diameter",
+   "text": "1.6250 in",
+   "conf": "B",
+   "src": [
+    "S717"
+   ],
+   "value": 1.625,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.spindle_bearing_width",
+   "label": "Spindle needle bearing width",
+   "text": "0.6250 in",
+   "conf": "B",
+   "src": [
+    "S717"
+   ],
+   "value": 0.625,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.spindle_thread_diameter",
+   "label": "Spindle thread, 1-5/8-16",
+   "text": "1.625 in",
+   "conf": "B",
+   "src": [
+    "S717"
+   ],
+   "value": 1.625,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.bearing_nut_hex",
+   "label": "One-piece wheel bearing nut, across the hex (catalogued \"From 12/85\")",
+   "text": "2.5625 in",
+   "conf": "B",
+   "src": [
+    "S717"
+   ],
+   "value": 2.5625,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.bearing_nut_height",
+   "label": "One-piece wheel bearing nut height",
+   "text": "0.78125 in",
+   "conf": "B",
+   "src": [
+    "S717"
+   ],
+   "value": 0.78125,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.spindle_stud_diameter",
+   "label": "Spindle stud in the knuckle, 3/8-24",
+   "text": "0.375 in",
+   "conf": "B",
+   "src": [
+    "S612"
+   ],
+   "value": 0.375,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.spindle_stud_length",
+   "label": "Spindle stud length under the head",
+   "text": "1.330 in",
+   "conf": "B",
+   "src": [
+    "S612"
+   ],
+   "value": 1.33,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.wheel_stud_length",
+   "label": "Front wheel stud length under the head (a replacement stud; Ford's parts catalog prints 1-15/16 in)",
+   "text": "2 in",
+   "conf": "B",
+   "src": [
+    "S717"
+   ],
+   "value": 2,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.caliper_piston_diameter",
+   "label": "Caliper piston diameter",
+   "text": "2.875 in",
+   "conf": "B",
+   "src": [
+    "S717"
+   ],
+   "value": 2.875,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.pad_inner_width",
+   "label": "Inner pad width",
+   "text": "6.2 in",
+   "conf": "B",
+   "src": [
+    "S717"
+   ],
+   "value": 6.2,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.pad_inner_thickness",
+   "label": "Inner pad overall thickness",
+   "text": "0.63 in",
+   "conf": "B",
+   "src": [
+    "S717"
+   ],
+   "value": 0.63,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.pad_outer_width",
+   "label": "Outer pad width",
+   "text": "7.2 in",
+   "conf": "B",
+   "src": [
+    "S717"
+   ],
+   "value": 7.2,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.pad_outer_thickness",
+   "label": "Outer pad overall thickness",
+   "text": "0.55 in",
+   "conf": "B",
+   "src": [
+    "S717"
+   ],
+   "value": 0.55,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.spring_outside_diameter",
+   "label": "Coil spring outside diameter (a heavy-duty replacement spring; the standard spring's listing prints no sizes)",
+   "text": "5.440 in",
+   "conf": "C",
+   "src": [
+    "S717"
+   ],
+   "value": 5.44,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.spring_wire_diameter",
+   "label": "Coil spring wire diameter (same spring)",
+   "text": "0.71 in",
+   "conf": "C",
+   "src": [
+    "S717"
+   ],
+   "value": 0.71,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.spring_installed_height",
+   "label": "Coil spring installed height (same spring)",
+   "text": "12.13 in",
+   "conf": "C",
+   "src": [
+    "S717"
+   ],
+   "value": 12.13,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.shock_extended",
+   "label": "Front shock extended length, lower eye to the base of the stem",
+   "text": "14.75 in",
+   "conf": "B",
+   "src": [
+    "S717"
+   ],
+   "value": 14.75,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.shock_compressed",
+   "label": "Front shock compressed length",
+   "text": "9.625 in",
+   "conf": "B",
+   "src": [
+    "S717"
+   ],
+   "value": 9.625,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.pivot_bushing_diameter",
+   "label": "Axle pivot bushing diameter",
+   "text": "1.784 in",
+   "conf": "B",
+   "src": [
+    "S717"
+   ],
+   "value": 1.784,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.drag_link_length",
+   "label": "Drag link, stud centre to the threaded end (the catalogue does not separate 4x2 and 4x4)",
+   "text": "33.800 in",
+   "conf": "C",
+   "src": [
+    "S717"
+   ],
+   "value": 33.8,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.tie_rod_length",
+   "label": "Tie rod (connecting rod), stud centre to the threaded end (same caveat)",
+   "text": "17.610 in",
+   "conf": "C",
+   "src": [
+    "S717"
+   ],
+   "value": 17.61,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.rod_end_length",
+   "label": "Outer rod end, stud centre to the threaded end (same caveat)",
+   "text": "5.433 in",
+   "conf": "C",
+   "src": [
+    "S717"
+   ],
+   "value": 5.433,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.layout.joint_offset",
+   "label": "Wheel mounting face to the centre of the outer universal joint, which is where the king pin axis crosses the shaft",
+   "text": "5.8 in",
+   "conf": "U",
+   "src": [],
+   "value": 5.8,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.layout.ring_teeth",
+   "label": "Ring gear teeth as drawn (a 3.54 axle)",
+   "text": "46 teeth",
+   "conf": "U",
+   "src": [],
+   "value": 46,
+   "unit": "teeth"
+  },
+  {
+   "id": "faxle.layout.pinion_teeth",
+   "label": "Drive pinion teeth as drawn",
+   "text": "13 teeth",
+   "conf": "U",
+   "src": [],
+   "value": 13,
+   "unit": "teeth"
+  },
+  {
+   "id": "faxle.layout.pinion_offset",
+   "label": "Drive pinion centreline above the axle centreline",
+   "text": "1.5 in",
+   "conf": "U",
+   "src": [],
+   "value": 1.5,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.layout.pinion_joint_span",
+   "label": "Width of the driveshaft joint the pinion flange is drawn for (a 1330 series joint)",
+   "text": "3.625 in",
+   "conf": "U",
+   "src": [],
+   "value": 3.625,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.layout.tube_diameter",
+   "label": "Axle arm tube outside diameter",
+   "text": "3.0 in",
+   "conf": "U",
+   "src": [],
+   "value": 3,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.layout.left_pivot_offset",
+   "label": "Left axle arm pivot, right of the truck's centre line",
+   "text": "10 in",
+   "conf": "U",
+   "src": [],
+   "value": 10,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.layout.spring_centres",
+   "label": "Distance between the left and right coil spring centres",
+   "text": "41.5 in",
+   "conf": "U",
+   "src": [],
+   "value": 41.5,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.layout.radius_arm_length",
+   "label": "Radius arm, axle centreline to the frame bracket",
+   "text": "32 in",
+   "conf": "U",
+   "src": [],
+   "value": 32,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.layout.shock_length",
+   "label": "Front shock length between mounts as drawn, between the compressed and extended lengths above",
+   "text": "12.2 in",
+   "conf": "U",
+   "src": [],
+   "value": 12.2,
+   "unit": "in"
+  },
+  {
+   "id": "faxle.rating",
+   "label": "Front axle maximum rating",
+   "text": "3550 lb",
+   "conf": "A",
+   "src": [
+    "S802"
+   ],
+   "value": 3550,
+   "unit": "lb"
+  }
+ ],
+ "supplies": [
+  {
+   "id": "gear_oil_front",
+   "when": [
+    "faxle.diff.carrier"
+   ],
+   "kind": "fluid",
+   "item": "Hypoid gear oil SAE 90, 3.9 US pt (front)",
+   "conf": "A",
+   "src": [
+    "S601",
+    "S602"
+   ]
+  },
+  {
+   "id": "grease_bearing",
+   "when": [
+    "faxle.lh.hub_rotor",
+    "faxle.rh.hub_rotor"
+   ],
+   "kind": "fluid",
+   "item": "Wheel bearing grease C1AZ-19590-B",
+   "conf": "A",
+   "src": [
+    "S602"
+   ]
+  },
+  {
+   "id": "seal_front_diff",
+   "when": [
+    "faxle.diff.carrier"
+   ],
+   "kind": "sealant",
+   "item": "RTV, carrier face",
+   "conf": "A",
+   "src": [
+    "S601",
+    "S602"
+   ]
+  }
+ ]
+}

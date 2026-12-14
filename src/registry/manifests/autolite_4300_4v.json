@@ -1,0 +1,2409 @@
+{
+ "id": "autolite_4300_4v",
+ "parts": [
+  {
+   "under": "eng",
+   "node": {
+    "id": "eng.carb",
+    "label": "Autolite 4300 carburetor",
+    "material": null,
+    "children": [
+     {
+      "id": "eng.carb.air_cleaner_stud",
+      "label": "Air cleaner stud",
+      "material": "zinc_plated",
+      "children": [],
+      "threaded": true
+     },
+     {
+      "id": "eng.carb.fuel_filter",
+      "label": "Fuel filter",
+      "material": "zinc_plated",
+      "children": [],
+      "threaded": true
+     },
+     {
+      "id": "eng.carb.choke_plate",
+      "label": "Choke plate",
+      "material": "brass",
+      "children": []
+     },
+     {
+      "id": "eng.carb.choke_shaft",
+      "label": "Choke shaft and lever",
+      "material": "steel_machined",
+      "children": []
+     },
+     {
+      "id": "eng.carb.choke_link",
+      "label": "Choke rod",
+      "material": "zinc_dichromate",
+      "children": []
+     },
+     {
+      "id": "eng.carb.dampener_lever",
+      "label": "Air valve damper lever",
+      "material": "zinc_dichromate",
+      "children": []
+     },
+     {
+      "id": "eng.carb.dampener_link",
+      "label": "Air valve damper link",
+      "material": "steel_machined",
+      "children": []
+     },
+     {
+      "id": "eng.carb.dampener_piston",
+      "label": "Air valve damper piston and rod",
+      "material": "steel_machined",
+      "children": []
+     },
+     {
+      "id": "eng.carb.air_valve_rh",
+      "label": "Right air valve plate",
+      "material": "aluminum_machined",
+      "children": []
+     },
+     {
+      "id": "eng.carb.air_valve_lh",
+      "label": "Left air valve plate",
+      "material": "aluminum_machined",
+      "children": []
+     },
+     {
+      "id": "eng.carb.air_valve_spring",
+      "label": "Air valve spring, drum and retainer",
+      "material": "zinc_plated",
+      "children": []
+     },
+     {
+      "id": "eng.carb.air_valve_shaft",
+      "label": "Air valve shaft and lever",
+      "material": "steel_machined",
+      "children": []
+     },
+     {
+      "id": "eng.carb.idle_compensator",
+      "label": "Hot idle compensator",
+      "material": "zinc_plated",
+      "children": []
+     },
+     {
+      "id": "eng.carb.idle_compensator_gasket",
+      "label": "Hot idle compensator gasket",
+      "material": "gasket_paper",
+      "children": [],
+      "kind": "gasket"
+     },
+     {
+      "id": "eng.carb.pump_link",
+      "label": "Accelerator pump lever",
+      "material": "zinc_dichromate",
+      "children": []
+     },
+     {
+      "id": "eng.carb.pump_rod",
+      "label": "Accelerator pump rod",
+      "material": "zinc_dichromate",
+      "children": []
+     },
+     {
+      "id": "eng.carb.vent_valve",
+      "label": "Bowl vent valve and arm",
+      "material": "steel_stamped",
+      "children": []
+     },
+     {
+      "id": "eng.carb.air_horn",
+      "label": "Air horn, with the booster venturis",
+      "material": "aluminum_cast",
+      "children": []
+     },
+     {
+      "id": "eng.carb.pump_piston",
+      "label": "Accelerator pump piston, cup and spring",
+      "material": "rubber_black",
+      "children": []
+     },
+     {
+      "id": "eng.carb.power_piston",
+      "label": "Power valve vacuum piston and rod",
+      "material": "brass",
+      "children": []
+     },
+     {
+      "id": "eng.carb.float_pin",
+      "label": "Float shaft",
+      "material": "steel_machined",
+      "children": []
+     },
+     {
+      "id": "eng.carb.float",
+      "label": "Float and lever",
+      "material": "brass",
+      "children": []
+     },
+     {
+      "id": "eng.carb.needle_seat",
+      "label": "Fuel inlet valve and seat",
+      "material": "brass",
+      "children": [],
+      "threaded": true
+     },
+     {
+      "id": "eng.carb.aux_valve",
+      "label": "Auxiliary inlet valve",
+      "material": "brass",
+      "children": []
+     },
+     {
+      "id": "eng.carb.air_horn_gasket",
+      "label": "Air horn gasket",
+      "material": "gasket_paper",
+      "children": [],
+      "kind": "gasket"
+     },
+     {
+      "id": "eng.carb.main_body",
+      "label": "Main body and float bowl",
+      "material": "aluminum_cast",
+      "children": []
+     },
+     {
+      "id": "eng.carb.main_jet_rh",
+      "label": "Right main jet",
+      "material": "brass",
+      "children": [],
+      "threaded": true
+     },
+     {
+      "id": "eng.carb.main_jet_lh",
+      "label": "Left main jet",
+      "material": "brass",
+      "children": [],
+      "threaded": true
+     },
+     {
+      "id": "eng.carb.power_valve",
+      "label": "Power valve",
+      "material": "brass",
+      "children": [],
+      "threaded": true
+     },
+     {
+      "id": "eng.carb.pump_inlet_check",
+      "label": "Pump inlet check ball and retainer",
+      "material": "steel_machined",
+      "children": []
+     },
+     {
+      "id": "eng.carb.pump_discharge",
+      "label": "Pump discharge needle",
+      "material": "brass",
+      "children": []
+     },
+     {
+      "id": "eng.carb.idle_air_screw",
+      "label": "Idle air adjusting screw and spring",
+      "material": "zinc_plated",
+      "children": [],
+      "threaded": true
+     },
+     {
+      "id": "eng.carb.flange_gasket",
+      "label": "Throttle body gasket",
+      "material": "gasket_paper",
+      "children": [],
+      "kind": "gasket"
+     },
+     {
+      "id": "eng.carb.dashpot_plunger",
+      "label": "Dashpot plunger",
+      "material": "steel_machined",
+      "children": []
+     },
+     {
+      "id": "eng.carb.dashpot",
+      "label": "Throttle dashpot and bracket",
+      "material": "zinc_dichromate",
+      "children": [],
+      "kind": "unit"
+     },
+     {
+      "id": "eng.carb.choke_cap",
+      "label": "Choke thermostat cap and retainer",
+      "material": "plastic_black",
+      "children": []
+     },
+     {
+      "id": "eng.carb.choke_cap_gasket",
+      "label": "Choke cap gasket",
+      "material": "gasket_paper",
+      "children": [],
+      "kind": "gasket"
+     },
+     {
+      "id": "eng.carb.pulldown",
+      "label": "Choke pulldown piston and lever",
+      "material": "brass",
+      "children": []
+     },
+     {
+      "id": "eng.carb.choke_lever",
+      "label": "Choke lever and shaft, at the housing",
+      "material": "zinc_dichromate",
+      "children": []
+     },
+     {
+      "id": "eng.carb.fast_idle_cam",
+      "label": "Fast idle cam",
+      "material": "steel_stamped",
+      "children": []
+     },
+     {
+      "id": "eng.carb.fast_idle_lever",
+      "label": "Fast idle lever",
+      "material": "zinc_dichromate",
+      "children": []
+     },
+     {
+      "id": "eng.carb.fast_idle_screw",
+      "label": "Fast idle adjusting screw",
+      "material": "zinc_plated",
+      "children": [],
+      "threaded": true
+     },
+     {
+      "id": "eng.carb.lockout_lever",
+      "label": "Secondary lockout lever",
+      "material": "zinc_dichromate",
+      "children": []
+     },
+     {
+      "id": "eng.carb.throttle_stop",
+      "label": "Secondary shaft lever, right end",
+      "material": "zinc_dichromate",
+      "children": []
+     },
+     {
+      "id": "eng.carb.secondary_link",
+      "label": "Secondary throttle rod",
+      "material": "zinc_dichromate",
+      "children": []
+     },
+     {
+      "id": "eng.carb.secondary_lever",
+      "label": "Secondary pickup lever",
+      "material": "zinc_dichromate",
+      "children": []
+     },
+     {
+      "id": "eng.carb.secondary_spring",
+      "label": "Secondary over-travel spring",
+      "material": "steel_machined",
+      "children": []
+     },
+     {
+      "id": "eng.carb.secondary_plate_rh",
+      "label": "Right secondary throttle plate",
+      "material": "brass",
+      "children": []
+     },
+     {
+      "id": "eng.carb.secondary_plate_lh",
+      "label": "Left secondary throttle plate",
+      "material": "brass",
+      "children": []
+     },
+     {
+      "id": "eng.carb.secondary_shaft",
+      "label": "Secondary throttle shaft and lever",
+      "material": "steel_machined",
+      "children": []
+     },
+     {
+      "id": "eng.carb.throttle_plate_rh",
+      "label": "Right primary throttle plate",
+      "material": "brass",
+      "children": []
+     },
+     {
+      "id": "eng.carb.throttle_plate_lh",
+      "label": "Left primary throttle plate",
+      "material": "brass",
+      "children": []
+     },
+     {
+      "id": "eng.carb.throttle_spring",
+      "label": "Primary throttle spring",
+      "material": "steel_machined",
+      "children": []
+     },
+     {
+      "id": "eng.carb.throttle_shaft",
+      "label": "Primary throttle shaft and lever",
+      "material": "steel_machined",
+      "children": []
+     },
+     {
+      "id": "eng.carb.idle_screw",
+      "label": "Idle speed screw",
+      "material": "zinc_plated",
+      "children": [],
+      "threaded": true
+     },
+     {
+      "id": "eng.carb.mixture_screw_rh",
+      "label": "Right idle mixture screw and spring",
+      "material": "brass",
+      "children": [],
+      "threaded": true
+     },
+     {
+      "id": "eng.carb.mixture_screw_lh",
+      "label": "Left idle mixture screw and spring",
+      "material": "brass",
+      "children": [],
+      "threaded": true
+     },
+     {
+      "id": "eng.carb.throttle_body",
+      "label": "Throttle body, with the choke housing",
+      "material": "aluminum_cast",
+      "children": []
+     }
+    ],
+    "asset": "autolite_4300_4v"
+   }
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "eng.carb.nut",
+   "label": "Carburetor nuts and lock washers, on studs",
+   "section": "Induction, ignition, exhaust manifolds and fuel pump > Fasteners",
+   "qty": 4,
+   "size": "5/16 in stud (read from Ford's stand bolts); 7/16 in wrench",
+   "torque": "12–15 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "C",
+   "src": [
+    "S2003",
+    "S2004",
+    "S2006",
+    "S2012",
+    "S2015"
+   ],
+   "torqueRange": {
+    "min": 12,
+    "max": 15,
+    "unit": "ft-lb"
+   },
+   "notes": "Four studs and four nuts in the eight-piece kit (B). The ceiling of 15 is from a 351W rebuilding book; 12–15 is Ford's 1980 figure. Snug all four, then go round crosswise. The studs go through the spacer."
+  },
+  {
+   "id": "eng.carb.air_horn.screw",
+   "label": "Air horn screws",
+   "section": "Induction, ignition, exhaust manifolds and fuel pump > Fasteners",
+   "qty": 11,
+   "size": "Slotted, with lock washers; the long one goes in the left rear hole",
+   "torque": "No published torque",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ],
+   "notes": "Disputed: 11 in the 1968 shop manual's text and parts figure; 15 in the 1966 training book's. One also holds the vent valve.",
+   "disputed": true
+  },
+  {
+   "id": "eng.carb.throttle_body.screw",
+   "label": "Throttle body to main body screws",
+   "section": "Induction, ignition, exhaust manifolds and fuel pump > Fasteners",
+   "qty": 6,
+   "size": "Slotted, with lock washers",
+   "torque": "No published torque",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ],
+   "notes": "They go in from underneath, so the carburetor is off the engine."
+  },
+  {
+   "id": "eng.carb.throttle_plate_rh.screw",
+   "label": "Right primary throttle plate screws",
+   "section": "Induction, ignition, exhaust manifolds and fuel pump > Fasteners",
+   "qty": 2,
+   "size": "Not published",
+   "torque": "No published torque",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ],
+   "notes": "Stake new screws. Close the throttle to center the plate before tightening."
+  },
+  {
+   "id": "eng.carb.throttle_plate_lh.screw",
+   "label": "Left primary throttle plate screws",
+   "section": "Induction, ignition, exhaust manifolds and fuel pump > Fasteners",
+   "qty": 2,
+   "size": "Not published",
+   "torque": "No published torque",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ],
+   "notes": "Stake new screws. Close the throttle to center the plate before tightening."
+  },
+  {
+   "id": "eng.carb.secondary_plate_rh.screw",
+   "label": "Right secondary throttle plate screws",
+   "section": "Induction, ignition, exhaust manifolds and fuel pump > Fasteners",
+   "qty": 2,
+   "size": "Not published",
+   "torque": "No published torque",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ],
+   "notes": "Stake new screws."
+  },
+  {
+   "id": "eng.carb.secondary_plate_lh.screw",
+   "label": "Left secondary throttle plate screws",
+   "section": "Induction, ignition, exhaust manifolds and fuel pump > Fasteners",
+   "qty": 2,
+   "size": "Not published",
+   "torque": "No published torque",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ],
+   "notes": "Stake new screws."
+  },
+  {
+   "id": "eng.carb.air_valve_rh.screw",
+   "label": "Right air valve plate screws",
+   "section": "Induction, ignition, exhaust manifolds and fuel pump > Fasteners",
+   "qty": 2,
+   "size": "Not published",
+   "torque": "No published torque",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ],
+   "notes": "Stake new screws."
+  },
+  {
+   "id": "eng.carb.air_valve_lh.screw",
+   "label": "Left air valve plate screws",
+   "section": "Induction, ignition, exhaust manifolds and fuel pump > Fasteners",
+   "qty": 2,
+   "size": "Not published",
+   "torque": "No published torque",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ],
+   "notes": "Stake new screws."
+  },
+  {
+   "id": "eng.carb.choke_plate.screw",
+   "label": "Choke plate screws",
+   "section": "Induction, ignition, exhaust manifolds and fuel pump > Fasteners",
+   "qty": 2,
+   "size": "Not published",
+   "torque": "No published torque",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ],
+   "notes": "Stake new screws."
+  },
+  {
+   "id": "eng.carb.idle_compensator.screw",
+   "label": "Hot idle compensator screws",
+   "section": "Induction, ignition, exhaust manifolds and fuel pump > Fasteners",
+   "qty": 2,
+   "size": "Not published",
+   "torque": "No published torque",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ]
+  },
+  {
+   "id": "eng.carb.air_valve_spring.screw",
+   "label": "Air valve spring retainer screw",
+   "section": "Induction, ignition, exhaust manifolds and fuel pump > Fasteners",
+   "qty": 1,
+   "size": "Not published",
+   "torque": "No published torque",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ],
+   "notes": "Mark the drum before loosening it: it sets the spring."
+  },
+  {
+   "id": "eng.carb.choke_cap.screw",
+   "label": "Choke cap retainer screws",
+   "section": "Induction, ignition, exhaust manifolds and fuel pump > Fasteners",
+   "qty": 3,
+   "size": "Not published",
+   "torque": "No published torque",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S2003",
+    "S2008"
+   ]
+  },
+  {
+   "id": "eng.carb.choke_lever.screw",
+   "label": "Choke lever to shaft screw and washer",
+   "section": "Induction, ignition, exhaust manifolds and fuel pump > Fasteners",
+   "qty": 1,
+   "size": "Not published",
+   "torque": "No published torque",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ]
+  },
+  {
+   "id": "eng.carb.lockout_lever.screw",
+   "label": "Secondary lockout lever shoulder screw",
+   "section": "Induction, ignition, exhaust manifolds and fuel pump > Fasteners",
+   "qty": 1,
+   "size": "Shoulder screw",
+   "torque": "No published torque",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ]
+  },
+  {
+   "id": "eng.carb.fast_idle_lever.nut",
+   "label": "Fast idle lever nut and washer",
+   "section": "Induction, ignition, exhaust manifolds and fuel pump > Fasteners",
+   "qty": 1,
+   "size": "Not published",
+   "torque": "No published torque",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ],
+   "notes": "On the right end of the primary shaft."
+  },
+  {
+   "id": "eng.carb.throttle_stop.nut",
+   "label": "Secondary shaft lever nut and washer",
+   "section": "Induction, ignition, exhaust manifolds and fuel pump > Fasteners",
+   "qty": 1,
+   "size": "Not published",
+   "torque": "No published torque",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ],
+   "notes": "On the right end of the secondary shaft."
+  },
+  {
+   "id": "eng.carb.secondary_link.clip",
+   "label": "Secondary rod clips",
+   "section": "Induction, ignition, exhaust manifolds and fuel pump > Fasteners",
+   "qty": 2,
+   "size": "1/8 in E-clip",
+   "torque": "No published torque",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ],
+   "notes": "One at each end."
+  },
+  {
+   "id": "eng.carb.choke_link.clip",
+   "label": "Choke rod clips",
+   "section": "Induction, ignition, exhaust manifolds and fuel pump > Fasteners",
+   "qty": 2,
+   "size": "1/8 in E-clip",
+   "torque": "No published torque",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ],
+   "notes": "One at each end."
+  },
+  {
+   "id": "eng.carb.dashpot.nut",
+   "label": "Dashpot locknut",
+   "section": "Induction, ignition, exhaust manifolds and fuel pump > Fasteners",
+   "qty": 1,
+   "size": "Not published",
+   "torque": "No published torque",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "C",
+   "src": [
+    "S2001"
+   ],
+   "notes": "Read off the side view."
+  },
+  {
+   "id": "eng.carb.dashpot.screw",
+   "label": "Dashpot bracket screws",
+   "section": "Induction, ignition, exhaust manifolds and fuel pump > Fasteners",
+   "qty": null,
+   "size": "Not published",
+   "torque": "No published torque",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "U",
+   "src": [],
+   "notes": "One shows in the side view."
+  }
+ ],
+ "torqueSpecs": {
+  "threadedParts": [
+   {
+    "id": "eng.carb.air_cleaner_stud",
+    "section": "Induction, ignition, exhaust manifolds and fuel pump > Fasteners",
+    "size": "Not published",
+    "torque": "No published torque",
+    "torqueStandard": false,
+    "conf": "U",
+    "src": []
+   },
+   {
+    "id": "eng.carb.fuel_filter",
+    "section": "Induction, ignition, exhaust manifolds and fuel pump > Fasteners",
+    "size": "Not published",
+    "torque": "No published torque",
+    "torqueStandard": false,
+    "conf": "B",
+    "src": [
+     "S2003"
+    ],
+    "notes": "Screws into the inlet elbow."
+   },
+   {
+    "id": "eng.carb.needle_seat",
+    "section": "Induction, ignition, exhaust manifolds and fuel pump > Fasteners",
+    "size": "Not published",
+    "torque": "No published torque",
+    "torqueStandard": false,
+    "conf": "B",
+    "src": [
+     "S2003"
+    ],
+    "notes": "New gasket."
+   },
+   {
+    "id": "eng.carb.main_jet_rh",
+    "section": "Induction, ignition, exhaust manifolds and fuel pump > Fasteners",
+    "size": "Slotted",
+    "torque": "No published torque",
+    "torqueStandard": false,
+    "conf": "B",
+    "src": [
+     "S2003"
+    ]
+   },
+   {
+    "id": "eng.carb.main_jet_lh",
+    "section": "Induction, ignition, exhaust manifolds and fuel pump > Fasteners",
+    "size": "Slotted",
+    "torque": "No published torque",
+    "torqueStandard": false,
+    "conf": "B",
+    "src": [
+     "S2003"
+    ]
+   },
+   {
+    "id": "eng.carb.power_valve",
+    "section": "Induction, ignition, exhaust manifolds and fuel pump > Fasteners",
+    "size": "3/8 in deep socket",
+    "torque": "No published torque",
+    "torqueStandard": false,
+    "conf": "B",
+    "src": [
+     "S2001"
+    ]
+   },
+   {
+    "id": "eng.carb.idle_air_screw",
+    "section": "Induction, ignition, exhaust manifolds and fuel pump > Fasteners",
+    "size": "Slotted",
+    "torque": "Seat lightly, then 3-1/2 turns out",
+    "torqueStandard": false,
+    "conf": "B",
+    "src": [
+     "S2001"
+    ],
+    "notes": "First setting only."
+   },
+   {
+    "id": "eng.carb.mixture_screw_rh",
+    "section": "Induction, ignition, exhaust manifolds and fuel pump > Fasteners",
+    "size": "Slotted",
+    "torque": "Seat lightly, then 1-1/2 turns out",
+    "torqueStandard": false,
+    "conf": "B",
+    "src": [
+     "S2001"
+    ],
+    "notes": "First setting only. The limiter caps stop them turning far."
+   },
+   {
+    "id": "eng.carb.mixture_screw_lh",
+    "section": "Induction, ignition, exhaust manifolds and fuel pump > Fasteners",
+    "size": "Slotted",
+    "torque": "Seat lightly, then 1-1/2 turns out",
+    "torqueStandard": false,
+    "conf": "B",
+    "src": [
+     "S2001"
+    ],
+    "notes": "First setting only. The limiter caps stop them turning far."
+   },
+   {
+    "id": "eng.carb.idle_screw",
+    "section": "Induction, ignition, exhaust manifolds and fuel pump > Fasteners",
+    "size": "Slotted",
+    "torque": "No published torque",
+    "torqueStandard": false,
+    "conf": "B",
+    "src": [
+     "S2003"
+    ],
+    "notes": "Sets idle speed."
+   },
+   {
+    "id": "eng.carb.fast_idle_screw",
+    "section": "Induction, ignition, exhaust manifolds and fuel pump > Fasteners",
+    "size": "Slotted",
+    "torque": "No published torque",
+    "torqueStandard": false,
+    "conf": "B",
+    "src": [
+     "S2003"
+    ],
+    "notes": "Sets fast idle speed."
+   }
+  ],
+  "sequences": {}
+ },
+ "wiringCircuits": {
+  "wires": [],
+  "connectors": [],
+  "modulePinout": []
+ },
+ "vacuumLines": [],
+ "serviceJobs": [
+  {
+   "id": "accelerator_pump",
+   "title": "Accelerator pump",
+   "search": [
+    "accelerator pump",
+    "pump cup",
+    "bog",
+    "stumble",
+    "hesitation",
+    "flat spot",
+    "pump piston"
+   ],
+   "src": [
+    "S2003",
+    "S2001"
+   ],
+   "basis": "Induction, ignition, exhaust manifolds and fuel pump > Procedures > Carburetor overhaul",
+   "section": "Service jobs > Jobs: tune-up",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "eng.carb.fuel_filter",
+      "eng.carb.choke_link.clip",
+      "eng.carb.choke_link",
+      "eng.carb.pump_rod"
+     ],
+     "text": "fuel filter, choke rod and pump rod",
+     "install": "Pump rod in hole No. 2."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.carb.air_horn.screw",
+      "eng.carb.air_horn"
+     ],
+     "text": "air horn",
+     "install": "Long screw in the left rear hole."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.carb.pump_piston"
+     ],
+     "text": "accelerator pump",
+     "install": "Stem height 0.480 in."
+    }
+   ],
+   "bench": "eng.carb",
+   "order": 9
+  },
+  {
+   "id": "idle_mixture",
+   "title": "Idle speed and mixture screws",
+   "search": [
+    "idle",
+    "idle speed",
+    "idle mixture",
+    "mixture screws",
+    "rough idle",
+    "adjust carburetor",
+    "idle adjustment"
+   ],
+   "src": [
+    "S2001",
+    "S2002"
+   ],
+   "basis": "Induction, ignition, exhaust manifolds and fuel pump > Procedures > Carburetor off and on",
+   "section": "Service jobs > Jobs: tune-up",
+   "steps": [
+    {
+     "action": "note",
+     "ids": [],
+     "text": "Count each screw's turns to a light seat.",
+     "install": "Warm it up and set 650 rpm."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.carb.mixture_screw_rh",
+      "eng.carb.mixture_screw_lh"
+     ],
+     "text": "idle mixture screws",
+     "install": "First setting 1-1/2 turns out."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.carb.idle_air_screw"
+     ],
+     "text": "idle air screw",
+     "install": "First setting 3-1/2 turns out."
+    }
+   ],
+   "order": 10
+  },
+  {
+   "id": "carb_rebuild",
+   "title": "Autolite 4300 rebuild",
+   "search": [
+    "carburetor rebuild",
+    "carb rebuild",
+    "4300 rebuild",
+    "autolite 4300",
+    "carb kit",
+    "carb overhaul"
+   ],
+   "src": [
+    "S2003",
+    "S2001"
+   ],
+   "basis": "Induction, ignition, exhaust manifolds and fuel pump > Procedures > Carburetor overhaul",
+   "section": "Service jobs > Jobs: carburetor",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "eng.carb.fuel_filter",
+      "eng.carb.choke_link.clip",
+      "eng.carb.choke_link",
+      "eng.carb.pump_rod"
+     ],
+     "text": "fuel filter, choke rod and pump rod",
+     "install": "Pump rod in hole No. 2."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.carb.air_horn.screw",
+      "eng.carb.air_horn"
+     ],
+     "text": "air horn",
+     "install": "Long screw in the left rear hole."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.carb.air_horn_gasket"
+     ],
+     "text": "gasket"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.carb.float_pin",
+      "eng.carb.float"
+     ],
+     "text": "float",
+     "install": "13/16 in from the gasket face, air horn upside down."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.carb.needle_seat",
+      "eng.carb.aux_valve"
+     ],
+     "text": "needle and seat, auxiliary valve",
+     "install": "Auxiliary valve 1/16 in."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.carb.pump_piston",
+      "eng.carb.power_piston"
+     ],
+     "text": "pump and power piston",
+     "install": "Pump stem height 0.480 in."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.carb.main_jet_rh",
+      "eng.carb.main_jet_lh",
+      "eng.carb.power_valve"
+     ],
+     "text": "jets and power valve"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.carb.pump_discharge",
+      "eng.carb.pump_inlet_check"
+     ],
+     "text": "pump check valves"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.carb.idle_air_screw"
+     ],
+     "text": "idle air screw",
+     "install": "First setting 3-1/2 turns out."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.carb.throttle_body.screw",
+      "eng.carb.main_body",
+      "eng.carb.flange_gasket"
+     ],
+     "text": "main body and gasket"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.carb.choke_cap.screw",
+      "eng.carb.choke_cap",
+      "eng.carb.choke_cap_gasket",
+      "eng.carb.pulldown"
+     ],
+     "text": "choke cap and pulldown piston",
+     "install": "Cap back on its mark."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.carb.mixture_screw_rh",
+      "eng.carb.mixture_screw_lh",
+      "eng.carb.dashpot.nut",
+      "eng.carb.dashpot"
+     ],
+     "text": "mixture screws and dashpot",
+     "install": "First setting 1-1/2 turns out."
+    }
+   ],
+   "bench": "eng.carb",
+   "order": 46
+  },
+  {
+   "id": "carb_float",
+   "title": "Carburetor floats and needle",
+   "search": [
+    "float",
+    "floats",
+    "needle and seat",
+    "flooding",
+    "carb flooding",
+    "float level",
+    "stuck float"
+   ],
+   "src": [
+    "S2003",
+    "S2001"
+   ],
+   "basis": "Induction, ignition, exhaust manifolds and fuel pump > Procedures > Carburetor overhaul",
+   "section": "Service jobs > Jobs: carburetor",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "eng.carb.fuel_filter",
+      "eng.carb.choke_link.clip",
+      "eng.carb.choke_link",
+      "eng.carb.pump_rod"
+     ],
+     "text": "fuel filter, choke rod and pump rod",
+     "install": "Pump rod in hole No. 2."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.carb.air_horn.screw",
+      "eng.carb.air_horn"
+     ],
+     "text": "air horn",
+     "install": "Long screw in the left rear hole."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.carb.air_horn_gasket"
+     ],
+     "text": "gasket"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.carb.float_pin",
+      "eng.carb.float"
+     ],
+     "text": "float",
+     "install": "13/16 in from the gasket face, air horn upside down."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.carb.needle_seat",
+      "eng.carb.aux_valve"
+     ],
+     "text": "needle and seat, auxiliary valve",
+     "install": "Auxiliary valve 1/16 in."
+    }
+   ],
+   "bench": "eng.carb",
+   "order": 47
+  },
+  {
+   "id": "carb_jets",
+   "title": "Carburetor jets and power valve",
+   "search": [
+    "jets",
+    "main jets",
+    "power valve",
+    "rejet",
+    "running rich",
+    "running lean"
+   ],
+   "src": [
+    "S2003",
+    "S2001"
+   ],
+   "basis": "Induction, ignition, exhaust manifolds and fuel pump > Procedures > Carburetor overhaul",
+   "section": "Service jobs > Jobs: carburetor",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "eng.carb.fuel_filter",
+      "eng.carb.choke_link.clip",
+      "eng.carb.choke_link",
+      "eng.carb.pump_rod"
+     ],
+     "text": "fuel filter, choke rod and pump rod",
+     "install": "Pump rod in hole No. 2."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.carb.air_horn.screw",
+      "eng.carb.air_horn"
+     ],
+     "text": "air horn",
+     "install": "Long screw in the left rear hole."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.carb.air_horn_gasket"
+     ],
+     "text": "gasket"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.carb.main_jet_rh",
+      "eng.carb.main_jet_lh"
+     ],
+     "text": "main jets"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.carb.power_valve"
+     ],
+     "text": "power valve"
+    }
+   ],
+   "bench": "eng.carb",
+   "order": 48
+  }
+ ],
+ "blockers": {
+  "eng.carb": {
+   "first": [
+    "eng.air.tray",
+    "eng.fuel_pump.filter_hose",
+    "eng.vac.carb_port_hose",
+    "eng.vac.choke_air_tube",
+    "eng.vac.choke_heat_tube"
+   ],
+   "truck": [
+    "cruise.throttle_cable"
+   ],
+   "carries": [],
+   "why": "Carburetor off the engine: air cleaner, throttle cable, fuel hose, distributor vacuum hose and both choke tubes first",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ]
+  },
+  "eng.carb.nut": {
+   "first": [
+    "eng.air.tray"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Under the air cleaner",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ]
+  },
+  "eng.carb.fuel_filter": {
+   "first": [
+    "eng.fuel_pump.filter_hose"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "The hose is clamped to it",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ]
+  },
+  "eng.carb.choke_cap": {
+   "first": [
+    "eng.vac.choke_heat_tube"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "The heat tube screws into it",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ]
+  },
+  "eng.carb.choke_cap_gasket": {
+   "first": [
+    "eng.carb.choke_cap"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Under the cap",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ]
+  },
+  "eng.carb.pulldown": {
+   "first": [
+    "eng.carb.choke_cap"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Inside the choke housing",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ]
+  },
+  "eng.carb.choke_lever": {
+   "first": [
+    "eng.carb.pulldown",
+    "eng.carb.choke_link"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Its shaft is screwed to the piston's lever",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ]
+  },
+  "eng.carb.choke_plate.screw": {
+   "first": [],
+   "truck": [
+    "eng.air.tray"
+   ],
+   "carries": [],
+   "why": "Inside the choke horn",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ]
+  },
+  "eng.carb.choke_shaft": {
+   "first": [
+    "eng.carb.choke_plate",
+    "eng.carb.choke_link"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "The plate is screwed to it",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ]
+  },
+  "eng.carb.dampener_piston": {
+   "first": [
+    "eng.carb.dampener_lever"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Hangs from the lever",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ]
+  },
+  "eng.carb.dashpot_plunger": {
+   "first": [
+    "eng.carb.dashpot"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Inside the dashpot",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ]
+  },
+  "eng.carb.dashpot": {
+   "first": [],
+   "truck": [],
+   "carries": [
+    "eng.carb.dashpot_plunger"
+   ],
+   "why": "The plunger is part of it",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ]
+  },
+  "eng.carb.air_valve_shaft": {
+   "first": [
+    "eng.carb.air_valve_rh",
+    "eng.carb.air_valve_lh",
+    "eng.carb.air_valve_spring",
+    "eng.carb.dampener_link"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "The plates are screwed to it and the spring is wound on its end",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ]
+  },
+  "eng.carb.idle_compensator_gasket": {
+   "first": [
+    "eng.carb.idle_compensator"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Under the compensator",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ]
+  },
+  "eng.carb.air_horn.screw": {
+   "first": [],
+   "truck": [
+    "eng.air.tray"
+   ],
+   "carries": [],
+   "why": "Under the air cleaner",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ]
+  },
+  "eng.carb.air_horn": {
+   "first": [
+    "eng.carb.fuel_filter",
+    "eng.carb.pump_rod",
+    "eng.carb.choke_link"
+   ],
+   "truck": [],
+   "carries": [
+    "eng.carb.air_cleaner_stud",
+    "eng.carb.choke_plate",
+    "eng.carb.choke_shaft",
+    "eng.carb.dampener_lever",
+    "eng.carb.dampener_link",
+    "eng.carb.dampener_piston",
+    "eng.carb.air_valve_rh",
+    "eng.carb.air_valve_lh",
+    "eng.carb.air_valve_spring",
+    "eng.carb.air_valve_shaft",
+    "eng.carb.idle_compensator",
+    "eng.carb.idle_compensator_gasket",
+    "eng.carb.pump_link",
+    "eng.carb.vent_valve"
+   ],
+   "why": "Two rods tie it to the parts below. The choke and air valve lift off with it; the pump and floats, which hang from it, are then taken off one by one",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ]
+  },
+  "eng.carb.air_horn_gasket": {
+   "first": [
+    "eng.carb.air_horn"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Under the air horn",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ]
+  },
+  "eng.carb.float_pin": {
+   "first": [
+    "eng.carb.air_horn"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Under the air horn",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ]
+  },
+  "eng.carb.float": {
+   "first": [
+    "eng.carb.float_pin"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Hangs on its shaft",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ]
+  },
+  "eng.carb.needle_seat": {
+   "first": [
+    "eng.carb.float"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Behind the float",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ]
+  },
+  "eng.carb.aux_valve": {
+   "first": [
+    "eng.carb.float"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Behind the float",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ]
+  },
+  "eng.carb.pump_piston": {
+   "first": [
+    "eng.carb.air_horn",
+    "eng.carb.pump_link"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Hangs from the pump lever through the air horn",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ]
+  },
+  "eng.carb.power_piston": {
+   "first": [
+    "eng.carb.air_horn"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "In the underside of the air horn",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ]
+  },
+  "eng.carb.main_jet_rh": {
+   "first": [
+    "eng.carb.air_horn"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "In the bottom of the bowl",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ]
+  },
+  "eng.carb.main_jet_lh": {
+   "first": [
+    "eng.carb.air_horn"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "In the bottom of the bowl",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ]
+  },
+  "eng.carb.power_valve": {
+   "first": [
+    "eng.carb.air_horn"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "In the bottom of the bowl",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ]
+  },
+  "eng.carb.pump_inlet_check": {
+   "first": [
+    "eng.carb.air_horn"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "In the bottom of the pump well",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ]
+  },
+  "eng.carb.pump_discharge": {
+   "first": [
+    "eng.carb.air_horn"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Under the air horn",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ]
+  },
+  "eng.carb.throttle_body.screw": {
+   "first": [],
+   "truck": [
+    "eng.carb.nut"
+   ],
+   "carries": [],
+   "why": "Reached from underneath",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ]
+  },
+  "eng.carb.throttle_body": {
+   "first": [
+    "eng.carb.pump_rod",
+    "eng.carb.choke_link"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Two rods tie it to the air horn",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ]
+  },
+  "eng.carb.main_body": {
+   "first": [
+    "eng.carb.air_horn",
+    "eng.carb.throttle_body.screw"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Between the other two castings",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ]
+  },
+  "eng.carb.flange_gasket": {
+   "first": [
+    "eng.carb.main_body"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Between the main body and the throttle body",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ]
+  },
+  "eng.carb.throttle_plate_rh.screw": {
+   "first": [
+    "eng.carb.main_body"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "In the bores, reached from above with the main body off",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ]
+  },
+  "eng.carb.throttle_plate_lh.screw": {
+   "first": [
+    "eng.carb.main_body"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "In the bores, reached from above with the main body off",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ]
+  },
+  "eng.carb.secondary_plate_rh.screw": {
+   "first": [
+    "eng.carb.main_body"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "In the bores, reached from above with the main body off",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ]
+  },
+  "eng.carb.secondary_plate_lh.screw": {
+   "first": [
+    "eng.carb.main_body"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "In the bores, reached from above with the main body off",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ]
+  },
+  "eng.carb.throttle_shaft": {
+   "first": [
+    "eng.carb.throttle_plate_rh",
+    "eng.carb.throttle_plate_lh",
+    "eng.carb.fast_idle_lever",
+    "eng.carb.secondary_link"
+   ],
+   "truck": [],
+   "carries": [
+    "eng.carb.secondary_lever",
+    "eng.carb.throttle_spring",
+    "eng.carb.secondary_spring",
+    "eng.carb.idle_screw"
+   ],
+   "why": "The plates are screwed to it and it slides out to the left",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ]
+  },
+  "eng.carb.secondary_shaft": {
+   "first": [
+    "eng.carb.secondary_plate_rh",
+    "eng.carb.secondary_plate_lh",
+    "eng.carb.secondary_link",
+    "eng.carb.throttle_stop"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "The plates are screwed to it",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ]
+  }
+ },
+ "dimensions": [
+  {
+   "id": "eng.carb.spec.primary_bore",
+   "label": "Primary throttle bore and plate",
+   "text": "1.437 in",
+   "conf": "A",
+   "src": [
+    "S2002"
+   ],
+   "value": 1.437,
+   "unit": "in"
+  },
+  {
+   "id": "eng.carb.spec.secondary_bore",
+   "label": "Secondary throttle bore and plate",
+   "text": "1.562 in",
+   "conf": "A",
+   "src": [
+    "S2002"
+   ],
+   "value": 1.562,
+   "unit": "in"
+  },
+  {
+   "id": "eng.carb.spec.venturi",
+   "label": "Primary main venturi",
+   "text": "1.00 in",
+   "conf": "B",
+   "src": [
+    "S2003",
+    "S2018"
+   ],
+   "value": 1,
+   "unit": "in"
+  },
+  {
+   "id": "eng.carb.spec.airflow",
+   "label": "Rated air flow (441 for the 1968 numbers; one catalog gives C9ZF-C as 470)",
+   "text": "441 cfm",
+   "conf": "B",
+   "src": [
+    "S2003",
+    "S2018"
+   ]
+  },
+  {
+   "id": "eng.carb.spec.float",
+   "label": "Float setting, gauge to the air horn gasket face, tolerance 1/32 (1968)",
+   "text": "0.812 in",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ],
+   "value": 0.812,
+   "unit": "in"
+  },
+  {
+   "id": "eng.carb.spec.aux_valve",
+   "label": "Auxiliary inlet valve setting, tolerance 1/64 (1968)",
+   "text": "0.062 in",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ],
+   "value": 0.062,
+   "unit": "in"
+  },
+  {
+   "id": "eng.carb.spec.vent",
+   "label": "Bowl vent valve clearance, tolerance 0.010 (1968)",
+   "text": "0.070 in",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ],
+   "value": 0.07,
+   "unit": "in"
+  },
+  {
+   "id": "eng.carb.spec.pulldown",
+   "label": "Choke pulldown, lower edge of the plate, tolerance 0.010 (1968 C8ZF-C; -D is 0.140)",
+   "text": "0.120 in",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ],
+   "value": 0.12,
+   "unit": "in"
+  },
+  {
+   "id": "eng.carb.spec.dechoke",
+   "label": "Dechoke clearance, least (1968)",
+   "text": "0.300 in",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ],
+   "value": 0.3,
+   "unit": "in"
+  },
+  {
+   "id": "eng.carb.spec.fast_idle_cam",
+   "label": "Fast idle cam clearance, tolerance 0.010 (1968 C8ZF-C; -D is 0.100)",
+   "text": "0.090 in",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ],
+   "value": 0.09,
+   "unit": "in"
+  },
+  {
+   "id": "eng.carb.spec.choke_cap",
+   "label": "Choke cap code (1968 C8ZF-C; -D is EX). Never more than two marks from the setting",
+   "text": "EY",
+   "conf": "B",
+   "src": [
+    "S2003",
+    "S2001"
+   ]
+  },
+  {
+   "id": "eng.carb.spec.pump_stem",
+   "label": "Accelerator pump stem height (1968)",
+   "text": "0.480 in",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ],
+   "value": 0.48,
+   "unit": "in"
+  },
+  {
+   "id": "eng.carb.spec.pump_hole",
+   "label": "Pump lever hole for the rod (1968 C8ZF-C; -D is No. 1)",
+   "text": "No. 2",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ]
+  },
+  {
+   "id": "eng.carb.spec.pump_volume",
+   "label": "Pump output, ten strokes (1968)",
+   "text": "15–20 cc",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ]
+  },
+  {
+   "id": "eng.carb.spec.main_jet",
+   "label": "Primary main jet (1968 C8ZF-C)",
+   "text": "49F",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ]
+  },
+  {
+   "id": "eng.carb.spec.idle_jet",
+   "label": "Idle jet (1968)",
+   "text": "0.026 in",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ],
+   "value": 0.026,
+   "unit": "in"
+  },
+  {
+   "id": "eng.carb.spec.power_valve",
+   "label": "Power valve opens, inches of mercury (1968)",
+   "text": "7.5–8.5 inHg",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ]
+  },
+  {
+   "id": "eng.carb.spec.mixture",
+   "label": "Idle mixture screws, first setting off the seat",
+   "text": "1-1/2 turns",
+   "conf": "B",
+   "src": [
+    "S2001"
+   ]
+  },
+  {
+   "id": "eng.carb.spec.idle_air",
+   "label": "Idle air screw, first setting off the seat",
+   "text": "3-1/2 turns",
+   "conf": "B",
+   "src": [
+    "S2001"
+   ]
+  },
+  {
+   "id": "eng.carb.spec.air_valve_spring",
+   "label": "Air valve spring wind-up, seven marks on the drum",
+   "text": "140 deg",
+   "conf": "B",
+   "src": [
+    "S2001"
+   ],
+   "value": 140,
+   "unit": "deg"
+  },
+  {
+   "id": "eng.carb.spec.idle_speed",
+   "label": "Idle, manual transmission, lights and A/C on (tune-up tables say 675)",
+   "text": "650 rpm",
+   "conf": "A",
+   "src": [
+    "S2002"
+   ],
+   "value": 650,
+   "unit": "rpm"
+  },
+  {
+   "id": "eng.carb.layout.studs",
+   "label": "Mounting studs, each way from center: X, Y",
+   "text": "2.58, 2.81 in",
+   "conf": "U",
+   "src": []
+  },
+  {
+   "id": "eng.carb.layout.flange",
+   "label": "Flange, front to rear; thickness at the ears",
+   "text": "6.27, 0.55 in",
+   "conf": "C",
+   "src": [
+    "S2001"
+   ]
+  },
+  {
+   "id": "eng.carb.layout.joint_low",
+   "label": "Throttle body to main body joint, Z",
+   "text": "0.82 in",
+   "conf": "C",
+   "src": [
+    "S2001"
+   ],
+   "value": 0.82,
+   "unit": "in"
+  },
+  {
+   "id": "eng.carb.layout.joint_high",
+   "label": "Main body to air horn joint, Z",
+   "text": "2.39 in",
+   "conf": "C",
+   "src": [
+    "S2001"
+   ],
+   "value": 2.39,
+   "unit": "in"
+  },
+  {
+   "id": "eng.carb.layout.seat",
+   "label": "Air cleaner seat on the air horn, Z; diameter; center Y",
+   "text": "3.23, 5.13, -0.1 in",
+   "conf": "C",
+   "src": [
+    "S2001"
+   ]
+  },
+  {
+   "id": "eng.carb.layout.body_ends",
+   "label": "Float bowl's front face; main body's rear face, at Y",
+   "text": "-3.93, 2.37 in",
+   "conf": "C",
+   "src": [
+    "S2001"
+   ]
+  },
+  {
+   "id": "eng.carb.layout.body_width",
+   "label": "Main body, across: the bowl; the rear half",
+   "text": "4.6, 4.2 in",
+   "conf": "U",
+   "src": []
+  },
+  {
+   "id": "eng.carb.layout.choke_horn",
+   "label": "Choke horn, an oval tube: center Y; length; width; top Z",
+   "text": "-0.66, 1.44, 2.90, 4.38 in",
+   "conf": "C",
+   "src": [
+    "S2001"
+   ]
+  },
+  {
+   "id": "eng.carb.layout.vent_tubes",
+   "label": "Two vent posts at the horn's front corners: X each side; Y; top Z; diameter",
+   "text": "1.35, -1.60, 5.10, 0.43 in",
+   "conf": "C",
+   "src": [
+    "S2001"
+   ]
+  },
+  {
+   "id": "eng.carb.layout.power_tower",
+   "label": "Short tapered post ahead of the horn, over the power valve piston: X, Y, top Z",
+   "text": "-0.3, -2.18, 4.45 in",
+   "conf": "C",
+   "src": [
+    "S2001"
+   ]
+  },
+  {
+   "id": "eng.carb.layout.stud",
+   "label": "Air cleaner stud, in a boss on the horn's rear wall: Y; from Z to Z",
+   "text": "-0.05, 4.3, 5.7 in",
+   "conf": "C",
+   "src": [
+    "S2001"
+   ]
+  },
+  {
+   "id": "eng.carb.layout.inlet",
+   "label": "Fuel inlet elbow, part of the air horn: its filter port's center, X, Y, Z. The port faces down and to the left",
+   "text": "0.5, -4.60, 2.40 in",
+   "conf": "C",
+   "src": [
+    "S2001"
+   ]
+  },
+  {
+   "id": "eng.carb.layout.bores",
+   "label": "Bore centers: X of the primaries; X of the secondaries",
+   "text": "0.85, 0.90 in",
+   "conf": "U",
+   "src": []
+  },
+  {
+   "id": "eng.carb.layout.wells",
+   "label": "Two eight-sided wells in the rear of the air horn, over the secondaries: width; floor Z",
+   "text": "1.75, 2.68 in",
+   "conf": "C",
+   "src": [
+    "S2001"
+   ]
+  },
+  {
+   "id": "eng.carb.layout.secondary_venturi",
+   "label": "Secondary main venturi",
+   "text": "1.25 in",
+   "conf": "U",
+   "src": [],
+   "value": 1.25,
+   "unit": "in"
+  },
+  {
+   "id": "eng.carb.layout.booster",
+   "label": "Booster tube: outside diameter; from Z to Z",
+   "text": "0.55, 1.55, 2.80 in",
+   "conf": "U",
+   "src": []
+  },
+  {
+   "id": "eng.carb.layout.spark_port",
+   "label": "Distributor vacuum tube, front of the throttle body: X, Y, Z of its tip",
+   "text": "0.4, -3.78, 0.36 in",
+   "conf": "C",
+   "src": [
+    "S2001"
+   ]
+  },
+  {
+   "id": "eng.carb.layout.clean_air",
+   "label": "Choke clean-air tube, rear of the air horn: X, Y, Z of its tip",
+   "text": "0.9, 3.0, 2.80 in",
+   "conf": "C",
+   "src": [
+    "S2001"
+   ]
+  },
+  {
+   "id": "eng.carb.layout.idle_air_screw",
+   "label": "Idle air screw, rear of the main body: X, Y, Z of its head",
+   "text": "0.9, 2.90, 1.55 in",
+   "conf": "C",
+   "src": [
+    "S2001"
+   ]
+  },
+  {
+   "id": "eng.carb.layout.mixture_screws",
+   "label": "Idle mixture screws, front: X each side; Y, Z of the heads",
+   "text": "0.85, -2.6, 0.35 in",
+   "conf": "U",
+   "src": []
+  },
+  {
+   "id": "eng.carb.layout.choke_cap",
+   "label": "Choke cap, right side, facing right: X of its face; Y; Z; diameter",
+   "text": "-4.70, -0.70, 1.55, 2.40 in",
+   "conf": "U",
+   "src": []
+  },
+  {
+   "id": "eng.carb.layout.compensator",
+   "label": "Hot idle compensator, between the wells at the rear: Y, Z",
+   "text": "1.80, 3.35 in",
+   "conf": "C",
+   "src": [
+    "S2001"
+   ]
+  },
+  {
+   "id": "eng.carb.layout.primary_shaft",
+   "label": "Primary throttle shaft: Y, Z",
+   "text": "-0.80, 0.28 in",
+   "conf": "C",
+   "src": [
+    "S2001"
+   ]
+  },
+  {
+   "id": "eng.carb.layout.secondary_shaft",
+   "label": "Secondary throttle shaft: Y, Z",
+   "text": "0.95, 0.28 in",
+   "conf": "C",
+   "src": [
+    "S2001"
+   ]
+  },
+  {
+   "id": "eng.carb.layout.shaft_ends",
+   "label": "Throttle shafts run from X to X: primary; secondary",
+   "text": "-2.9, 3.0; -2.75, 2.42 in",
+   "conf": "U",
+   "src": []
+  },
+  {
+   "id": "eng.carb.layout.plate_closed",
+   "label": "Every throttle plate, closed, from flat. Primaries with the front edge up, secondaries with the rear edge up",
+   "text": "15 deg",
+   "conf": "C",
+   "src": [
+    "S2001"
+   ],
+   "value": 15,
+   "unit": "deg"
+  },
+  {
+   "id": "eng.carb.layout.plate_travel",
+   "label": "Every throttle plate, closed to upright",
+   "text": "75 deg",
+   "conf": "C",
+   "src": [
+    "S2001"
+   ],
+   "value": 75,
+   "unit": "deg"
+  },
+  {
+   "id": "eng.carb.layout.secondary_start",
+   "label": "Primary opening at which the secondaries start",
+   "text": "56 deg",
+   "conf": "B",
+   "src": [
+    "S2001"
+   ],
+   "value": 56,
+   "unit": "deg"
+  },
+  {
+   "id": "eng.carb.layout.throttle_stud",
+   "label": "Ball stud on the throttle lever, where the throttle cable (cruise.throttle_cable) pulls: X, Y, Z, closed; 3.2, 1.5, 30.4 in the car's frame",
+   "text": "3.2, -1.07, 1.50 in",
+   "conf": "C",
+   "src": [
+    "S2001"
+   ]
+  },
+  {
+   "id": "eng.carb.layout.lever_top",
+   "label": "Throttle lever's top; its lower tang: Y, Z",
+   "text": "-0.95, 2.35; -0.4, -0.75 in",
+   "conf": "C",
+   "src": [
+    "S2001"
+   ]
+  },
+  {
+   "id": "eng.carb.layout.pickup_pin",
+   "label": "Pickup lever, loose on the primary shaft: its rod pin, closed: X, Y, Z",
+   "text": "2.3, 0.11, 1.25 in",
+   "conf": "C",
+   "src": [
+    "S2001"
+   ]
+  },
+  {
+   "id": "eng.carb.layout.secondary_pin",
+   "label": "Secondary lever's rod pin, closed: X, Y, Z",
+   "text": "2.3, 0.57, 0.19 in",
+   "conf": "C",
+   "src": [
+    "S2001"
+   ]
+  },
+  {
+   "id": "eng.carb.layout.secondary_rod",
+   "label": "Secondary rod, pin to pin",
+   "text": "1.155 in",
+   "conf": "C",
+   "src": [
+    "S2001"
+   ],
+   "value": 1.155,
+   "unit": "in"
+  },
+  {
+   "id": "eng.carb.layout.pump_pivot",
+   "label": "Pump lever's pivot, a fore-and-aft pin: X, Y, Z",
+   "text": "1.30, -3.10, 3.13 in",
+   "conf": "C",
+   "src": [
+    "S2001"
+   ]
+  },
+  {
+   "id": "eng.carb.layout.pump_piston",
+   "label": "Pump piston, vertical: X, Y; diameter; from Z to Z",
+   "text": "0.40, -3.30; 0.90; 0.6, 2.4 in",
+   "conf": "U",
+   "src": []
+  },
+  {
+   "id": "eng.carb.layout.pump_rod_top",
+   "label": "Pump rod, upper pin: X, Y, Z",
+   "text": "2.75, -1.30, 2.93 in",
+   "conf": "C",
+   "src": [
+    "S2001"
+   ]
+  },
+  {
+   "id": "eng.carb.layout.pump_rod_low",
+   "label": "Pump rod, lower pin, on the throttle lever: X, Y, Z, closed",
+   "text": "2.84, -1.15, 0.28 in",
+   "conf": "U",
+   "src": []
+  },
+  {
+   "id": "eng.carb.layout.choke_shaft",
+   "label": "Choke shaft: Y, Z",
+   "text": "-0.73, 4.09 in",
+   "conf": "C",
+   "src": [
+    "S2001"
+   ]
+  },
+  {
+   "id": "eng.carb.layout.choke_plate",
+   "label": "Choke plate, an oval with a notch in its rear edge: across; front to rear",
+   "text": "2.62, 1.18 in",
+   "conf": "U",
+   "src": []
+  },
+  {
+   "id": "eng.carb.layout.choke_rod",
+   "label": "Choke rod, right side, from the choke shaft down through the air horn to the choke lever: X, Y, Z of each end",
+   "text": "-1.6, -0.75, 4.00; -2.9, -0.6, 2.00 in",
+   "conf": "U",
+   "src": []
+  },
+  {
+   "id": "eng.carb.layout.air_valve_shaft",
+   "label": "Air valve shaft: Y, Z",
+   "text": "1.38, 2.68 in",
+   "conf": "C",
+   "src": [
+    "S2001"
+   ]
+  },
+  {
+   "id": "eng.carb.layout.air_valve_plate",
+   "label": "Each air valve plate: across; from its shaft to the front edge; to the rear edge",
+   "text": "1.55, 1.05, 0.45 in",
+   "conf": "U",
+   "src": []
+  },
+  {
+   "id": "eng.carb.layout.air_valve_lever",
+   "label": "Air valve lever's pin, left end, closed: Y, Z",
+   "text": "1.33, 3.04 in",
+   "conf": "U",
+   "src": []
+  },
+  {
+   "id": "eng.carb.layout.damper_pivot",
+   "label": "Damper lever's pivot, on a post left of the horn: X, Y, Z",
+   "text": "1.70, 0.29, 4.05 in",
+   "conf": "C",
+   "src": [
+    "S2001"
+   ]
+  },
+  {
+   "id": "eng.carb.layout.damper_rear",
+   "label": "Damper lever's rear pin, closed (its link goes down into the casting to the air valve lever): Y, Z",
+   "text": "1.07, 3.78 in",
+   "conf": "C",
+   "src": [
+    "S2001"
+   ]
+  },
+  {
+   "id": "eng.carb.layout.damper_front",
+   "label": "Damper lever's front pin, closed, over the damper piston's rod: Y, Z",
+   "text": "-0.60, 4.33 in",
+   "conf": "C",
+   "src": [
+    "S2001"
+   ]
+  },
+  {
+   "id": "eng.carb.layout.damper_well",
+   "label": "Damper piston's well: Y; top Z; diameter",
+   "text": "-0.58, 3.45, 0.45 in",
+   "conf": "C",
+   "src": [
+    "S2001"
+   ]
+  },
+  {
+   "id": "eng.carb.layout.dashpot",
+   "label": "Throttle dashpot on its bracket at the left front: center X, Y, Z; diameter; plunger pointing rearward and up 14°",
+   "text": "3.05, -2.24, 1.77; 1.60 in",
+   "conf": "C",
+   "src": [
+    "S2001"
+   ]
+  },
+  {
+   "id": "eng.carb.layout.float",
+   "label": "Float, two pontoons joined across the front bowl, pivot at the rear: pivot Y, Z; length",
+   "text": "-2.1, 2.20; 1.50 in",
+   "conf": "U",
+   "src": []
+  }
+ ],
+ "supplies": [
+  {
+   "id": "ign_carb_kit",
+   "when": [
+    "eng.carb.air_horn"
+   ],
+   "kind": "part",
+   "item": "Autolite 4300 overhaul kit: gaskets, pump cup, inlet valve",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ]
+  },
+  {
+   "id": "ign_carb_gasket",
+   "when": [
+    "eng.carb"
+   ],
+   "kind": "part",
+   "item": "Carburetor gasket",
+   "conf": "B",
+   "src": [
+    "S2003"
+   ]
+  },
+  {
+   "id": "ign_float_gauge",
+   "when": [
+    "eng.carb.float"
+   ],
+   "kind": "tool",
+   "item": "Two 12-32 × 2 in screws in a bar 6 in apart, or any gauge, set to the float height",
+   "conf": "B",
+   "src": [
+    "S2001"
+   ]
+  },
+  {
+   "id": "ign_pulldown_wire",
+   "when": [
+    "eng.carb.pulldown"
+   ],
+   "kind": "tool",
+   "item": "0.036 in wire gauge, for the pulldown piston's slot",
+   "conf": "B",
+   "src": [
+    "S2001"
+   ]
+  },
+  {
+   "id": "ign_stand_bolts",
+   "when": [
+    "eng.carb"
+   ],
+   "kind": "tool",
+   "item": "Four 5/16 in bolts about 2-1/2 in long, as legs for the carburetor on the bench",
+   "conf": "B",
+   "src": [
+    "S2003",
+    "S2001"
+   ]
+  }
+ ]
+}

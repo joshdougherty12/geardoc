@@ -1,0 +1,952 @@
+{
+ "id": "carter_yfa_1bbl",
+ "parts": [
+  {
+   "under": "eng",
+   "node": {
+    "id": "eng.carb",
+    "label": "Carter YFA carburetor, 1981 non-feedback",
+    "material": null,
+    "children": [
+     {
+      "id": "eng.carb.air_horn",
+      "label": "Air horn (bowl cover)",
+      "material": "aluminum_cast",
+      "children": []
+     },
+     {
+      "id": "eng.carb.air_horn_gasket",
+      "label": "Air horn gasket",
+      "material": "gasket_paper",
+      "children": [],
+      "kind": "gasket"
+     },
+     {
+      "id": "eng.carb.air_cleaner_bracket",
+      "label": "Air cleaner stud bracket",
+      "material": "steel_stamped",
+      "children": []
+     },
+     {
+      "id": "eng.carb.inlet_fitting",
+      "label": "Fuel inlet fitting",
+      "material": "brass",
+      "children": []
+     },
+     {
+      "id": "eng.carb.needle_seat",
+      "label": "Inlet needle and seat",
+      "material": "brass",
+      "children": []
+     },
+     {
+      "id": "eng.carb.float",
+      "label": "Float and lever",
+      "material": "brass",
+      "children": []
+     },
+     {
+      "id": "eng.carb.float_pin",
+      "label": "Float pin",
+      "material": "steel_machined",
+      "children": []
+     },
+     {
+      "id": "eng.carb.choke_plate",
+      "label": "Choke plate",
+      "material": "brass",
+      "children": []
+     },
+     {
+      "id": "eng.carb.choke_shaft",
+      "label": "Choke shaft and lever",
+      "material": "steel_machined",
+      "children": []
+     },
+     {
+      "id": "eng.carb.choke_housing",
+      "label": "Choke thermostat housing",
+      "material": "aluminum_cast",
+      "children": []
+     },
+     {
+      "id": "eng.carb.choke_cap",
+      "label": "Choke cap with electric assist",
+      "material": "plastic_black",
+      "children": []
+     },
+     {
+      "id": "eng.carb.pulldown",
+      "label": "Choke pulldown diaphragm and bracket",
+      "material": "zinc_dichromate",
+      "children": [],
+      "kind": "unit"
+     },
+     {
+      "id": "eng.carb.main_body",
+      "label": "Main body and float bowl",
+      "material": "aluminum_cast",
+      "children": []
+     },
+     {
+      "id": "eng.carb.flange_gasket",
+      "label": "Body flange gasket",
+      "material": "gasket_paper",
+      "children": [],
+      "kind": "gasket"
+     },
+     {
+      "id": "eng.carb.pump_housing",
+      "label": "Pump diaphragm housing",
+      "material": "aluminum_cast",
+      "children": []
+     },
+     {
+      "id": "eng.carb.pump_diaphragm",
+      "label": "Accelerator pump diaphragm, shaft and springs",
+      "material": "rubber_black",
+      "children": []
+     },
+     {
+      "id": "eng.carb.pump_link",
+      "label": "Pump lifter link and connector link",
+      "material": "steel_machined",
+      "children": []
+     },
+     {
+      "id": "eng.carb.metering_rod",
+      "label": "Metering rod and arm",
+      "material": "brass",
+      "children": []
+     },
+     {
+      "id": "eng.carb.main_jet",
+      "label": "Main metering jet",
+      "material": "brass",
+      "children": []
+     },
+     {
+      "id": "eng.carb.low_speed_jet",
+      "label": "Low-speed jet",
+      "material": "brass",
+      "children": []
+     },
+     {
+      "id": "eng.carb.discharge_tube",
+      "label": "Pump discharge tube, check ball and weight",
+      "material": "brass",
+      "children": []
+     },
+     {
+      "id": "eng.carb.throttle_body",
+      "label": "Throttle body (flange)",
+      "material": "aluminum_cast",
+      "children": []
+     },
+     {
+      "id": "eng.carb.throttle_plate",
+      "label": "Throttle plate",
+      "material": "brass",
+      "children": []
+     },
+     {
+      "id": "eng.carb.throttle_shaft",
+      "label": "Throttle shaft, lever and return spring",
+      "material": "steel_machined",
+      "children": []
+     },
+     {
+      "id": "eng.carb.fast_idle_cam",
+      "label": "Fast idle cam",
+      "material": "steel_stamped",
+      "children": []
+     },
+     {
+      "id": "eng.carb.fast_idle_link",
+      "label": "Fast idle cam link",
+      "material": "steel_machined",
+      "children": []
+     },
+     {
+      "id": "eng.carb.mixture_screw",
+      "label": "Idle mixture screw, 10-32, and spring",
+      "material": "brass",
+      "children": []
+     },
+     {
+      "id": "eng.carb.dashpot",
+      "label": "Dashpot / throttle solenoid and bracket",
+      "material": "zinc_plated",
+      "children": [],
+      "kind": "unit"
+     }
+    ],
+    "asset": "carter_yfa_1bbl"
+   }
+  },
+  {
+   "under": "eng",
+   "node": {
+    "id": "eng.carb_stack",
+    "label": "Carburetor mounting stack",
+    "material": null,
+    "children": [
+     {
+      "id": "eng.carb_stack.upper_gasket",
+      "label": "Carburetor-to-spacer gasket",
+      "material": "gasket_paper",
+      "children": [],
+      "kind": "gasket"
+     },
+     {
+      "id": "eng.carb_stack.spacer",
+      "label": "Carburetor spacer (Ford's EGR spacer; on a stock truck, confirm on this one)",
+      "material": "aluminum_cast",
+      "children": []
+     },
+     {
+      "id": "eng.carb_stack.lower_gasket",
+      "label": "Spacer-to-manifold gasket",
+      "material": "gasket_paper",
+      "children": [],
+      "kind": "gasket"
+     }
+    ],
+    "asset": "carter_yfa_1bbl"
+   }
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "eng.carb.mount_nut",
+   "label": "Carburetor-to-manifold nuts, on studs",
+   "section": "Carter YFA carburetor, mounting stack and air cleaner > Fasteners",
+   "qty": 2,
+   "size": "3/8-24 hexagon jam nut (1980 and 1985 exploded-view keys); wrench size not published",
+   "torque": "13–14 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S301",
+    "S307",
+    "S206",
+    "S201",
+    "S228"
+   ],
+   "torqueRange": {
+    "min": 13,
+    "max": 14,
+    "unit": "ft-lb"
+   },
+   "notes": "Disputed: 13–14 in the carburetor section, 12–15 in the engine torque table. 13–14 satisfies both. The torque is factory (A); the count is read from the factory parts drawing (two-ear flange). Snug both, then tighten alternately. The studs into the manifold are 5–10 ft-lb.",
+   "disputed": true
+  },
+  {
+   "id": "eng.carb.air_horn.screw",
+   "label": "Air horn screws with lockwashers",
+   "section": "Carter YFA carburetor, mounting stack and air cleaner > Fasteners",
+   "qty": null,
+   "size": "10-32 × 5/8 in short; 10-32 × 1-1/2 in long (2, also hold the dashpot bracket)",
+   "torque": "27–37 in-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "A",
+   "src": [
+    "S301",
+    "S302",
+    "S303"
+   ],
+   "torqueRange": {
+    "min": 27,
+    "max": 37,
+    "unit": "in-lb"
+   },
+   "notes": "Count is 6 in the kit-maker sheet and 7 in the Walker non-feedback list. Count them on the carburetor."
+  },
+  {
+   "id": "eng.carb.throttle_body.screw",
+   "label": "Main body to throttle body screws",
+   "section": "Carter YFA carburetor, mounting stack and air cleaner > Fasteners",
+   "qty": 4,
+   "size": "Thread not published",
+   "torque": "50–55 in-lb, evenly",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S301",
+    "S302",
+    "S303",
+    "S304"
+   ],
+   "torqueRange": {
+    "min": 50,
+    "max": 55,
+    "unit": "in-lb"
+   },
+   "notes": "The torque is Ford's; the count is from the two rebuild-kit parts lists. An enthusiast rebuilder's notes describe them as prevailing-torque screws that are known to loosen (C)."
+  },
+  {
+   "id": "eng.carb.pump_housing.screw",
+   "label": "Pump diaphragm housing screws with lockwashers",
+   "section": "Carter YFA carburetor, mounting stack and air cleaner > Fasteners",
+   "qty": 4,
+   "size": "8-32 × 5/8 in",
+   "torque": "6–11 in-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "A",
+   "src": [
+    "S301",
+    "S302"
+   ],
+   "torqueRange": {
+    "min": 6,
+    "max": 11,
+    "unit": "in-lb"
+   },
+   "notes": "Press the diaphragm shaft down while tightening."
+  },
+  {
+   "id": "eng.carb.pulldown.screw",
+   "label": "Choke pulldown bracket screws",
+   "section": "Carter YFA carburetor, mounting stack and air cleaner > Fasteners",
+   "qty": 2,
+   "size": "8-32 × 5/16 in",
+   "torque": "32–36 in-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "A",
+   "src": [
+    "S301",
+    "S302"
+   ],
+   "torqueRange": {
+    "min": 32,
+    "max": 36,
+    "unit": "in-lb"
+   }
+  },
+  {
+   "id": "eng.carb.choke_cap.screw",
+   "label": "Choke cap retainer screws",
+   "section": "Carter YFA carburetor, mounting stack and air cleaner > Fasteners",
+   "qty": null,
+   "size": "8-32 × 5/16 in",
+   "torque": "17–20 in-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "A",
+   "src": [
+    "S301",
+    "S302",
+    "S303"
+   ],
+   "torqueRange": {
+    "min": 17,
+    "max": 20,
+    "unit": "in-lb"
+   },
+   "notes": "Three screws in the two rebuild-kit parts lists; Ford's text and one kit sheet's 1981 figure show 2 rivets and 1 screw. A rebuilt carburetor may have either: count on the carburetor."
+  },
+  {
+   "id": "eng.carb.fast_idle_cam.screw",
+   "label": "Fast idle cam shoulder screw",
+   "section": "Carter YFA carburetor, mounting stack and air cleaner > Fasteners",
+   "qty": 1,
+   "size": "12-28 shoulder screw",
+   "torque": "50–55 in-lb",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "A",
+   "src": [
+    "S301",
+    "S302"
+   ],
+   "torqueRange": {
+    "min": 50,
+    "max": 55,
+    "unit": "in-lb"
+   }
+  },
+  {
+   "id": "eng.carb.choke_plate.screw",
+   "label": "Choke plate screws",
+   "section": "Carter YFA carburetor, mounting stack and air cleaner > Fasteners",
+   "qty": null,
+   "size": "Not published",
+   "torque": "9 in-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "A",
+   "src": [
+    "S301"
+   ],
+   "torqueRange": {
+    "min": 9,
+    "max": 9,
+    "unit": "in-lb"
+   },
+   "notes": "Disputed: the same Ford section prints 9–11 in one place and 4–9 in its assembly text. 9 satisfies both. Use new screws.",
+   "disputed": true
+  },
+  {
+   "id": "eng.carb.throttle_plate.screw",
+   "label": "Throttle plate screws",
+   "section": "Carter YFA carburetor, mounting stack and air cleaner > Fasteners",
+   "qty": null,
+   "size": "3-48 × 1/4 in",
+   "torque": "4–5 in-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "A",
+   "src": [
+    "S301",
+    "S302"
+   ],
+   "torqueRange": {
+    "min": 4,
+    "max": 5,
+    "unit": "in-lb"
+   },
+   "notes": "Stake new screws."
+  },
+  {
+   "id": "eng.carb.dashpot.nut",
+   "label": "Dashpot / solenoid locknut",
+   "section": "Carter YFA carburetor, mounting stack and air cleaner > Fasteners",
+   "qty": 1,
+   "size": "Not published",
+   "torque": "60–70 in-lb",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "A",
+   "src": [
+    "S301"
+   ],
+   "torqueRange": {
+    "min": 60,
+    "max": 70,
+    "unit": "in-lb"
+   }
+  }
+ ],
+ "torqueSpecs": {
+  "threadedParts": [],
+  "sequences": {}
+ },
+ "wiringCircuits": {
+  "wires": [],
+  "connectors": [],
+  "modulePinout": []
+ },
+ "vacuumLines": [],
+ "serviceJobs": [
+  {
+   "id": "carb_rebuild",
+   "title": "Carter YFA teardown (rebuild)",
+   "search": [
+    "carburetor rebuild",
+    "carb rebuild",
+    "yfa rebuild",
+    "carb kit",
+    "choke pulldown"
+   ],
+   "src": [
+    "S301"
+   ],
+   "basis": "Carter YFA carburetor > Procedures > Teardown order",
+   "section": "Service jobs > Jobs: fuel and exhaust",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "eng.carb.choke_cap.screw",
+      "eng.carb.choke_cap",
+      "eng.carb.fast_idle_link"
+     ],
+     "text": "choke cap and link"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.carb.dashpot.nut",
+      "eng.carb.dashpot",
+      "eng.carb.feedback.solenoid.screw",
+      "eng.carb.feedback.solenoid"
+     ],
+     "text": "dashpot"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.carb.pulldown.screw",
+      "eng.carb.pulldown"
+     ],
+     "text": "choke pulldown"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.carb.air_horn.screw",
+      "eng.carb.air_horn",
+      "eng.carb.air_horn_gasket"
+     ],
+     "text": "air horn"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.carb.float_pin",
+      "eng.carb.float",
+      "eng.carb.needle_seat"
+     ],
+     "text": "float and needle"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.carb.air_cleaner_bracket",
+      "eng.carb.choke_plate.screw",
+      "eng.carb.choke_plate",
+      "eng.carb.choke_shaft"
+     ],
+     "text": "choke plate and shaft"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.carb.pump_link"
+     ],
+     "text": "pump link"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.carb.fast_idle_cam.screw",
+      "eng.carb.fast_idle_cam"
+     ],
+     "text": "fast idle cam"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.carb.pump_housing.screw",
+      "eng.carb.pump_housing",
+      "eng.carb.discharge_tube",
+      "eng.carb.pump_diaphragm",
+      "eng.carb.metering_rod"
+     ],
+     "text": "accelerator pump and metering rod"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.carb.main_jet",
+      "eng.carb.low_speed_jet"
+     ],
+     "text": "jets"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.carb.throttle_body.screw",
+      "eng.carb.throttle_body",
+      "eng.carb.flange_gasket"
+     ],
+     "text": "throttle body"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.carb.throttle_plate.screw",
+      "eng.carb.throttle_plate",
+      "eng.carb.throttle_shaft"
+     ],
+     "text": "throttle plate and shaft"
+    },
+    {
+     "action": "note",
+     "ids": [],
+     "text": "Count the idle mixture screw's turns to a light seat.",
+     "install": "Back the idle mixture screw out the turns you counted."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.carb.mixture_screw"
+     ],
+     "text": "idle mixture screw"
+    }
+   ],
+   "bench": "eng.carb",
+   "order": 35
+  },
+  {
+   "id": "carb_float",
+   "title": "Carburetor float and needle",
+   "search": [
+    "float",
+    "needle and seat",
+    "flooding",
+    "carb flooding",
+    "float level",
+    "stuck float"
+   ],
+   "src": [
+    "S301"
+   ],
+   "basis": "Carter YFA carburetor > Procedures > Teardown order",
+   "section": "Service jobs > Jobs: fuel and exhaust",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "eng.carb.choke_cap.screw",
+      "eng.carb.choke_cap",
+      "eng.carb.fast_idle_link"
+     ],
+     "text": "choke cap and link"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.carb.dashpot.nut",
+      "eng.carb.dashpot",
+      "eng.carb.feedback.solenoid.screw",
+      "eng.carb.feedback.solenoid"
+     ],
+     "text": "dashpot"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.carb.pulldown.screw",
+      "eng.carb.pulldown"
+     ],
+     "text": "choke pulldown"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.carb.air_horn.screw",
+      "eng.carb.air_horn",
+      "eng.carb.air_horn_gasket"
+     ],
+     "text": "air horn"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.carb.float_pin",
+      "eng.carb.float"
+     ],
+     "text": "float"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.carb.needle_seat"
+     ],
+     "text": "needle and seat"
+    }
+   ],
+   "bench": "eng.carb",
+   "order": 36
+  },
+  {
+   "id": "accelerator_pump",
+   "title": "Carburetor accelerator pump",
+   "search": [
+    "accelerator pump",
+    "pump diaphragm",
+    "hesitation",
+    "bog",
+    "stumble"
+   ],
+   "src": [
+    "S301"
+   ],
+   "basis": "Carter YFA carburetor > Procedures > Teardown order",
+   "section": "Service jobs > Jobs: fuel and exhaust",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "eng.carb.choke_cap.screw",
+      "eng.carb.choke_cap",
+      "eng.carb.fast_idle_link"
+     ],
+     "text": "choke cap and link"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.carb.dashpot.nut",
+      "eng.carb.dashpot",
+      "eng.carb.feedback.solenoid.screw",
+      "eng.carb.feedback.solenoid"
+     ],
+     "text": "dashpot"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.carb.pulldown.screw",
+      "eng.carb.pulldown"
+     ],
+     "text": "choke pulldown"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.carb.air_horn.screw",
+      "eng.carb.air_horn",
+      "eng.carb.air_horn_gasket"
+     ],
+     "text": "air horn"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.carb.pump_link"
+     ],
+     "text": "pump link"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.carb.fast_idle_cam.screw",
+      "eng.carb.fast_idle_cam"
+     ],
+     "text": "fast idle cam"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.carb.pump_housing.screw",
+      "eng.carb.pump_housing"
+     ],
+     "text": "pump housing"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.carb.pump_diaphragm"
+     ],
+     "text": "pump diaphragm"
+    }
+   ],
+   "bench": "eng.carb",
+   "order": 37
+  }
+ ],
+ "blockers": {
+  "eng.carb": {
+   "first": [
+    "eng.air_cleaner",
+    "eng.ign.vacuum_hose",
+    "eng.top.pcv_hose",
+    "elec.harness.chg_w4"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Carburetor off the engine: air cleaner, vacuum lines and the choke wire first",
+   "conf": "B",
+   "src": [
+    "S301"
+   ]
+  },
+  "eng.carb_stack.upper_gasket": {
+   "first": [
+    "eng.carb"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Under the carburetor",
+   "conf": "B",
+   "src": [
+    "S301"
+   ]
+  },
+  "eng.carb_stack.spacer": {
+   "first": [
+    "eng.carb_stack.upper_gasket"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "The stack comes off in order",
+   "conf": "B",
+   "src": [
+    "S301"
+   ]
+  },
+  "eng.carb_stack.lower_gasket": {
+   "first": [
+    "eng.carb_stack.spacer"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "The stack comes off in order",
+   "conf": "B",
+   "src": [
+    "S301"
+   ]
+  },
+  "eng.carb.air_horn": {
+   "first": [
+    "eng.carb.choke_cap",
+    "eng.carb.fast_idle_link",
+    "eng.carb.dashpot",
+    "eng.carb.pulldown",
+    "eng.carb.feedback.solenoid"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "YFA teardown order, steps 1 to 4",
+   "conf": "B",
+   "src": [
+    "S301"
+   ]
+  },
+  "eng.carb.air_horn_gasket": {
+   "first": [
+    "eng.carb.air_horn"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Under the air horn",
+   "conf": "B",
+   "src": [
+    "S301"
+   ]
+  },
+  "eng.carb.float": {
+   "first": [
+    "eng.carb.air_horn",
+    "eng.carb.float_pin"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "YFA teardown order, step 5",
+   "conf": "B",
+   "src": [
+    "S301"
+   ]
+  },
+  "eng.carb.needle_seat": {
+   "first": [
+    "eng.carb.float"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "YFA teardown order, step 5",
+   "conf": "B",
+   "src": [
+    "S301"
+   ]
+  },
+  "eng.carb.choke_shaft": {
+   "first": [
+    "eng.carb.choke_plate"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "YFA teardown order, step 6",
+   "conf": "B",
+   "src": [
+    "S301"
+   ]
+  },
+  "eng.carb.pump_housing": {
+   "first": [
+    "eng.carb.air_horn",
+    "eng.carb.pump_link",
+    "eng.carb.fast_idle_cam"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "YFA teardown order, steps 8 to 10",
+   "conf": "B",
+   "src": [
+    "S301"
+   ]
+  },
+  "eng.carb.pump_diaphragm": {
+   "first": [
+    "eng.carb.pump_housing"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "YFA teardown order, step 10",
+   "conf": "B",
+   "src": [
+    "S301"
+   ]
+  },
+  "eng.carb.metering_rod": {
+   "first": [
+    "eng.carb.pump_housing"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "YFA teardown order, step 10",
+   "conf": "B",
+   "src": [
+    "S301"
+   ]
+  },
+  "eng.carb.main_jet": {
+   "first": [
+    "eng.carb.air_horn",
+    "eng.carb.metering_rod"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "YFA teardown order, step 11",
+   "conf": "B",
+   "src": [
+    "S301"
+   ]
+  },
+  "eng.carb.low_speed_jet": {
+   "first": [
+    "eng.carb.air_horn"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "YFA teardown order, step 11",
+   "conf": "B",
+   "src": [
+    "S301"
+   ]
+  },
+  "eng.carb.flange_gasket": {
+   "first": [
+    "eng.carb.throttle_body"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "YFA teardown order, step 12",
+   "conf": "B",
+   "src": [
+    "S301"
+   ]
+  },
+  "eng.carb.throttle_shaft": {
+   "first": [
+    "eng.carb.throttle_plate"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "YFA teardown order, step 13",
+   "conf": "B",
+   "src": [
+    "S301"
+   ]
+  }
+ },
+ "dimensions": [],
+ "supplies": []
+}

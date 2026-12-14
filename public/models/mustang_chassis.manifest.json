@@ -1,0 +1,2257 @@
+{
+  "asset": "mustang_chassis",
+  "blender": "4.2.23 LTS",
+  "units": "metres",
+  "axes": "glTF: +Y up, +Z vehicle front, +X vehicle left (driver side)",
+  "totals": {
+    "nodes": 252,
+    "meshNodes": 246,
+    "uniqueMeshes": 158,
+    "trianglesDrawn": 97936,
+    "materials": 14
+  },
+  "nodes": [
+    {
+      "id": "brakes",
+      "kind": "assembly",
+      "label": "Brake hydraulics and parking brake",
+      "parent": null
+    },
+    {
+      "id": "brakes.booster",
+      "kind": "unit",
+      "label": "Vacuum brake booster",
+      "parent": "brakes",
+      "mesh": "brakes_booster",
+      "tris": 2556
+    },
+    {
+      "id": "brakes.booster.bolt.01",
+      "kind": "fastener",
+      "label": "Booster to firewall bolt 1",
+      "parent": "brakes.booster",
+      "group": "brakes.booster.bolt",
+      "seq": 1,
+      "mesh": "bolt_lock_5-16x0.75_af0.500_steel_black_oxide",
+      "tris": 368
+    },
+    {
+      "id": "brakes.booster.nut.01",
+      "kind": "fastener",
+      "label": "Booster nut, inside the car 1",
+      "parent": "brakes.booster",
+      "group": "brakes.booster.nut",
+      "seq": 1,
+      "mesh": "flange_nut_5-16",
+      "tris": 210
+    },
+    {
+      "id": "brakes.booster.nut.02",
+      "kind": "fastener",
+      "label": "Booster nut, inside the car 2",
+      "parent": "brakes.booster",
+      "group": "brakes.booster.nut",
+      "seq": 2,
+      "mesh": "flange_nut_5-16",
+      "tris": 210
+    },
+    {
+      "id": "brakes.booster.nut.03",
+      "kind": "fastener",
+      "label": "Booster nut, inside the car 3",
+      "parent": "brakes.booster",
+      "group": "brakes.booster.nut",
+      "seq": 3,
+      "mesh": "flange_nut_5-16",
+      "tris": 210
+    },
+    {
+      "id": "brakes.booster.nut.04",
+      "kind": "fastener",
+      "label": "Booster nut, inside the car 4",
+      "parent": "brakes.booster",
+      "group": "brakes.booster.nut",
+      "seq": 4,
+      "mesh": "flange_nut_5-16",
+      "tris": 210
+    },
+    {
+      "id": "brakes.booster_gasket",
+      "kind": "gasket",
+      "label": "Booster to firewall gasket",
+      "parent": "brakes",
+      "mesh": "brakes_booster_gasket",
+      "tris": 160
+    },
+    {
+      "id": "brakes.check_valve",
+      "kind": "part",
+      "label": "Booster check valve and grommet",
+      "parent": "brakes",
+      "mesh": "brakes_check_valve",
+      "tris": 400
+    },
+    {
+      "id": "brakes.dist_block",
+      "kind": "part",
+      "label": "Pressure differential valve",
+      "parent": "brakes",
+      "mesh": "brakes_dist_block",
+      "tris": 972
+    },
+    {
+      "id": "brakes.dist_block.nut.01",
+      "kind": "fastener",
+      "label": "Valve to apron nut 1",
+      "parent": "brakes.dist_block",
+      "group": "brakes.dist_block.nut",
+      "seq": 1,
+      "mesh": "flange_nut_1-4",
+      "tris": 210
+    },
+    {
+      "id": "brakes.dist_block.nut.02",
+      "kind": "fastener",
+      "label": "Valve to apron nut 2",
+      "parent": "brakes.dist_block",
+      "group": "brakes.dist_block.nut",
+      "seq": 2,
+      "mesh": "flange_nut_1-4",
+      "tris": 210
+    },
+    {
+      "id": "brakes.dist_block_bracket",
+      "kind": "part",
+      "label": "Valve bracket",
+      "parent": "brakes",
+      "mesh": "brakes_dist_block_bracket",
+      "tris": 364
+    },
+    {
+      "id": "brakes.hose_clip_rear",
+      "kind": "part",
+      "label": "Rear brake hose clip",
+      "parent": "brakes",
+      "mesh": "brakes_hose_clip_rear",
+      "tris": 44
+    },
+    {
+      "id": "brakes.impulse_valve",
+      "kind": "part",
+      "label": "Pressure impulse valve",
+      "parent": "brakes",
+      "threaded": true,
+      "mesh": "brakes_impulse_valve",
+      "tris": 236
+    },
+    {
+      "id": "brakes.line_front_lh",
+      "kind": "part",
+      "label": "Tube, valve to left front brake",
+      "parent": "brakes",
+      "mesh": "brakes_line_front_lh",
+      "tris": 780
+    },
+    {
+      "id": "brakes.line_front_lh.tube_nut.01",
+      "kind": "fastener",
+      "label": "Tube nut, left front brake 1",
+      "parent": "brakes.line_front_lh",
+      "group": "brakes.line_front_lh.tube_nut",
+      "seq": 1,
+      "mesh": "tube_nut_0.1875",
+      "tris": 152
+    },
+    {
+      "id": "brakes.line_front_lh.tube_nut.02",
+      "kind": "fastener",
+      "label": "Tube nut, left front brake 2",
+      "parent": "brakes.line_front_lh",
+      "group": "brakes.line_front_lh.tube_nut",
+      "seq": 2,
+      "mesh": "tube_nut_0.1875",
+      "tris": 152
+    },
+    {
+      "id": "brakes.line_front_rh",
+      "kind": "part",
+      "label": "Tube, valve to right front brake",
+      "parent": "brakes",
+      "mesh": "brakes_line_front_rh",
+      "tris": 1388
+    },
+    {
+      "id": "brakes.line_front_rh.tube_nut.01",
+      "kind": "fastener",
+      "label": "Tube nut, right front brake 1",
+      "parent": "brakes.line_front_rh",
+      "group": "brakes.line_front_rh.tube_nut",
+      "seq": 1,
+      "mesh": "tube_nut_0.1875",
+      "tris": 152
+    },
+    {
+      "id": "brakes.line_front_rh.tube_nut.02",
+      "kind": "fastener",
+      "label": "Tube nut, right front brake 2",
+      "parent": "brakes.line_front_rh",
+      "group": "brakes.line_front_rh.tube_nut",
+      "seq": 2,
+      "mesh": "tube_nut_0.1875",
+      "tris": 152
+    },
+    {
+      "id": "brakes.line_mc_1",
+      "kind": "part",
+      "label": "Tube, master cylinder to valve, rear brakes",
+      "parent": "brakes",
+      "mesh": "brakes_line_mc_1",
+      "tris": 252
+    },
+    {
+      "id": "brakes.line_mc_1.tube_nut.01",
+      "kind": "fastener",
+      "label": "Tube nut, rear brakes 1",
+      "parent": "brakes.line_mc_1",
+      "group": "brakes.line_mc_1.tube_nut",
+      "seq": 1,
+      "mesh": "tube_nut_0.1875",
+      "tris": 152
+    },
+    {
+      "id": "brakes.line_mc_1.tube_nut.02",
+      "kind": "fastener",
+      "label": "Tube nut, rear brakes 2",
+      "parent": "brakes.line_mc_1",
+      "group": "brakes.line_mc_1.tube_nut",
+      "seq": 2,
+      "mesh": "tube_nut_0.1875",
+      "tris": 152
+    },
+    {
+      "id": "brakes.line_mc_2",
+      "kind": "part",
+      "label": "Tube, master cylinder to valve, front brakes",
+      "parent": "brakes",
+      "mesh": "brakes_line_mc_2",
+      "tris": 204
+    },
+    {
+      "id": "brakes.line_mc_2.tube_nut.01",
+      "kind": "fastener",
+      "label": "Tube nut, front brakes 1",
+      "parent": "brakes.line_mc_2",
+      "group": "brakes.line_mc_2.tube_nut",
+      "seq": 1,
+      "mesh": "tube_nut_0.1875",
+      "tris": 152
+    },
+    {
+      "id": "brakes.line_mc_2.tube_nut.02",
+      "kind": "fastener",
+      "label": "Tube nut, front brakes 2",
+      "parent": "brakes.line_mc_2",
+      "group": "brakes.line_mc_2.tube_nut",
+      "seq": 2,
+      "mesh": "tube_nut_0.1875",
+      "tris": 152
+    },
+    {
+      "id": "brakes.line_prop_in",
+      "kind": "part",
+      "label": "Tube, valve to proportioning valve",
+      "parent": "brakes",
+      "mesh": "brakes_line_prop_in",
+      "tris": 252
+    },
+    {
+      "id": "brakes.line_prop_in.tube_nut.01",
+      "kind": "fastener",
+      "label": "Tube nut, proportioning valve 1",
+      "parent": "brakes.line_prop_in",
+      "group": "brakes.line_prop_in.tube_nut",
+      "seq": 1,
+      "mesh": "tube_nut_0.1875",
+      "tris": 152
+    },
+    {
+      "id": "brakes.line_prop_in.tube_nut.02",
+      "kind": "fastener",
+      "label": "Tube nut, proportioning valve 2",
+      "parent": "brakes.line_prop_in",
+      "group": "brakes.line_prop_in.tube_nut",
+      "seq": 2,
+      "mesh": "tube_nut_0.1875",
+      "tris": 152
+    },
+    {
+      "id": "brakes.line_prop_out",
+      "kind": "part",
+      "label": "Tube, proportioning valve to valve",
+      "parent": "brakes",
+      "mesh": "brakes_line_prop_out",
+      "tris": 284
+    },
+    {
+      "id": "brakes.line_prop_out.tube_nut.01",
+      "kind": "fastener",
+      "label": "Tube nut, proportioning valve 1",
+      "parent": "brakes.line_prop_out",
+      "group": "brakes.line_prop_out.tube_nut",
+      "seq": 1,
+      "mesh": "tube_nut_0.1875",
+      "tris": 152
+    },
+    {
+      "id": "brakes.line_prop_out.tube_nut.02",
+      "kind": "fastener",
+      "label": "Tube nut, proportioning valve 2",
+      "parent": "brakes.line_prop_out",
+      "group": "brakes.line_prop_out.tube_nut",
+      "seq": 2,
+      "mesh": "tube_nut_0.1875",
+      "tris": 152
+    },
+    {
+      "id": "brakes.line_rear",
+      "kind": "part",
+      "label": "Tube, valve to rear brakes",
+      "parent": "brakes",
+      "mesh": "brakes_line_rear",
+      "tris": 812
+    },
+    {
+      "id": "brakes.line_rear.tube_nut.01",
+      "kind": "fastener",
+      "label": "Tube nut, rear brakes 1",
+      "parent": "brakes.line_rear",
+      "group": "brakes.line_rear.tube_nut",
+      "seq": 1,
+      "mesh": "tube_nut_0.1875",
+      "tris": 152
+    },
+    {
+      "id": "brakes.line_rear.tube_nut.02",
+      "kind": "fastener",
+      "label": "Tube nut, rear brakes 2",
+      "parent": "brakes.line_rear",
+      "group": "brakes.line_rear.tube_nut",
+      "seq": 2,
+      "mesh": "tube_nut_0.1875",
+      "tris": 152
+    },
+    {
+      "id": "brakes.master_cover",
+      "kind": "part",
+      "label": "Reservoir lid, gasket and bail",
+      "parent": "brakes.master_cylinder",
+      "mesh": "brakes_master_cover",
+      "tris": 624
+    },
+    {
+      "id": "brakes.master_cylinder",
+      "kind": "part",
+      "label": "Master cylinder, dual reservoir",
+      "parent": "brakes",
+      "mesh": "brakes_master_cylinder",
+      "tris": 936
+    },
+    {
+      "id": "brakes.master_cylinder.nut.01",
+      "kind": "fastener",
+      "label": "Master cylinder nut 1",
+      "parent": "brakes.master_cylinder",
+      "group": "brakes.master_cylinder.nut",
+      "seq": 1,
+      "mesh": "flange_nut_5-16",
+      "tris": 210
+    },
+    {
+      "id": "brakes.master_cylinder.nut.02",
+      "kind": "fastener",
+      "label": "Master cylinder nut 2",
+      "parent": "brakes.master_cylinder",
+      "group": "brakes.master_cylinder.nut",
+      "seq": 2,
+      "mesh": "flange_nut_5-16",
+      "tris": 210
+    },
+    {
+      "id": "brakes.park",
+      "kind": "assembly",
+      "label": "Parking brake",
+      "parent": "brakes"
+    },
+    {
+      "id": "brakes.park.ball_clip",
+      "kind": "part",
+      "label": "Cable ball clip, at the control",
+      "parent": "brakes.park",
+      "mesh": "brakes_park_ball_clip",
+      "tris": 124
+    },
+    {
+      "id": "brakes.park.cable_bracket_lh",
+      "kind": "part",
+      "label": "Left rear cable bracket",
+      "parent": "brakes.park",
+      "mesh": "brakes_park_cable_bracket_lh",
+      "tris": 100
+    },
+    {
+      "id": "brakes.park.cable_bracket_lh.clip.01",
+      "kind": "fastener",
+      "label": "Rear cable hairpin clip 1",
+      "parent": "brakes.park.cable_bracket_lh",
+      "group": "brakes.park.cable_bracket_lh.clip",
+      "seq": 1,
+      "mesh": "hairpin_x_1.5",
+      "tris": 116
+    },
+    {
+      "id": "brakes.park.cable_bracket_rh",
+      "kind": "part",
+      "label": "Right rear cable bracket",
+      "parent": "brakes.park",
+      "mesh": "brakes_park_cable_bracket_rh",
+      "tris": 100
+    },
+    {
+      "id": "brakes.park.cable_bracket_rh.clip.01",
+      "kind": "fastener",
+      "label": "Rear cable hairpin clip 1",
+      "parent": "brakes.park.cable_bracket_rh",
+      "group": "brakes.park.cable_bracket_rh.clip",
+      "seq": 1,
+      "mesh": "hairpin_x_1.5",
+      "tris": 116
+    },
+    {
+      "id": "brakes.park.cable_front",
+      "kind": "part",
+      "label": "Front parking brake cable",
+      "parent": "brakes.park",
+      "mesh": "brakes_park_cable_front",
+      "tris": 776
+    },
+    {
+      "id": "brakes.park.cable_front.clip.01",
+      "kind": "fastener",
+      "label": "Front cable hairpin clip 1",
+      "parent": "brakes.park.cable_front",
+      "group": "brakes.park.cable_front.clip",
+      "seq": 1,
+      "mesh": "hairpin_x_1.1",
+      "tris": 116
+    },
+    {
+      "id": "brakes.park.cable_front.clip.02",
+      "kind": "fastener",
+      "label": "Front cable hairpin clip 2",
+      "parent": "brakes.park.cable_front",
+      "group": "brakes.park.cable_front.clip",
+      "seq": 2,
+      "mesh": "hairpin_x_1.1",
+      "tris": 116
+    },
+    {
+      "id": "brakes.park.connector",
+      "kind": "part",
+      "label": "Rear cable connector",
+      "parent": "brakes.park",
+      "mesh": "brakes_park_connector",
+      "tris": 60
+    },
+    {
+      "id": "brakes.park.equalizer",
+      "kind": "part",
+      "label": "Equalizer",
+      "parent": "brakes.park",
+      "mesh": "brakes_park_equalizer",
+      "tris": 182
+    },
+    {
+      "id": "brakes.park.equalizer.nut.01",
+      "kind": "fastener",
+      "label": "Equalizer nut 1",
+      "parent": "brakes.park.equalizer",
+      "group": "brakes.park.equalizer.nut",
+      "seq": 1,
+      "mesh": "flange_nut_1-4",
+      "tris": 210
+    },
+    {
+      "id": "brakes.park.equalizer.nut.02",
+      "kind": "fastener",
+      "label": "Equalizer nut 2",
+      "parent": "brakes.park.equalizer",
+      "group": "brakes.park.equalizer.nut",
+      "seq": 2,
+      "mesh": "flange_nut_1-4",
+      "tris": 210
+    },
+    {
+      "id": "brakes.park.link",
+      "kind": "part",
+      "label": "Right cable link",
+      "parent": "brakes.park",
+      "mesh": "brakes_park_link",
+      "tris": 280
+    },
+    {
+      "id": "brakes.park.pedal",
+      "kind": "part",
+      "label": "Parking brake control",
+      "parent": "brakes.park",
+      "mesh": "brakes_park_pedal",
+      "tris": 340
+    },
+    {
+      "id": "brakes.park.pedal.arm",
+      "kind": "part",
+      "label": "Parking brake pedal",
+      "parent": "brakes.park.pedal",
+      "mesh": "brakes_park_pedal_arm",
+      "tris": 632
+    },
+    {
+      "id": "brakes.park.pedal.release",
+      "kind": "part",
+      "label": "Release handle",
+      "parent": "brakes.park.pedal",
+      "mesh": "brakes_park_pedal_release",
+      "tris": 296
+    },
+    {
+      "id": "brakes.park.pedal.screw.01",
+      "kind": "fastener",
+      "label": "Parking brake control screw 1",
+      "parent": "brakes.park.pedal",
+      "group": "brakes.park.pedal.screw",
+      "seq": 1,
+      "mesh": "hex_screw_0.4375x0.6",
+      "tris": 256
+    },
+    {
+      "id": "brakes.park.pedal.screw.02",
+      "kind": "fastener",
+      "label": "Parking brake control screw 2",
+      "parent": "brakes.park.pedal",
+      "group": "brakes.park.pedal.screw",
+      "seq": 2,
+      "mesh": "hex_screw_0.4375x0.6",
+      "tris": 256
+    },
+    {
+      "id": "brakes.park.pedal.screw.03",
+      "kind": "fastener",
+      "label": "Parking brake control screw 3",
+      "parent": "brakes.park.pedal",
+      "group": "brakes.park.pedal.screw",
+      "seq": 3,
+      "mesh": "hex_screw_0.4375x0.6",
+      "tris": 256
+    },
+    {
+      "id": "brakes.park.return_spring",
+      "kind": "part",
+      "label": "Return spring",
+      "parent": "brakes.park",
+      "mesh": "brakes_park_return_spring",
+      "tris": 980
+    },
+    {
+      "id": "brakes.park.spring_seat",
+      "kind": "part",
+      "label": "Return spring seat",
+      "parent": "brakes.park",
+      "mesh": "brakes_park_spring_seat",
+      "tris": 240
+    },
+    {
+      "id": "brakes.pin_spacer_inner",
+      "kind": "part",
+      "label": "Nylon washer on the pedal pin, inner",
+      "parent": "brakes",
+      "mesh": "brakes_pin_spacer_inner",
+      "tris": 160
+    },
+    {
+      "id": "brakes.pin_spacer_outer",
+      "kind": "part",
+      "label": "Nylon washer on the pedal pin, outer",
+      "parent": "brakes",
+      "mesh": "brakes_pin_spacer_outer",
+      "tris": 160
+    },
+    {
+      "id": "brakes.prop_valve",
+      "kind": "unit",
+      "label": "Proportioning valve",
+      "parent": "brakes",
+      "mesh": "brakes_prop_valve",
+      "tris": 132
+    },
+    {
+      "id": "brakes.prop_valve.bolt.01",
+      "kind": "fastener",
+      "label": "Proportioning valve clamp bolt 1",
+      "parent": "brakes.prop_valve",
+      "group": "brakes.prop_valve.bolt",
+      "seq": 1,
+      "mesh": "bolt_nut_1-4x0.7_g0.34_steel_black_oxide",
+      "tris": 376
+    },
+    {
+      "id": "brakes.push_rod",
+      "kind": "part",
+      "label": "Push rod, pedal to booster",
+      "parent": "brakes",
+      "mesh": "brakes_push_rod",
+      "tris": 316
+    },
+    {
+      "id": "brakes.push_rod.clip.01",
+      "kind": "fastener",
+      "label": "Push rod hairpin clip 1",
+      "parent": "brakes.push_rod",
+      "group": "brakes.push_rod.clip",
+      "seq": 1,
+      "mesh": "hairpin_y_1.4",
+      "tris": 116
+    },
+    {
+      "id": "brakes.push_rod_bushing",
+      "kind": "part",
+      "label": "Push rod bushing, at the pedal pin",
+      "parent": "brakes",
+      "mesh": "brakes_push_rod_bushing",
+      "tris": 160
+    },
+    {
+      "id": "brakes.tube_clip_1",
+      "kind": "part",
+      "label": "Brake tube clip, firewall left",
+      "parent": "brakes",
+      "mesh": "brakes_tube_clip_1",
+      "tris": 76
+    },
+    {
+      "id": "brakes.tube_clip_1.screw.01",
+      "kind": "fastener",
+      "label": "Brake tube clip screw 1",
+      "parent": "brakes.tube_clip_1",
+      "group": "brakes.tube_clip_1.screw",
+      "seq": 1,
+      "mesh": "hex_screw_0.3125x0.45",
+      "tris": 260
+    },
+    {
+      "id": "brakes.tube_clip_2",
+      "kind": "part",
+      "label": "Brake tube clip, firewall right",
+      "parent": "brakes",
+      "mesh": "brakes_tube_clip_2",
+      "tris": 76
+    },
+    {
+      "id": "brakes.tube_clip_2.screw.01",
+      "kind": "fastener",
+      "label": "Brake tube clip screw 1",
+      "parent": "brakes.tube_clip_2",
+      "group": "brakes.tube_clip_2.screw",
+      "seq": 1,
+      "mesh": "hex_screw_0.3125x0.45",
+      "tris": 260
+    },
+    {
+      "id": "brakes.tube_clip_3",
+      "kind": "part",
+      "label": "Brake tube clip, right apron front",
+      "parent": "brakes",
+      "mesh": "brakes_tube_clip_3",
+      "tris": 76
+    },
+    {
+      "id": "brakes.tube_clip_3.screw.01",
+      "kind": "fastener",
+      "label": "Brake tube clip screw 1",
+      "parent": "brakes.tube_clip_3",
+      "group": "brakes.tube_clip_3.screw",
+      "seq": 1,
+      "mesh": "hex_screw_0.3125x0.45",
+      "tris": 260
+    },
+    {
+      "id": "brakes.tube_clip_4",
+      "kind": "part",
+      "label": "Brake tube clip, right apron rear",
+      "parent": "brakes",
+      "mesh": "brakes_tube_clip_4",
+      "tris": 76
+    },
+    {
+      "id": "brakes.tube_clip_4.screw.01",
+      "kind": "fastener",
+      "label": "Brake tube clip screw 1",
+      "parent": "brakes.tube_clip_4",
+      "group": "brakes.tube_clip_4.screw",
+      "seq": 1,
+      "mesh": "hex_screw_0.3125x0.45",
+      "tris": 260
+    },
+    {
+      "id": "brakes.tube_clip_5",
+      "kind": "part",
+      "label": "Brake tube clip, by the valve",
+      "parent": "brakes",
+      "mesh": "brakes_tube_clip_5",
+      "tris": 76
+    },
+    {
+      "id": "brakes.tube_clip_5.screw.01",
+      "kind": "fastener",
+      "label": "Brake tube clip screw 1",
+      "parent": "brakes.tube_clip_5",
+      "group": "brakes.tube_clip_5.screw",
+      "seq": 1,
+      "mesh": "hex_screw_0.3125x0.45",
+      "tris": 260
+    },
+    {
+      "id": "brakes.tube_clip_6",
+      "kind": "part",
+      "label": "Brake tube clip, body crossmember",
+      "parent": "brakes",
+      "mesh": "brakes_tube_clip_6",
+      "tris": 76
+    },
+    {
+      "id": "brakes.tube_clip_6.screw.01",
+      "kind": "fastener",
+      "label": "Brake tube clip screw 1",
+      "parent": "brakes.tube_clip_6",
+      "group": "brakes.tube_clip_6.screw",
+      "seq": 1,
+      "mesh": "hex_screw_0.3125x0.45",
+      "tris": 260
+    },
+    {
+      "id": "brakes.tube_clip_rear_1",
+      "kind": "part",
+      "label": "Clip 1, rear brake tube to fuel line",
+      "parent": "brakes",
+      "mesh": "brakes_tube_clip_rear_1",
+      "tris": 236
+    },
+    {
+      "id": "brakes.tube_clip_rear_2",
+      "kind": "part",
+      "label": "Clip 2, rear brake tube to fuel line",
+      "parent": "brakes",
+      "mesh": "brakes_tube_clip_rear_2",
+      "tris": 236
+    },
+    {
+      "id": "brakes.tube_clip_rear_3",
+      "kind": "part",
+      "label": "Clip 3, rear brake tube to fuel line",
+      "parent": "brakes",
+      "mesh": "brakes_tube_clip_rear_3",
+      "tris": 236
+    },
+    {
+      "id": "brakes.tube_clip_rear_4",
+      "kind": "part",
+      "label": "Clip 4, rear brake tube to fuel line",
+      "parent": "brakes",
+      "mesh": "brakes_tube_clip_rear_4",
+      "tris": 236
+    },
+    {
+      "id": "brakes.tube_tie",
+      "kind": "part",
+      "label": "Clip joining the two master cylinder tubes",
+      "parent": "brakes",
+      "mesh": "brakes_tube_tie",
+      "tris": 204
+    },
+    {
+      "id": "brakes.vacuum_hose",
+      "kind": "hose",
+      "label": "Booster vacuum hose",
+      "parent": "brakes",
+      "mesh": "brakes_vacuum_hose",
+      "tris": 810
+    },
+    {
+      "id": "brakes.vacuum_hose.clamp.01",
+      "kind": "fastener",
+      "label": "Booster hose clamp 1",
+      "parent": "brakes.vacuum_hose",
+      "group": "brakes.vacuum_hose.clamp",
+      "seq": 1,
+      "mesh": "pinch_clamp_0.72",
+      "tris": 184
+    },
+    {
+      "id": "brakes.vacuum_hose.clamp.02",
+      "kind": "fastener",
+      "label": "Booster hose clamp 2",
+      "parent": "brakes.vacuum_hose",
+      "group": "brakes.vacuum_hose.clamp",
+      "seq": 2,
+      "mesh": "pinch_clamp_0.72",
+      "tris": 184
+    },
+    {
+      "id": "brakes.warning_switch",
+      "kind": "part",
+      "label": "Brake warning switch",
+      "parent": "brakes",
+      "threaded": true,
+      "mesh": "brakes_warning_switch",
+      "tris": 228
+    },
+    {
+      "id": "clutch",
+      "kind": "assembly",
+      "label": "Clutch pedal linkage",
+      "parent": null
+    },
+    {
+      "id": "clutch.adapter",
+      "kind": "part",
+      "label": "Release rod adapter",
+      "parent": "clutch",
+      "mesh": "clutch_adapter",
+      "tris": 180
+    },
+    {
+      "id": "clutch.bar_bushing_inner",
+      "kind": "part",
+      "label": "Equalizer bushing, inner",
+      "parent": "clutch",
+      "mesh": "clutch_bar_bushing_inner",
+      "tris": 336
+    },
+    {
+      "id": "clutch.bar_bushing_outer",
+      "kind": "part",
+      "label": "Equalizer bushing, outer",
+      "parent": "clutch",
+      "mesh": "clutch_bar_bushing_outer",
+      "tris": 336
+    },
+    {
+      "id": "clutch.bar_clip_inner",
+      "kind": "part",
+      "label": "Equalizer bushing clip, inner",
+      "parent": "clutch",
+      "mesh": "clutch_bar_clip_inner",
+      "tris": 204
+    },
+    {
+      "id": "clutch.bar_clip_outer",
+      "kind": "part",
+      "label": "Equalizer bushing clip, outer",
+      "parent": "clutch",
+      "mesh": "clutch_bar_clip_outer",
+      "tris": 204
+    },
+    {
+      "id": "clutch.bar_felt_inner",
+      "kind": "part",
+      "label": "Equalizer felt washer, inner",
+      "parent": "clutch",
+      "mesh": "clutch_bar_felt_inner",
+      "tris": 192
+    },
+    {
+      "id": "clutch.bar_felt_outer",
+      "kind": "part",
+      "label": "Equalizer felt washer, outer",
+      "parent": "clutch",
+      "mesh": "clutch_bar_felt_outer",
+      "tris": 192
+    },
+    {
+      "id": "clutch.bar_spring",
+      "kind": "part",
+      "label": "Equalizer bar return spring",
+      "parent": "clutch",
+      "mesh": "clutch_bar_spring",
+      "tris": 1592
+    },
+    {
+      "id": "clutch.equalizer",
+      "kind": "part",
+      "label": "Equalizer bar",
+      "parent": "clutch",
+      "mesh": "clutch_equalizer",
+      "tris": 1208
+    },
+    {
+      "id": "clutch.fork_spring",
+      "kind": "part",
+      "label": "Clutch fork return spring",
+      "parent": "clutch",
+      "mesh": "clutch_fork_spring",
+      "tris": 1400
+    },
+    {
+      "id": "clutch.frame_bracket",
+      "kind": "part",
+      "label": "Equalizer bracket, on the rail",
+      "parent": "clutch",
+      "mesh": "clutch_frame_bracket",
+      "tris": 588
+    },
+    {
+      "id": "clutch.frame_bracket.bolt.01",
+      "kind": "fastener",
+      "label": "Equalizer bracket bolt 1",
+      "parent": "clutch.frame_bracket",
+      "group": "clutch.frame_bracket.bolt",
+      "seq": 1,
+      "mesh": "bolt_washer_3-8x0.9_af0.562_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "clutch.frame_bracket.bolt.02",
+      "kind": "fastener",
+      "label": "Equalizer bracket bolt 2",
+      "parent": "clutch.frame_bracket",
+      "group": "clutch.frame_bracket.bolt",
+      "seq": 2,
+      "mesh": "bolt_washer_3-8x0.9_af0.562_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "clutch.lower_rod",
+      "kind": "part",
+      "label": "Release rod",
+      "parent": "clutch",
+      "mesh": "clutch_lower_rod",
+      "tris": 44
+    },
+    {
+      "id": "clutch.lower_rod.nut.01",
+      "kind": "fastener",
+      "label": "Release rod nut 1",
+      "parent": "clutch.lower_rod",
+      "group": "clutch.lower_rod.nut",
+      "seq": 1,
+      "mesh": "nut_jam_3-8_af0.562_steel_black_oxide",
+      "tris": 172
+    },
+    {
+      "id": "clutch.lower_rod.nut.02",
+      "kind": "fastener",
+      "label": "Release rod nut 2",
+      "parent": "clutch.lower_rod",
+      "group": "clutch.lower_rod.nut",
+      "seq": 2,
+      "mesh": "nut_jam_3-8_af0.562_steel_black_oxide",
+      "tris": 172
+    },
+    {
+      "id": "clutch.pivot_stud",
+      "kind": "part",
+      "label": "Equalizer pivot stud, in the block",
+      "parent": "clutch",
+      "threaded": true,
+      "mesh": "clutch_pivot_stud",
+      "tris": 204
+    },
+    {
+      "id": "clutch.rod_bushing_lower",
+      "kind": "part",
+      "label": "Rod bushing, bar end",
+      "parent": "clutch",
+      "mesh": "clutch_rod_bushing_lower",
+      "tris": 144
+    },
+    {
+      "id": "clutch.rod_bushing_upper",
+      "kind": "part",
+      "label": "Rod bushing, pedal end",
+      "parent": "clutch",
+      "mesh": "clutch_rod_bushing_upper",
+      "tris": 144
+    },
+    {
+      "id": "clutch.rod_seal",
+      "kind": "gasket",
+      "label": "Rod boot, firewall",
+      "parent": "clutch",
+      "mesh": "clutch_rod_seal",
+      "tris": 528
+    },
+    {
+      "id": "clutch.trunnion",
+      "kind": "part",
+      "label": "Release rod trunnion",
+      "parent": "clutch",
+      "mesh": "clutch_trunnion",
+      "tris": 278
+    },
+    {
+      "id": "clutch.trunnion.clip.01",
+      "kind": "fastener",
+      "label": "Trunnion clip 1",
+      "parent": "clutch.trunnion",
+      "group": "clutch.trunnion.clip",
+      "seq": 1,
+      "mesh": "hairpin_y_1",
+      "tris": 116
+    },
+    {
+      "id": "clutch.upper_rod",
+      "kind": "part",
+      "label": "Pedal to equalizer bar rod",
+      "parent": "clutch",
+      "mesh": "clutch_upper_rod",
+      "tris": 316
+    },
+    {
+      "id": "clutch.upper_rod.clip.01",
+      "kind": "fastener",
+      "label": "Upper rod hairpin clip 1",
+      "parent": "clutch.upper_rod",
+      "group": "clutch.upper_rod.clip",
+      "seq": 1,
+      "mesh": "hairpin_y_1.2",
+      "tris": 116
+    },
+    {
+      "id": "clutch.upper_rod.clip.02",
+      "kind": "fastener",
+      "label": "Upper rod hairpin clip 2",
+      "parent": "clutch.upper_rod",
+      "group": "clutch.upper_rod.clip",
+      "seq": 2,
+      "mesh": "hairpin_y_1.2",
+      "tris": 116
+    },
+    {
+      "id": "cruise",
+      "kind": "assembly",
+      "label": "Speed control",
+      "parent": null
+    },
+    {
+      "id": "cruise.crank",
+      "kind": "part",
+      "label": "Servo bell crank",
+      "parent": "cruise",
+      "mesh": "cruise_crank",
+      "tris": 436
+    },
+    {
+      "id": "cruise.crank_bracket",
+      "kind": "part",
+      "label": "Bell crank bracket",
+      "parent": "cruise",
+      "mesh": "cruise_crank_bracket",
+      "tris": 384
+    },
+    {
+      "id": "cruise.dump_plunger",
+      "kind": "part",
+      "label": "Dump valve plunger",
+      "parent": "cruise.dump_valve",
+      "mesh": "cruise_dump_plunger",
+      "tris": 220
+    },
+    {
+      "id": "cruise.dump_valve",
+      "kind": "part",
+      "label": "Vacuum dump valve",
+      "parent": "cruise",
+      "mesh": "cruise_dump_valve",
+      "tris": 424
+    },
+    {
+      "id": "cruise.filter",
+      "kind": "part",
+      "label": "Regulator air filter and cap",
+      "parent": "cruise",
+      "mesh": "cruise_filter",
+      "tris": 340
+    },
+    {
+      "id": "cruise.hose_dump",
+      "kind": "hose",
+      "label": "Vacuum hose, bellows to dump valve",
+      "parent": "cruise",
+      "mesh": "cruise_hose_dump",
+      "tris": 636
+    },
+    {
+      "id": "cruise.hose_servo",
+      "kind": "hose",
+      "label": "Vacuum hose, regulator to bellows",
+      "parent": "cruise",
+      "mesh": "cruise_hose_servo",
+      "tris": 556
+    },
+    {
+      "id": "cruise.hose_supply_1",
+      "kind": "hose",
+      "label": "Supply hose, intake to muffler",
+      "parent": "cruise",
+      "mesh": "cruise_hose_supply_1",
+      "tris": 348
+    },
+    {
+      "id": "cruise.hose_supply_2",
+      "kind": "hose",
+      "label": "Supply hose, muffler to regulator",
+      "parent": "cruise",
+      "mesh": "cruise_hose_supply_2",
+      "tris": 156
+    },
+    {
+      "id": "cruise.regulator",
+      "kind": "unit",
+      "label": "Speed control regulator",
+      "parent": "cruise",
+      "mesh": "cruise_regulator",
+      "tris": 876
+    },
+    {
+      "id": "cruise.regulator_bracket",
+      "kind": "part",
+      "label": "Regulator bracket and relays",
+      "parent": "cruise",
+      "mesh": "cruise_regulator_bracket",
+      "tris": 220
+    },
+    {
+      "id": "cruise.servo",
+      "kind": "part",
+      "label": "Servo bellows",
+      "parent": "cruise",
+      "mesh": "cruise_servo",
+      "tris": 3028
+    },
+    {
+      "id": "cruise.servo_rod",
+      "kind": "part",
+      "label": "Servo rod",
+      "parent": "cruise",
+      "mesh": "cruise_servo_rod",
+      "tris": 156
+    },
+    {
+      "id": "cruise.servo_rod.clip.01",
+      "kind": "fastener",
+      "label": "Servo rod clip 1",
+      "parent": "cruise.servo_rod",
+      "group": "cruise.servo_rod.clip",
+      "seq": 1,
+      "mesh": "hairpin_y_0.9",
+      "tris": 116
+    },
+    {
+      "id": "cruise.speedo_cable_lower",
+      "kind": "part",
+      "label": "Speedometer cable, transmission to regulator",
+      "parent": "cruise",
+      "mesh": "cruise_speedo_cable_lower",
+      "tris": 936
+    },
+    {
+      "id": "cruise.speedo_cable_lower.nut.01",
+      "kind": "fastener",
+      "label": "Speedometer cable nut 1",
+      "parent": "cruise.speedo_cable_lower",
+      "group": "cruise.speedo_cable_lower.nut",
+      "seq": 1,
+      "mesh": "speedo_nut_lower",
+      "tris": 344
+    },
+    {
+      "id": "cruise.speedo_cable_upper",
+      "kind": "part",
+      "label": "Speedometer cable, regulator to speedometer",
+      "parent": "cruise",
+      "mesh": "cruise_speedo_cable_upper",
+      "tris": 1096
+    },
+    {
+      "id": "cruise.speedo_cable_upper.nut.01",
+      "kind": "fastener",
+      "label": "Speedometer cable nut 1",
+      "parent": "cruise.speedo_cable_upper",
+      "group": "cruise.speedo_cable_upper.nut",
+      "seq": 1,
+      "mesh": "speedo_nut_upper",
+      "tris": 372
+    },
+    {
+      "id": "cruise.throttle_cable",
+      "kind": "part",
+      "label": "Throttle cable",
+      "parent": "cruise",
+      "mesh": "cruise_throttle_cable",
+      "tris": 420
+    },
+    {
+      "id": "cruise.throttle_core_carb",
+      "kind": "part",
+      "label": "Throttle cable's end at the carburetor",
+      "parent": "cruise",
+      "mesh": "cruise_throttle_core_carb",
+      "tris": 200
+    },
+    {
+      "id": "cruise.throttle_core_pedal",
+      "kind": "part",
+      "label": "Throttle cable's end at the gas pedal",
+      "parent": "cruise",
+      "mesh": "cruise_throttle_core_pedal",
+      "tris": 172
+    },
+    {
+      "id": "cruise.vacuum_muffler",
+      "kind": "part",
+      "label": "Vacuum muffler, in the supply hose",
+      "parent": "cruise",
+      "mesh": "cruise_vacuum_muffler",
+      "tris": 200
+    },
+    {
+      "id": "exhaust",
+      "kind": "assembly",
+      "label": "Exhaust system",
+      "parent": null
+    },
+    {
+      "id": "exhaust.bracket_rear_lh",
+      "kind": "part",
+      "label": "Left rear hanger bracket",
+      "parent": "exhaust",
+      "mesh": "exhaust_bracket_rear_lh",
+      "tris": 80
+    },
+    {
+      "id": "exhaust.bracket_rear_lh.nut.01",
+      "kind": "fastener",
+      "label": "Rear bracket nut 1",
+      "parent": "exhaust.bracket_rear_lh",
+      "group": "exhaust.bracket_rear_lh.nut",
+      "seq": 1,
+      "mesh": "flange_nut_3-8",
+      "tris": 214
+    },
+    {
+      "id": "exhaust.bracket_rear_lh.nut.02",
+      "kind": "fastener",
+      "label": "Rear bracket nut 2",
+      "parent": "exhaust.bracket_rear_lh",
+      "group": "exhaust.bracket_rear_lh.nut",
+      "seq": 2,
+      "mesh": "flange_nut_3-8",
+      "tris": 214
+    },
+    {
+      "id": "exhaust.bracket_rear_rh",
+      "kind": "part",
+      "label": "Right rear hanger bracket",
+      "parent": "exhaust",
+      "mesh": "exhaust_bracket_rear_rh",
+      "tris": 80
+    },
+    {
+      "id": "exhaust.bracket_rear_rh.nut.01",
+      "kind": "fastener",
+      "label": "Rear bracket nut 1",
+      "parent": "exhaust.bracket_rear_rh",
+      "group": "exhaust.bracket_rear_rh.nut",
+      "seq": 1,
+      "mesh": "flange_nut_3-8",
+      "tris": 214
+    },
+    {
+      "id": "exhaust.bracket_rear_rh.nut.02",
+      "kind": "fastener",
+      "label": "Rear bracket nut 2",
+      "parent": "exhaust.bracket_rear_rh",
+      "group": "exhaust.bracket_rear_rh.nut",
+      "seq": 2,
+      "mesh": "flange_nut_3-8",
+      "tris": 214
+    },
+    {
+      "id": "exhaust.clamp_inlet_lh",
+      "kind": "part",
+      "label": "Left clamp, H-pipe to resonator pipe",
+      "parent": "exhaust",
+      "mesh": "exhaust_clamp_inlet_lh",
+      "tris": 320
+    },
+    {
+      "id": "exhaust.clamp_inlet_lh.nut.01",
+      "kind": "fastener",
+      "label": "Exhaust clamp nut 1",
+      "parent": "exhaust.clamp_inlet_lh",
+      "group": "exhaust.clamp_inlet_lh.nut",
+      "seq": 1,
+      "mesh": "nut_lock_3-8_af0.562_steel_black_oxide",
+      "tris": 348
+    },
+    {
+      "id": "exhaust.clamp_inlet_lh.nut.02",
+      "kind": "fastener",
+      "label": "Exhaust clamp nut 2",
+      "parent": "exhaust.clamp_inlet_lh",
+      "group": "exhaust.clamp_inlet_lh.nut",
+      "seq": 2,
+      "mesh": "nut_lock_3-8_af0.562_steel_black_oxide",
+      "tris": 348
+    },
+    {
+      "id": "exhaust.clamp_inlet_rh",
+      "kind": "part",
+      "label": "Right clamp, H-pipe to resonator pipe",
+      "parent": "exhaust",
+      "mesh": "exhaust_clamp_inlet_rh",
+      "tris": 320
+    },
+    {
+      "id": "exhaust.clamp_inlet_rh.nut.01",
+      "kind": "fastener",
+      "label": "Exhaust clamp nut 1",
+      "parent": "exhaust.clamp_inlet_rh",
+      "group": "exhaust.clamp_inlet_rh.nut",
+      "seq": 1,
+      "mesh": "nut_lock_3-8_af0.562_steel_black_oxide",
+      "tris": 348
+    },
+    {
+      "id": "exhaust.clamp_inlet_rh.nut.02",
+      "kind": "fastener",
+      "label": "Exhaust clamp nut 2",
+      "parent": "exhaust.clamp_inlet_rh",
+      "group": "exhaust.clamp_inlet_rh.nut",
+      "seq": 2,
+      "mesh": "nut_lock_3-8_af0.562_steel_black_oxide",
+      "tris": 348
+    },
+    {
+      "id": "exhaust.clamp_muffler_in_lh",
+      "kind": "part",
+      "label": "Left clamp, muffler inlet",
+      "parent": "exhaust",
+      "mesh": "exhaust_clamp_muffler_in_lh",
+      "tris": 320
+    },
+    {
+      "id": "exhaust.clamp_muffler_in_lh.nut.01",
+      "kind": "fastener",
+      "label": "Exhaust clamp nut 1",
+      "parent": "exhaust.clamp_muffler_in_lh",
+      "group": "exhaust.clamp_muffler_in_lh.nut",
+      "seq": 1,
+      "mesh": "nut_lock_3-8_af0.562_steel_black_oxide",
+      "tris": 348
+    },
+    {
+      "id": "exhaust.clamp_muffler_in_lh.nut.02",
+      "kind": "fastener",
+      "label": "Exhaust clamp nut 2",
+      "parent": "exhaust.clamp_muffler_in_lh",
+      "group": "exhaust.clamp_muffler_in_lh.nut",
+      "seq": 2,
+      "mesh": "nut_lock_3-8_af0.562_steel_black_oxide",
+      "tris": 348
+    },
+    {
+      "id": "exhaust.clamp_muffler_in_rh",
+      "kind": "part",
+      "label": "Right clamp, muffler inlet",
+      "parent": "exhaust",
+      "mesh": "exhaust_clamp_muffler_in_rh",
+      "tris": 320
+    },
+    {
+      "id": "exhaust.clamp_muffler_in_rh.nut.01",
+      "kind": "fastener",
+      "label": "Exhaust clamp nut 1",
+      "parent": "exhaust.clamp_muffler_in_rh",
+      "group": "exhaust.clamp_muffler_in_rh.nut",
+      "seq": 1,
+      "mesh": "nut_lock_3-8_af0.562_steel_black_oxide",
+      "tris": 348
+    },
+    {
+      "id": "exhaust.clamp_muffler_in_rh.nut.02",
+      "kind": "fastener",
+      "label": "Exhaust clamp nut 2",
+      "parent": "exhaust.clamp_muffler_in_rh",
+      "group": "exhaust.clamp_muffler_in_rh.nut",
+      "seq": 2,
+      "mesh": "nut_lock_3-8_af0.562_steel_black_oxide",
+      "tris": 348
+    },
+    {
+      "id": "exhaust.clamp_muffler_out_lh",
+      "kind": "part",
+      "label": "Left clamp, muffler outlet",
+      "parent": "exhaust",
+      "mesh": "exhaust_clamp_muffler_out_lh",
+      "tris": 320
+    },
+    {
+      "id": "exhaust.clamp_muffler_out_lh.nut.01",
+      "kind": "fastener",
+      "label": "Exhaust clamp nut 1",
+      "parent": "exhaust.clamp_muffler_out_lh",
+      "group": "exhaust.clamp_muffler_out_lh.nut",
+      "seq": 1,
+      "mesh": "nut_lock_3-8_af0.562_steel_black_oxide",
+      "tris": 348
+    },
+    {
+      "id": "exhaust.clamp_muffler_out_lh.nut.02",
+      "kind": "fastener",
+      "label": "Exhaust clamp nut 2",
+      "parent": "exhaust.clamp_muffler_out_lh",
+      "group": "exhaust.clamp_muffler_out_lh.nut",
+      "seq": 2,
+      "mesh": "nut_lock_3-8_af0.562_steel_black_oxide",
+      "tris": 348
+    },
+    {
+      "id": "exhaust.clamp_muffler_out_rh",
+      "kind": "part",
+      "label": "Right clamp, muffler outlet",
+      "parent": "exhaust",
+      "mesh": "exhaust_clamp_muffler_out_rh",
+      "tris": 320
+    },
+    {
+      "id": "exhaust.clamp_muffler_out_rh.nut.01",
+      "kind": "fastener",
+      "label": "Exhaust clamp nut 1",
+      "parent": "exhaust.clamp_muffler_out_rh",
+      "group": "exhaust.clamp_muffler_out_rh.nut",
+      "seq": 1,
+      "mesh": "nut_lock_3-8_af0.562_steel_black_oxide",
+      "tris": 348
+    },
+    {
+      "id": "exhaust.clamp_muffler_out_rh.nut.02",
+      "kind": "fastener",
+      "label": "Exhaust clamp nut 2",
+      "parent": "exhaust.clamp_muffler_out_rh",
+      "group": "exhaust.clamp_muffler_out_rh.nut",
+      "seq": 2,
+      "mesh": "nut_lock_3-8_af0.562_steel_black_oxide",
+      "tris": 348
+    },
+    {
+      "id": "exhaust.clamp_tip_lh",
+      "kind": "part",
+      "label": "Left clamp, outlet pipe to tips",
+      "parent": "exhaust",
+      "mesh": "exhaust_clamp_tip_lh",
+      "tris": 320
+    },
+    {
+      "id": "exhaust.clamp_tip_lh.nut.01",
+      "kind": "fastener",
+      "label": "Exhaust clamp nut 1",
+      "parent": "exhaust.clamp_tip_lh",
+      "group": "exhaust.clamp_tip_lh.nut",
+      "seq": 1,
+      "mesh": "nut_lock_3-8_af0.562_steel_black_oxide",
+      "tris": 348
+    },
+    {
+      "id": "exhaust.clamp_tip_lh.nut.02",
+      "kind": "fastener",
+      "label": "Exhaust clamp nut 2",
+      "parent": "exhaust.clamp_tip_lh",
+      "group": "exhaust.clamp_tip_lh.nut",
+      "seq": 2,
+      "mesh": "nut_lock_3-8_af0.562_steel_black_oxide",
+      "tris": 348
+    },
+    {
+      "id": "exhaust.clamp_tip_rh",
+      "kind": "part",
+      "label": "Right clamp, outlet pipe to tips",
+      "parent": "exhaust",
+      "mesh": "exhaust_clamp_tip_rh",
+      "tris": 320
+    },
+    {
+      "id": "exhaust.clamp_tip_rh.nut.01",
+      "kind": "fastener",
+      "label": "Exhaust clamp nut 1",
+      "parent": "exhaust.clamp_tip_rh",
+      "group": "exhaust.clamp_tip_rh.nut",
+      "seq": 1,
+      "mesh": "nut_lock_3-8_af0.562_steel_black_oxide",
+      "tris": 348
+    },
+    {
+      "id": "exhaust.clamp_tip_rh.nut.02",
+      "kind": "fastener",
+      "label": "Exhaust clamp nut 2",
+      "parent": "exhaust.clamp_tip_rh",
+      "group": "exhaust.clamp_tip_rh.nut",
+      "seq": 2,
+      "mesh": "nut_lock_3-8_af0.562_steel_black_oxide",
+      "tris": 348
+    },
+    {
+      "id": "exhaust.flange_gasket_lh",
+      "kind": "gasket",
+      "label": "Left manifold gasket ring",
+      "parent": "exhaust",
+      "mesh": "exhaust_flange_gasket_lh",
+      "tris": 320
+    },
+    {
+      "id": "exhaust.flange_gasket_rh",
+      "kind": "gasket",
+      "label": "Right manifold gasket ring",
+      "parent": "exhaust",
+      "mesh": "exhaust_flange_gasket_rh",
+      "tris": 320
+    },
+    {
+      "id": "exhaust.hanger_mid_lh",
+      "kind": "part",
+      "label": "Left resonator hanger",
+      "parent": "exhaust",
+      "mesh": "exhaust_hanger_mid_lh",
+      "tris": 152
+    },
+    {
+      "id": "exhaust.hanger_mid_lh.nut.01",
+      "kind": "fastener",
+      "label": "Resonator hanger nut 1",
+      "parent": "exhaust.hanger_mid_lh",
+      "group": "exhaust.hanger_mid_lh.nut",
+      "seq": 1,
+      "mesh": "flange_nut_5-16",
+      "tris": 210
+    },
+    {
+      "id": "exhaust.hanger_mid_lh.nut.02",
+      "kind": "fastener",
+      "label": "Resonator hanger nut 2",
+      "parent": "exhaust.hanger_mid_lh",
+      "group": "exhaust.hanger_mid_lh.nut",
+      "seq": 2,
+      "mesh": "flange_nut_5-16",
+      "tris": 210
+    },
+    {
+      "id": "exhaust.hanger_mid_lh.screw.01",
+      "kind": "fastener",
+      "label": "Resonator hanger screw 1",
+      "parent": "exhaust.hanger_mid_lh",
+      "group": "exhaust.hanger_mid_lh.screw",
+      "seq": 1,
+      "mesh": "hex_screw_0.4375x0.6",
+      "tris": 256
+    },
+    {
+      "id": "exhaust.hanger_mid_lh.screw.02",
+      "kind": "fastener",
+      "label": "Resonator hanger screw 2",
+      "parent": "exhaust.hanger_mid_lh",
+      "group": "exhaust.hanger_mid_lh.screw",
+      "seq": 2,
+      "mesh": "hex_screw_0.4375x0.6",
+      "tris": 256
+    },
+    {
+      "id": "exhaust.hanger_mid_rh",
+      "kind": "part",
+      "label": "Right resonator hanger",
+      "parent": "exhaust",
+      "mesh": "exhaust_hanger_mid_rh",
+      "tris": 152
+    },
+    {
+      "id": "exhaust.hanger_mid_rh.nut.01",
+      "kind": "fastener",
+      "label": "Resonator hanger nut 1",
+      "parent": "exhaust.hanger_mid_rh",
+      "group": "exhaust.hanger_mid_rh.nut",
+      "seq": 1,
+      "mesh": "flange_nut_5-16",
+      "tris": 210
+    },
+    {
+      "id": "exhaust.hanger_mid_rh.nut.02",
+      "kind": "fastener",
+      "label": "Resonator hanger nut 2",
+      "parent": "exhaust.hanger_mid_rh",
+      "group": "exhaust.hanger_mid_rh.nut",
+      "seq": 2,
+      "mesh": "flange_nut_5-16",
+      "tris": 210
+    },
+    {
+      "id": "exhaust.hanger_mid_rh.screw.01",
+      "kind": "fastener",
+      "label": "Resonator hanger screw 1",
+      "parent": "exhaust.hanger_mid_rh",
+      "group": "exhaust.hanger_mid_rh.screw",
+      "seq": 1,
+      "mesh": "hex_screw_0.4375x0.6",
+      "tris": 256
+    },
+    {
+      "id": "exhaust.hanger_mid_rh.screw.02",
+      "kind": "fastener",
+      "label": "Resonator hanger screw 2",
+      "parent": "exhaust.hanger_mid_rh",
+      "group": "exhaust.hanger_mid_rh.screw",
+      "seq": 2,
+      "mesh": "hex_screw_0.4375x0.6",
+      "tris": 256
+    },
+    {
+      "id": "exhaust.hanger_retainer_lh",
+      "kind": "part",
+      "label": "Left hanger stud plate, in the floor",
+      "parent": "exhaust",
+      "mesh": "exhaust_hanger_retainer_lh",
+      "tris": 148
+    },
+    {
+      "id": "exhaust.hanger_retainer_lh.screw.01",
+      "kind": "fastener",
+      "label": "Hanger stud plate screw 1",
+      "parent": "exhaust.hanger_retainer_lh",
+      "group": "exhaust.hanger_retainer_lh.screw",
+      "seq": 1,
+      "mesh": "hex_screw_0.25x0.4",
+      "tris": 256
+    },
+    {
+      "id": "exhaust.hanger_retainer_rh",
+      "kind": "part",
+      "label": "Right hanger stud plate, in the floor",
+      "parent": "exhaust",
+      "mesh": "exhaust_hanger_retainer_rh",
+      "tris": 148
+    },
+    {
+      "id": "exhaust.hanger_retainer_rh.screw.01",
+      "kind": "fastener",
+      "label": "Hanger stud plate screw 1",
+      "parent": "exhaust.hanger_retainer_rh",
+      "group": "exhaust.hanger_retainer_rh.screw",
+      "seq": 1,
+      "mesh": "hex_screw_0.25x0.4",
+      "tris": 256
+    },
+    {
+      "id": "exhaust.hook_lh",
+      "kind": "part",
+      "label": "Left J-hook and strap",
+      "parent": "exhaust",
+      "mesh": "exhaust_hook_lh",
+      "tris": 508
+    },
+    {
+      "id": "exhaust.hook_lh.screw.01",
+      "kind": "fastener",
+      "label": "J-hook strap screw 1",
+      "parent": "exhaust.hook_lh",
+      "group": "exhaust.hook_lh.screw",
+      "seq": 1,
+      "mesh": "hex_screw_0.5x0.6",
+      "tris": 256
+    },
+    {
+      "id": "exhaust.hook_rh",
+      "kind": "part",
+      "label": "Right J-hook and strap",
+      "parent": "exhaust",
+      "mesh": "exhaust_hook_rh",
+      "tris": 508
+    },
+    {
+      "id": "exhaust.hook_rh.screw.01",
+      "kind": "fastener",
+      "label": "J-hook strap screw 1",
+      "parent": "exhaust.hook_rh",
+      "group": "exhaust.hook_rh.screw",
+      "seq": 1,
+      "mesh": "hex_screw_0.5x0.6",
+      "tris": 256
+    },
+    {
+      "id": "exhaust.inlet_pipe",
+      "kind": "part",
+      "label": "H-pipe",
+      "parent": "exhaust",
+      "mesh": "exhaust_inlet_pipe",
+      "tris": 5208
+    },
+    {
+      "id": "exhaust.inlet_pipe.flange_nut_lh.01",
+      "kind": "fastener",
+      "label": "Pipe to manifold nut 1",
+      "parent": "exhaust.inlet_pipe",
+      "group": "exhaust.inlet_pipe.flange_nut_lh",
+      "seq": 1,
+      "mesh": "nut_lock_7-16_af0.688_steel_black_oxide",
+      "tris": 350
+    },
+    {
+      "id": "exhaust.inlet_pipe.flange_nut_lh.02",
+      "kind": "fastener",
+      "label": "Pipe to manifold nut 2",
+      "parent": "exhaust.inlet_pipe",
+      "group": "exhaust.inlet_pipe.flange_nut_lh",
+      "seq": 2,
+      "mesh": "nut_lock_7-16_af0.688_steel_black_oxide",
+      "tris": 350
+    },
+    {
+      "id": "exhaust.inlet_pipe.flange_nut_rh.01",
+      "kind": "fastener",
+      "label": "Pipe to manifold nut 1",
+      "parent": "exhaust.inlet_pipe",
+      "group": "exhaust.inlet_pipe.flange_nut_rh",
+      "seq": 1,
+      "mesh": "nut_lock_7-16_af0.688_steel_black_oxide",
+      "tris": 350
+    },
+    {
+      "id": "exhaust.inlet_pipe.flange_nut_rh.02",
+      "kind": "fastener",
+      "label": "Pipe to manifold nut 2",
+      "parent": "exhaust.inlet_pipe",
+      "group": "exhaust.inlet_pipe.flange_nut_rh",
+      "seq": 2,
+      "mesh": "nut_lock_7-16_af0.688_steel_black_oxide",
+      "tris": 350
+    },
+    {
+      "id": "exhaust.insulator_rear_lh",
+      "kind": "part",
+      "label": "Left rear hanger rubber",
+      "parent": "exhaust",
+      "mesh": "exhaust_insulator_rear_lh",
+      "tris": 104
+    },
+    {
+      "id": "exhaust.insulator_rear_lh.screw.01",
+      "kind": "fastener",
+      "label": "Rear hanger rubber screw 1",
+      "parent": "exhaust.insulator_rear_lh",
+      "group": "exhaust.insulator_rear_lh.screw",
+      "seq": 1,
+      "mesh": "hex_screw_0.5x0.7",
+      "tris": 320
+    },
+    {
+      "id": "exhaust.insulator_rear_rh",
+      "kind": "part",
+      "label": "Right rear hanger rubber",
+      "parent": "exhaust",
+      "mesh": "exhaust_insulator_rear_rh",
+      "tris": 104
+    },
+    {
+      "id": "exhaust.insulator_rear_rh.screw.01",
+      "kind": "fastener",
+      "label": "Rear hanger rubber screw 1",
+      "parent": "exhaust.insulator_rear_rh",
+      "group": "exhaust.insulator_rear_rh.screw",
+      "seq": 1,
+      "mesh": "hex_screw_0.5x0.7",
+      "tris": 320
+    },
+    {
+      "id": "exhaust.muffler",
+      "kind": "unit",
+      "label": "Transverse muffler",
+      "parent": "exhaust",
+      "mesh": "exhaust_muffler",
+      "tris": 1824
+    },
+    {
+      "id": "exhaust.outlet_pipe_lh",
+      "kind": "part",
+      "label": "Left outlet pipe",
+      "parent": "exhaust",
+      "mesh": "exhaust_outlet_pipe_lh",
+      "tris": 436
+    },
+    {
+      "id": "exhaust.outlet_pipe_rh",
+      "kind": "part",
+      "label": "Right outlet pipe",
+      "parent": "exhaust",
+      "mesh": "exhaust_outlet_pipe_rh",
+      "tris": 436
+    },
+    {
+      "id": "exhaust.resonator_lh",
+      "kind": "part",
+      "label": "Left resonator and pipe",
+      "parent": "exhaust",
+      "mesh": "exhaust_resonator_lh",
+      "tris": 2656
+    },
+    {
+      "id": "exhaust.resonator_rh",
+      "kind": "part",
+      "label": "Right resonator and pipe",
+      "parent": "exhaust",
+      "mesh": "exhaust_resonator_rh",
+      "tris": 2656
+    },
+    {
+      "id": "exhaust.tip_lh",
+      "kind": "part",
+      "label": "Left twin tips",
+      "parent": "exhaust",
+      "mesh": "exhaust_tip_lh",
+      "tris": 1556
+    },
+    {
+      "id": "exhaust.tip_rh",
+      "kind": "part",
+      "label": "Right twin tips",
+      "parent": "exhaust",
+      "mesh": "exhaust_tip_rh",
+      "tris": 1556
+    },
+    {
+      "id": "fuel",
+      "kind": "assembly",
+      "label": "Fuel tank and lines",
+      "parent": null
+    },
+    {
+      "id": "fuel.drain_plug",
+      "kind": "part",
+      "label": "Tank drain plug",
+      "parent": "fuel",
+      "threaded": true,
+      "mesh": "fuel_drain_plug",
+      "tris": 220
+    },
+    {
+      "id": "fuel.filler",
+      "kind": "part",
+      "label": "Filler pipe",
+      "parent": "fuel",
+      "mesh": "fuel_filler",
+      "tris": 1128
+    },
+    {
+      "id": "fuel.filler.nut.01",
+      "kind": "fastener",
+      "label": "Filler flange nut 1",
+      "parent": "fuel.filler",
+      "group": "fuel.filler.nut",
+      "seq": 1,
+      "mesh": "flange_nut_1-4",
+      "tris": 210
+    },
+    {
+      "id": "fuel.filler.screw.01",
+      "kind": "fastener",
+      "label": "Filler and gas cap screw 1",
+      "parent": "fuel.filler",
+      "group": "fuel.filler.screw",
+      "seq": 1,
+      "mesh": "screw_pan_10x0.7_zinc_plated",
+      "tris": 320
+    },
+    {
+      "id": "fuel.filler.screw.02",
+      "kind": "fastener",
+      "label": "Filler and gas cap screw 2",
+      "parent": "fuel.filler",
+      "group": "fuel.filler.screw",
+      "seq": 2,
+      "mesh": "screw_pan_10x0.7_zinc_plated",
+      "tris": 320
+    },
+    {
+      "id": "fuel.filler.screw.03",
+      "kind": "fastener",
+      "label": "Filler and gas cap screw 3",
+      "parent": "fuel.filler",
+      "group": "fuel.filler.screw",
+      "seq": 3,
+      "mesh": "screw_pan_10x0.7_zinc_plated",
+      "tris": 320
+    },
+    {
+      "id": "fuel.filler.screw.04",
+      "kind": "fastener",
+      "label": "Filler and gas cap screw 4",
+      "parent": "fuel.filler",
+      "group": "fuel.filler.screw",
+      "seq": 4,
+      "mesh": "screw_pan_10x0.7_zinc_plated",
+      "tris": 320
+    },
+    {
+      "id": "fuel.filler_gasket",
+      "kind": "gasket",
+      "label": "Filler gasket, tail panel",
+      "parent": "fuel",
+      "mesh": "fuel_filler_gasket",
+      "tris": 256
+    },
+    {
+      "id": "fuel.filler_hose",
+      "kind": "hose",
+      "label": "Filler hose",
+      "parent": "fuel",
+      "mesh": "fuel_filler_hose",
+      "tris": 224
+    },
+    {
+      "id": "fuel.filler_hose.clamp.01",
+      "kind": "fastener",
+      "label": "Filler hose clamp 1",
+      "parent": "fuel.filler_hose",
+      "group": "fuel.filler_hose.clamp",
+      "seq": 1,
+      "mesh": "filler_clamp",
+      "tris": 760
+    },
+    {
+      "id": "fuel.filler_hose.clamp.02",
+      "kind": "fastener",
+      "label": "Filler hose clamp 2",
+      "parent": "fuel.filler_hose",
+      "group": "fuel.filler_hose.clamp",
+      "seq": 2,
+      "mesh": "filler_clamp",
+      "tris": 760
+    },
+    {
+      "id": "fuel.line_clip_1",
+      "kind": "part",
+      "label": "Fuel line clamp 1, rear to front",
+      "parent": "fuel",
+      "mesh": "fuel_line_clip_1",
+      "tris": 100
+    },
+    {
+      "id": "fuel.line_clip_1.bolt.01",
+      "kind": "fastener",
+      "label": "Fuel line clamp bolt 1",
+      "parent": "fuel.line_clip_1",
+      "group": "fuel.line_clip_1.bolt",
+      "seq": 1,
+      "mesh": "hex_screw_0.375x0.5",
+      "tris": 256
+    },
+    {
+      "id": "fuel.line_clip_2",
+      "kind": "part",
+      "label": "Fuel line clamp 2, rear to front",
+      "parent": "fuel",
+      "mesh": "fuel_line_clip_2",
+      "tris": 100
+    },
+    {
+      "id": "fuel.line_clip_2.bolt.01",
+      "kind": "fastener",
+      "label": "Fuel line clamp bolt 1",
+      "parent": "fuel.line_clip_2",
+      "group": "fuel.line_clip_2.bolt",
+      "seq": 1,
+      "mesh": "hex_screw_0.375x0.5",
+      "tris": 256
+    },
+    {
+      "id": "fuel.line_clip_3",
+      "kind": "part",
+      "label": "Fuel line clamp 3, rear to front",
+      "parent": "fuel",
+      "mesh": "fuel_line_clip_3",
+      "tris": 100
+    },
+    {
+      "id": "fuel.line_clip_3.bolt.01",
+      "kind": "fastener",
+      "label": "Fuel line clamp bolt 1",
+      "parent": "fuel.line_clip_3",
+      "group": "fuel.line_clip_3.bolt",
+      "seq": 1,
+      "mesh": "hex_screw_0.375x0.5",
+      "tris": 256
+    },
+    {
+      "id": "fuel.line_clip_4",
+      "kind": "part",
+      "label": "Fuel line clamp 4, rear to front",
+      "parent": "fuel",
+      "mesh": "fuel_line_clip_4",
+      "tris": 100
+    },
+    {
+      "id": "fuel.line_clip_4.bolt.01",
+      "kind": "fastener",
+      "label": "Fuel line clamp bolt 1",
+      "parent": "fuel.line_clip_4",
+      "group": "fuel.line_clip_4.bolt",
+      "seq": 1,
+      "mesh": "hex_screw_0.375x0.5",
+      "tris": 256
+    },
+    {
+      "id": "fuel.line_clip_5",
+      "kind": "part",
+      "label": "Fuel line clamp 5, rear to front",
+      "parent": "fuel",
+      "mesh": "fuel_line_clip_5",
+      "tris": 100
+    },
+    {
+      "id": "fuel.line_clip_5.bolt.01",
+      "kind": "fastener",
+      "label": "Fuel line clamp bolt 1",
+      "parent": "fuel.line_clip_5",
+      "group": "fuel.line_clip_5.bolt",
+      "seq": 1,
+      "mesh": "hex_screw_0.375x0.5",
+      "tris": 256
+    },
+    {
+      "id": "fuel.line_front",
+      "kind": "part",
+      "label": "Fuel line, front half",
+      "parent": "fuel",
+      "mesh": "fuel_line_front",
+      "tris": 640
+    },
+    {
+      "id": "fuel.line_rear",
+      "kind": "part",
+      "label": "Fuel line, rear half",
+      "parent": "fuel",
+      "mesh": "fuel_line_rear",
+      "tris": 380
+    },
+    {
+      "id": "fuel.lock_ring",
+      "kind": "part",
+      "label": "Sender lock ring",
+      "parent": "fuel",
+      "mesh": "fuel_lock_ring",
+      "tris": 324
+    },
+    {
+      "id": "fuel.pump_hose",
+      "kind": "hose",
+      "label": "Hose, fuel line to pump",
+      "parent": "fuel",
+      "mesh": "fuel_pump_hose",
+      "tris": 476
+    },
+    {
+      "id": "fuel.pump_hose.clamp.01",
+      "kind": "fastener",
+      "label": "Fuel hose clamp 1",
+      "parent": "fuel.pump_hose",
+      "group": "fuel.pump_hose.clamp",
+      "seq": 1,
+      "mesh": "pinch_clamp_0.595",
+      "tris": 184
+    },
+    {
+      "id": "fuel.pump_hose.clamp.02",
+      "kind": "fastener",
+      "label": "Fuel hose clamp 2",
+      "parent": "fuel.pump_hose",
+      "group": "fuel.pump_hose.clamp",
+      "seq": 2,
+      "mesh": "pinch_clamp_0.595",
+      "tris": 184
+    },
+    {
+      "id": "fuel.sender",
+      "kind": "unit",
+      "label": "Fuel gauge sender and pickup",
+      "parent": "fuel",
+      "mesh": "fuel_sender",
+      "tris": 740
+    },
+    {
+      "id": "fuel.sender_gasket",
+      "kind": "gasket",
+      "label": "Sender gasket",
+      "parent": "fuel",
+      "mesh": "fuel_sender_gasket",
+      "tris": 256
+    },
+    {
+      "id": "fuel.tank",
+      "kind": "part",
+      "label": "Fuel tank, 20 gal",
+      "parent": "fuel",
+      "mesh": "fuel_tank",
+      "tris": 3544
+    },
+    {
+      "id": "fuel.tank.screw.01",
+      "kind": "fastener",
+      "label": "Tank rim screw 1",
+      "parent": "fuel.tank",
+      "group": "fuel.tank.screw",
+      "seq": 1,
+      "mesh": "hex_screw_0.4375x0.7",
+      "tris": 320
+    },
+    {
+      "id": "fuel.tank.screw.02",
+      "kind": "fastener",
+      "label": "Tank rim screw 2",
+      "parent": "fuel.tank",
+      "group": "fuel.tank.screw",
+      "seq": 2,
+      "mesh": "hex_screw_0.4375x0.7",
+      "tris": 320
+    },
+    {
+      "id": "fuel.tank.screw.03",
+      "kind": "fastener",
+      "label": "Tank rim screw 3",
+      "parent": "fuel.tank",
+      "group": "fuel.tank.screw",
+      "seq": 3,
+      "mesh": "hex_screw_0.4375x0.7",
+      "tris": 320
+    },
+    {
+      "id": "fuel.tank.screw.04",
+      "kind": "fastener",
+      "label": "Tank rim screw 4",
+      "parent": "fuel.tank",
+      "group": "fuel.tank.screw",
+      "seq": 4,
+      "mesh": "hex_screw_0.4375x0.7",
+      "tris": 320
+    },
+    {
+      "id": "fuel.tank.screw.05",
+      "kind": "fastener",
+      "label": "Tank rim screw 5",
+      "parent": "fuel.tank",
+      "group": "fuel.tank.screw",
+      "seq": 5,
+      "mesh": "hex_screw_0.4375x0.7",
+      "tris": 320
+    },
+    {
+      "id": "fuel.tank.screw.06",
+      "kind": "fastener",
+      "label": "Tank rim screw 6",
+      "parent": "fuel.tank",
+      "group": "fuel.tank.screw",
+      "seq": 6,
+      "mesh": "hex_screw_0.4375x0.7",
+      "tris": 320
+    },
+    {
+      "id": "fuel.tank.screw.07",
+      "kind": "fastener",
+      "label": "Tank rim screw 7",
+      "parent": "fuel.tank",
+      "group": "fuel.tank.screw",
+      "seq": 7,
+      "mesh": "hex_screw_0.4375x0.7",
+      "tris": 320
+    },
+    {
+      "id": "fuel.tank.screw.08",
+      "kind": "fastener",
+      "label": "Tank rim screw 8",
+      "parent": "fuel.tank",
+      "group": "fuel.tank.screw",
+      "seq": 8,
+      "mesh": "hex_screw_0.4375x0.7",
+      "tris": 320
+    },
+    {
+      "id": "fuel.tank.screw.09",
+      "kind": "fastener",
+      "label": "Tank rim screw 9",
+      "parent": "fuel.tank",
+      "group": "fuel.tank.screw",
+      "seq": 9,
+      "mesh": "hex_screw_0.4375x0.7",
+      "tris": 320
+    },
+    {
+      "id": "fuel.tank.screw.10",
+      "kind": "fastener",
+      "label": "Tank rim screw 10",
+      "parent": "fuel.tank",
+      "group": "fuel.tank.screw",
+      "seq": 10,
+      "mesh": "hex_screw_0.4375x0.7",
+      "tris": 320
+    },
+    {
+      "id": "fuel.tank.screw.11",
+      "kind": "fastener",
+      "label": "Tank rim screw 11",
+      "parent": "fuel.tank",
+      "group": "fuel.tank.screw",
+      "seq": 11,
+      "mesh": "hex_screw_0.4375x0.7",
+      "tris": 320
+    },
+    {
+      "id": "fuel.tank_hose",
+      "kind": "hose",
+      "label": "Hose, sender to fuel line",
+      "parent": "fuel",
+      "mesh": "fuel_tank_hose",
+      "tris": 140
+    },
+    {
+      "id": "fuel.tank_hose.clamp.01",
+      "kind": "fastener",
+      "label": "Fuel hose clamp 1",
+      "parent": "fuel.tank_hose",
+      "group": "fuel.tank_hose.clamp",
+      "seq": 1,
+      "mesh": "pinch_clamp_0.595",
+      "tris": 184
+    },
+    {
+      "id": "fuel.tank_hose.clamp.02",
+      "kind": "fastener",
+      "label": "Fuel hose clamp 2",
+      "parent": "fuel.tank_hose",
+      "group": "fuel.tank_hose.clamp",
+      "seq": 2,
+      "mesh": "pinch_clamp_0.595",
+      "tris": 184
+    },
+    {
+      "id": "fuel.tank_seal",
+      "kind": "gasket",
+      "label": "Tank rim sealing cord",
+      "parent": "fuel",
+      "mesh": "fuel_tank_seal",
+      "tris": 320
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "asset": "pipeline_check",
+  "blender": "4.2.23 LTS",
+  "units": "metres",
+  "axes": "glTF: +Y up, +Z vehicle front, +X vehicle left (driver side)",
+  "totals": {
+    "nodes": 24,
+    "meshNodes": 22,
+    "uniqueMeshes": 16,
+    "trianglesDrawn": 4732,
+    "materials": 7
+  },
+  "nodes": [
+    {
+      "id": "fixture",
+      "kind": "assembly",
+      "label": "Pipeline check fixture",
+      "parent": null
+    },
+    {
+      "id": "fixture.cover",
+      "kind": "part",
+      "label": "Round cover",
+      "parent": "fixture.plate",
+      "mesh": "fixture_cover",
+      "tris": 380
+    },
+    {
+      "id": "fixture.cover.bolt.01",
+      "kind": "fastener",
+      "label": "Cover bolt 1",
+      "parent": "fixture.cover",
+      "group": "fixture.cover.bolt",
+      "seq": 1,
+      "mesh": "hex_bolt_3-8x1_af0.562_steel_black_oxide",
+      "tris": 216
+    },
+    {
+      "id": "fixture.cover.bolt.02",
+      "kind": "fastener",
+      "label": "Cover bolt 2",
+      "parent": "fixture.cover",
+      "group": "fixture.cover.bolt",
+      "seq": 2,
+      "mesh": "hex_bolt_3-8x1_af0.562_steel_black_oxide",
+      "tris": 216
+    },
+    {
+      "id": "fixture.cover.bolt.03",
+      "kind": "fastener",
+      "label": "Cover bolt 3",
+      "parent": "fixture.cover",
+      "group": "fixture.cover.bolt",
+      "seq": 3,
+      "mesh": "hex_bolt_3-8x1_af0.562_steel_black_oxide",
+      "tris": 216
+    },
+    {
+      "id": "fixture.cover.bolt.04",
+      "kind": "fastener",
+      "label": "Cover bolt 4",
+      "parent": "fixture.cover",
+      "group": "fixture.cover.bolt",
+      "seq": 4,
+      "mesh": "hex_bolt_3-8x1_af0.562_steel_black_oxide",
+      "tris": 216
+    },
+    {
+      "id": "fixture.cover.bolt.05",
+      "kind": "fastener",
+      "label": "Cover bolt 5",
+      "parent": "fixture.cover",
+      "group": "fixture.cover.bolt",
+      "seq": 5,
+      "mesh": "hex_bolt_3-8x1_af0.562_steel_black_oxide",
+      "tris": 216
+    },
+    {
+      "id": "fixture.cover.bolt.06",
+      "kind": "fastener",
+      "label": "Cover bolt 6",
+      "parent": "fixture.cover",
+      "group": "fixture.cover.bolt",
+      "seq": 6,
+      "mesh": "hex_bolt_3-8x1_af0.562_steel_black_oxide",
+      "tris": 216
+    },
+    {
+      "id": "fixture.cover_gasket",
+      "kind": "gasket",
+      "label": "Cover gasket",
+      "parent": "fixture.plate",
+      "mesh": "fixture_cover_gasket",
+      "tris": 188
+    },
+    {
+      "id": "fixture.plate",
+      "kind": "part",
+      "label": "Base plate",
+      "parent": "fixture",
+      "mesh": "fixture_plate",
+      "tris": 44
+    },
+    {
+      "id": "fixture.plate.edge_bolt.01",
+      "kind": "fastener",
+      "label": "Edge bolt 1",
+      "parent": "fixture.plate",
+      "group": "fixture.plate.edge_bolt",
+      "seq": 1,
+      "mesh": "hex_bolt_5-16x1_af0.500_zinc_dichromate",
+      "tris": 280
+    },
+    {
+      "id": "fixture.plate.edge_bolt.02",
+      "kind": "fastener",
+      "label": "Edge bolt 2",
+      "parent": "fixture.plate",
+      "group": "fixture.plate.edge_bolt",
+      "seq": 2,
+      "mesh": "hex_bolt_5-16x1_af0.500_zinc_dichromate",
+      "tris": 280
+    },
+    {
+      "id": "fixture.plate.plug",
+      "kind": "part",
+      "label": "Threaded plug",
+      "parent": "fixture.plate",
+      "threaded": true,
+      "mesh": "hex_bolt_1-2x0.5_af0.750_zinc_plated",
+      "tris": 216
+    },
+    {
+      "id": "fixture.plate.size_bolt.01",
+      "kind": "fastener",
+      "label": "1/4 in hex cap screw",
+      "parent": "fixture.plate.size_row",
+      "group": "fixture.plate.size_bolt",
+      "seq": 1,
+      "mesh": "hex_bolt_1-4x1_af0.438_zinc_plated",
+      "tris": 280
+    },
+    {
+      "id": "fixture.plate.size_bolt.02",
+      "kind": "fastener",
+      "label": "5/16 in hex cap screw",
+      "parent": "fixture.plate.size_row",
+      "group": "fixture.plate.size_bolt",
+      "seq": 2,
+      "mesh": "hex_bolt_5-16x1_af0.500_zinc_plated",
+      "tris": 280
+    },
+    {
+      "id": "fixture.plate.size_bolt.03",
+      "kind": "fastener",
+      "label": "3/8 in hex cap screw",
+      "parent": "fixture.plate.size_row",
+      "group": "fixture.plate.size_bolt",
+      "seq": 3,
+      "mesh": "hex_bolt_3-8x1_af0.562_zinc_plated",
+      "tris": 216
+    },
+    {
+      "id": "fixture.plate.size_bolt.04",
+      "kind": "fastener",
+      "label": "7/16 in hex cap screw",
+      "parent": "fixture.plate.size_row",
+      "group": "fixture.plate.size_bolt",
+      "seq": 4,
+      "mesh": "hex_bolt_7-16x1_af0.625_zinc_plated",
+      "tris": 216
+    },
+    {
+      "id": "fixture.plate.size_bolt.05",
+      "kind": "fastener",
+      "label": "1/2 in hex cap screw",
+      "parent": "fixture.plate.size_row",
+      "group": "fixture.plate.size_bolt",
+      "seq": 5,
+      "mesh": "hex_bolt_1-2x1_af0.750_zinc_plated",
+      "tris": 216
+    },
+    {
+      "id": "fixture.plate.size_bolt.06",
+      "kind": "fastener",
+      "label": "9/16 in hex cap screw",
+      "parent": "fixture.plate.size_row",
+      "group": "fixture.plate.size_bolt",
+      "seq": 6,
+      "mesh": "hex_bolt_9-16x1_af0.812_zinc_plated",
+      "tris": 216
+    },
+    {
+      "id": "fixture.plate.size_bolt.07",
+      "kind": "fastener",
+      "label": "5/8 in hex cap screw",
+      "parent": "fixture.plate.size_row",
+      "group": "fixture.plate.size_bolt",
+      "seq": 7,
+      "mesh": "hex_bolt_5-8x1_af0.938_zinc_plated",
+      "tris": 216
+    },
+    {
+      "id": "fixture.plate.size_bolt.08",
+      "kind": "fastener",
+      "label": "3/4 in hex cap screw",
+      "parent": "fixture.plate.size_row",
+      "group": "fixture.plate.size_bolt",
+      "seq": 8,
+      "mesh": "hex_bolt_3-4x1_af1.125_zinc_plated",
+      "tris": 216
+    },
+    {
+      "id": "fixture.plate.size_row",
+      "kind": "assembly",
+      "label": "Size-reference row",
+      "parent": "fixture.plate"
+    },
+    {
+      "id": "fixture.plate.stud",
+      "kind": "part",
+      "label": "3/8 in stud",
+      "parent": "fixture.plate",
+      "mesh": "fixture_stud",
+      "tris": 124
+    },
+    {
+      "id": "fixture.plate.stud_nut",
+      "kind": "part",
+      "label": "3/8-16 hex nut",
+      "parent": "fixture.plate.stud",
+      "mesh": "hex_nut_3-8_af0.562_zinc_plated",
+      "tris": 68
+    }
+  ]
+}

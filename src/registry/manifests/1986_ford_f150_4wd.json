@@ -1,0 +1,7871 @@
+{
+ "id": "1986_ford_f150_4wd",
+ "parts": [
+  {
+   "under": null,
+   "node": {
+    "id": "driveline",
+    "label": "Driveshafts",
+    "material": null,
+    "children": [
+     {
+      "id": "driveline.front_shaft",
+      "label": "Front driveshaft with slip yoke",
+      "material": "paint_chassis_black",
+      "children": []
+     },
+     {
+      "id": "driveline.front_joint_case",
+      "label": "Front driveshaft universal joint, transfer case end",
+      "material": "steel_machined",
+      "children": []
+     },
+     {
+      "id": "driveline.front_joint_axle",
+      "label": "Front driveshaft universal joint, axle end",
+      "material": "steel_machined",
+      "children": []
+     },
+     {
+      "id": "driveline.rear_shaft",
+      "label": "Rear driveshaft with slip yoke",
+      "material": "paint_chassis_black",
+      "children": []
+     },
+     {
+      "id": "driveline.rear_joint_case",
+      "label": "Rear driveshaft universal joint, transfer case end",
+      "material": "steel_machined",
+      "children": []
+     },
+     {
+      "id": "driveline.rear_joint_axle",
+      "label": "Rear driveshaft universal joint, axle end",
+      "material": "steel_machined",
+      "children": []
+     }
+    ],
+    "asset": "f150_driveshafts"
+   }
+  },
+  {
+   "under": null,
+   "node": {
+    "id": "fuel",
+    "label": "Fuel system",
+    "material": null,
+    "children": [
+     {
+      "id": "fuel.mid_tank",
+      "label": "Midship tank assembly",
+      "material": null,
+      "children": [
+       {
+        "id": "fuel.mid_tank.tank",
+        "label": "Midship tank, 16.5 gal",
+        "material": "steel_stamped",
+        "children": []
+       },
+       {
+        "id": "fuel.mid_tank.strap_front",
+        "label": "Tank strap with insulator pad, front",
+        "material": "steel_stamped",
+        "children": []
+       },
+       {
+        "id": "fuel.mid_tank.strap_rear",
+        "label": "Tank strap with insulator pad, rear",
+        "material": "steel_stamped",
+        "children": []
+       },
+       {
+        "id": "fuel.mid_tank.sender",
+        "label": "Fuel gauge sender and pickup",
+        "material": "steel_stamped",
+        "children": [],
+        "kind": "unit"
+       },
+       {
+        "id": "fuel.mid_tank.lock_ring",
+        "label": "Sender lock ring",
+        "material": "zinc_plated",
+        "children": []
+       },
+       {
+        "id": "fuel.mid_tank.sender_gasket",
+        "label": "Sender gasket",
+        "material": "rubber_black",
+        "children": [],
+        "kind": "gasket"
+       },
+       {
+        "id": "fuel.mid_tank.vapor_valve",
+        "label": "Vapor valve and grommet",
+        "material": "plastic_black",
+        "children": []
+       },
+       {
+        "id": "fuel.mid_tank.shield",
+        "label": "Tank shield (optional equipment)",
+        "material": "paint_chassis_black",
+        "children": []
+       },
+       {
+        "id": "fuel.mid_tank.skid_plate",
+        "label": "Skid plate (optional equipment)",
+        "material": "paint_chassis_black",
+        "children": []
+       },
+       {
+        "id": "fuel.mid_tank.filler",
+        "label": "Filler pipe, hose and cap",
+        "material": "steel_stamped",
+        "children": []
+       },
+       {
+        "id": "fuel.mid_tank.filler_door",
+        "label": "Filler door and housing",
+        "material": "paint_dark_spruce",
+        "children": []
+       }
+      ]
+     },
+     {
+      "id": "fuel.aft_tank",
+      "label": "Aft-of-axle tank assembly",
+      "material": null,
+      "children": [
+       {
+        "id": "fuel.aft_tank.tank",
+        "label": "Aft-of-axle tank, 19 gal",
+        "material": "steel_stamped",
+        "children": []
+       },
+       {
+        "id": "fuel.aft_tank.strap_lh",
+        "label": "Tank strap, left (fore and aft over the tank's top)",
+        "material": "steel_stamped",
+        "children": []
+       },
+       {
+        "id": "fuel.aft_tank.strap_rh",
+        "label": "Tank strap, right (fore and aft over the tank's top)",
+        "material": "steel_stamped",
+        "children": []
+       },
+       {
+        "id": "fuel.aft_tank.sender",
+        "label": "Fuel gauge sender and pickup",
+        "material": "steel_stamped",
+        "children": [],
+        "kind": "unit"
+       },
+       {
+        "id": "fuel.aft_tank.lock_ring",
+        "label": "Sender lock ring",
+        "material": "zinc_plated",
+        "children": []
+       },
+       {
+        "id": "fuel.aft_tank.sender_gasket",
+        "label": "Sender gasket",
+        "material": "rubber_black",
+        "children": [],
+        "kind": "gasket"
+       },
+       {
+        "id": "fuel.aft_tank.vapor_valve",
+        "label": "Vapor valve and grommet",
+        "material": "plastic_black",
+        "children": []
+       },
+       {
+        "id": "fuel.aft_tank.skid_plate_lh",
+        "label": "Skid plate, left (the tank rests in these in the catalog drawing)",
+        "material": "paint_chassis_black",
+        "children": []
+       },
+       {
+        "id": "fuel.aft_tank.skid_plate_rh",
+        "label": "Skid plate, right (the tank rests in these in the catalog drawing)",
+        "material": "paint_chassis_black",
+        "children": []
+       },
+       {
+        "id": "fuel.aft_tank.filler",
+        "label": "Filler pipe, hose and cap",
+        "material": "steel_stamped",
+        "children": []
+       },
+       {
+        "id": "fuel.aft_tank.filler_door",
+        "label": "Filler door and housing",
+        "material": "paint_dark_spruce",
+        "children": []
+       }
+      ]
+     },
+     {
+      "id": "fuel.selector_valve",
+      "label": "Tank selector valve, 3-port",
+      "material": "plastic_black",
+      "children": [],
+      "kind": "unit"
+     },
+     {
+      "id": "fuel.line_mid",
+      "label": "Supply tube, midship tank to valve",
+      "material": "plastic_natural",
+      "children": []
+     },
+     {
+      "id": "fuel.line_aft",
+      "label": "Supply tube, aft tank to valve",
+      "material": "plastic_natural",
+      "children": []
+     },
+     {
+      "id": "fuel.line_engine",
+      "label": "Supply tube, valve to engine",
+      "material": "plastic_natural",
+      "children": []
+     },
+     {
+      "id": "fuel.pump_hose",
+      "label": "Flexible hose at the fuel pump",
+      "material": "rubber_black",
+      "children": [],
+      "kind": "hose"
+     }
+    ],
+    "asset": "chassis_body"
+   }
+  },
+  {
+   "under": null,
+   "node": {
+    "id": "cooling",
+    "label": "Cooling system",
+    "material": null,
+    "children": [
+     {
+      "id": "cooling.radiator",
+      "label": "Radiator, aluminium core and plastic tanks",
+      "material": "aluminum_cast",
+      "children": [],
+      "kind": "unit"
+     },
+     {
+      "id": "cooling.cap",
+      "label": "Radiator cap, 13 psi",
+      "material": "zinc_plated",
+      "children": []
+     },
+     {
+      "id": "cooling.insulator_lh",
+      "label": "Left radiator ear insulator and sleeve",
+      "material": "rubber_black",
+      "children": []
+     },
+     {
+      "id": "cooling.insulator_rh",
+      "label": "Right radiator ear insulator and sleeve",
+      "material": "rubber_black",
+      "children": []
+     },
+     {
+      "id": "cooling.lower_pad",
+      "label": "Lower radiator pad, in the support's cup",
+      "material": "rubber_black",
+      "children": [],
+      "count": 2
+     },
+     {
+      "id": "cooling.fan_guard",
+      "label": "Fan guard 8A611 (no A/C)",
+      "material": "plastic_black",
+      "children": []
+     },
+     {
+      "id": "cooling.upper_hose",
+      "label": "Upper radiator hose",
+      "material": "rubber_black",
+      "children": [],
+      "kind": "hose"
+     },
+     {
+      "id": "cooling.lower_hose",
+      "label": "Lower radiator hose",
+      "material": "rubber_black",
+      "children": [],
+      "kind": "hose"
+     },
+     {
+      "id": "cooling.heater_hose_pump",
+      "label": "Heater hose at the water pump",
+      "material": "rubber_black",
+      "children": [],
+      "kind": "hose"
+     },
+     {
+      "id": "cooling.heater_hose_outlet",
+      "label": "Heater hose at the water outlet housing",
+      "material": "rubber_black",
+      "children": [],
+      "kind": "hose"
+     },
+     {
+      "id": "cooling.recovery_bottle",
+      "label": "Coolant recovery and washer reservoir",
+      "material": "plastic_natural",
+      "children": [],
+      "kind": "unit"
+     },
+     {
+      "id": "cooling.recovery_bracket",
+      "label": "Reservoir bracket",
+      "material": "steel_stamped",
+      "children": []
+     },
+     {
+      "id": "cooling.overflow_hose",
+      "label": "Overflow hose",
+      "material": "rubber_black",
+      "children": [],
+      "kind": "hose"
+     }
+    ],
+    "asset": "chassis_body"
+   }
+  },
+  {
+   "under": null,
+   "node": {
+    "id": "exhaust",
+    "label": "Exhaust system",
+    "material": null,
+    "children": [
+     {
+      "id": "exhaust.flange_gasket",
+      "label": "Inlet pipe gasket",
+      "material": "gasket_composite",
+      "children": [],
+      "kind": "gasket"
+     },
+     {
+      "id": "exhaust.inlet_pipe",
+      "label": "Inlet pipe",
+      "material": "steel_stamped",
+      "children": []
+     },
+     {
+      "id": "exhaust.deflector",
+      "label": "Heat deflector",
+      "material": "steel_stamped",
+      "children": []
+     },
+     {
+      "id": "exhaust.muffler",
+      "label": "Muffler and outlet pipe",
+      "material": "steel_stamped",
+      "children": [],
+      "kind": "unit"
+     },
+     {
+      "id": "exhaust.clamp_muffler",
+      "label": "U-bolt clamp at the muffler",
+      "material": "zinc_plated",
+      "children": []
+     },
+     {
+      "id": "exhaust.hanger_muffler",
+      "label": "Muffler hanger",
+      "material": "steel_stamped",
+      "children": []
+     },
+     {
+      "id": "exhaust.hanger_rear",
+      "label": "Rear hanger",
+      "material": "steel_stamped",
+      "children": []
+     }
+    ],
+    "asset": "chassis_body"
+   }
+  },
+  {
+   "under": null,
+   "node": {
+    "id": "chassis",
+    "label": "Frame",
+    "material": null,
+    "children": [
+     {
+      "id": "chassis.rail_lh",
+      "label": "Left side rail",
+      "material": "paint_chassis_black",
+      "children": []
+     },
+     {
+      "id": "chassis.rail_rh",
+      "label": "Right side rail",
+      "material": "paint_chassis_black",
+      "children": []
+     },
+     {
+      "id": "chassis.crossmember_1",
+      "label": "Crossmember 1, counted from the front",
+      "material": "paint_chassis_black",
+      "children": []
+     },
+     {
+      "id": "chassis.crossmember_2",
+      "label": "Crossmember 2, counted from the front",
+      "material": "paint_chassis_black",
+      "children": []
+     },
+     {
+      "id": "chassis.crossmember_3",
+      "label": "Crossmember 3, counted from the front",
+      "material": "paint_chassis_black",
+      "children": []
+     },
+     {
+      "id": "chassis.crossmember_4",
+      "label": "Crossmember 4, counted from the front",
+      "material": "paint_chassis_black",
+      "children": []
+     },
+     {
+      "id": "chassis.crossmember_5",
+      "label": "Crossmember 5, counted from the front",
+      "material": "paint_chassis_black",
+      "children": []
+     },
+     {
+      "id": "chassis.front_bar",
+      "label": "Front lower bar",
+      "material": "paint_chassis_black",
+      "children": []
+     },
+     {
+      "id": "chassis.engine_bracket_lh",
+      "label": "Left engine support bracket",
+      "material": "paint_chassis_black",
+      "children": []
+     },
+     {
+      "id": "chassis.engine_bracket_rh",
+      "label": "Right engine support bracket",
+      "material": "paint_chassis_black",
+      "children": []
+     }
+    ],
+    "asset": "chassis_body"
+   }
+  },
+  {
+   "under": null,
+   "node": {
+    "id": "body",
+    "label": "Cab, front sheet metal and box",
+    "material": null,
+    "children": [
+     {
+      "id": "body.hood",
+      "label": "Hood",
+      "material": "paint_dark_spruce",
+      "children": []
+     },
+     {
+      "id": "body.hood_hinge_lh",
+      "label": "Left hood hinge",
+      "material": "paint_chassis_black",
+      "children": []
+     },
+     {
+      "id": "body.hood_hinge_rh",
+      "label": "Right hood hinge",
+      "material": "paint_chassis_black",
+      "children": []
+     },
+     {
+      "id": "body.hood_link_lh",
+      "label": "Left hood link and spring",
+      "material": "zinc_plated",
+      "children": []
+     },
+     {
+      "id": "body.hood_link_rh",
+      "label": "Right hood link and spring",
+      "material": "zinc_plated",
+      "children": []
+     },
+     {
+      "id": "body.hood_latch",
+      "label": "Hood latch",
+      "material": "zinc_plated",
+      "children": []
+     },
+     {
+      "id": "body.hood_latch_brace",
+      "label": "Hood latch support and brace",
+      "material": "paint_chassis_black",
+      "children": []
+     },
+     {
+      "id": "body.grille",
+      "label": "Grille insert",
+      "material": "paint_argent",
+      "children": []
+     },
+     {
+      "id": "body.grille_moulding_upper",
+      "label": "Upper grille moulding",
+      "material": "steel_machined",
+      "children": []
+     },
+     {
+      "id": "body.grille_moulding_lower",
+      "label": "Lower grille moulding",
+      "material": "steel_machined",
+      "children": []
+     },
+     {
+      "id": "body.headlamp_door_lh",
+      "label": "Left headlamp door",
+      "material": "paint_argent",
+      "children": []
+     },
+     {
+      "id": "body.headlamp_door_rh",
+      "label": "Right headlamp door",
+      "material": "paint_argent",
+      "children": []
+     },
+     {
+      "id": "body.headlamp_lh",
+      "label": "Left headlamp (one door per side is drawn; one lamp or two is not stated)",
+      "material": "glass",
+      "children": []
+     },
+     {
+      "id": "body.headlamp_rh",
+      "label": "Right headlamp (one door per side is drawn; one lamp or two is not stated)",
+      "material": "glass",
+      "children": []
+     },
+     {
+      "id": "body.bumper_front",
+      "label": "Front bumper",
+      "material": "steel_machined",
+      "children": []
+     },
+     {
+      "id": "body.fender_lh",
+      "label": "Left front fender",
+      "material": "paint_dark_spruce",
+      "children": []
+     },
+     {
+      "id": "body.fender_rh",
+      "label": "Right front fender",
+      "material": "paint_dark_spruce",
+      "children": []
+     },
+     {
+      "id": "body.apron_lh",
+      "label": "Left inner fender apron",
+      "material": "paint_chassis_black",
+      "children": []
+     },
+     {
+      "id": "body.apron_rh",
+      "label": "Right inner fender apron",
+      "material": "paint_chassis_black",
+      "children": []
+     },
+     {
+      "id": "body.radiator_support",
+      "label": "Radiator support",
+      "material": "paint_chassis_black",
+      "children": []
+     },
+     {
+      "id": "body.cab",
+      "label": "Cab shell",
+      "material": "paint_dark_spruce",
+      "children": []
+     },
+     {
+      "id": "body.door_lh",
+      "label": "Left door",
+      "material": "paint_dark_spruce",
+      "children": []
+     },
+     {
+      "id": "body.door_rh",
+      "label": "Right door",
+      "material": "paint_dark_spruce",
+      "children": []
+     },
+     {
+      "id": "body.windshield",
+      "label": "Windshield",
+      "material": "glass",
+      "children": []
+     },
+     {
+      "id": "body.rear_window",
+      "label": "Rear window",
+      "material": "glass",
+      "children": []
+     },
+     {
+      "id": "body.seat",
+      "label": "Bench seat",
+      "material": "interior_beige",
+      "children": []
+     },
+     {
+      "id": "body.floor_mat",
+      "label": "Floor mat",
+      "material": "rubber_black",
+      "children": []
+     },
+     {
+      "id": "body.dash",
+      "label": "Instrument panel",
+      "material": "interior_beige",
+      "children": []
+     },
+     {
+      "id": "body.box",
+      "label": "Pickup box, Styleside",
+      "material": "paint_dark_spruce",
+      "children": []
+     },
+     {
+      "id": "body.tailgate",
+      "label": "Tailgate",
+      "material": "paint_dark_spruce",
+      "children": []
+     },
+     {
+      "id": "body.tailgate_handle",
+      "label": "Tailgate handle",
+      "material": "steel_machined",
+      "children": []
+     },
+     {
+      "id": "body.tailgate_latch_bracket",
+      "label": "Latch bracket assembly inside the tailgate",
+      "material": "zinc_plated",
+      "children": []
+     },
+     {
+      "id": "body.tailgate_latch_lh",
+      "label": "Left tailgate latch on the box pillar",
+      "material": "zinc_plated",
+      "children": []
+     },
+     {
+      "id": "body.tailgate_latch_rh",
+      "label": "Right tailgate latch on the box pillar",
+      "material": "zinc_plated",
+      "children": []
+     }
+    ],
+    "asset": "chassis_body"
+   }
+  },
+  {
+   "under": null,
+   "node": {
+    "id": "brakes",
+    "label": "Brake hydraulics and pedals",
+    "material": null,
+    "children": [
+     {
+      "id": "brakes.master_cylinder",
+      "label": "Master cylinder, dual reservoir",
+      "material": "cast_iron",
+      "children": [],
+      "kind": "unit"
+     },
+     {
+      "id": "brakes.booster",
+      "label": "Vacuum brake booster",
+      "material": "paint_chassis_black",
+      "children": [],
+      "kind": "unit"
+     },
+     {
+      "id": "brakes.check_valve",
+      "label": "Booster check valve",
+      "material": "plastic_natural",
+      "children": []
+     },
+     {
+      "id": "brakes.vacuum_hose",
+      "label": "Booster vacuum hose",
+      "material": "rubber_black",
+      "children": [],
+      "kind": "hose"
+     },
+     {
+      "id": "brakes.combination_valve",
+      "label": "Combination (proportioning) valve",
+      "material": "brass",
+      "children": [],
+      "kind": "unit"
+     },
+     {
+      "id": "brakes.valve_bracket",
+      "label": "Combination valve bracket",
+      "material": "steel_stamped",
+      "children": []
+     },
+     {
+      "id": "brakes.line_mc_1",
+      "label": "Master cylinder to valve tube 1",
+      "material": "steel_machined",
+      "children": []
+     },
+     {
+      "id": "brakes.line_mc_2",
+      "label": "Master cylinder to valve tube 2",
+      "material": "steel_machined",
+      "children": []
+     },
+     {
+      "id": "brakes.line_front_lh",
+      "label": "Valve to left front brake tube",
+      "material": "steel_machined",
+      "children": []
+     },
+     {
+      "id": "brakes.line_front_rh",
+      "label": "Valve to right front brake tube",
+      "material": "steel_machined",
+      "children": []
+     },
+     {
+      "id": "brakes.line_rear",
+      "label": "Valve to rear brake tube",
+      "material": "steel_machined",
+      "children": []
+     },
+     {
+      "id": "brakes.pedal",
+      "label": "Brake pedal and stoplamp switch",
+      "material": "steel_stamped",
+      "children": []
+     },
+     {
+      "id": "brakes.clutch_pedal",
+      "label": "Clutch pedal",
+      "material": "steel_stamped",
+      "children": []
+     },
+     {
+      "id": "brakes.accelerator_pedal",
+      "label": "Accelerator pedal",
+      "material": "steel_stamped",
+      "children": []
+     },
+     {
+      "id": "brakes.pedal_shaft",
+      "label": "Pedal shaft",
+      "material": "steel_machined",
+      "children": []
+     },
+     {
+      "id": "brakes.pedal_support",
+      "label": "Pedal support, carrying the pedals, the booster and the column support",
+      "material": "steel_stamped",
+      "children": []
+     }
+    ],
+    "asset": "chassis_body"
+   }
+  },
+  {
+   "under": null,
+   "node": {
+    "id": "steering",
+    "label": "Steering gear, column and hoses",
+    "material": null,
+    "children": [
+     {
+      "id": "steering.gear",
+      "label": "Power steering gear",
+      "material": "cast_iron",
+      "children": [],
+      "kind": "unit"
+     },
+     {
+      "id": "steering.pitman_arm",
+      "label": "Pitman arm",
+      "material": "steel_machined",
+      "children": []
+     },
+     {
+      "id": "steering.flex_coupling",
+      "label": "Flex coupling",
+      "material": "rubber_black",
+      "children": []
+     },
+     {
+      "id": "steering.intermediate_shaft",
+      "label": "Intermediate shaft",
+      "material": "steel_machined",
+      "children": []
+     },
+     {
+      "id": "steering.column",
+      "label": "Steering column",
+      "material": "paint_chassis_black",
+      "children": []
+     },
+     {
+      "id": "steering.wheel",
+      "label": "Steering wheel",
+      "material": "plastic_black",
+      "children": []
+     },
+     {
+      "id": "steering.horn_pad",
+      "label": "Horn pad",
+      "material": "plastic_black",
+      "children": []
+     },
+     {
+      "id": "steering.pressure_hose",
+      "label": "Power steering pressure hose",
+      "material": "rubber_black",
+      "children": [],
+      "kind": "hose"
+     },
+     {
+      "id": "steering.return_hose",
+      "label": "Power steering return hose",
+      "material": "rubber_black",
+      "children": [],
+      "kind": "hose"
+     }
+    ],
+    "asset": "chassis_body"
+   }
+  },
+  {
+   "under": null,
+   "node": {
+    "id": "elec",
+    "label": "Electrical",
+    "material": null,
+    "children": [
+     {
+      "id": "elec.battery",
+      "label": "Battery",
+      "material": "plastic_black",
+      "children": [],
+      "kind": "unit"
+     },
+     {
+      "id": "elec.battery_tray",
+      "label": "Battery tray",
+      "material": "paint_chassis_black",
+      "children": []
+     },
+     {
+      "id": "elec.battery_clamp",
+      "label": "Battery hold-down clamp and hook bolts",
+      "material": "zinc_plated",
+      "children": []
+     },
+     {
+      "id": "elec.starter_relay",
+      "label": "Starter relay",
+      "material": "plastic_black",
+      "children": [],
+      "kind": "unit"
+     },
+     {
+      "id": "elec.fuse_links",
+      "label": "Fuse link bundle at the starter relay",
+      "material": "rubber_black",
+      "children": []
+     },
+     {
+      "id": "elec.ign_module",
+      "label": "Duraspark II ignition module, blue grommet",
+      "material": "aluminum_cast",
+      "children": [],
+      "kind": "unit"
+     },
+     {
+      "id": "elec.c321",
+      "label": "Connector C321, module two-wire",
+      "material": "plastic_black",
+      "children": [],
+      "kind": "connector"
+     },
+     {
+      "id": "elec.c323",
+      "label": "Connector C323, module four-wire",
+      "material": "plastic_black",
+      "children": [],
+      "kind": "connector"
+     },
+     {
+      "id": "elec.c325",
+      "label": "Connector C325, coil feed and senders",
+      "material": "plastic_black",
+      "children": [],
+      "kind": "connector"
+     },
+     {
+      "id": "elec.c322",
+      "label": "Connector C322, distributor",
+      "material": "plastic_black",
+      "children": [],
+      "kind": "connector"
+     },
+     {
+      "id": "elec.c610",
+      "label": "Connector C610, charge and ammeter",
+      "material": "plastic_natural",
+      "children": [],
+      "kind": "connector"
+     },
+     {
+      "id": "elec.c121",
+      "label": "Connector C121, start circuit",
+      "material": "plastic_black",
+      "children": [],
+      "kind": "connector"
+     },
+     {
+      "id": "elec.c127",
+      "label": "Connector C127, fuel senders and valve",
+      "material": "plastic_black",
+      "children": [],
+      "kind": "connector"
+     },
+     {
+      "id": "elec.regulator",
+      "label": "Voltage regulator, external (only if the truck has one)",
+      "material": "steel_stamped",
+      "children": [],
+      "kind": "unit"
+     },
+     {
+      "id": "elec.dash_grommet",
+      "label": "Dash panel harness grommet",
+      "material": "rubber_black",
+      "children": []
+     },
+     {
+      "id": "elec.clutch_switch",
+      "label": "Clutch lockout switch (confirm on the truck)",
+      "material": "plastic_black",
+      "children": [],
+      "kind": "unit"
+     },
+     {
+      "id": "elec.selector_switch",
+      "label": "Fuel tank selector switch",
+      "material": "plastic_black",
+      "children": [],
+      "kind": "unit"
+     },
+     {
+      "id": "elec.harness",
+      "label": "Harness: chassis wires and cables",
+      "material": null,
+      "children": [
+       {
+        "id": "elec.harness.loom_engine_rh",
+        "label": "Harness covering, right apron from connector C610 to splice 101",
+        "material": "plastic_black",
+        "children": []
+       },
+       {
+        "id": "elec.harness.loom_cowl",
+        "label": "Harness covering, right apron and across the dash panel under the cowl",
+        "material": "plastic_black",
+        "children": []
+       },
+       {
+        "id": "elec.harness.loom_cab",
+        "label": "Harness covering, through the dash panel grommet into the cab",
+        "material": "plastic_black",
+        "children": []
+       },
+       {
+        "id": "elec.harness.loom_apron_lh",
+        "label": "Harness covering, left apron to the ignition module connectors",
+        "material": "plastic_black",
+        "children": []
+       },
+       {
+        "id": "elec.harness.loom_dash",
+        "label": "Harness covering, under the instrument panel",
+        "material": "plastic_black",
+        "children": []
+       },
+       {
+        "id": "elec.harness.loom_column",
+        "label": "Harness covering, down to the ignition switch on the column",
+        "material": "plastic_black",
+        "children": []
+       },
+       {
+        "id": "elec.harness.loom_alternator",
+        "label": "Harness covering, relay splices to the alternator",
+        "material": "plastic_black",
+        "children": []
+       },
+       {
+        "id": "elec.harness.loom_frame",
+        "label": "Harness covering, down the dash panel and along the left frame rail",
+        "material": "plastic_black",
+        "children": []
+       },
+       {
+        "id": "elec.harness.chg_w38_shunt",
+        "label": "Ammeter shunt wire, splice 203 to splice 202 (circuit 38)",
+        "material": "rubber_black",
+        "children": [],
+        "kind": "wire",
+        "wire": "elec.chg.w38_shunt"
+       },
+       {
+        "id": "elec.harness.chg_w38_output",
+        "label": "Alternator output wire (circuit 38)",
+        "material": "rubber_black",
+        "children": [],
+        "kind": "wire",
+        "wire": "elec.chg.w38_output"
+       },
+       {
+        "id": "elec.harness.chg_w36",
+        "label": "Regulator battery sense wire (circuit 36)",
+        "material": "rubber_black",
+        "children": [],
+        "kind": "wire",
+        "wire": "elec.chg.w36"
+       },
+       {
+        "id": "elec.harness.chg_w904",
+        "label": "Regulator turn-on wire (circuit 904)",
+        "material": "rubber_black",
+        "children": [],
+        "kind": "wire",
+        "wire": "elec.chg.w904"
+       },
+       {
+        "id": "elec.harness.chg_w4",
+        "label": "Choke heater wire (circuit 4)",
+        "material": "rubber_black",
+        "children": [],
+        "kind": "wire",
+        "wire": "elec.chg.w4"
+       },
+       {
+        "id": "elec.harness.chg_w655",
+        "label": "Ammeter lead, splice 203 side (circuit 655)",
+        "material": "rubber_black",
+        "children": [],
+        "kind": "wire",
+        "wire": "elec.chg.w655"
+       },
+       {
+        "id": "elec.harness.chg_w654",
+        "label": "Ammeter lead, splice 202 side (circuit 654)",
+        "material": "rubber_black",
+        "children": [],
+        "kind": "wire",
+        "wire": "elec.chg.w654"
+       },
+       {
+        "id": "elec.harness.chg_w37",
+        "label": "Feed to splice 101 (circuit 37)",
+        "material": "rubber_black",
+        "children": [],
+        "kind": "wire",
+        "wire": "elec.chg.w37"
+       },
+       {
+        "id": "elec.harness.chg_ext_w36",
+        "label": "External regulator variant: battery sense wire (circuit 36)",
+        "material": "rubber_black",
+        "children": [],
+        "kind": "wire",
+        "wire": "elec.chg_ext.w36"
+       },
+       {
+        "id": "elec.harness.chg_ext_w35",
+        "label": "External regulator variant: field wire (circuit 35)",
+        "material": "rubber_black",
+        "children": [],
+        "kind": "wire",
+        "wire": "elec.chg_ext.w35"
+       },
+       {
+        "id": "elec.harness.chg_ext_w904",
+        "label": "External regulator variant: turn-on wire (circuit 904)",
+        "material": "rubber_black",
+        "children": [],
+        "kind": "wire",
+        "wire": "elec.chg_ext.w904"
+       },
+       {
+        "id": "elec.harness.pwr_w37_ign",
+        "label": "Ignition switch feed (circuit 37)",
+        "material": "rubber_black",
+        "children": [],
+        "kind": "wire",
+        "wire": "elec.pwr.w37_ign"
+       },
+       {
+        "id": "elec.harness.pwr_w38_lights",
+        "label": "Light switch and fuse panel feed (circuit 38)",
+        "material": "rubber_black",
+        "children": [],
+        "kind": "wire",
+        "wire": "elec.pwr.w38_lights"
+       },
+       {
+        "id": "elec.harness.start_cable_battery",
+        "label": "Battery positive cable",
+        "material": "rubber_black",
+        "children": [],
+        "kind": "wire",
+        "wire": "elec.start.cable_battery"
+       },
+       {
+        "id": "elec.harness.start_cable_starter",
+        "label": "Starter cable",
+        "material": "rubber_black",
+        "children": [],
+        "kind": "wire",
+        "wire": "elec.start.cable_starter"
+       },
+       {
+        "id": "elec.harness.start_cable_ground",
+        "label": "Battery ground cable",
+        "material": "rubber_black",
+        "children": [],
+        "kind": "wire",
+        "wire": "elec.start.cable_ground"
+       },
+       {
+        "id": "elec.harness.start_w32_switch",
+        "label": "Start wire, ignition switch to clutch switch (circuit 32)",
+        "material": "rubber_black",
+        "children": [],
+        "kind": "wire",
+        "wire": "elec.start.w32_switch"
+       },
+       {
+        "id": "elec.harness.start_w32_relay",
+        "label": "Start wire, clutch switch to starter relay (circuit 32)",
+        "material": "rubber_black",
+        "children": [],
+        "kind": "wire",
+        "wire": "elec.start.w32_relay"
+       },
+       {
+        "id": "elec.harness.gnd_engine_body",
+        "label": "Engine-to-body ground strap",
+        "material": "rubber_black",
+        "children": [],
+        "kind": "wire",
+        "wire": "elec.gnd.engine_body"
+       },
+       {
+        "id": "elec.harness.ign_module_white",
+        "label": "Module pigtail, white (circuit 32)",
+        "material": "rubber_black",
+        "children": [],
+        "kind": "wire",
+        "wire": "elec.ign.module_white"
+       },
+       {
+        "id": "elec.harness.ign_module_red",
+        "label": "Module pigtail, red (circuit 20)",
+        "material": "rubber_black",
+        "children": [],
+        "kind": "wire",
+        "wire": "elec.ign.module_red"
+       },
+       {
+        "id": "elec.harness.ign_module_orange",
+        "label": "Module pigtail, orange (circuit 144)",
+        "material": "rubber_black",
+        "children": [],
+        "kind": "wire",
+        "wire": "elec.ign.module_orange"
+       },
+       {
+        "id": "elec.harness.ign_module_purple",
+        "label": "Module pigtail, purple (circuit 147)",
+        "material": "rubber_black",
+        "children": [],
+        "kind": "wire",
+        "wire": "elec.ign.module_purple"
+       },
+       {
+        "id": "elec.harness.ign_module_black",
+        "label": "Module pigtail, black (circuit 60)",
+        "material": "rubber_black",
+        "children": [],
+        "kind": "wire",
+        "wire": "elec.ign.module_black"
+       },
+       {
+        "id": "elec.harness.ign_module_green",
+        "label": "Module pigtail, green (circuit 11)",
+        "material": "rubber_black",
+        "children": [],
+        "kind": "wire",
+        "wire": "elec.ign.module_green"
+       },
+       {
+        "id": "elec.harness.ign_w20",
+        "label": "Module run power wire (circuit 20)",
+        "material": "rubber_black",
+        "children": [],
+        "kind": "wire",
+        "wire": "elec.ign.w20"
+       },
+       {
+        "id": "elec.harness.ign_w32",
+        "label": "Module start signal wire (circuit 32)",
+        "material": "rubber_black",
+        "children": [],
+        "kind": "wire",
+        "wire": "elec.ign.w32"
+       },
+       {
+        "id": "elec.harness.ign_w144",
+        "label": "Pickup signal wire, harness end (circuit 144)",
+        "material": "rubber_black",
+        "children": [],
+        "kind": "wire",
+        "wire": "elec.ign.w144"
+       },
+       {
+        "id": "elec.harness.ign_w147",
+        "label": "Pickup signal wire, harness end (circuit 147)",
+        "material": "rubber_black",
+        "children": [],
+        "kind": "wire",
+        "wire": "elec.ign.w147"
+       },
+       {
+        "id": "elec.harness.ign_w60",
+        "label": "Module ground wire, harness end (circuit 60)",
+        "material": "rubber_black",
+        "children": [],
+        "kind": "wire",
+        "wire": "elec.ign.w60"
+       },
+       {
+        "id": "elec.harness.ign_w11",
+        "label": "Coil switching wire, harness end (circuit 11)",
+        "material": "rubber_black",
+        "children": [],
+        "kind": "wire",
+        "wire": "elec.ign.w11"
+       },
+       {
+        "id": "elec.harness.ign_w11_tach",
+        "label": "Tachometer signal wire (circuit 11)",
+        "material": "rubber_black",
+        "children": [],
+        "kind": "wire",
+        "wire": "elec.ign.w11_tach"
+       },
+       {
+        "id": "elec.harness.ign_w16_resistor",
+        "label": "Coil resistance wire (circuit 16)",
+        "material": "rubber_black",
+        "children": [],
+        "kind": "wire",
+        "wire": "elec.ign.w16_resistor"
+       },
+       {
+        "id": "elec.harness.ign_w262",
+        "label": "Start bypass wire (circuit 262)",
+        "material": "rubber_black",
+        "children": [],
+        "kind": "wire",
+        "wire": "elec.ign.w262"
+       },
+       {
+        "id": "elec.harness.ign_w16_coil",
+        "label": "Coil feed wire, harness end (circuit 16)",
+        "material": "rubber_black",
+        "children": [],
+        "kind": "wire",
+        "wire": "elec.ign.w16_coil"
+       },
+       {
+        "id": "elec.harness.fuel_w973",
+        "label": "Selector switch supply wire (circuit 973)",
+        "material": "rubber_black",
+        "children": [],
+        "kind": "wire",
+        "wire": "elec.fuel.w973"
+       },
+       {
+        "id": "elec.harness.fuel_w674",
+        "label": "Selector valve wire (circuit 674)",
+        "material": "rubber_black",
+        "children": [],
+        "kind": "wire",
+        "wire": "elec.fuel.w674"
+       },
+       {
+        "id": "elec.harness.fuel_w57",
+        "label": "Selector ground, splice 155 to ground G701 (circuit 57)",
+        "material": "rubber_black",
+        "children": [],
+        "kind": "wire",
+        "wire": "elec.fuel.w57_valve"
+       },
+       {
+        "id": "elec.harness.fuel_w57_valve",
+        "label": "Selector valve ground wire (circuit 57)",
+        "material": "rubber_black",
+        "children": [],
+        "kind": "wire",
+        "wire": "elec.fuel.w57_valve"
+       },
+       {
+        "id": "elec.harness.fuel_w57_mid",
+        "label": "Front tank sender ground wire (circuit 57)",
+        "material": "rubber_black",
+        "children": [],
+        "kind": "wire",
+        "wire": "elec.fuel.w57_senders"
+       },
+       {
+        "id": "elec.harness.fuel_w57_aft",
+        "label": "Rear tank sender ground wire (circuit 57)",
+        "material": "rubber_black",
+        "children": [],
+        "kind": "wire",
+        "wire": "elec.fuel.w57_senders"
+       },
+       {
+        "id": "elec.harness.fuel_w29",
+        "label": "Fuel gauge signal wire (circuit 29)",
+        "material": "rubber_black",
+        "children": [],
+        "kind": "wire",
+        "wire": "elec.fuel.w29"
+       },
+       {
+        "id": "elec.harness.fuel_w673",
+        "label": "Front tank sender wire (circuit 673)",
+        "material": "rubber_black",
+        "children": [],
+        "kind": "wire",
+        "wire": "elec.fuel.w673"
+       },
+       {
+        "id": "elec.harness.fuel_w675",
+        "label": "Rear tank sender wire (circuit 675)",
+        "material": "rubber_black",
+        "children": [],
+        "kind": "wire",
+        "wire": "elec.fuel.w675"
+       },
+       {
+        "id": "elec.harness.fuel_w30",
+        "label": "Gauge supply wire (circuit 30)",
+        "material": "rubber_black",
+        "children": [],
+        "kind": "wire",
+        "wire": "elec.fuel.w30"
+       }
+      ]
+     }
+    ],
+    "asset": "chassis_body"
+   }
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "driveline.front_shaft.u_bolt_nut",
+   "label": "Front driveshaft U-bolt nuts",
+   "section": "Clutch, NP435 transmission, BorgWarner 1345 transfer case and driveshafts > Fasteners",
+   "qty": null,
+   "size": "Not published for this truck",
+   "torque": "8–15 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S602",
+    "S508"
+   ],
+   "torqueRange": {
+    "min": 8,
+    "max": 15,
+    "unit": "ft-lb"
+   },
+   "notes": "The 1987 manual prints 8–15 ft-lb for the front driveshaft at the axle yoke without a thread. The general driveshaft table gives the same figure for 5/16-18 U-bolts, 17–26 for 3/8 and 30–40 for 7/16-20; which size this truck has is not stated. Count, and which ends use U-bolts, not found."
+  },
+  {
+   "id": "driveline.rear_shaft.u_bolt_nut",
+   "label": "Rear driveshaft U-bolt nuts",
+   "section": "Clutch, NP435 transmission, BorgWarner 1345 transfer case and driveshafts > Fasteners",
+   "qty": null,
+   "size": "Not published for this truck",
+   "torque": "8–15 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S206",
+    "S701",
+    "S603",
+    "S205",
+    "S508"
+   ],
+   "torqueRange": {
+    "min": 8,
+    "max": 15,
+    "unit": "ft-lb"
+   },
+   "notes": "Disputed: 8–15 ft-lb is the 1986 service data's row for the F-150 half-round flange; the axle section prints 7–15, Chilton 15 and Haynes 96–180 in-lb. 8–15 satisfies all four. The rear axle flange is the U-bolt type. Thread and count not found.",
+   "disputed": true
+  },
+  {
+   "id": "fuel.mid_tank.strap_front.bolt",
+   "label": "Midship tank front strap bolt and nuts",
+   "section": "Fuel system > Fasteners",
+   "qty": 2,
+   "size": "Thread not published. Hanger end: bolt N802253-S down through the bracket on the rail's top flange, with nut N620481-S. Free end: nut N620482-S.",
+   "torque": "Standard Grade 5/8 fastener torque by diameter",
+   "torqueStandard": true,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S314"
+   ],
+   "notes": "Count read from the 1985-on drawing for the 116 in wheelbase, which draws each strap with its own callouts: one bolt with its nut at the hanger and one nut at the free end."
+  },
+  {
+   "id": "fuel.mid_tank.strap_rear.bolt",
+   "label": "Midship tank rear strap bolt and nuts",
+   "section": "Fuel system > Fasteners",
+   "qty": 2,
+   "size": "Thread not published. Hanger end: bolt N802253-S down through the bracket on the rail's top flange, with nut N620481-S. Free end: nut N620482-S.",
+   "torque": "Standard Grade 5/8 fastener torque by diameter",
+   "torqueStandard": true,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S314"
+   ],
+   "notes": "Count read from the 1985-on drawing for the 116 in wheelbase, which draws each strap with its own callouts: one bolt with its nut at the hanger and one nut at the free end."
+  },
+  {
+   "id": "fuel.mid_tank.shield.bolt",
+   "label": "Midship tank shield fasteners",
+   "section": "Fuel system > Fasteners",
+   "qty": null,
+   "size": "Not published",
+   "torque": "Standard Grade 5/8 fastener torque by diameter",
+   "torqueStandard": true,
+   "order": "any",
+   "conf": "U",
+   "src": []
+  },
+  {
+   "id": "fuel.mid_tank.skid_plate.bolt",
+   "label": "Midship skid plate fasteners",
+   "section": "Fuel system > Fasteners",
+   "qty": null,
+   "size": "Not published",
+   "torque": "Standard Grade 5/8 fastener torque by diameter",
+   "torqueStandard": true,
+   "order": "any",
+   "conf": "U",
+   "src": []
+  },
+  {
+   "id": "fuel.mid_tank.filler.screw",
+   "label": "Filler pipe to body screws",
+   "section": "Fuel system > Fasteners",
+   "qty": 3,
+   "size": "No. 8-32 × 1/2 in pan head, cross recess, tapping",
+   "torque": "No published torque (tapping screw)",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "A",
+   "src": [
+    "S316"
+   ]
+  },
+  {
+   "id": "fuel.mid_tank.filler.clamp",
+   "label": "Filler hose clamps",
+   "section": "Fuel system > Fasteners",
+   "qty": 3,
+   "size": "Worm-drive clamp",
+   "torque": "No published torque (hose clamp)",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S316"
+   ],
+   "notes": "Count read from the drawing: one at the tank, two at the pipe joint."
+  },
+  {
+   "id": "fuel.aft_tank.strap_lh.bolt",
+   "label": "Aft tank left strap fasteners",
+   "section": "Fuel system > Fasteners",
+   "qty": null,
+   "size": "Thread not published. The catalog lists six hardware numbers for the aft tank as a whole (N801032-S, N605801-S, N801380-S, 385208-S, 34976-S, N620482-S) without assigning them to a joint.",
+   "torque": "Standard Grade 5/8 fastener torque by diameter",
+   "torqueStandard": true,
+   "order": "any",
+   "conf": "U",
+   "src": [
+    "S314"
+   ],
+   "notes": "Two straps over the top of the tank (count read from the drawing)."
+  },
+  {
+   "id": "fuel.aft_tank.strap_rh.bolt",
+   "label": "Aft tank right strap fasteners",
+   "section": "Fuel system > Fasteners",
+   "qty": null,
+   "size": "Thread not published. The catalog lists six hardware numbers for the aft tank as a whole (N801032-S, N605801-S, N801380-S, 385208-S, 34976-S, N620482-S) without assigning them to a joint.",
+   "torque": "Standard Grade 5/8 fastener torque by diameter",
+   "torqueStandard": true,
+   "order": "any",
+   "conf": "U",
+   "src": [
+    "S314"
+   ],
+   "notes": "Two straps over the top of the tank (count read from the drawing)."
+  },
+  {
+   "id": "fuel.aft_tank.skid_plate_lh.bolt",
+   "label": "Aft tank left skid plate fasteners",
+   "section": "Fuel system > Fasteners",
+   "qty": null,
+   "size": "Not published",
+   "torque": "Standard Grade 5/8 fastener torque by diameter",
+   "torqueStandard": true,
+   "order": "any",
+   "conf": "U",
+   "src": []
+  },
+  {
+   "id": "fuel.aft_tank.skid_plate_rh.bolt",
+   "label": "Aft tank right skid plate fasteners",
+   "section": "Fuel system > Fasteners",
+   "qty": null,
+   "size": "Not published",
+   "torque": "Standard Grade 5/8 fastener torque by diameter",
+   "torqueStandard": true,
+   "order": "any",
+   "conf": "U",
+   "src": []
+  },
+  {
+   "id": "fuel.aft_tank.filler.screw",
+   "label": "Filler pipe to body screws",
+   "section": "Fuel system > Fasteners",
+   "qty": 3,
+   "size": "No. 8-32 × 1/2 in pan head, cross recess, tapping",
+   "torque": "No published torque (tapping screw)",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "A",
+   "src": [
+    "S316"
+   ]
+  },
+  {
+   "id": "fuel.aft_tank.filler.clamp",
+   "label": "Filler hose clamps",
+   "section": "Fuel system > Fasteners",
+   "qty": 3,
+   "size": "Worm-drive clamp",
+   "torque": "No published torque (hose clamp)",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S316"
+   ]
+  },
+  {
+   "id": "fuel.selector_valve.bolt",
+   "label": "Selector valve to frame rail",
+   "section": "Fuel system > Fasteners",
+   "qty": null,
+   "size": "Ford N605905-S",
+   "torque": "Standard Grade 5/8 fastener torque by diameter",
+   "torqueStandard": true,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S314",
+    "S403"
+   ],
+   "notes": "The 1985–87 parts drawing shows one bolt; the 1986 wiring manual figure shows two. Count on the truck."
+  },
+  {
+   "id": "cooling.radiator.bolt",
+   "label": "Radiator ear to radiator support bolts, into clip nuts on the support",
+   "section": "Cooling system > Fasteners",
+   "qty": 2,
+   "size": "M8 × 1.25 × 38 mm hex, washer head (N606691-S in members' parts list; Ford's drawings print N606690), clip nut N801731-S2, through a rubber insulator and steel sleeve in each tank's ear",
+   "torque": "Standard Grade 5/8 fastener torque by diameter",
+   "torqueStandard": true,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S830",
+    "S828",
+    "S829"
+   ],
+   "notes": "One each side (members' text); Ford's 1985 drawing for the aluminium radiator shows one side only. The earlier mounting (1980–84 supports; copper radiator) used two brackets with four screws, 8–11 ft-lb (S828)."
+  },
+  {
+   "id": "cooling.fan_guard.screw",
+   "label": "Fan guard screws, into clip nuts",
+   "section": "Cooling system > Fasteners",
+   "qty": null,
+   "size": "Screw N606676-S2 with clip nut N800854-S2",
+   "torque": "5–8 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S828",
+    "S201"
+   ],
+   "torqueRange": {
+    "min": 5,
+    "max": 8,
+    "unit": "ft-lb"
+   },
+   "notes": "The 1985 manual's figure draws one screw at the guard's top strap and none at its second strap; count on the truck."
+  },
+  {
+   "id": "cooling.upper_hose.clamp",
+   "label": "Upper hose clamps",
+   "section": "Cooling system > Fasteners",
+   "qty": 2,
+   "size": "Hose clamp 8287",
+   "torque": "20–30 in-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S829",
+    "S828"
+   ],
+   "torqueRange": {
+    "min": 20,
+    "max": 30,
+    "unit": "in-lb"
+   },
+   "notes": "Ford's 1985 4.9L cooling drawing lists four radiator hose clamps in all; one at each end of each hose. Torque is in the 1985 manual."
+  },
+  {
+   "id": "cooling.lower_hose.clamp",
+   "label": "Lower hose clamps",
+   "section": "Cooling system > Fasteners",
+   "qty": 2,
+   "size": "Hose clamp 8287",
+   "torque": "20–30 in-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S829",
+    "S828"
+   ],
+   "torqueRange": {
+    "min": 20,
+    "max": 30,
+    "unit": "in-lb"
+   },
+   "notes": "As the upper hose."
+  },
+  {
+   "id": "cooling.recovery_bracket.screw",
+   "label": "Reservoir and bracket screws",
+   "section": "Cooling system > Fasteners",
+   "qty": null,
+   "size": "Ford N611057-S; thread not published",
+   "torque": "No published torque",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S220",
+    "S831"
+   ],
+   "notes": "Ford's drawing shows one screw at the bottle's upper ear and one at the bracket; whether the bracket has more cannot be told."
+  },
+  {
+   "id": "exhaust.inlet_pipe.flange_nut",
+   "label": "Inlet pipe to exhaust manifold nuts, with lockwashers",
+   "section": "Exhaust system",
+   "qty": 2,
+   "size": "7/16-14 nut on a stud",
+   "torque": "25–38 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S214",
+    "S201",
+    "S206"
+   ],
+   "torqueRange": {
+    "min": 25,
+    "max": 38,
+    "unit": "ft-lb"
+   },
+   "notes": "Count read from the factory drawing (two-ear flange). Tighten evenly and alternately. Chilton: 25–35."
+  },
+  {
+   "id": "exhaust.clamp_muffler.nut",
+   "label": "U-bolt clamp nuts",
+   "section": "Exhaust system",
+   "qty": 2,
+   "size": "3/8-16",
+   "torque": "30–45 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S201"
+   ],
+   "torqueRange": {
+    "min": 30,
+    "max": 45,
+    "unit": "ft-lb"
+   },
+   "notes": "Disputed: the 1980 figure prints 30–45; the same manual's table prints 30–90 for a pipe joint U-bolt and 10–15 for an outlet pipe clamp U-bolt. The row uses the figure's value, which also sits inside the table's pipe joint range. Count from the 1980 figure.",
+   "disputed": true
+  },
+  {
+   "id": "exhaust.hanger_muffler.screw",
+   "label": "Muffler hanger nuts and screws",
+   "section": "Exhaust system",
+   "qty": 4,
+   "size": "5/16-18 or 3/8-16",
+   "torque": "By thread, both in ft-lb: 12–17 (5/16-18) or 23–32 (3/8-16)",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "C",
+   "src": [
+    "S201",
+    "S214"
+   ],
+   "notes": "Disputed: those are the 1980 table's figures for bracket-to-frame screws; the 1980 figure prints 17–24 ft-lb for hanger and bracket screws without naming a thread. Count read from the catalog drawing's hanger view: two studs with nuts at the top (one of the two nuts is drawn) and two screws into the bracket on the muffler.",
+   "disputed": true
+  },
+  {
+   "id": "exhaust.hanger_rear.screw",
+   "label": "Rear hanger to frame screws",
+   "section": "Exhaust system",
+   "qty": null,
+   "size": "5/16-18 or 3/8-16",
+   "torque": "By thread, both in ft-lb: 12–17 (5/16-18) or 23–32 (3/8-16)",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S201",
+    "S214"
+   ],
+   "notes": "Disputed: as for the muffler hanger screws.",
+   "disputed": true
+  },
+  {
+   "id": "chassis.engine_bracket_lh.bolt",
+   "label": "Left engine support bracket to crossmember",
+   "section": "Frame, cab, front sheet metal and box > Frame",
+   "qty": null,
+   "size": "Not published",
+   "torque": "52–73 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S206",
+    "S201"
+   ],
+   "torqueRange": {
+    "min": 52,
+    "max": 73,
+    "unit": "ft-lb"
+   },
+   "notes": "Disputed: 52–73 on a low-resolution figure marked 1981–87, 48–64 in the 1980 manual. The row uses the figure that covers 1986.",
+   "disputed": true
+  },
+  {
+   "id": "chassis.engine_bracket_rh.bolt",
+   "label": "Right engine support bracket to crossmember",
+   "section": "Frame, cab, front sheet metal and box > Frame",
+   "qty": null,
+   "size": "Not published",
+   "torque": "52–73 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S206",
+    "S201"
+   ],
+   "torqueRange": {
+    "min": 52,
+    "max": 73,
+    "unit": "ft-lb"
+   },
+   "notes": "Disputed: 52–73 on a low-resolution figure marked 1981–87, 48–64 in the 1980 manual. The row uses the figure that covers 1986.",
+   "disputed": true
+  },
+  {
+   "id": "chassis.front_bar.bolt",
+   "label": "Front lower bar bolts and nuts",
+   "section": "Frame, cab, front sheet metal and box > Frame",
+   "qty": null,
+   "size": "Not published",
+   "torque": "Standard Grade 5/8 fastener torque by diameter",
+   "torqueStandard": true,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S813"
+   ]
+  },
+  {
+   "id": "body.cab.mount_bolt",
+   "label": "Cab mount bolts",
+   "section": "Frame, cab, front sheet metal and box > Cab, sheet metal and box",
+   "qty": 4,
+   "size": "Not published",
+   "torque": "50–70 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S803"
+   ],
+   "torqueRange": {
+    "min": 50,
+    "max": 70,
+    "unit": "ft-lb"
+   },
+   "notes": "One per mount: two front, two rear. Mount surfaces must be free of any lubricant."
+  },
+  {
+   "id": "body.radiator_support.mount_bolt",
+   "label": "Radiator support mount bolt and nut",
+   "section": "Frame, cab, front sheet metal and box > Cab, sheet metal and box",
+   "qty": 2,
+   "size": "Not published",
+   "torque": "Disputed, all in ft-lb: nut 35–50 and bolt 55–70 on the 1985 figure; 30–35 in the 1980 cooling table",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S803",
+    "S201"
+   ],
+   "notes": "One per side. The 1985 figure prints both of its values for the one mount; the 1980 table's row is for radiator support insulator bolts. Shim to a 32.2 mm stack height.",
+   "disputed": true
+  },
+  {
+   "id": "body.grille.screw",
+   "label": "Grille insert screws",
+   "section": "Frame, cab, front sheet metal and box > Cab, sheet metal and box",
+   "qty": 8,
+   "size": "Ford 56904-S43B; thread not published",
+   "torque": "1.5–2.9 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S803"
+   ],
+   "torqueRange": {
+    "min": 1.5,
+    "max": 2.9,
+    "unit": "ft-lb"
+   },
+   "notes": "One at the hood latch brace, two each side, three along the top. Printed as 2–4 N·m (1.5–2.9 ft-lb), about 18–35 in-lb."
+  },
+  {
+   "id": "body.grille_moulding_upper.screw",
+   "label": "Upper grille moulding screws",
+   "section": "Frame, cab, front sheet metal and box > Cab, sheet metal and box",
+   "qty": 3,
+   "size": "Not published",
+   "torque": "No published torque (trim screw)",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S803"
+   ],
+   "notes": "Headlamp doors come off first."
+  },
+  {
+   "id": "body.hood_latch.screw",
+   "label": "Hood latch screws",
+   "section": "Frame, cab, front sheet metal and box > Cab, sheet metal and box",
+   "qty": 2,
+   "size": "Ford N611056-S36; thread not published",
+   "torque": "Standard Grade 5/8 fastener torque by diameter",
+   "torqueStandard": true,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S804"
+   ]
+  },
+  {
+   "id": "body.hood_latch_brace.screw",
+   "label": "Hood latch support and brace screws",
+   "section": "Frame, cab, front sheet metal and box > Cab, sheet metal and box",
+   "qty": null,
+   "size": "Ford N606675-S2 screw and washer; thread not published",
+   "torque": "7–10 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S803"
+   ],
+   "torqueRange": {
+    "min": 7,
+    "max": 10,
+    "unit": "ft-lb"
+   },
+   "notes": "Printed at two places on the grille and hood latch figure."
+  },
+  {
+   "id": "body.hood.hinge_bolt",
+   "label": "Hood to hinge bolts",
+   "section": "Frame, cab, front sheet metal and box > Cab, sheet metal and box",
+   "qty": null,
+   "size": "Not published",
+   "torque": "Standard Grade 5/8 fastener torque by diameter",
+   "torqueStandard": true,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S804"
+   ]
+  },
+  {
+   "id": "body.hood.link_bolt",
+   "label": "Hood link to hood bolts",
+   "section": "Frame, cab, front sheet metal and box > Cab, sheet metal and box",
+   "qty": 2,
+   "size": "Ford N606689-S2; thread not published",
+   "torque": "Standard Grade 5/8 fastener torque by diameter",
+   "torqueStandard": true,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S804"
+   ],
+   "notes": "One per link: the text has \"two link assembly bolts\" for the hood and the figure draws one at each link's top. Each link's lower end is held to the fender by one more bolt and washer (drawn, not counted here)."
+  },
+  {
+   "id": "body.fender_lh.support_bolt",
+   "label": "Left fender to radiator support",
+   "section": "Frame, cab, front sheet metal and box > Cab, sheet metal and box",
+   "qty": null,
+   "size": "Not published",
+   "torque": "7–10 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S803"
+   ],
+   "torqueRange": {
+    "min": 7,
+    "max": 10,
+    "unit": "ft-lb"
+   },
+   "notes": "Upper and lower."
+  },
+  {
+   "id": "body.fender_rh.support_bolt",
+   "label": "Right fender to radiator support",
+   "section": "Frame, cab, front sheet metal and box > Cab, sheet metal and box",
+   "qty": null,
+   "size": "Not published",
+   "torque": "7–10 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S803"
+   ],
+   "torqueRange": {
+    "min": 7,
+    "max": 10,
+    "unit": "ft-lb"
+   },
+   "notes": "Upper and lower."
+  },
+  {
+   "id": "body.fender_lh.cab_bolt",
+   "label": "Left fender rear lower end to cab corner",
+   "section": "Frame, cab, front sheet metal and box > Cab, sheet metal and box",
+   "qty": 1,
+   "size": "Ford N606703-S36B; thread not published",
+   "torque": "34–51 ft-lb",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "B",
+   "src": [
+    "S803"
+   ],
+   "torqueRange": {
+    "min": 34,
+    "max": 51,
+    "unit": "ft-lb"
+   },
+   "notes": "The figure's torque is matched to this bolt by its leader line."
+  },
+  {
+   "id": "body.fender_rh.cab_bolt",
+   "label": "Right fender rear lower end to cab corner",
+   "section": "Frame, cab, front sheet metal and box > Cab, sheet metal and box",
+   "qty": 1,
+   "size": "Ford N606703-S36B; thread not published",
+   "torque": "34–51 ft-lb",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "B",
+   "src": [
+    "S803"
+   ],
+   "torqueRange": {
+    "min": 34,
+    "max": 51,
+    "unit": "ft-lb"
+   },
+   "notes": "The figure's torque is matched to this bolt by its leader line."
+  },
+  {
+   "id": "body.fender_lh.cowl_screw",
+   "label": "Left fender rear lower end to cowl, from inside the cab",
+   "section": "Frame, cab, front sheet metal and box > Cab, sheet metal and box",
+   "qty": 1,
+   "size": "Not published",
+   "torque": "Standard Grade 5/8 fastener torque by diameter",
+   "torqueStandard": true,
+   "order": "single",
+   "conf": "B",
+   "src": [
+    "S803"
+   ]
+  },
+  {
+   "id": "body.fender_rh.cowl_screw",
+   "label": "Right fender rear lower end to cowl, from inside the cab",
+   "section": "Frame, cab, front sheet metal and box > Cab, sheet metal and box",
+   "qty": 1,
+   "size": "Not published",
+   "torque": "Standard Grade 5/8 fastener torque by diameter",
+   "torqueStandard": true,
+   "order": "single",
+   "conf": "B",
+   "src": [
+    "S803"
+   ]
+  },
+  {
+   "id": "body.fender_lh.cowl_bolt",
+   "label": "Left fender top rear edge to cowl extension, with shims",
+   "section": "Frame, cab, front sheet metal and box > Cab, sheet metal and box",
+   "qty": null,
+   "size": "Ford N606689-S36 with nut N801107-S100; thread not published",
+   "torque": "17–25 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S803"
+   ],
+   "torqueRange": {
+    "min": 17,
+    "max": 25,
+    "unit": "ft-lb"
+   },
+   "notes": "Matched to this joint by the figure's leader lines; treat as probable."
+  },
+  {
+   "id": "body.fender_rh.cowl_bolt",
+   "label": "Right fender top rear edge to cowl extension, with shims",
+   "section": "Frame, cab, front sheet metal and box > Cab, sheet metal and box",
+   "qty": null,
+   "size": "Ford N606689-S36 with nut N801107-S100; thread not published",
+   "torque": "17–25 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S803"
+   ],
+   "torqueRange": {
+    "min": 17,
+    "max": 25,
+    "unit": "ft-lb"
+   },
+   "notes": "Matched to this joint by the figure's leader lines; treat as probable."
+  },
+  {
+   "id": "body.fender_lh.apron_bolt",
+   "label": "Left fender to apron, along the top and round the wheel opening",
+   "section": "Frame, cab, front sheet metal and box > Cab, sheet metal and box",
+   "qty": null,
+   "size": "Not published",
+   "torque": "Standard Grade 5/8 fastener torque by diameter",
+   "torqueStandard": true,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S803"
+   ],
+   "notes": "Sealer along the top of the apron."
+  },
+  {
+   "id": "body.fender_rh.apron_bolt",
+   "label": "Right fender to apron, along the top and round the wheel opening",
+   "section": "Frame, cab, front sheet metal and box > Cab, sheet metal and box",
+   "qty": null,
+   "size": "Not published",
+   "torque": "Standard Grade 5/8 fastener torque by diameter",
+   "torqueStandard": true,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S803"
+   ],
+   "notes": "Sealer along the top of the apron."
+  },
+  {
+   "id": "body.bumper_front.bolt",
+   "label": "Front bumper to frame bolts",
+   "section": "Frame, cab, front sheet metal and box > Cab, sheet metal and box",
+   "qty": 4,
+   "size": "Torx T55 bumper bolts with nut N621945-S2",
+   "torque": "17–23 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S803"
+   ],
+   "torqueRange": {
+    "min": 17,
+    "max": 23,
+    "unit": "ft-lb"
+   },
+   "notes": "Two at each frame horn, counted on the bumper figure."
+  },
+  {
+   "id": "body.box.bolt",
+   "label": "Pickup box to frame bolts",
+   "section": "Frame, cab, front sheet metal and box > Cab, sheet metal and box",
+   "qty": 6,
+   "size": "Step bolt 1/2-13 × 3-3/4 in with lock nut (Ford catalog, Styleside)",
+   "torque": "Standard Grade 5/8 fastener torque by diameter",
+   "torqueStandard": true,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S815",
+    "S820"
+   ],
+   "notes": "Three each side for the short Styleside box in 1985–86: a table of owners' measurements on the hosting site, which agrees with the 1985-on drawing's three positions a side. Forum posts say six or eight. No factory torque; a forum quotes 40–70 ft-lb (C)."
+  },
+  {
+   "id": "body.tailgate_latch_lh.screw",
+   "label": "Left tailgate latch screws",
+   "section": "Frame, cab, front sheet metal and box > Cab, sheet metal and box",
+   "qty": 2,
+   "size": "Not published",
+   "torque": "17–25 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S809"
+   ],
+   "torqueRange": {
+    "min": 17,
+    "max": 25,
+    "unit": "ft-lb"
+   }
+  },
+  {
+   "id": "body.tailgate_latch_rh.screw",
+   "label": "Right tailgate latch screws",
+   "section": "Frame, cab, front sheet metal and box > Cab, sheet metal and box",
+   "qty": 2,
+   "size": "Not published",
+   "torque": "17–25 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S809"
+   ],
+   "torqueRange": {
+    "min": 17,
+    "max": 25,
+    "unit": "ft-lb"
+   }
+  },
+  {
+   "id": "body.tailgate_handle.screw",
+   "label": "Tailgate handle screws",
+   "section": "Frame, cab, front sheet metal and box > Cab, sheet metal and box",
+   "qty": 3,
+   "size": "Not published",
+   "torque": "7–10 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S809"
+   ],
+   "torqueRange": {
+    "min": 7,
+    "max": 10,
+    "unit": "ft-lb"
+   }
+  },
+  {
+   "id": "body.tailgate_latch_bracket.screw",
+   "label": "Latch bracket to tailgate screws",
+   "section": "Frame, cab, front sheet metal and box > Cab, sheet metal and box",
+   "qty": 2,
+   "size": "Not published",
+   "torque": "17–25 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S809"
+   ],
+   "torqueRange": {
+    "min": 17,
+    "max": 25,
+    "unit": "ft-lb"
+   },
+   "notes": "Reached after the handle is off."
+  },
+  {
+   "id": "body.door_lh.hinge_screw",
+   "label": "Left door hinge to pillar screws",
+   "section": "Frame, cab, front sheet metal and box > Cab, sheet metal and box",
+   "qty": 6,
+   "size": "Ford 388053; thread not published",
+   "torque": "14–24 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S810"
+   ],
+   "torqueRange": {
+    "min": 14,
+    "max": 24,
+    "unit": "ft-lb"
+   },
+   "notes": "Two hinges a door, three screws each into the pillar, counted on the hinge figure. The screws from each hinge into the door are not countable on that figure and are not modelled."
+  },
+  {
+   "id": "body.door_rh.hinge_screw",
+   "label": "Right door hinge to pillar screws",
+   "section": "Frame, cab, front sheet metal and box > Cab, sheet metal and box",
+   "qty": 6,
+   "size": "Ford 388053; thread not published",
+   "torque": "14–24 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S810"
+   ],
+   "torqueRange": {
+    "min": 14,
+    "max": 24,
+    "unit": "ft-lb"
+   },
+   "notes": "Two hinges a door, three screws each into the pillar, counted on the hinge figure. The screws from each hinge into the door are not countable on that figure and are not modelled."
+  },
+  {
+   "id": "body.seat.track_bolt",
+   "label": "Seat track to floor bolts",
+   "section": "Frame, cab, front sheet metal and box > Cab, sheet metal and box",
+   "qty": 4,
+   "size": "Ford N605920-S on one track, 384871-S on the other; threads not published",
+   "torque": "Standard Grade 5/8 fastener torque by diameter",
+   "torqueStandard": true,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S816"
+   ],
+   "notes": "Two per track, one at each end, counted on the catalog's seat track drawing."
+  },
+  {
+   "id": "brakes.master_cylinder.nut",
+   "label": "Master cylinder to booster nuts",
+   "section": "Brake hydraulics",
+   "qty": 2,
+   "size": "On two studs; size not published",
+   "torque": "13–25 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S805",
+    "S806"
+   ],
+   "torqueRange": {
+    "min": 13,
+    "max": 25,
+    "unit": "ft-lb"
+   },
+   "notes": "Check the booster push rod length first."
+  },
+  {
+   "id": "brakes.booster.nut",
+   "label": "Booster to dash and pedal support nuts",
+   "section": "Brake hydraulics",
+   "qty": null,
+   "size": "Not published",
+   "torque": "13–25 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S805",
+    "S806"
+   ],
+   "torqueRange": {
+    "min": 13,
+    "max": 25,
+    "unit": "ft-lb"
+   },
+   "notes": "Reached from inside the cab."
+  },
+  {
+   "id": "brakes.combination_valve.screw",
+   "label": "Combination valve to bracket screw",
+   "section": "Brake hydraulics",
+   "qty": null,
+   "size": "Not published",
+   "torque": "14–19 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S805"
+   ],
+   "torqueRange": {
+    "min": 14,
+    "max": 19,
+    "unit": "ft-lb"
+   },
+   "notes": "The text is singular on installation and plural on removal."
+  },
+  {
+   "id": "brakes.combination_valve.tube_nut",
+   "label": "Brake tube nuts at the valve",
+   "section": "Brake hydraulics",
+   "qty": 5,
+   "size": "Not published",
+   "torque": "No published torque (tube nut)",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S805"
+   ],
+   "notes": "The manual says only to tighten the tube nuts securely."
+  },
+  {
+   "id": "brakes.valve_bracket.bolt",
+   "label": "Valve bracket to frame bolt and nut",
+   "section": "Brake hydraulics",
+   "qty": null,
+   "size": "Not published",
+   "torque": "28–36 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S805"
+   ],
+   "torqueRange": {
+    "min": 28,
+    "max": 36,
+    "unit": "ft-lb"
+   }
+  },
+  {
+   "id": "brakes.pedal.shaft_nut",
+   "label": "Brake pedal shaft nut, manual transmission",
+   "section": "Brake hydraulics",
+   "qty": 1,
+   "size": "Not published",
+   "torque": "21–30 ft-lb",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "B",
+   "src": [
+    "S805"
+   ],
+   "torqueRange": {
+    "min": 21,
+    "max": 30,
+    "unit": "ft-lb"
+   }
+  },
+  {
+   "id": "steering.gear.bolt",
+   "label": "Steering gear to frame bolts",
+   "section": "Steering gear and column",
+   "qty": 3,
+   "size": "Not published",
+   "torque": "54–66 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S807",
+    "S602",
+    "S603",
+    "S821",
+    "S813"
+   ],
+   "torqueRange": {
+    "min": 54,
+    "max": 66,
+    "unit": "ft-lb"
+   },
+   "notes": "Disputed: 54–66 is the 1985 and 1987 factory figure; Chilton's 1981–86 row prints 65–75. The row uses the factory figure; 65 ft-lb is the one value inside both. Count: replacement gears for this truck have three mounting holes, and Ford's frame drawing shows three bosses on the left rail.",
+   "disputed": true
+  },
+  {
+   "id": "steering.pitman_arm.nut",
+   "label": "Pitman arm nut and washer",
+   "section": "Steering gear and column",
+   "qty": 1,
+   "size": "Not published",
+   "torque": "170–230 ft-lb",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "A",
+   "src": [
+    "S807",
+    "S602",
+    "S603"
+   ],
+   "torqueRange": {
+    "min": 170,
+    "max": 230,
+    "unit": "ft-lb"
+   },
+   "notes": "Disputed: the text, the drawing and Chilton print 170–230; one specification table in the same section prints 190–230 beside the same metric figure. The row uses 170–230. Wheels straight ahead. The arm needs a puller.",
+   "disputed": true
+  },
+  {
+   "id": "steering.flex_coupling.bolt",
+   "label": "Flex coupling to gear input shaft bolt",
+   "section": "Steering gear and column",
+   "qty": 1,
+   "size": "Not published",
+   "torque": "28–34 ft-lb",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "A",
+   "src": [
+    "S807",
+    "S808",
+    "S602"
+   ],
+   "torqueRange": {
+    "min": 28,
+    "max": 34,
+    "unit": "ft-lb"
+   },
+   "notes": "Disputed: 25–34 in the steering gear section, 28–35 in the column section. 28–34 satisfies both. Align the flats.",
+   "disputed": true
+  },
+  {
+   "id": "steering.intermediate_shaft.coupling_nut",
+   "label": "Intermediate shaft to flex coupling nuts",
+   "section": "Steering gear and column",
+   "qty": null,
+   "size": "Not published",
+   "torque": "17–21 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S808"
+   ],
+   "torqueRange": {
+    "min": 17,
+    "max": 21,
+    "unit": "ft-lb"
+   },
+   "notes": "Large and small pins match large and small cutouts."
+  },
+  {
+   "id": "steering.intermediate_shaft.column_bolt",
+   "label": "Intermediate shaft to column bolt and nut",
+   "section": "Steering gear and column",
+   "qty": 1,
+   "size": "Square-shouldered bolt",
+   "torque": "45–59 ft-lb",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "B",
+   "src": [
+    "S808"
+   ],
+   "torqueRange": {
+    "min": 45,
+    "max": 59,
+    "unit": "ft-lb"
+   }
+  },
+  {
+   "id": "steering.intermediate_shaft.pot_joint_nut",
+   "label": "Intermediate shaft pot joint nut",
+   "section": "Steering gear and column",
+   "qty": null,
+   "size": "Ford 801206; thread not published",
+   "torque": "35–50 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S808"
+   ],
+   "torqueRange": {
+    "min": 35,
+    "max": 50,
+    "unit": "ft-lb"
+   },
+   "notes": "The table's line reads \"pot joint to steering shaft and flex coupling nut\"; how it relates to the two rows above is not clear from the section."
+  },
+  {
+   "id": "steering.column.support_bolt",
+   "label": "Column support bracket to pedal support bolts",
+   "section": "Steering gear and column",
+   "qty": 2,
+   "size": "Ford 56341; thread not published",
+   "torque": "19–27 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S808"
+   ],
+   "torqueRange": {
+    "min": 19,
+    "max": 27,
+    "unit": "ft-lb"
+   }
+  },
+  {
+   "id": "steering.column.bracket_nut",
+   "label": "Column support bracket to column nuts",
+   "section": "Steering gear and column",
+   "qty": null,
+   "size": "Ford 383481; thread not published",
+   "torque": "13–38 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S808"
+   ],
+   "torqueRange": {
+    "min": 13,
+    "max": 38,
+    "unit": "ft-lb"
+   },
+   "notes": "Turn signal wiring goes on the outboard side of the column."
+  },
+  {
+   "id": "steering.column.cover_plate_screw",
+   "label": "Floor opening cover plate screws",
+   "section": "Steering gear and column",
+   "qty": null,
+   "size": "Not published",
+   "torque": "6–10 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S808"
+   ],
+   "torqueRange": {
+    "min": 6,
+    "max": 10,
+    "unit": "ft-lb"
+   },
+   "notes": "The clamp bolt is 8–18 ft-lb."
+  },
+  {
+   "id": "steering.wheel.nut",
+   "label": "Steering wheel nut",
+   "section": "Steering gear and column",
+   "qty": 1,
+   "size": "Not published",
+   "torque": "30–42 ft-lb",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "B",
+   "src": [
+    "S808"
+   ],
+   "torqueRange": {
+    "min": 30,
+    "max": 42,
+    "unit": "ft-lb"
+   },
+   "notes": "Use a puller; do not hammer."
+  },
+  {
+   "id": "steering.horn_pad.screw",
+   "label": "Horn pad screws",
+   "section": "Steering gear and column",
+   "qty": null,
+   "size": "Not published",
+   "torque": "7–11 in-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S808"
+   ],
+   "torqueRange": {
+    "min": 7,
+    "max": 11,
+    "unit": "in-lb"
+   },
+   "notes": "One under each steering wheel spoke."
+  },
+  {
+   "id": "steering.pressure_hose.gear_nut",
+   "label": "Pressure hose fitting at the gear",
+   "section": "Steering gear and column",
+   "qty": 1,
+   "size": "Not published",
+   "torque": "16–25 ft-lb",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "B",
+   "src": [
+    "S807",
+    "S202"
+   ],
+   "torqueRange": {
+    "min": 16,
+    "max": 25,
+    "unit": "ft-lb"
+   },
+   "notes": "Disputed: 16–25 in the 1985 gear section, 14–29 in the 1980 pump table. 16–25 satisfies both.",
+   "disputed": true
+  },
+  {
+   "id": "steering.pressure_hose.pump_nut",
+   "label": "Pressure hose tube nut at the pump",
+   "section": "Steering gear and column",
+   "qty": 1,
+   "size": "Tube nut; use a tube-nut wrench",
+   "torque": "10–15 ft-lb",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "B",
+   "src": [
+    "S202"
+   ],
+   "torqueRange": {
+    "min": 10,
+    "max": 15,
+    "unit": "ft-lb"
+   },
+   "notes": "1980 factory table."
+  },
+  {
+   "id": "steering.return_hose.gear_nut",
+   "label": "Return hose fitting at the gear",
+   "section": "Steering gear and column",
+   "qty": 1,
+   "size": "Not published",
+   "torque": "25–32 ft-lb",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "B",
+   "src": [
+    "S807",
+    "S202"
+   ],
+   "torqueRange": {
+    "min": 25,
+    "max": 32,
+    "unit": "ft-lb"
+   },
+   "notes": "Disputed: 25–34 in the 1985 gear section, 17–32 in the 1980 pump table. 25–32 satisfies both.",
+   "disputed": true
+  },
+  {
+   "id": "steering.return_hose.clamp",
+   "label": "Return hose clamp at the pump",
+   "section": "Steering gear and column",
+   "qty": 1,
+   "size": "Hose clamp",
+   "torque": "12–24 in-lb",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "B",
+   "src": [
+    "S202",
+    "S807"
+   ],
+   "torqueRange": {
+    "min": 12,
+    "max": 24,
+    "unit": "in-lb"
+   }
+  },
+  {
+   "id": "elec.ign_module.screw",
+   "label": "Ignition module to fender well",
+   "section": "Electrical: ignition, charging, starting, tank selector > Fasteners",
+   "qty": null,
+   "size": "Not published",
+   "torque": "Standard Grade 5/8 fastener torque by diameter",
+   "torqueStandard": true,
+   "order": "any",
+   "conf": "U",
+   "src": [],
+   "notes": "Count on the truck."
+  },
+  {
+   "id": "elec.starter_relay.screw",
+   "label": "Starter relay to fender apron",
+   "section": "Electrical: ignition, charging, starting, tank selector > Fasteners",
+   "qty": null,
+   "size": "Self-tapping screws through the relay bracket",
+   "torque": "No published torque (tapping screw)",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S415",
+    "S401"
+   ],
+   "notes": "Count not printed. The relay grounds through its bracket; the wiring manual says to make sure the brackets are grounded tightly."
+  },
+  {
+   "id": "elec.battery_clamp.nut",
+   "label": "Battery hold-down nuts",
+   "section": "Electrical: ignition, charging, starting, tank selector > Fasteners",
+   "qty": null,
+   "size": "Ford 55734-S, on hook-ended bolts",
+   "torque": "No published torque (battery hold-down)",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S219"
+   ],
+   "notes": "Count not printed."
+  },
+  {
+   "id": "elec.battery_tray.screw",
+   "label": "Battery tray and support brace to fender screws",
+   "section": "Electrical: ignition, charging, starting, tank selector > Fasteners",
+   "qty": null,
+   "size": "Ford N606677-S2 screw and washer; thread not published",
+   "torque": "8–11 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S803"
+   ],
+   "torqueRange": {
+    "min": 8,
+    "max": 11,
+    "unit": "ft-lb"
+   },
+   "notes": "The same view prints 20–40 in-lb for a nut and washer without saying which joint it serves."
+  },
+  {
+   "id": "elec.selector_switch.nut",
+   "label": "Selector switch to instrument panel nut",
+   "section": "Electrical: ignition, charging, starting, tank selector > Fasteners",
+   "qty": 1,
+   "size": "1/2-28",
+   "torque": "No published torque (panel nut)",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "A",
+   "src": [
+    "S311"
+   ]
+  },
+  {
+   "id": "elec.selector_switch.screw",
+   "label": "Selector switch retainer screw",
+   "section": "Electrical: ignition, charging, starting, tank selector > Fasteners",
+   "qty": 1,
+   "size": "No. 8-18 × 3/4 in pan head, cross recess, tapping",
+   "torque": "No published torque (tapping screw)",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "A",
+   "src": [
+    "S311"
+   ]
+  }
+ ],
+ "torqueSpecs": {
+  "threadedParts": [],
+  "sequences": {}
+ },
+ "wiringCircuits": {
+  "wires": [
+   {
+    "id": "elec.tfi.w20",
+    "circuit": "Factory ignition",
+    "from": "Splice S305 (hot in RUN and START)",
+    "to": "TFI module terminal 3",
+    "color": "W/LB",
+    "cktNo": "20",
+    "function": "Module run power",
+    "conf": "A",
+    "src": [
+     "S401"
+    ],
+    "base": "W",
+    "stripe": "LB"
+   },
+   {
+    "id": "elec.tfi.w20_coil",
+    "circuit": "Factory ignition",
+    "from": "Splice S305",
+    "to": "Coil BATT terminal",
+    "color": "W/LB",
+    "cktNo": "20",
+    "function": "Coil feed, full battery voltage",
+    "conf": "A",
+    "src": [
+     "S401"
+    ],
+    "base": "W",
+    "stripe": "LB"
+   },
+   {
+    "id": "elec.tfi.w32",
+    "circuit": "Factory ignition",
+    "from": "Connector C321",
+    "to": "TFI module terminal 4",
+    "color": "R/LB",
+    "cktNo": "32",
+    "function": "Start signal",
+    "conf": "A",
+    "src": [
+     "S401"
+    ],
+    "base": "R",
+    "stripe": "LB"
+   },
+   {
+    "id": "elec.tfi.w11",
+    "circuit": "Factory ignition",
+    "from": "TFI module terminal 2",
+    "to": "Coil TACH terminal, via splice S256",
+    "color": "DG/Y",
+    "cktNo": "11",
+    "function": "Coil primary switching",
+    "conf": "A",
+    "src": [
+     "S401",
+     "S426"
+    ],
+    "base": "DG",
+    "stripe": "Y"
+   },
+   {
+    "id": "elec.tfi.w57",
+    "circuit": "Factory ignition",
+    "from": "TFI module terminal 1",
+    "to": "Engine computer pin 16",
+    "color": "BK",
+    "cktNo": "57",
+    "function": "Ignition ground",
+    "conf": "A",
+    "src": [
+     "S401",
+     "S426"
+    ],
+    "base": "BK"
+   },
+   {
+    "id": "elec.tfi.w324",
+    "circuit": "Factory ignition",
+    "from": "Engine computer pin 36, via connector C170",
+    "to": "TFI module terminal 5",
+    "color": "Y/LG",
+    "cktNo": "324",
+    "function": "SPOUT: the computer's spark signal",
+    "conf": "A",
+    "src": [
+     "S426"
+    ],
+    "base": "Y",
+    "stripe": "LG"
+   },
+   {
+    "id": "elec.tfi.w349",
+    "circuit": "Factory ignition",
+    "from": "TFI module terminal 6",
+    "to": "Engine computer pin 56",
+    "color": "DB",
+    "cktNo": "349",
+    "function": "PIP: the distributor's signal to the computer",
+    "conf": "A",
+    "src": [
+     "S426"
+    ],
+    "base": "DB"
+   },
+   {
+    "id": "elec.fbc.w361",
+    "circuit": "Feedback carburetor",
+    "from": "EEC power relay, via splice S271",
+    "to": "Mixture solenoid",
+    "color": "R",
+    "cktNo": "361",
+    "function": "Solenoid feed",
+    "conf": "A",
+    "src": [
+     "S426"
+    ],
+    "base": "R"
+   },
+   {
+    "id": "elec.fbc.w97",
+    "circuit": "Feedback carburetor",
+    "from": "Mixture solenoid",
+    "to": "Engine computer pin 58",
+    "color": "T/LG",
+    "cktNo": "97",
+    "function": "Solenoid control",
+    "conf": "A",
+    "src": [
+     "S426"
+    ],
+    "base": "T",
+    "stripe": "LG"
+   },
+   {
+    "id": "elec.fbc.w351",
+    "circuit": "Feedback carburetor",
+    "from": "Engine computer pin 26, via splice S277",
+    "to": "Throttle position sensor",
+    "color": "O/W",
+    "cktNo": "351",
+    "function": "Sensor reference",
+    "conf": "A",
+    "src": [
+     "S426"
+    ],
+    "base": "O",
+    "stripe": "W"
+   },
+   {
+    "id": "elec.fbc.w355",
+    "circuit": "Feedback carburetor",
+    "from": "Throttle position sensor",
+    "to": "Engine computer pin 47",
+    "color": "DG/LG",
+    "cktNo": "355",
+    "function": "Sensor signal",
+    "conf": "A",
+    "src": [
+     "S426"
+    ],
+    "base": "DG",
+    "stripe": "LG"
+   },
+   {
+    "id": "elec.fbc.w359",
+    "circuit": "Feedback carburetor",
+    "from": "Throttle position sensor and idle motor",
+    "to": "Engine computer pin 46, via splice S276",
+    "color": "BK/W",
+    "cktNo": "359",
+    "function": "Sensor return",
+    "conf": "A",
+    "src": [
+     "S426"
+    ],
+    "base": "BK",
+    "stripe": "W"
+   },
+   {
+    "id": "elec.fbc.w95",
+    "circuit": "Feedback carburetor",
+    "from": "Idle motor",
+    "to": "Engine computer pin 41",
+    "color": "T/R",
+    "cktNo": "95",
+    "function": "Idle motor (functions disputed)",
+    "conf": "A",
+    "src": [
+     "S426"
+    ],
+    "base": "T",
+    "stripe": "R"
+   },
+   {
+    "id": "elec.fbc.w96",
+    "circuit": "Feedback carburetor",
+    "from": "Idle motor",
+    "to": "Engine computer pin 21",
+    "color": "T/O",
+    "cktNo": "96",
+    "function": "Idle motor (functions disputed)",
+    "conf": "A",
+    "src": [
+     "S426"
+    ],
+    "base": "T",
+    "stripe": "O"
+   },
+   {
+    "id": "elec.fbc.w98",
+    "circuit": "Feedback carburetor",
+    "from": "Idle motor",
+    "to": "Engine computer pin 28",
+    "color": "T/LB",
+    "cktNo": "98",
+    "function": "Idle motor (functions disputed)",
+    "conf": "A",
+    "src": [
+     "S426"
+    ],
+    "base": "T",
+    "stripe": "LB"
+   },
+   {
+    "id": "elec.ign.module_white",
+    "circuit": "Ignition module pigtail",
+    "from": "Ignition module",
+    "to": "Connector C321",
+    "color": "W",
+    "cktNo": "32",
+    "function": "Start signal into the module. Mates with the red / light blue harness wire.",
+    "conf": "A",
+    "src": [
+     "S401",
+     "S407"
+    ],
+    "base": "W"
+   },
+   {
+    "id": "elec.ign.module_red",
+    "circuit": "Ignition module pigtail",
+    "from": "Ignition module",
+    "to": "Connector C321",
+    "color": "R",
+    "cktNo": "20",
+    "function": "Run power into the module. Mates with the white / light blue harness wire.",
+    "conf": "A",
+    "src": [
+     "S401",
+     "S407"
+    ],
+    "base": "R"
+   },
+   {
+    "id": "elec.ign.module_orange",
+    "circuit": "Ignition module pigtail",
+    "from": "Ignition module",
+    "to": "Connector C323",
+    "color": "O",
+    "cktNo": "144",
+    "function": "Pickup signal",
+    "conf": "A",
+    "src": [
+     "S401",
+     "S407"
+    ],
+    "base": "O"
+   },
+   {
+    "id": "elec.ign.module_purple",
+    "circuit": "Ignition module pigtail",
+    "from": "Ignition module",
+    "to": "Connector C323",
+    "color": "P",
+    "cktNo": "147",
+    "function": "Pickup signal",
+    "conf": "A",
+    "src": [
+     "S401",
+     "S407"
+    ],
+    "base": "P"
+   },
+   {
+    "id": "elec.ign.module_black",
+    "circuit": "Ignition module pigtail",
+    "from": "Ignition module",
+    "to": "Connector C323",
+    "color": "BK/LG",
+    "cktNo": "60",
+    "function": "Module ground. Printed BK/LG at the module in the 1981 and 1986 manuals; plain BK in the 1980 manual and in specialist write-ups. Look at the module.",
+    "conf": "B",
+    "src": [
+     "S401",
+     "S407",
+     "S411",
+     "S420"
+    ],
+    "base": "BK",
+    "stripe": "LG"
+   },
+   {
+    "id": "elec.ign.module_green",
+    "circuit": "Ignition module pigtail",
+    "from": "Ignition module",
+    "to": "Connector C323",
+    "color": "DG",
+    "cktNo": "11",
+    "function": "Coil switching output",
+    "conf": "A",
+    "src": [
+     "S401",
+     "S407"
+    ],
+    "base": "DG"
+   },
+   {
+    "id": "elec.ign.w20",
+    "circuit": "Ignition",
+    "from": "Ignition switch I1 (RUN), via splice 401",
+    "to": "Connector C321",
+    "color": "W/LB",
+    "cktNo": "20",
+    "function": "Module run power",
+    "conf": "A",
+    "src": [
+     "S401",
+     "S407"
+    ],
+    "base": "W",
+    "stripe": "LB"
+   },
+   {
+    "id": "elec.ign.w32",
+    "circuit": "Ignition",
+    "from": "Circuit 32 after connector C121",
+    "to": "Connector C321",
+    "color": "R/LB",
+    "cktNo": "32",
+    "function": "Start signal to the module",
+    "conf": "A",
+    "src": [
+     "S401",
+     "S407"
+    ],
+    "base": "R",
+    "stripe": "LB"
+   },
+   {
+    "id": "elec.ign.w144",
+    "circuit": "Ignition",
+    "from": "Connector C323",
+    "to": "Distributor connector C322",
+    "color": "O/Y",
+    "cktNo": "144",
+    "function": "Pickup signal",
+    "conf": "B",
+    "src": [
+     "S401",
+     "S407"
+    ],
+    "base": "O",
+    "stripe": "Y"
+   },
+   {
+    "id": "elec.ign.w147",
+    "circuit": "Ignition",
+    "from": "Connector C323",
+    "to": "Distributor connector C322",
+    "color": "P/LB",
+    "cktNo": "147",
+    "function": "Pickup signal",
+    "conf": "B",
+    "src": [
+     "S401",
+     "S407"
+    ],
+    "base": "P",
+    "stripe": "LB"
+   },
+   {
+    "id": "elec.ign.w60",
+    "circuit": "Ignition",
+    "from": "Connector C323",
+    "to": "Distributor connector C322",
+    "color": "BK/LG",
+    "cktNo": "60",
+    "function": "Ground, terminated inside the distributor",
+    "conf": "B",
+    "src": [
+     "S401",
+     "S407"
+    ],
+    "base": "BK",
+    "stripe": "LG"
+   },
+   {
+    "id": "elec.ign.w11",
+    "circuit": "Ignition",
+    "from": "Connector C323",
+    "to": "Coil TACH terminal",
+    "color": "DG/Y",
+    "cktNo": "11",
+    "function": "Coil primary switching",
+    "conf": "B",
+    "src": [
+     "S401",
+     "S407"
+    ],
+    "base": "DG",
+    "stripe": "Y"
+   },
+   {
+    "id": "elec.ign.w11_tach",
+    "circuit": "Ignition",
+    "from": "Circuit 11 at connector C323",
+    "to": "Instrument cluster connector C208A pin 11",
+    "color": "DG/Y",
+    "cktNo": "11",
+    "function": "Tachometer signal, through connector C169. The factory page marks this branch 8-cylinder only (the site owner's annotation disagrees), and a base cluster has no tachometer. Not expected on this truck.",
+    "conf": "C",
+    "src": [
+     "S401",
+     "S403"
+    ],
+    "base": "DG",
+    "stripe": "Y"
+   },
+   {
+    "id": "elec.ign.w16_resistor",
+    "circuit": "Ignition",
+    "from": "Ignition switch I1 (RUN), via splice 401",
+    "to": "Splice 216",
+    "color": "R/LG",
+    "cktNo": "16",
+    "function": "Run feed to the coil through the 1.1 ohm resistance wire",
+    "conf": "A",
+    "src": [
+     "S401",
+     "S402",
+     "S407"
+    ],
+    "base": "R",
+    "stripe": "LG"
+   },
+   {
+    "id": "elec.ign.w262",
+    "circuit": "Ignition",
+    "from": "Ignition switch I2 (START only)",
+    "to": "Splice 216",
+    "color": "BR/PK",
+    "cktNo": "262",
+    "function": "Start bypass: full battery voltage to the coil while cranking",
+    "conf": "A",
+    "src": [
+     "S401",
+     "S407",
+     "S411"
+    ],
+    "base": "BR",
+    "stripe": "PK"
+   },
+   {
+    "id": "elec.ign.w16_coil",
+    "circuit": "Ignition",
+    "from": "Splice 216",
+    "to": "Connector C325, then coil BATT terminal",
+    "color": "R/LG",
+    "cktNo": "16",
+    "function": "Coil primary feed",
+    "conf": "B",
+    "src": [
+     "S401",
+     "S407"
+    ],
+    "base": "R",
+    "stripe": "LG"
+   },
+   {
+    "id": "elec.pwr.w37_ign",
+    "circuit": "Power distribution",
+    "from": "Fuse link M (14 gauge, green)",
+    "to": "Ignition switch BATT terminals, via splice 208",
+    "color": "Y",
+    "cktNo": "37",
+    "function": "Feed to the ignition switch, hot at all times",
+    "conf": "A",
+    "src": [
+     "S401",
+     "S402"
+    ],
+    "base": "Y"
+   },
+   {
+    "id": "elec.pwr.w38_lights",
+    "circuit": "Power distribution",
+    "from": "Fuse link L (16 gauge, orange)",
+    "to": "Main light switch and fuse panel",
+    "color": "BK/O",
+    "cktNo": "38",
+    "function": "Headlamp switch supply",
+    "conf": "A",
+    "src": [
+     "S402"
+    ],
+    "base": "BK",
+    "stripe": "O"
+   },
+   {
+    "id": "elec.chg.w38_shunt",
+    "circuit": "Charging",
+    "from": "Fuse link J at the starter relay, via splice 203",
+    "to": "Splice 202",
+    "color": "BK/O",
+    "cktNo": "38",
+    "function": "This length of wire is the ammeter shunt",
+    "conf": "A",
+    "src": [
+     "S402"
+    ],
+    "base": "BK",
+    "stripe": "O"
+   },
+   {
+    "id": "elec.chg.w38_output",
+    "circuit": "Charging",
+    "from": "Splice 202, via splice 204",
+    "to": "Alternator output (connector C185, both B+ terminals)",
+    "color": "BK/O",
+    "cktNo": "38",
+    "function": "Alternator output",
+    "conf": "A",
+    "src": [
+     "S402"
+    ],
+    "base": "BK",
+    "stripe": "O"
+   },
+   {
+    "id": "elec.chg.w36",
+    "circuit": "Charging",
+    "from": "Splice 203",
+    "to": "Regulator terminal A (connector C186)",
+    "color": "Y/W",
+    "cktNo": "36",
+    "function": "Battery sense and field supply",
+    "conf": "A",
+    "src": [
+     "S402"
+    ],
+    "base": "Y",
+    "stripe": "W"
+   },
+   {
+    "id": "elec.chg.w904",
+    "circuit": "Charging",
+    "from": "Run feed at splice 401, via connector C610",
+    "to": "Regulator (connector C186)",
+    "color": "LG/R",
+    "cktNo": "904",
+    "function": "Regulator turn-on. The factory page lands it on terminal I; the site owner's correction and the 1985 diagram put it on S.",
+    "conf": "A",
+    "src": [
+     "S402",
+     "S412"
+    ],
+    "base": "LG",
+    "stripe": "R"
+   },
+   {
+    "id": "elec.chg.w4",
+    "circuit": "Charging",
+    "from": "Alternator stator terminal S (connector C185)",
+    "to": "Choke heater, via connectors C233 and C231",
+    "color": "W/BK",
+    "cktNo": "4",
+    "function": "Stator voltage to the electric choke",
+    "conf": "A",
+    "src": [
+     "S402"
+    ],
+    "base": "W",
+    "stripe": "BK"
+   },
+   {
+    "id": "elec.chg.w655",
+    "circuit": "Charging",
+    "from": "Splice 203 side of the shunt",
+    "to": "Ammeter, via connectors C610 and C208A",
+    "color": "R/O",
+    "cktNo": "655",
+    "function": "Ammeter lead",
+    "conf": "A",
+    "src": [
+     "S402"
+    ],
+    "base": "R",
+    "stripe": "O"
+   },
+   {
+    "id": "elec.chg.w654",
+    "circuit": "Charging",
+    "from": "Splice 202 side of the shunt",
+    "to": "Ammeter, via connectors C610 and C208A",
+    "color": "Y/LG",
+    "cktNo": "654",
+    "function": "Ammeter lead",
+    "conf": "A",
+    "src": [
+     "S402"
+    ],
+    "base": "Y",
+    "stripe": "LG"
+   },
+   {
+    "id": "elec.chg.w37",
+    "circuit": "Charging",
+    "from": "Splice 202",
+    "to": "Splice 101, via connector C610",
+    "color": "Y",
+    "cktNo": "37",
+    "function": "Feed toward fuse links L and M",
+    "conf": "A",
+    "src": [
+     "S402"
+    ],
+    "base": "Y"
+   },
+   {
+    "id": "elec.chg_ext.w36",
+    "circuit": "Charging, external regulator variant",
+    "from": "Splice 203",
+    "to": "Fender-mounted regulator terminal A",
+    "color": "Y/W",
+    "cktNo": "36",
+    "function": "Battery sense (1985 diagram). The 1981 diagram has circuits 36 and 38 the other way round.",
+    "conf": "B",
+    "src": [
+     "S412",
+     "S410"
+    ],
+    "base": "Y",
+    "stripe": "W"
+   },
+   {
+    "id": "elec.chg_ext.w35",
+    "circuit": "Charging, external regulator variant",
+    "from": "Fender-mounted regulator terminal F",
+    "to": "Alternator field terminal F",
+    "color": "O/LB",
+    "cktNo": "35",
+    "function": "Field (1985 diagram)",
+    "conf": "B",
+    "src": [
+     "S412"
+    ],
+    "base": "O",
+    "stripe": "LB"
+   },
+   {
+    "id": "elec.chg_ext.w904",
+    "circuit": "Charging, external regulator variant",
+    "from": "Run feed, via connector C610",
+    "to": "Fender-mounted regulator terminal S",
+    "color": "LG/R",
+    "cktNo": "904",
+    "function": "Regulator turn-on on ammeter trucks (1985 diagram)",
+    "conf": "B",
+    "src": [
+     "S412"
+    ],
+    "base": "LG",
+    "stripe": "R"
+   },
+   {
+    "id": "elec.start.cable_battery",
+    "circuit": "Starting",
+    "from": "Battery positive",
+    "to": "Starter relay battery stud",
+    "color": "R",
+    "cktNo": "—",
+    "function": "Battery cable, 10 in long (Ford D1PZ-14300-AG)",
+    "conf": "A",
+    "src": [
+     "S401",
+     "S415"
+    ],
+    "base": "R"
+   },
+   {
+    "id": "elec.start.cable_starter",
+    "circuit": "Starting",
+    "from": "Starter relay starter stud",
+    "to": "Starter motor",
+    "color": "R",
+    "cktNo": "—",
+    "function": "Starter cable, 45-1/2 in long (Ford E1TZ-14431-B). Drawn red in 1986, black in 1981.",
+    "conf": "A",
+    "src": [
+     "S401",
+     "S407",
+     "S415"
+    ],
+    "base": "R"
+   },
+   {
+    "id": "elec.start.w32_switch",
+    "circuit": "Starting",
+    "from": "Ignition switch ST",
+    "to": "Clutch lockout switch (connector C190)",
+    "color": "R/LB",
+    "cktNo": "32",
+    "function": "Start command",
+    "conf": "A",
+    "src": [
+     "S401"
+    ],
+    "base": "R",
+    "stripe": "LB"
+   },
+   {
+    "id": "elec.start.w32_relay",
+    "circuit": "Starting",
+    "from": "Clutch lockout switch, via connectors C121 and C128",
+    "to": "Starter relay small terminal",
+    "color": "R/LB",
+    "cktNo": "32",
+    "function": "Energises the relay. Switch is closed with the clutch pedal down.",
+    "conf": "A",
+    "src": [
+     "S401"
+    ],
+    "base": "R",
+    "stripe": "LB"
+   },
+   {
+    "id": "elec.start.cable_ground",
+    "circuit": "Starting",
+    "from": "Battery negative",
+    "to": "Ground G203 on the right side of the engine",
+    "color": "BK",
+    "cktNo": "57",
+    "function": "Main ground cable",
+    "conf": "A",
+    "src": [
+     "S401",
+     "S404"
+    ],
+    "base": "BK"
+   },
+   {
+    "id": "elec.gnd.engine_body",
+    "circuit": "Grounds",
+    "from": "Ground G208 on the left side of the engine",
+    "to": "Dash panel: ground G209 on the start and ignition page, ground G710 on the grounds page",
+    "color": "BK",
+    "cktNo": "—",
+    "function": "Engine-to-body ground. The two pages name different body ends, and the grounds page labels G710 \"FRAME\" while listing it on the left side of the dash panel.",
+    "conf": "B",
+    "src": [
+     "S401",
+     "S404",
+     "S416"
+    ],
+    "base": "BK"
+   },
+   {
+    "id": "elec.fuel.w973",
+    "circuit": "Tank selector",
+    "from": "Fuse panel position 15 (10 A), hot in START or RUN",
+    "to": "Selector switch terminal 2",
+    "color": "R",
+    "cktNo": "973",
+    "function": "Switch supply",
+    "conf": "A",
+    "src": [
+     "S403",
+     "S405"
+    ],
+    "base": "R"
+   },
+   {
+    "id": "elec.fuel.w674",
+    "circuit": "Tank selector",
+    "from": "Selector switch terminal 1",
+    "to": "Selector valve solenoid, via connector C127",
+    "color": "BR/W",
+    "cktNo": "674",
+    "function": "Energises the valve when the front tank is selected",
+    "conf": "A",
+    "src": [
+     "S403"
+    ],
+    "base": "BR",
+    "stripe": "W"
+   },
+   {
+    "id": "elec.fuel.w57_valve",
+    "circuit": "Tank selector",
+    "from": "Selector valve solenoid",
+    "to": "Ground G701, via splice 155 and connector C127",
+    "color": "BK",
+    "cktNo": "57",
+    "function": "Solenoid ground",
+    "conf": "A",
+    "src": [
+     "S403"
+    ],
+    "base": "BK"
+   },
+   {
+    "id": "elec.fuel.w29",
+    "circuit": "Tank selector",
+    "from": "Selector switch terminal 5",
+    "to": "Fuel gauge, via connector C208A pin 4",
+    "color": "Y/W",
+    "cktNo": "29",
+    "function": "Gauge signal, common",
+    "conf": "A",
+    "src": [
+     "S403"
+    ],
+    "base": "Y",
+    "stripe": "W"
+   },
+   {
+    "id": "elec.fuel.w673",
+    "circuit": "Tank selector",
+    "from": "Selector switch terminal 4 (FRONT)",
+    "to": "Front tank sender, via connector C127",
+    "color": "DB/Y",
+    "cktNo": "673",
+    "function": "Front sender",
+    "conf": "A",
+    "src": [
+     "S403"
+    ],
+    "base": "DB",
+    "stripe": "Y"
+   },
+   {
+    "id": "elec.fuel.w675",
+    "circuit": "Tank selector",
+    "from": "Selector switch terminal 6 (REAR)",
+    "to": "Rear tank sender, via connector C127",
+    "color": "Y/LB",
+    "cktNo": "675",
+    "function": "Rear sender",
+    "conf": "A",
+    "src": [
+     "S403"
+    ],
+    "base": "Y",
+    "stripe": "LB"
+   },
+   {
+    "id": "elec.fuel.w57_senders",
+    "circuit": "Tank selector",
+    "from": "Both tank senders",
+    "to": "Ground G701, via splices 154 and 155 and connector C127",
+    "color": "BK",
+    "cktNo": "57",
+    "function": "Sender grounds",
+    "conf": "A",
+    "src": [
+     "S403"
+    ],
+    "base": "BK"
+   },
+   {
+    "id": "elec.fuel.w30",
+    "circuit": "Tank selector",
+    "from": "Ignition feed, hot in RUN or ACC",
+    "to": "Instrument voltage regulator, via an 8 to 9 ohm resistance wire and connector C208A pin 1, where it becomes circuit 48",
+    "color": "BK/LG",
+    "cktNo": "30",
+    "function": "Gauge supply",
+    "conf": "A",
+    "src": [
+     "S403"
+    ],
+    "base": "BK",
+    "stripe": "LG"
+   }
+  ],
+  "connectors": [
+   {
+    "ids": [
+     "C121"
+    ],
+    "location": "Below the junction block, left side of dash panel",
+    "body": "8 cavities",
+    "circuits": "32 (start)",
+    "conf": "A",
+    "src": [
+     "S401"
+    ]
+   },
+   {
+    "ids": [
+     "C127"
+    ],
+    "location": "Below the junction block, left side of dash panel",
+    "body": "Gray, 4 cavities",
+    "circuits": "673, 675, 674, 57 (senders, selector valve, ground)",
+    "conf": "A",
+    "src": [
+     "S403",
+     "S404"
+    ]
+   },
+   {
+    "ids": [
+     "C128"
+    ],
+    "location": "Left side of the centre crossmember",
+    "body": "Gray, 18 cavities",
+    "circuits": "32 (start)",
+    "conf": "A",
+    "src": [
+     "S401"
+    ]
+   },
+   {
+    "ids": [
+     "C190"
+    ],
+    "location": "At the clutch lockout switch, on top of the clutch pedal (if the truck has the switch)",
+    "body": "Gray, 2 cavities",
+    "circuits": "32",
+    "conf": "A",
+    "src": [
+     "S401"
+    ]
+   },
+   {
+    "ids": [
+     "C208A"
+    ],
+    "location": "On the instrument cluster",
+    "body": "Gray, 18 cavities",
+    "circuits": "Ammeter 654 and 655, fuel gauge 29, tach 11 and 60, gauge feed 48",
+    "conf": "A",
+    "src": [
+     "S402",
+     "S403"
+    ]
+   },
+   {
+    "ids": [
+     "C321"
+    ],
+    "location": "Left fender apron near the ignition module",
+    "body": "Black, 3 cavities",
+    "circuits": "20 (run), 32 (start)",
+    "conf": "A",
+    "src": [
+     "S401"
+    ]
+   },
+   {
+    "ids": [
+     "C322"
+    ],
+    "location": "At the distributor",
+    "body": "Black, 3 cavities",
+    "circuits": "144, 147, 60",
+    "conf": "A",
+    "src": [
+     "S401",
+     "S407"
+    ]
+   },
+   {
+    "ids": [
+     "C323"
+    ],
+    "location": "At the ignition module",
+    "body": "Black, 4 cavities",
+    "circuits": "144, 147, 60, 11",
+    "conf": "A",
+    "src": [
+     "S401",
+     "S407"
+    ]
+   },
+   {
+    "ids": [
+     "C325"
+    ],
+    "location": "Left fender apron near the ignition module",
+    "body": "Black, 4 cavities",
+    "circuits": "16 (coil feed), 39 (temperature sender), 31 (oil pressure sender)",
+    "conf": "A",
+    "src": [
+     "S401",
+     "S403"
+    ]
+   },
+   {
+    "ids": [
+     "C610"
+    ],
+    "location": "Below the voltage regulator, top of the right front wheel well. A factory connector drawing of unstated year seems to read left-hand forward; the scan is poor.",
+    "body": "Brown, 4 cavities",
+    "circuits": "655, 654, 904, 37",
+    "conf": "A",
+    "src": [
+     "S402",
+     "S417"
+    ]
+   },
+   {
+    "ids": [
+     "C185",
+     "C186"
+    ],
+    "location": "On the alternator (integral-regulator version)",
+    "body": "3 cavities each",
+    "circuits": "B+, B+, S and A, S, I",
+    "conf": "A",
+    "src": [
+     "S402"
+    ]
+   }
+  ],
+  "modulePinout": [
+   {
+    "connector": "C321",
+    "moduleWire": "White",
+    "harnessWire": "Red / light blue stripe",
+    "circuit": "32",
+    "goesTo": "Ignition switch START",
+    "function": "Start signal"
+   },
+   {
+    "connector": "C321",
+    "moduleWire": "Red",
+    "harnessWire": "White / light blue stripe",
+    "circuit": "20",
+    "goesTo": "Ignition switch RUN, via splice 401",
+    "function": "Module run power"
+   },
+   {
+    "connector": "C323",
+    "moduleWire": "Orange",
+    "harnessWire": "Orange / yellow stripe",
+    "circuit": "144",
+    "goesTo": "Distributor pickup, via C322",
+    "function": "Pickup signal"
+   },
+   {
+    "connector": "C323",
+    "moduleWire": "Purple",
+    "harnessWire": "Purple / light blue stripe",
+    "circuit": "147",
+    "goesTo": "Distributor pickup, via C322",
+    "function": "Pickup signal"
+   },
+   {
+    "connector": "C323",
+    "moduleWire": "Black / light green stripe as printed in 1981 and 1986; plain black in the 1980 manual and in specialist write-ups",
+    "harnessWire": "Black / light green stripe",
+    "circuit": "60",
+    "goesTo": "Distributor, grounded inside it, via C322",
+    "function": "Module ground"
+   },
+   {
+    "connector": "C323",
+    "moduleWire": "Dark green",
+    "harnessWire": "Dark green / yellow stripe",
+    "circuit": "11",
+    "goesTo": "Coil TACH terminal, with a branch to the tachometer",
+    "function": "Coil switching"
+   }
+  ]
+ },
+ "vacuumLines": [
+  {
+   "id": "brakes.vacuum_hose",
+   "from": "Intake manifold",
+   "to": "Brake booster check valve",
+   "bore": "Not published",
+   "conf": "B",
+   "src": [
+    "S805"
+   ]
+  }
+ ],
+ "serviceJobs": [
+  {
+   "id": "camshaft",
+   "title": "Camshaft",
+   "search": [
+    "camshaft",
+    "cam",
+    "cam swap",
+    "flat cam"
+   ],
+   "src": [
+    "S206",
+    "S201"
+   ],
+   "basis": "Engine long block > Procedures > Camshaft",
+   "section": "Service jobs > Jobs: engine",
+   "steps": [
+    {
+     "action": "after",
+     "ids": [
+      "lifters"
+     ],
+     "text": "lifters"
+    },
+    {
+     "action": "after",
+     "ids": [
+      "timing_cover"
+     ],
+     "text": "timing cover"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "fuel.pump_hose",
+      "eng.fuel_pump.screw",
+      "eng.fuel_pump",
+      "eng.fuel_pump_gasket"
+     ],
+     "text": "fuel pump"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.ign.vacuum_hose",
+      "eng.tfi.module_plug",
+      "eng.ign.dist_clamp.bolt",
+      "eng.ign.dist_clamp",
+      "eng.ign.distributor",
+      "eng.tfi.distributor"
+     ],
+     "text": "distributor"
+    },
+    {
+     "action": "note",
+     "ids": [],
+     "text": "Turn the engine until the timing marks line up."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.front.thrust_plate.bolt"
+     ],
+     "text": "thrust plate bolts"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.cam.camshaft"
+     ],
+     "text": "camshaft and gear",
+     "install": "Line up the timing marks."
+    }
+   ],
+   "order": 15
+  },
+  {
+   "id": "oil_pan",
+   "title": "Oil pan, engine in the truck",
+   "search": [
+    "oil pan",
+    "oil pan gasket",
+    "oil leak pan",
+    "pan gasket"
+   ],
+   "src": [
+    "S206",
+    "S201"
+   ],
+   "basis": "Engine long block > Procedures > Oil pan, engine in the truck",
+   "section": "Service jobs > Jobs: engine",
+   "steps": [
+    {
+     "action": "note",
+     "ids": [],
+     "text": "Drain the coolant.",
+     "install": "Refill with 13 qt of coolant."
+    },
+    {
+     "action": "note",
+     "ids": [],
+     "text": "Drain the oil.",
+     "install": "Refill the oil."
+    },
+    {
+     "action": "after",
+     "ids": [
+      "radiator"
+     ],
+     "text": "radiator"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "elec.harness.start_cable_starter",
+      "eng.starter.bolt",
+      "eng.starter"
+     ],
+     "text": "starter"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.mount_lh.stud_nut",
+      "eng.mount_rh.stud_nut"
+     ],
+     "text": "engine mount nuts"
+    },
+    {
+     "action": "note",
+     "ids": [],
+     "text": "Raise the engine and set it on 1 in wood blocks.",
+     "install": "Take out the blocks and lower the engine."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.oil.pan.screw"
+     ],
+     "text": "oil pan screws"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.oil.pickup.screw",
+      "eng.oil.pickup.nut"
+     ],
+     "text": "pickup tube fasteners"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.oil.pan"
+     ],
+     "text": "oil pan"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.oil.pan_gasket_lh",
+      "eng.oil.pan_gasket_rh",
+      "eng.oil.pan_seal_front",
+      "eng.oil.pan_seal_rear"
+     ],
+     "text": "gaskets and end seals"
+    }
+   ],
+   "order": 16
+  },
+  {
+   "id": "flywheel",
+   "title": "Flywheel",
+   "search": [
+    "flywheel",
+    "flywheel resurface",
+    "ring gear teeth",
+    "pilot bearing"
+   ],
+   "src": [
+    "S503",
+    "S201"
+   ],
+   "basis": "Clutch, NP435 transmission, BorgWarner 1345 transfer case and driveshafts > Procedures > Clutch",
+   "section": "Service jobs > Jobs: engine",
+   "steps": [
+    {
+     "action": "after",
+     "ids": [
+      "clutch"
+     ],
+     "text": "clutch"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "elec.harness.start_cable_starter",
+      "eng.starter.bolt",
+      "eng.starter"
+     ],
+     "text": "starter"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.clutch.housing.engine_bolt",
+      "trans.clutch.pivot_stud",
+      "trans.clutch.housing"
+     ],
+     "text": "clutch housing"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.rot.flywheel.bolt",
+      "eng.rot.flywheel"
+     ],
+     "text": "flywheel"
+    }
+   ],
+   "order": 19
+  },
+  {
+   "id": "engine_removal",
+   "title": "Pull the engine",
+   "search": [
+    "pull engine",
+    "engine removal",
+    "remove engine",
+    "pull the motor",
+    "engine swap",
+    "engine out",
+    "remove motor"
+   ],
+   "src": [
+    "S201",
+    "S203"
+   ],
+   "basis": "Engine accessories and mounts > Procedures > Engine removal, engine only",
+   "section": "Service jobs > Jobs: engine",
+   "steps": [
+    {
+     "action": "note",
+     "ids": [],
+     "text": "Drain the coolant.",
+     "install": "Refill with 13 qt of coolant."
+    },
+    {
+     "action": "note",
+     "ids": [],
+     "text": "Drain the oil.",
+     "install": "Refill the oil."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "body.hood.link_bolt",
+      "body.hood.hinge_bolt",
+      "body.hood"
+     ],
+     "text": "hood"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.air_cleaner.cover.nut",
+      "eng.air_cleaner"
+     ],
+     "text": "air cleaner"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "elec.harness.start_cable_ground"
+     ],
+     "text": "battery ground cable"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "cooling.heater_hose_pump",
+      "cooling.heater_hose_outlet",
+      "fuel.pump_hose"
+     ],
+     "text": "heater hoses and fuel hose"
+    },
+    {
+     "action": "after",
+     "ids": [
+      "radiator"
+     ],
+     "text": "radiator"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.alt.belt",
+      "eng.cool.pulley.bolt",
+      "eng.cool.fan",
+      "eng.cool.fan_clutch",
+      "eng.cool.pulley"
+     ],
+     "text": "fan, pulley and belt"
+    },
+    {
+     "action": "note",
+     "ids": [],
+     "text": "Disconnect the accelerator cable.",
+     "install": "Reconnect the accelerator cable."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "brakes.vacuum_hose"
+     ],
+     "text": "booster vacuum hose"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "exhaust.inlet_pipe.flange_nut",
+      "exhaust.flange_gasket",
+      "elec.harness.gnd_engine_body"
+     ],
+     "text": "exhaust pipe nuts and ground strap"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "elec.harness.ign_w16_coil",
+      "elec.harness.ign_w11",
+      "elec.harness.chg_w4",
+      "elec.harness.ign_w144",
+      "elec.harness.ign_w147",
+      "elec.harness.ign_w60"
+     ],
+     "text": "engine wiring"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.alt",
+      "eng.ps"
+     ],
+     "text": "alternator and power steering pump"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "elec.harness.start_cable_starter",
+      "eng.starter.bolt",
+      "eng.starter",
+      "eng.rot.rear_plate.bolt",
+      "trans.clutch.housing.engine_bolt"
+     ],
+     "text": "starter and clutch housing bolts"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.mount_lh.stud_nut",
+      "eng.mount_rh.stud_nut"
+     ],
+     "text": "engine mount nuts"
+    },
+    {
+     "action": "note",
+     "ids": [],
+     "text": "Support the transmission and sling the engine.",
+     "install": "Take the sling and support away."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng"
+     ],
+     "text": "engine",
+     "install": "If the input shaft hangs up, turn the crankshaft slowly with the transmission in gear."
+    }
+   ],
+   "order": 22
+  },
+  {
+   "id": "radiator",
+   "title": "Radiator",
+   "search": [
+    "radiator",
+    "radiator replacement",
+    "remove radiator",
+    "radiator leak",
+    "fan shroud",
+    "fan guard"
+   ],
+   "src": [
+    "S204",
+    "S828",
+    "S829"
+   ],
+   "basis": "Cooling system > Procedure",
+   "section": "Service jobs > Jobs: cooling and belts",
+   "steps": [
+    {
+     "action": "note",
+     "ids": [],
+     "text": "Drain the coolant.",
+     "install": "Refill with 13 qt of coolant."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "cooling.upper_hose.clamp",
+      "cooling.upper_hose",
+      "cooling.lower_hose.clamp",
+      "cooling.lower_hose",
+      "cooling.overflow_hose"
+     ],
+     "text": "radiator hoses"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "cooling.fan_guard.screw",
+      "cooling.fan_guard"
+     ],
+     "text": "fan guard"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "cooling.radiator.bolt",
+      "cooling.radiator"
+     ],
+     "text": "radiator"
+    }
+   ],
+   "order": 25
+  },
+  {
+   "id": "thermostat",
+   "title": "Thermostat",
+   "search": [
+    "thermostat",
+    "overheating",
+    "water outlet",
+    "thermostat housing"
+   ],
+   "src": [
+    "S206"
+   ],
+   "basis": "Cooling system > Procedure (no printed procedure)",
+   "section": "Service jobs > Jobs: cooling and belts",
+   "steps": [
+    {
+     "action": "note",
+     "ids": [],
+     "text": "Drain the coolant.",
+     "install": "Refill the coolant."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "cooling.upper_hose.clamp",
+      "cooling.upper_hose"
+     ],
+     "text": "upper radiator hose"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.cool.thermostat_housing.bolt",
+      "eng.cool.thermostat_housing"
+     ],
+     "text": "thermostat housing"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.cool.thermostat_gasket",
+      "eng.cool.thermostat"
+     ],
+     "text": "gasket and thermostat"
+    }
+   ],
+   "order": 26
+  },
+  {
+   "id": "radiator_hoses",
+   "title": "Radiator hoses",
+   "search": [
+    "radiator hose",
+    "upper hose",
+    "lower hose",
+    "coolant hose",
+    "coolant leak"
+   ],
+   "src": [
+    "S204"
+   ],
+   "basis": "Cooling system > Procedure",
+   "section": "Service jobs > Jobs: cooling and belts",
+   "steps": [
+    {
+     "action": "note",
+     "ids": [],
+     "text": "Drain the coolant.",
+     "install": "Refill the coolant."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "cooling.upper_hose.clamp",
+      "cooling.upper_hose"
+     ],
+     "text": "upper hose"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "cooling.lower_hose.clamp",
+      "cooling.lower_hose"
+     ],
+     "text": "lower hose"
+    }
+   ],
+   "order": 27
+  },
+  {
+   "id": "heater_hoses",
+   "title": "Heater hoses",
+   "search": [
+    "heater hose",
+    "heater hoses",
+    "coolant leak"
+   ],
+   "src": [
+    "S201"
+   ],
+   "basis": "Cooling system > Procedure (no printed procedure)",
+   "section": "Service jobs > Jobs: cooling and belts",
+   "steps": [
+    {
+     "action": "note",
+     "ids": [],
+     "text": "Drain the coolant.",
+     "install": "Refill the coolant."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "cooling.heater_hose_outlet"
+     ],
+     "text": "hose at the water outlet"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "cooling.heater_hose_pump"
+     ],
+     "text": "hose at the water pump"
+    }
+   ],
+   "order": 28
+  },
+  {
+   "id": "alternator",
+   "title": "Alternator",
+   "search": [
+    "alternator",
+    "not charging",
+    "charging problem",
+    "alternator replacement"
+   ],
+   "src": [
+    "S201"
+   ],
+   "basis": "Engine accessories and mounts > Fasteners (no printed procedure)",
+   "section": "Service jobs > Jobs: cooling and belts",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "elec.harness.start_cable_ground"
+     ],
+     "text": "battery ground cable"
+    },
+    {
+     "action": "note",
+     "ids": [],
+     "text": "Unplug the alternator.",
+     "install": "Plug in the alternator."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.alt.belt"
+     ],
+     "text": "belt"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.alt.alternator.pivot_bolt",
+      "eng.alt.arm.alternator_bolt",
+      "eng.alt.alternator"
+     ],
+     "text": "alternator"
+    }
+   ],
+   "order": 32
+  },
+  {
+   "id": "coolant_bottle",
+   "title": "Coolant and washer bottle",
+   "search": [
+    "overflow bottle",
+    "coolant recovery",
+    "washer bottle",
+    "coolant reservoir"
+   ],
+   "src": [
+    "S828",
+    "S829"
+   ],
+   "basis": "Cooling system > Fasteners (no printed procedure)",
+   "section": "Service jobs > Jobs: cooling and belts",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "cooling.overflow_hose"
+     ],
+     "text": "overflow hose"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "cooling.recovery_bracket.screw",
+      "cooling.recovery_bottle",
+      "cooling.recovery_bracket"
+     ],
+     "text": "bottle and bracket"
+    }
+   ],
+   "order": 33
+  },
+  {
+   "id": "fuel_pump",
+   "title": "Fuel pump",
+   "search": [
+    "fuel pump",
+    "mechanical fuel pump",
+    "fuel pump replacement"
+   ],
+   "src": [
+    "S201"
+   ],
+   "basis": "Engine accessories and mounts > Procedures > Fuel pump",
+   "section": "Service jobs > Jobs: fuel and exhaust",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "fuel.pump_hose"
+     ],
+     "text": "fuel hose"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.fuel_pump.screw",
+      "eng.fuel_pump",
+      "eng.fuel_pump_gasket"
+     ],
+     "text": "fuel pump",
+     "install": "Set the eccentric on its low side. Tighten the screws alternately."
+    }
+   ],
+   "order": 39
+  },
+  {
+   "id": "midship_tank",
+   "title": "Front (midship) fuel tank and sender",
+   "search": [
+    "fuel tank",
+    "gas tank",
+    "midship tank",
+    "front tank",
+    "fuel sender",
+    "sending unit",
+    "fuel gauge sender"
+   ],
+   "src": [
+    "S314",
+    "S315",
+    "S316"
+   ],
+   "basis": "Fuel system > Procedures (what the factory drawings show has to come off; no printed sequence)",
+   "section": "Service jobs > Jobs: fuel and exhaust",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "fuel.mid_tank.filler.clamp",
+      "fuel.mid_tank.filler.screw",
+      "fuel.mid_tank.filler"
+     ],
+     "text": "filler pipe"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "fuel.line_mid",
+      "elec.harness.fuel_w673",
+      "elec.harness.fuel_w57_mid"
+     ],
+     "text": "fuel line and sender wires"
+    },
+    {
+     "action": "note",
+     "ids": [],
+     "text": "Disconnect the vapor hose.",
+     "install": "Reconnect the vapor hose."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "fuel.mid_tank.skid_plate.bolt",
+      "fuel.mid_tank.skid_plate",
+      "fuel.mid_tank.shield.bolt",
+      "fuel.mid_tank.shield"
+     ],
+     "text": "skid plate and shield"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "fuel.mid_tank.strap_front.bolt",
+      "fuel.mid_tank.strap_rear.bolt",
+      "fuel.mid_tank.strap_front",
+      "fuel.mid_tank.strap_rear"
+     ],
+     "text": "tank straps"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "fuel.mid_tank.tank"
+     ],
+     "text": "fuel tank"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "fuel.mid_tank.lock_ring",
+      "fuel.mid_tank.sender",
+      "fuel.mid_tank.sender_gasket"
+     ],
+     "text": "sender and gasket"
+    }
+   ],
+   "order": 40
+  },
+  {
+   "id": "aft_tank",
+   "title": "Rear (aft) fuel tank and sender",
+   "search": [
+    "rear tank",
+    "aft tank",
+    "rear fuel tank",
+    "rear fuel sender"
+   ],
+   "src": [
+    "S314",
+    "S315",
+    "S316"
+   ],
+   "basis": "Fuel system > Procedures (what the factory drawings show has to come off; no printed sequence)",
+   "section": "Service jobs > Jobs: fuel and exhaust",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "fuel.aft_tank.filler.clamp",
+      "fuel.aft_tank.filler.screw",
+      "fuel.aft_tank.filler"
+     ],
+     "text": "filler pipe"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "fuel.line_aft",
+      "elec.harness.fuel_w675",
+      "elec.harness.fuel_w57_aft"
+     ],
+     "text": "fuel line and sender wires"
+    },
+    {
+     "action": "note",
+     "ids": [],
+     "text": "Disconnect the vapor hose.",
+     "install": "Reconnect the vapor hose."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "fuel.aft_tank.strap_lh.bolt",
+      "fuel.aft_tank.strap_rh.bolt",
+      "fuel.aft_tank.strap_lh",
+      "fuel.aft_tank.strap_rh"
+     ],
+     "text": "tank straps"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "fuel.aft_tank.skid_plate_lh.bolt",
+      "fuel.aft_tank.skid_plate_rh.bolt",
+      "fuel.aft_tank.skid_plate_lh",
+      "fuel.aft_tank.skid_plate_rh",
+      "fuel.aft_tank.tank"
+     ],
+     "text": "fuel tank and skid plates"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "fuel.aft_tank.lock_ring",
+      "fuel.aft_tank.sender",
+      "fuel.aft_tank.sender_gasket"
+     ],
+     "text": "sender and gasket"
+    }
+   ],
+   "order": 41
+  },
+  {
+   "id": "selector_valve",
+   "title": "Fuel tank selector valve",
+   "search": [
+    "selector valve",
+    "tank selector valve",
+    "dual tank valve",
+    "fuel switching valve",
+    "tank switch not working"
+   ],
+   "src": [
+    "S314"
+   ],
+   "basis": "Fuel system > Procedures (what the factory drawings show has to come off; no printed sequence)",
+   "section": "Service jobs > Jobs: fuel and exhaust",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "elec.harness.fuel_w674",
+      "elec.harness.fuel_w57_valve"
+     ],
+     "text": "valve wires"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "fuel.line_mid",
+      "fuel.line_aft",
+      "fuel.line_engine"
+     ],
+     "text": "fuel lines"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "fuel.selector_valve.bolt",
+      "fuel.selector_valve"
+     ],
+     "text": "selector valve"
+    }
+   ],
+   "order": 42
+  },
+  {
+   "id": "exhaust_pipe",
+   "title": "Exhaust pipe",
+   "search": [
+    "exhaust pipe",
+    "down pipe",
+    "inlet pipe",
+    "exhaust donut",
+    "exhaust gasket",
+    "exhaust leak"
+   ],
+   "src": [
+    "S214",
+    "S201"
+   ],
+   "basis": "Exhaust system (no printed procedure)",
+   "section": "Service jobs > Jobs: fuel and exhaust",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "exhaust.clamp_muffler.nut",
+      "exhaust.clamp_muffler"
+     ],
+     "text": "muffler clamp"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "exhaust.inlet_pipe.flange_nut",
+      "exhaust.inlet_pipe"
+     ],
+     "text": "exhaust pipe",
+     "install": "Tighten the flange nuts first, evenly."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "exhaust.flange_gasket"
+     ],
+     "text": "gasket"
+    }
+   ],
+   "order": 43
+  },
+  {
+   "id": "muffler",
+   "title": "Muffler and tail pipe",
+   "search": [
+    "muffler",
+    "tail pipe",
+    "tailpipe",
+    "exhaust",
+    "loud exhaust"
+   ],
+   "src": [
+    "S214",
+    "S201"
+   ],
+   "basis": "Exhaust system (no printed procedure)",
+   "section": "Service jobs > Jobs: fuel and exhaust",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "exhaust.clamp_muffler.nut",
+      "exhaust.clamp_muffler"
+     ],
+     "text": "muffler clamp"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "exhaust.hanger_muffler.screw",
+      "exhaust.hanger_muffler",
+      "exhaust.hanger_rear.screw",
+      "exhaust.hanger_rear"
+     ],
+     "text": "hangers"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "exhaust.muffler"
+     ],
+     "text": "muffler and tail pipe",
+     "install": "Leave it loose, then tighten from the front back."
+    }
+   ],
+   "order": 44
+  },
+  {
+   "id": "front_driveshaft",
+   "title": "Front driveshaft",
+   "search": [
+    "driveshaft",
+    "drive shaft",
+    "u-joint",
+    "universal joint",
+    "front driveshaft"
+   ],
+   "src": [
+    "S508"
+   ],
+   "basis": "Clutch, NP435 transmission, BorgWarner 1345 transfer case and driveshafts > Procedures > Driveshafts",
+   "section": "Service jobs > Jobs: clutch and drivetrain",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "driveline.front_shaft.u_bolt_nut",
+      "driveline.front_shaft"
+     ],
+     "text": "front driveshaft",
+     "install": "Grease the slip yoke splines."
+    }
+   ],
+   "order": 55
+  },
+  {
+   "id": "rear_driveshaft",
+   "title": "Rear driveshaft",
+   "search": [
+    "driveshaft",
+    "drive shaft",
+    "u-joint",
+    "universal joint",
+    "rear driveshaft"
+   ],
+   "src": [
+    "S508"
+   ],
+   "basis": "Clutch, NP435 transmission, BorgWarner 1345 transfer case and driveshafts > Procedures > Driveshafts",
+   "section": "Service jobs > Jobs: clutch and drivetrain",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "driveline.rear_shaft.u_bolt_nut",
+      "driveline.rear_shaft"
+     ],
+     "text": "rear driveshaft",
+     "install": "Grease the slip yoke splines."
+    }
+   ],
+   "order": 56
+  },
+  {
+   "id": "master_cylinder",
+   "title": "Brake master cylinder",
+   "search": [
+    "master cylinder",
+    "brake master cylinder",
+    "soft brake pedal"
+   ],
+   "src": [
+    "S805"
+   ],
+   "basis": "Brake hydraulics > Master cylinder",
+   "section": "Service jobs > Jobs: brakes",
+   "steps": [
+    {
+     "action": "note",
+     "ids": [],
+     "text": "Pump the pedal, engine off, until it goes hard.",
+     "install": "Bleed the brakes."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "brakes.line_mc_1",
+      "brakes.line_mc_2"
+     ],
+     "text": "brake lines"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "brakes.master_cylinder.nut",
+      "brakes.master_cylinder"
+     ],
+     "text": "master cylinder",
+     "install": "Booster push rod 0.980–0.995 in from the booster face."
+    }
+   ],
+   "order": 97
+  },
+  {
+   "id": "brake_booster",
+   "title": "Brake booster",
+   "search": [
+    "brake booster",
+    "power brake booster",
+    "vacuum booster",
+    "hard brake pedal"
+   ],
+   "src": [
+    "S806"
+   ],
+   "basis": "Brake hydraulics > Booster",
+   "section": "Service jobs > Jobs: brakes",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "brakes.vacuum_hose",
+      "brakes.check_valve"
+     ],
+     "text": "vacuum hose and check valve"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "brakes.master_cylinder.nut",
+      "brakes.master_cylinder"
+     ],
+     "text": "master cylinder, left on its lines"
+    },
+    {
+     "action": "note",
+     "ids": [],
+     "text": "In the cab, take the push rod and switch off the brake pedal pin.",
+     "install": "Refit the push rod, switch and cotter pin on the pedal."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "brakes.booster.nut",
+      "brakes.booster"
+     ],
+     "text": "booster"
+    }
+   ],
+   "order": 98
+  },
+  {
+   "id": "combination_valve",
+   "title": "Brake combination valve",
+   "search": [
+    "combination valve",
+    "proportioning valve",
+    "brake warning switch",
+    "brake valve"
+   ],
+   "src": [
+    "S805"
+   ],
+   "basis": "Brake hydraulics > Combination valve",
+   "section": "Service jobs > Jobs: brakes",
+   "steps": [
+    {
+     "action": "note",
+     "ids": [],
+     "text": "Unplug the warning switch.",
+     "install": "Plug in the switch and bleed the brakes."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "brakes.combination_valve.tube_nut",
+      "brakes.line_mc_1",
+      "brakes.line_mc_2",
+      "brakes.line_front_lh",
+      "brakes.line_front_rh",
+      "brakes.line_rear"
+     ],
+     "text": "five brake lines"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "brakes.combination_valve.screw",
+      "brakes.combination_valve"
+     ],
+     "text": "combination valve"
+    }
+   ],
+   "order": 99
+  },
+  {
+   "id": "steering_gear",
+   "title": "Steering gear",
+   "search": [
+    "steering gear",
+    "steering box",
+    "gear box",
+    "loose steering",
+    "power steering gear"
+   ],
+   "src": [
+    "S807"
+   ],
+   "basis": "Steering gear and column > Steering gear",
+   "section": "Service jobs > Jobs: steering",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "steering.pressure_hose.gear_nut",
+      "steering.pressure_hose.pump_nut",
+      "steering.pressure_hose",
+      "steering.return_hose.gear_nut",
+      "steering.return_hose.clamp",
+      "steering.return_hose"
+     ],
+     "text": "power steering hoses"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "steering.flex_coupling.bolt"
+     ],
+     "text": "flex coupling bolt"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "steering.pitman_arm.nut",
+      "steering.pitman_arm"
+     ],
+     "text": "Pitman arm",
+     "install": "Wheels straight ahead."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "steering.gear.bolt",
+      "steering.gear"
+     ],
+     "text": "steering gear",
+     "install": "Steering wheel centred."
+    }
+   ],
+   "order": 100
+  },
+  {
+   "id": "ps_pump",
+   "title": "Power steering pump",
+   "search": [
+    "power steering pump",
+    "ps pump",
+    "steering pump",
+    "power steering leak"
+   ],
+   "src": [
+    "S202"
+   ],
+   "basis": "Engine accessories and mounts > Procedures > Power steering pump",
+   "section": "Service jobs > Jobs: steering",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "steering.return_hose.clamp",
+      "steering.return_hose.gear_nut",
+      "steering.return_hose"
+     ],
+     "text": "return hose"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "steering.pressure_hose.pump_nut",
+      "steering.pressure_hose.gear_nut",
+      "steering.pressure_hose"
+     ],
+     "text": "pressure hose"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.ps.adjust_bracket.bolt",
+      "eng.ps.belt"
+     ],
+     "text": "belt",
+     "install": "Do not pry on the reservoir."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.ps.pump"
+     ],
+     "text": "power steering pump"
+    }
+   ],
+   "order": 101
+  },
+  {
+   "id": "ps_hoses",
+   "title": "Power steering hoses",
+   "search": [
+    "power steering hose",
+    "power steering leak",
+    "pressure hose",
+    "return hose"
+   ],
+   "src": [
+    "S202",
+    "S807"
+   ],
+   "basis": "Engine accessories and mounts > Procedures > Power steering pump",
+   "section": "Service jobs > Jobs: steering",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "steering.return_hose.clamp",
+      "steering.return_hose.gear_nut",
+      "steering.return_hose"
+     ],
+     "text": "return hose"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "steering.pressure_hose.pump_nut",
+      "steering.pressure_hose.gear_nut",
+      "steering.pressure_hose"
+     ],
+     "text": "pressure hose"
+    }
+   ],
+   "order": 102
+  },
+  {
+   "id": "steering_wheel",
+   "title": "Steering wheel",
+   "search": [
+    "steering wheel",
+    "horn pad",
+    "horn"
+   ],
+   "src": [
+    "S808"
+   ],
+   "basis": "Steering gear and column > Fasteners (no printed procedure)",
+   "section": "Service jobs > Jobs: steering",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "steering.horn_pad.screw",
+      "steering.horn_pad"
+     ],
+     "text": "horn pad"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "steering.wheel.nut",
+      "steering.wheel"
+     ],
+     "text": "steering wheel"
+    }
+   ],
+   "order": 104
+  },
+  {
+   "id": "intermediate_shaft",
+   "title": "Steering intermediate shaft",
+   "search": [
+    "intermediate shaft",
+    "steering shaft",
+    "rag joint",
+    "flex coupling",
+    "steering play"
+   ],
+   "src": [
+    "S808"
+   ],
+   "basis": "Steering gear and column > Fasteners (no printed procedure)",
+   "section": "Service jobs > Jobs: steering",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "steering.intermediate_shaft.coupling_nut",
+      "steering.intermediate_shaft.column_bolt",
+      "steering.intermediate_shaft"
+     ],
+     "text": "intermediate shaft",
+     "install": "Wheels and steering wheel straight ahead."
+    }
+   ],
+   "order": 105
+  },
+  {
+   "id": "battery",
+   "title": "Battery",
+   "search": [
+    "battery",
+    "dead battery",
+    "battery cable",
+    "battery replacement"
+   ],
+   "src": [
+    "S219",
+    "S415"
+   ],
+   "basis": "Electrical > Component locations (no printed procedure)",
+   "section": "Service jobs > Jobs: electrical",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "elec.harness.start_cable_ground"
+     ],
+     "text": "ground cable"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "elec.harness.start_cable_battery"
+     ],
+     "text": "positive cable"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "elec.battery_clamp.nut",
+      "elec.battery_clamp"
+     ],
+     "text": "hold-down clamp"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "elec.battery"
+     ],
+     "text": "battery"
+    }
+   ],
+   "order": 106
+  },
+  {
+   "id": "starter",
+   "title": "Starter",
+   "search": [
+    "starter",
+    "starter motor",
+    "no crank",
+    "starter replacement"
+   ],
+   "src": [
+    "S201"
+   ],
+   "basis": "Engine accessories and mounts > Procedures > Starter",
+   "section": "Service jobs > Jobs: electrical",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "elec.harness.start_cable_ground"
+     ],
+     "text": "battery ground cable"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "elec.harness.start_cable_starter"
+     ],
+     "text": "starter cable"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.starter.bolt",
+      "eng.starter"
+     ],
+     "text": "starter"
+    }
+   ],
+   "order": 107
+  },
+  {
+   "id": "starter_relay",
+   "title": "Starter relay",
+   "search": [
+    "starter relay",
+    "starter solenoid",
+    "solenoid",
+    "clicking no start"
+   ],
+   "src": [
+    "S415"
+   ],
+   "basis": "Electrical > Component locations (no printed procedure)",
+   "section": "Service jobs > Jobs: electrical",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "elec.harness.start_cable_ground"
+     ],
+     "text": "battery ground cable"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "elec.harness.start_cable_battery",
+      "elec.harness.start_cable_starter",
+      "elec.harness.start_w32_relay",
+      "elec.fuse_links"
+     ],
+     "text": "cables, start wire and fuse links"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "elec.starter_relay.screw",
+      "elec.starter_relay"
+     ],
+     "text": "starter relay"
+    }
+   ],
+   "order": 108
+  },
+  {
+   "id": "ignition_module",
+   "title": "Ignition module",
+   "search": [
+    "ignition module",
+    "duraspark module",
+    "blue grommet module",
+    "no spark"
+   ],
+   "src": [
+    "S401",
+    "S407"
+   ],
+   "basis": "Electrical > Component locations (no printed procedure)",
+   "section": "Service jobs > Jobs: electrical",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "elec.ign_module.screw",
+      "elec.ign_module"
+     ],
+     "text": "ignition module"
+    }
+   ],
+   "build": [
+    "duraspark2"
+   ],
+   "order": 111
+  },
+  {
+   "id": "tank_switch",
+   "title": "Fuel tank switch (dash)",
+   "search": [
+    "tank switch",
+    "fuel tank switch",
+    "selector switch",
+    "dual tank switch"
+   ],
+   "src": [
+    "S403"
+   ],
+   "basis": "Electrical > How the tank selector works on the 4.9L (no printed procedure)",
+   "section": "Service jobs > Jobs: electrical",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "elec.selector_switch.nut",
+      "elec.selector_switch.screw",
+      "elec.selector_switch"
+     ],
+     "text": "tank switch"
+    }
+   ],
+   "order": 115
+  },
+  {
+   "id": "hood",
+   "title": "Hood",
+   "search": [
+    "hood",
+    "remove hood",
+    "hood hinge"
+   ],
+   "src": [
+    "S804"
+   ],
+   "basis": "Frame, cab, front sheet metal and box > Body procedures > Hood",
+   "section": "Service jobs > Jobs: body",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "body.hood.link_bolt",
+      "body.hood.hinge_bolt",
+      "body.hood"
+     ],
+     "text": "hood"
+    }
+   ],
+   "order": 116
+  },
+  {
+   "id": "hood_latch",
+   "title": "Hood latch",
+   "search": [
+    "hood latch",
+    "hood stuck",
+    "hood release"
+   ],
+   "src": [
+    "S803"
+   ],
+   "basis": "Frame, cab, front sheet metal and box > Fasteners (no printed procedure)",
+   "section": "Service jobs > Jobs: body",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "body.hood_latch.screw",
+      "body.hood_latch"
+     ],
+     "text": "hood latch"
+    }
+   ],
+   "order": 117
+  },
+  {
+   "id": "grille",
+   "title": "Grille",
+   "search": [
+    "grille",
+    "front grille",
+    "grille insert"
+   ],
+   "src": [
+    "S803"
+   ],
+   "basis": "Frame, cab, front sheet metal and box > Body procedures > Grille",
+   "section": "Service jobs > Jobs: body",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "body.grille.screw",
+      "body.grille"
+     ],
+     "text": "grille"
+    }
+   ],
+   "order": 118
+  },
+  {
+   "id": "headlamp_lh",
+   "title": "Headlamp, left",
+   "search": [
+    "headlamp",
+    "headlight",
+    "headlight bulb",
+    "headlamp door"
+   ],
+   "src": [
+    "S803"
+   ],
+   "basis": "Frame, cab, front sheet metal and box > Body procedures > Front fender",
+   "section": "Service jobs > Jobs: body",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "body.headlamp_door_lh"
+     ],
+     "text": "headlamp door"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "body.headlamp_lh"
+     ],
+     "text": "headlamp"
+    }
+   ],
+   "order": 119
+  },
+  {
+   "id": "headlamp_rh",
+   "title": "Headlamp, right",
+   "search": [
+    "headlamp",
+    "headlight",
+    "headlight bulb",
+    "headlamp door"
+   ],
+   "src": [
+    "S803"
+   ],
+   "basis": "Frame, cab, front sheet metal and box > Body procedures > Front fender",
+   "section": "Service jobs > Jobs: body",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "body.headlamp_door_rh"
+     ],
+     "text": "headlamp door"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "body.headlamp_rh"
+     ],
+     "text": "headlamp"
+    }
+   ],
+   "order": 120
+  },
+  {
+   "id": "front_bumper",
+   "title": "Front bumper",
+   "search": [
+    "front bumper",
+    "bumper"
+   ],
+   "src": [
+    "S803"
+   ],
+   "basis": "Frame, cab, front sheet metal and box > Fasteners (no printed procedure)",
+   "section": "Service jobs > Jobs: body",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "body.bumper_front.bolt",
+      "body.bumper_front"
+     ],
+     "text": "front bumper"
+    }
+   ],
+   "order": 121
+  },
+  {
+   "id": "front_fender_lh",
+   "title": "Front fender, left",
+   "search": [
+    "fender",
+    "front fender",
+    "remove fender"
+   ],
+   "src": [
+    "S803"
+   ],
+   "basis": "Frame, cab, front sheet metal and box > Body procedures > Front fender",
+   "section": "Service jobs > Jobs: body",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "body.headlamp_door_lh",
+      "body.headlamp_lh"
+     ],
+     "text": "headlamp"
+    },
+    {
+     "action": "note",
+     "ids": [],
+     "text": "Free the hood latch cable and the hood prop spring screw.",
+     "install": "Refit the hood prop spring screw and hood latch cable."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "body.fender_lh.support_bolt",
+      "body.fender_lh.cab_bolt",
+      "body.fender_lh.cowl_screw",
+      "body.fender_lh.cowl_bolt",
+      "body.fender_lh.apron_bolt",
+      "body.fender_lh"
+     ],
+     "text": "fender"
+    }
+   ],
+   "order": 122
+  },
+  {
+   "id": "front_fender_rh",
+   "title": "Front fender, right",
+   "search": [
+    "fender",
+    "front fender",
+    "remove fender"
+   ],
+   "src": [
+    "S803"
+   ],
+   "basis": "Frame, cab, front sheet metal and box > Body procedures > Front fender",
+   "section": "Service jobs > Jobs: body",
+   "steps": [
+    {
+     "action": "after",
+     "ids": [
+      "battery"
+     ],
+     "text": "battery"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "elec.battery_tray.screw",
+      "elec.battery_tray"
+     ],
+     "text": "battery tray"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "body.headlamp_door_rh",
+      "body.headlamp_rh"
+     ],
+     "text": "headlamp"
+    },
+    {
+     "action": "note",
+     "ids": [],
+     "text": "Free the main harness and the hood prop spring screw.",
+     "install": "Refit the hood prop spring screw and main harness."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "body.fender_rh.support_bolt",
+      "body.fender_rh.cab_bolt",
+      "body.fender_rh.cowl_screw",
+      "body.fender_rh.cowl_bolt",
+      "body.fender_rh.apron_bolt",
+      "body.fender_rh"
+     ],
+     "text": "fender"
+    }
+   ],
+   "order": 123
+  },
+  {
+   "id": "door_lh",
+   "title": "Door, left",
+   "search": [
+    "door",
+    "remove door",
+    "door hinge",
+    "sagging door"
+   ],
+   "src": [
+    "S803"
+   ],
+   "basis": "Frame, cab, front sheet metal and box > Fasteners (no printed procedure)",
+   "section": "Service jobs > Jobs: body",
+   "steps": [
+    {
+     "action": "note",
+     "ids": [],
+     "text": "Support the door.",
+     "install": "Check the door's gaps."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "body.door_lh.hinge_screw",
+      "body.door_lh"
+     ],
+     "text": "door"
+    }
+   ],
+   "order": 124
+  },
+  {
+   "id": "door_rh",
+   "title": "Door, right",
+   "search": [
+    "door",
+    "remove door",
+    "door hinge",
+    "sagging door"
+   ],
+   "src": [
+    "S803"
+   ],
+   "basis": "Frame, cab, front sheet metal and box > Fasteners (no printed procedure)",
+   "section": "Service jobs > Jobs: body",
+   "steps": [
+    {
+     "action": "note",
+     "ids": [],
+     "text": "Support the door.",
+     "install": "Check the door's gaps."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "body.door_rh.hinge_screw",
+      "body.door_rh"
+     ],
+     "text": "door"
+    }
+   ],
+   "order": 125
+  },
+  {
+   "id": "seat",
+   "title": "Bench seat",
+   "search": [
+    "seat",
+    "bench seat",
+    "remove seat"
+   ],
+   "src": [
+    "S803"
+   ],
+   "basis": "Frame, cab, front sheet metal and box > Fasteners (no printed procedure)",
+   "section": "Service jobs > Jobs: body",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "body.seat.track_bolt",
+      "body.seat"
+     ],
+     "text": "seat"
+    }
+   ],
+   "order": 126
+  },
+  {
+   "id": "tailgate",
+   "title": "Tailgate, handle and latch bracket",
+   "search": [
+    "tailgate",
+    "tailgate handle",
+    "tailgate latch",
+    "remove tailgate"
+   ],
+   "src": [
+    "S809"
+   ],
+   "basis": "Frame, cab, front sheet metal and box > Body procedures > Tailgate",
+   "section": "Service jobs > Jobs: body",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "body.tailgate_handle.screw",
+      "body.tailgate_handle"
+     ],
+     "text": "handle"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "body.tailgate_latch_bracket.screw",
+      "body.tailgate_latch_bracket"
+     ],
+     "text": "latch bracket"
+    },
+    {
+     "action": "note",
+     "ids": [],
+     "text": "Unhook the support straps.",
+     "install": "Hook the support straps on."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "body.tailgate"
+     ],
+     "text": "tailgate"
+    }
+   ],
+   "order": 127
+  },
+  {
+   "id": "tailgate_latch_lh",
+   "title": "Tailgate latch, left",
+   "search": [
+    "tailgate latch",
+    "tailgate will not close",
+    "tailgate striker"
+   ],
+   "src": [
+    "S809"
+   ],
+   "basis": "Frame, cab, front sheet metal and box > Fasteners (no printed procedure)",
+   "section": "Service jobs > Jobs: body",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "body.tailgate_latch_lh.screw",
+      "body.tailgate_latch_lh"
+     ],
+     "text": "tailgate latch"
+    }
+   ],
+   "order": 128
+  },
+  {
+   "id": "tailgate_latch_rh",
+   "title": "Tailgate latch, right",
+   "search": [
+    "tailgate latch",
+    "tailgate will not close",
+    "tailgate striker"
+   ],
+   "src": [
+    "S809"
+   ],
+   "basis": "Frame, cab, front sheet metal and box > Fasteners (no printed procedure)",
+   "section": "Service jobs > Jobs: body",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "body.tailgate_latch_rh.screw",
+      "body.tailgate_latch_rh"
+     ],
+     "text": "tailgate latch"
+    }
+   ],
+   "order": 129
+  },
+  {
+   "id": "pickup_box",
+   "title": "Pickup box (bed)",
+   "search": [
+    "bed",
+    "pickup bed",
+    "box",
+    "truck bed",
+    "remove bed"
+   ],
+   "src": [
+    "S316",
+    "S815"
+   ],
+   "basis": "Frame, cab, front sheet metal and box > Body procedures (no printed procedure)",
+   "section": "Service jobs > Jobs: body",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "fuel.mid_tank.filler.clamp",
+      "fuel.mid_tank.filler.screw",
+      "fuel.mid_tank.filler"
+     ],
+     "text": "front tank filler"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "fuel.aft_tank.filler.clamp",
+      "fuel.aft_tank.filler.screw",
+      "fuel.aft_tank.filler"
+     ],
+     "text": "rear tank filler"
+    },
+    {
+     "action": "note",
+     "ids": [],
+     "text": "Unplug the rear lamps.",
+     "install": "Plug in the rear lamps."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "body.box.bolt",
+      "body.box"
+     ],
+     "text": "pickup box"
+    }
+   ],
+   "order": 130
+  },
+  {
+   "id": "duraspark_wiring",
+   "title": "Duraspark II ignition wiring",
+   "search": [
+    "duraspark ii wiring",
+    "duraspark wiring",
+    "ignition wiring",
+    "no spark",
+    "coil wiring",
+    "ignition harness"
+   ],
+   "src": [
+    "S401",
+    "S407"
+   ],
+   "basis": "Electrical > Duraspark II module pinout; Wire runs; Connectors",
+   "section": "Service jobs > Jobs: wiring tours",
+   "steps": [
+    {
+     "action": "show",
+     "ids": [
+      "elec.ign_module",
+      "elec.harness.ign_module_white",
+      "elec.harness.ign_module_red",
+      "elec.harness.ign_module_orange",
+      "elec.harness.ign_module_purple",
+      "elec.harness.ign_module_black",
+      "elec.harness.ign_module_green"
+     ],
+     "text": "Module: six wires to connectors C321 and C323."
+    },
+    {
+     "action": "show",
+     "ids": [
+      "elec.c321",
+      "elec.harness.ign_module_white",
+      "elec.harness.ign_module_red",
+      "elec.harness.ign_w20",
+      "elec.harness.ign_w32"
+     ],
+     "text": "C321: the colours cross. Module white to harness red / light blue (START); module red to harness white / light blue (RUN)."
+    },
+    {
+     "action": "show",
+     "ids": [
+      "elec.c323",
+      "elec.harness.ign_w144",
+      "elec.harness.ign_w147",
+      "elec.harness.ign_w60",
+      "elec.harness.ign_w11"
+     ],
+     "text": "C323: orange and purple are the pickup signal, black is ground, green switches the coil."
+    },
+    {
+     "action": "show",
+     "ids": [
+      "elec.c322",
+      "eng.ign.distributor",
+      "eng.ign.stator",
+      "eng.ign.w144",
+      "eng.ign.w147",
+      "eng.ign.w60"
+     ],
+     "text": "C322: the distributor pickup."
+    },
+    {
+     "action": "show",
+     "ids": [
+      "eng.ign.coil",
+      "eng.ign.coil_connector",
+      "eng.ign.w11",
+      "eng.ign.w16",
+      "elec.harness.ign_w11",
+      "elec.harness.ign_w16_coil",
+      "elec.harness.ign_w11_tach"
+     ],
+     "text": "Coil: BATT is red / light green (16); TACH is dark green / yellow (11)."
+    },
+    {
+     "action": "show",
+     "ids": [
+      "elec.c325",
+      "elec.harness.ign_w16_resistor",
+      "elec.harness.ign_w262"
+     ],
+     "text": "Coil feed: RUN through the resistance wire (16); START straight through brown / pink (262)."
+    },
+    {
+     "action": "show",
+     "ids": [
+      "eng.ign.coil_wire",
+      "eng.ign.cap",
+      "eng.ign.plug_wire_1",
+      "eng.ign.plug_wire_2",
+      "eng.ign.plug_wire_3",
+      "eng.ign.plug_wire_4",
+      "eng.ign.plug_wire_5",
+      "eng.ign.plug_wire_6"
+     ],
+     "text": "Firing order 1-5-3-6-2-4."
+    }
+   ],
+   "build": [
+    "duraspark2"
+   ],
+   "order": 131
+  },
+  {
+   "id": "starting_wiring",
+   "title": "Starting system wiring",
+   "search": [
+    "starter wiring",
+    "no crank wiring",
+    "starting circuit",
+    "starter relay wiring",
+    "clutch switch"
+   ],
+   "src": [
+    "S401"
+   ],
+   "basis": "Electrical > Wire runs",
+   "section": "Service jobs > Jobs: wiring tours",
+   "steps": [
+    {
+     "action": "show",
+     "ids": [
+      "elec.battery",
+      "elec.harness.start_cable_battery",
+      "elec.starter_relay"
+     ],
+     "text": "Battery to the starter relay."
+    },
+    {
+     "action": "show",
+     "ids": [
+      "elec.harness.start_w32_switch",
+      "elec.clutch_switch"
+     ],
+     "text": "Key at START: red / light blue (32) to the clutch switch."
+    },
+    {
+     "action": "show",
+     "ids": [
+      "elec.harness.start_w32_relay",
+      "elec.c121"
+     ],
+     "text": "Clutch down: 32 goes on through C121 to the relay."
+    },
+    {
+     "action": "show",
+     "ids": [
+      "elec.harness.start_cable_starter",
+      "eng.starter"
+     ],
+     "text": "The relay closes: battery to the starter."
+    },
+    {
+     "action": "show",
+     "ids": [
+      "elec.harness.start_cable_ground",
+      "elec.harness.gnd_engine_body"
+     ],
+     "text": "Grounds: battery to engine, engine to body."
+    }
+   ],
+   "order": 133
+  },
+  {
+   "id": "tank_wiring",
+   "title": "Fuel tank selector wiring",
+   "search": [
+    "fuel tank wiring",
+    "tank selector wiring",
+    "fuel gauge wiring",
+    "dual tank wiring"
+   ],
+   "src": [
+    "S403"
+   ],
+   "basis": "Electrical > How the tank selector works on the 4.9L; Wire runs",
+   "section": "Service jobs > Jobs: wiring tours",
+   "steps": [
+    {
+     "action": "show",
+     "ids": [
+      "elec.selector_switch",
+      "elec.harness.fuel_w973"
+     ],
+     "text": "Switch feed: red (973), hot in START and RUN."
+    },
+    {
+     "action": "show",
+     "ids": [
+      "fuel.selector_valve",
+      "elec.harness.fuel_w674",
+      "elec.harness.fuel_w57_valve"
+     ],
+     "text": "Valve: brown / white (674) powers it for the front tank. With no power the engine draws from the rear."
+    },
+    {
+     "action": "show",
+     "ids": [
+      "fuel.mid_tank.sender",
+      "elec.harness.fuel_w673",
+      "elec.harness.fuel_w57_mid"
+     ],
+     "text": "Front sender: dark blue / yellow (673)."
+    },
+    {
+     "action": "show",
+     "ids": [
+      "fuel.aft_tank.sender",
+      "elec.harness.fuel_w675",
+      "elec.harness.fuel_w57_aft"
+     ],
+     "text": "Rear sender: yellow / light blue (675)."
+    },
+    {
+     "action": "show",
+     "ids": [
+      "elec.harness.fuel_w29"
+     ],
+     "text": "Fuel gauge: yellow / white (29)."
+    }
+   ],
+   "order": 134
+  }
+ ],
+ "blockers": {
+  "cooling.radiator": {
+   "first": [
+    "cooling.upper_hose",
+    "cooling.lower_hose",
+    "cooling.overflow_hose",
+    "cooling.fan_guard"
+   ],
+   "truck": [],
+   "carries": [
+    "cooling.cap",
+    "cooling.insulator_lh",
+    "cooling.insulator_rh"
+   ],
+   "why": "The parts drawings show the hoses and the fan guard in the way",
+   "conf": "B",
+   "src": [
+    "S204",
+    "S828",
+    "S829"
+   ]
+  },
+  "body.grille_moulding_upper": {
+   "first": [
+    "body.headlamp_door_lh",
+    "body.headlamp_door_rh"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "The headlamp doors come off first",
+   "conf": "B",
+   "src": [
+    "S803"
+   ]
+  },
+  "body.fender_lh": {
+   "first": [
+    "body.headlamp_door_lh",
+    "body.headlamp_lh"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Front fender: the headlamp assembly out first",
+   "conf": "B",
+   "src": [
+    "S803"
+   ]
+  },
+  "body.fender_rh": {
+   "first": [
+    "body.headlamp_door_rh",
+    "body.headlamp_rh",
+    "elec.battery_tray"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Front fender: the headlamp assembly out; on the right the battery tray unbolted",
+   "conf": "B",
+   "src": [
+    "S803"
+   ]
+  },
+  "elec.battery": {
+   "first": [
+    "elec.battery_clamp",
+    "elec.harness.start_cable_battery",
+    "elec.harness.start_cable_ground"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Hold-down and both cables off first",
+   "conf": "C",
+   "src": [
+    "S219"
+   ]
+  },
+  "elec.battery_tray": {
+   "first": [
+    "elec.battery"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "The battery sits in the tray",
+   "conf": "C",
+   "src": [
+    "S219",
+    "S803"
+   ]
+  },
+  "body.radiator_support": {
+   "first": [
+    "cooling.radiator",
+    "body.grille",
+    "body.grille_moulding_upper",
+    "body.grille_moulding_lower",
+    "body.headlamp_door_lh",
+    "body.headlamp_door_rh",
+    "body.headlamp_lh",
+    "body.headlamp_rh",
+    "body.fender_lh",
+    "body.fender_rh",
+    "body.hood_latch",
+    "body.hood_latch_brace"
+   ],
+   "truck": [],
+   "carries": [
+    "cooling.lower_pad"
+   ],
+   "why": "No removal procedure was found: these are the parts the drawings fasten to the support or seat in it. The aprons are left on in the model.",
+   "conf": "C",
+   "src": [
+    "S803",
+    "S830"
+   ]
+  },
+  "body.cab": {
+   "first": [
+    "body.fender_lh",
+    "body.fender_rh",
+    "steering.intermediate_shaft",
+    "brakes.booster",
+    "trans.clutch.master",
+    "trans.shifter.lever",
+    "tcase.shift_lever",
+    "elec.harness"
+   ],
+   "truck": [],
+   "carries": [
+    "body.door_lh",
+    "body.door_rh",
+    "body.windshield",
+    "body.rear_window",
+    "body.seat",
+    "body.floor_mat",
+    "body.dash",
+    "steering.column",
+    "steering.wheel",
+    "steering.horn_pad",
+    "brakes.pedal",
+    "brakes.clutch_pedal",
+    "brakes.pedal_shaft",
+    "brakes.pedal_support",
+    "elec.selector_switch",
+    "elec.clutch_switch"
+   ],
+   "why": "No removal procedure was found: what is bolted to the cab or passes through it in the model",
+   "conf": "C",
+   "src": [
+    "S803"
+   ]
+  },
+  "elec.harness": {
+   "first": [
+    "elec.battery"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "No procedure: the model lifts the chassis harness out as one piece once the battery is out",
+   "conf": "C",
+   "src": [
+    "S402"
+   ]
+  },
+  "body.box": {
+   "first": [
+    "fuel.mid_tank.filler",
+    "fuel.aft_tank.filler"
+   ],
+   "truck": [],
+   "carries": [
+    "body.tailgate",
+    "body.tailgate_handle",
+    "body.tailgate_latch_bracket",
+    "body.tailgate_latch_lh",
+    "body.tailgate_latch_rh",
+    "fuel.mid_tank.filler_door",
+    "fuel.aft_tank.filler_door"
+   ],
+   "why": "No removal procedure was found: the filler heads are screwed to the box side",
+   "conf": "C",
+   "src": [
+    "S316",
+    "S815"
+   ]
+  },
+  "body.tailgate": {
+   "first": [],
+   "truck": [],
+   "carries": [
+    "body.tailgate_handle",
+    "body.tailgate_latch_bracket"
+   ],
+   "why": "Tailgate: lifted off its hinges with the handle and latch in it",
+   "conf": "B",
+   "src": [
+    "S809"
+   ]
+  },
+  "body.tailgate_latch_bracket": {
+   "first": [
+    "body.tailgate_handle"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Reached after the handle is off",
+   "conf": "B",
+   "src": [
+    "S809"
+   ]
+  },
+  "body.floor_mat": {
+   "first": [
+    "trans.shifter.boot"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Transmission, 4x4: the shift lever boot, then the floor mat",
+   "conf": "B",
+   "src": [
+    "S502"
+   ]
+  },
+  "driveline.front_shaft": {
+   "first": [],
+   "truck": [],
+   "carries": [
+    "driveline.front_joint_case",
+    "driveline.front_joint_axle"
+   ],
+   "why": "The joints come off on the shaft",
+   "conf": "B",
+   "src": [
+    "S508"
+   ]
+  },
+  "driveline.rear_shaft": {
+   "first": [],
+   "truck": [],
+   "carries": [
+    "driveline.rear_joint_case",
+    "driveline.rear_joint_axle"
+   ],
+   "why": "The joints come off on the shaft",
+   "conf": "B",
+   "src": [
+    "S508"
+   ]
+  },
+  "brakes.booster": {
+   "first": [
+    "brakes.master_cylinder",
+    "brakes.vacuum_hose",
+    "brakes.check_valve"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Booster: hose and check valve off, the master cylinder pulled forward",
+   "conf": "B",
+   "src": [
+    "S806"
+   ]
+  },
+  "brakes.check_valve": {
+   "first": [
+    "brakes.vacuum_hose"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Booster",
+   "conf": "B",
+   "src": [
+    "S806"
+   ]
+  },
+  "brakes.combination_valve": {
+   "first": [
+    "brakes.line_mc_1",
+    "brakes.line_mc_2",
+    "brakes.line_front_lh",
+    "brakes.line_front_rh",
+    "brakes.line_rear"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Combination valve: the five lines off",
+   "conf": "B",
+   "src": [
+    "S805"
+   ]
+  },
+  "steering.gear": {
+   "first": [
+    "steering.pressure_hose",
+    "steering.return_hose",
+    "steering.flex_coupling.bolt",
+    "steering.pitman_arm"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Steering gear: lines, coupling bolt and Pitman arm off, then the frame bolts",
+   "conf": "B",
+   "src": [
+    "S807"
+   ]
+  },
+  "steering.wheel": {
+   "first": [
+    "steering.horn_pad"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Horn pad off to reach the nut",
+   "conf": "B",
+   "src": [
+    "S808"
+   ]
+  },
+  "fuel.mid_tank.strap_front": {
+   "first": [
+    "fuel.mid_tank.skid_plate",
+    "fuel.mid_tank.shield"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Midship tank: skid plate and shield if fitted, then the straps",
+   "conf": "B",
+   "src": [
+    "S314"
+   ]
+  },
+  "fuel.mid_tank.strap_rear": {
+   "first": [
+    "fuel.mid_tank.skid_plate",
+    "fuel.mid_tank.shield"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Midship tank: skid plate and shield if fitted, then the straps",
+   "conf": "B",
+   "src": [
+    "S314"
+   ]
+  },
+  "fuel.mid_tank.tank": {
+   "first": [
+    "fuel.line_mid",
+    "elec.harness.fuel_w673",
+    "elec.harness.fuel_w57_mid",
+    "fuel.mid_tank.filler",
+    "fuel.mid_tank.strap_front",
+    "fuel.mid_tank.strap_rear"
+   ],
+   "truck": [],
+   "carries": [
+    "fuel.mid_tank.vapor_valve"
+   ],
+   "why": "Midship tank: filler hose, supply tube, sender wiring, straps",
+   "conf": "B",
+   "src": [
+    "S314",
+    "S315",
+    "S316"
+   ]
+  },
+  "fuel.mid_tank.lock_ring": {
+   "first": [
+    "fuel.mid_tank.tank"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "The lock ring is on the tank's top: reached with the tank down",
+   "conf": "C",
+   "src": [
+    "S314"
+   ]
+  },
+  "fuel.mid_tank.sender": {
+   "first": [
+    "fuel.mid_tank.lock_ring"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Sender: lock ring, sender, gasket",
+   "conf": "B",
+   "src": [
+    "S314",
+    "S315"
+   ]
+  },
+  "fuel.mid_tank.sender_gasket": {
+   "first": [
+    "fuel.mid_tank.sender"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Sender: lock ring, sender, gasket",
+   "conf": "B",
+   "src": [
+    "S314",
+    "S315"
+   ]
+  },
+  "fuel.aft_tank.skid_plate_lh": {
+   "first": [
+    "fuel.aft_tank.strap_lh",
+    "fuel.aft_tank.strap_rh"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Aft tank: the tank rests in the skid plates under the two straps",
+   "conf": "C",
+   "src": [
+    "S313",
+    "S314"
+   ]
+  },
+  "fuel.aft_tank.skid_plate_rh": {
+   "first": [
+    "fuel.aft_tank.strap_lh",
+    "fuel.aft_tank.strap_rh"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Aft tank: the tank rests in the skid plates under the two straps",
+   "conf": "C",
+   "src": [
+    "S313",
+    "S314"
+   ]
+  },
+  "fuel.aft_tank.tank": {
+   "first": [
+    "fuel.line_aft",
+    "elec.harness.fuel_w675",
+    "elec.harness.fuel_w57_aft",
+    "fuel.aft_tank.filler",
+    "fuel.aft_tank.strap_lh",
+    "fuel.aft_tank.strap_rh",
+    "fuel.aft_tank.skid_plate_lh",
+    "fuel.aft_tank.skid_plate_rh"
+   ],
+   "truck": [],
+   "carries": [
+    "fuel.aft_tank.vapor_valve"
+   ],
+   "why": "Aft tank: filler hose, supply tube, sender wiring, straps and the skid plates it rests in",
+   "conf": "B",
+   "src": [
+    "S314",
+    "S315",
+    "S316"
+   ]
+  },
+  "fuel.aft_tank.lock_ring": {
+   "first": [
+    "fuel.aft_tank.tank"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "The lock ring is on the tank's top: reached with the tank down",
+   "conf": "C",
+   "src": [
+    "S314"
+   ]
+  },
+  "fuel.aft_tank.sender": {
+   "first": [
+    "fuel.aft_tank.lock_ring"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Sender: lock ring, sender, gasket",
+   "conf": "B",
+   "src": [
+    "S314",
+    "S315"
+   ]
+  },
+  "fuel.aft_tank.sender_gasket": {
+   "first": [
+    "fuel.aft_tank.sender"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Sender: lock ring, sender, gasket",
+   "conf": "B",
+   "src": [
+    "S314",
+    "S315"
+   ]
+  },
+  "fuel.selector_valve": {
+   "first": [
+    "fuel.line_mid",
+    "fuel.line_aft",
+    "fuel.line_engine",
+    "elec.harness.fuel_w674",
+    "elec.harness.fuel_w57_valve"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Selector valve: wiring connector and the three tube connectors, then its bolts",
+   "conf": "B",
+   "src": [
+    "S314"
+   ]
+  },
+  "exhaust.inlet_pipe": {
+   "first": [
+    "exhaust.clamp_muffler"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "The inlet pipe is clamped into the muffler",
+   "conf": "B",
+   "src": [
+    "S214"
+   ]
+  },
+  "exhaust.muffler": {
+   "first": [
+    "exhaust.clamp_muffler",
+    "exhaust.hanger_muffler",
+    "exhaust.hanger_rear"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Clamp and both hangers",
+   "conf": "B",
+   "src": [
+    "S214"
+   ]
+  },
+  "elec.ign_module": {
+   "first": [],
+   "truck": [],
+   "carries": [
+    "elec.harness.ign_module_white",
+    "elec.harness.ign_module_red",
+    "elec.harness.ign_module_orange",
+    "elec.harness.ign_module_purple",
+    "elec.harness.ign_module_black",
+    "elec.harness.ign_module_green"
+   ],
+   "why": "The module's six wires are its own pigtails, unplugged at C321 and C323",
+   "conf": "A",
+   "src": [
+    "S401",
+    "S407"
+   ]
+  },
+  "elec.starter_relay": {
+   "first": [
+    "elec.harness.start_cable_battery",
+    "elec.harness.start_cable_starter",
+    "elec.harness.start_w32_relay",
+    "elec.fuse_links"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "The relay's studs carry both cables, the start wire and the fuse links",
+   "conf": "B",
+   "src": [
+    "S402",
+    "S415"
+   ]
+  }
+ },
+ "dimensions": [
+  {
+   "id": "driveline.front_shaft_length",
+   "label": "Front driveshaft, catalog length, 116 in wheelbase, 1986 on",
+   "text": "32.5 in",
+   "conf": "A",
+   "src": [
+    "S510"
+   ],
+   "value": 32.5,
+   "unit": "in"
+  },
+  {
+   "id": "driveline.front_shaft_tube",
+   "label": "Front driveshaft tube diameter",
+   "text": "2.75 in",
+   "conf": "A",
+   "src": [
+    "S510"
+   ],
+   "value": 2.75,
+   "unit": "in"
+  },
+  {
+   "id": "driveline.rear_shaft_length",
+   "label": "Rear driveshaft, catalog length, 116 in wheelbase, with a 3.08 or 3.55 axle (38-3/8 in is listed with a 3.50 axle, and 40-5/16 in for trucks built from August 1986)",
+   "text": "37.1875 in",
+   "conf": "A",
+   "src": [
+    "S510"
+   ],
+   "value": 37.1875,
+   "unit": "in"
+  },
+  {
+   "id": "driveline.rear_shaft_tube",
+   "label": "Rear driveshaft tube diameter",
+   "text": "3 in",
+   "conf": "A",
+   "src": [
+    "S510"
+   ],
+   "value": 3,
+   "unit": "in"
+  },
+  {
+   "id": "driveline.joint_span",
+   "label": "1330 universal joint, across the outside of opposite bearing caps",
+   "text": "3.625 in",
+   "conf": "A",
+   "src": [
+    "S510",
+    "S524"
+   ],
+   "value": 3.625,
+   "unit": "in"
+  },
+  {
+   "id": "driveline.joint_cap_diameter",
+   "label": "1330 joint bearing cap diameter (Ford joint code 41)",
+   "text": "1.0625 in",
+   "conf": "A",
+   "src": [
+    "S510",
+    "S524"
+   ],
+   "value": 1.0625,
+   "unit": "in"
+  },
+  {
+   "id": "driveline.joint_cap_diameter_large",
+   "label": "Larger cap diameter on Ford joint code 42, the joint at the rear of each shaft. A driveline shop's page says only the two caps that sit in a U-bolt yoke are this size.",
+   "text": "1.125 in",
+   "conf": "A",
+   "src": [
+    "S510",
+    "S524"
+   ],
+   "value": 1.125,
+   "unit": "in"
+  },
+  {
+   "id": "truck.layout.wheel_offset",
+   "label": "Wheel mounting face outboard of the rim centre",
+   "text": "0.5 in",
+   "conf": "U",
+   "src": [],
+   "value": 0.5,
+   "unit": "in"
+  },
+  {
+   "id": "truck.layout.wheel_centre_bore",
+   "label": "Wheel centre hole (it has to pass the 3.88 in front hub pilot)",
+   "text": "4.0 in",
+   "conf": "U",
+   "src": [],
+   "value": 4,
+   "unit": "in"
+  },
+  {
+   "id": "body.wheelbase",
+   "label": "Wheelbase",
+   "text": "116.8 in",
+   "conf": "A",
+   "src": [
+    "S802",
+    "S801"
+   ],
+   "value": 116.8,
+   "unit": "in"
+  },
+  {
+   "id": "body.length",
+   "label": "Overall length, without rear bumper",
+   "text": "192.1 in",
+   "conf": "A",
+   "src": [
+    "S802",
+    "S801"
+   ],
+   "value": 192.1,
+   "unit": "in"
+  },
+  {
+   "id": "body.width_max",
+   "label": "Maximum body width (1982 diagram)",
+   "text": "77.17 in",
+   "conf": "B",
+   "src": [
+    "S801"
+   ],
+   "value": 77.17,
+   "unit": "in"
+  },
+  {
+   "id": "body.cab_height",
+   "label": "Cab height, 1986 4x4, printed as \"estimated empty\" (the 1982 book prints 72.4 in)",
+   "text": "73.4 in",
+   "conf": "A",
+   "src": [
+    "S802",
+    "S801"
+   ],
+   "value": 73.4,
+   "unit": "in"
+  },
+  {
+   "id": "body.load_height",
+   "label": "Load floor height at the tailgate, 1986 4x4, printed as \"estimated empty\" (the 1982 book prints 31.1 in)",
+   "text": "32.7 in",
+   "conf": "A",
+   "src": [
+    "S802",
+    "S801"
+   ],
+   "value": 32.7,
+   "unit": "in"
+  },
+  {
+   "id": "body.front_overhang",
+   "label": "Front of bumper to front axle centreline (1982 diagram)",
+   "text": "28.66 in",
+   "conf": "B",
+   "src": [
+    "S801"
+   ],
+   "value": 28.66,
+   "unit": "in"
+  },
+  {
+   "id": "body.box_length",
+   "label": "Box interior length at the floor (1982)",
+   "text": "82.1 in",
+   "conf": "B",
+   "src": [
+    "S801"
+   ],
+   "value": 82.1,
+   "unit": "in"
+  },
+  {
+   "id": "body.box_width",
+   "label": "Box maximum inside width",
+   "text": "70 in",
+   "conf": "A",
+   "src": [
+    "S802",
+    "S801"
+   ],
+   "value": 70,
+   "unit": "in"
+  },
+  {
+   "id": "body.box_width_wheelhouses",
+   "label": "Box width between wheelhouses (1982 diagram)",
+   "text": "50.76 in",
+   "conf": "B",
+   "src": [
+    "S801"
+   ],
+   "value": 50.76,
+   "unit": "in"
+  },
+  {
+   "id": "body.headroom",
+   "label": "Regular cab headroom",
+   "text": "40.4 in",
+   "conf": "A",
+   "src": [
+    "S802"
+   ],
+   "value": 40.4,
+   "unit": "in"
+  },
+  {
+   "id": "body.shoulder_room",
+   "label": "Regular cab shoulder room",
+   "text": "64.2 in",
+   "conf": "A",
+   "src": [
+    "S802"
+   ],
+   "value": 64.2,
+   "unit": "in"
+  },
+  {
+   "id": "body.turning_diameter",
+   "label": "Turning diameter, curb to curb (1982)",
+   "text": "40.4 ft",
+   "conf": "B",
+   "src": [
+    "S801"
+   ],
+   "value": 40.4,
+   "unit": "ft"
+  },
+  {
+   "id": "body.curb_weight",
+   "label": "Curb weight, base truck (1982): 2303 lb front, 1498 lb rear",
+   "text": "3801 lb",
+   "conf": "B",
+   "src": [
+    "S801"
+   ],
+   "value": 3801,
+   "unit": "lb"
+  },
+  {
+   "id": "body.gvwr",
+   "label": "Gross vehicle weight rating, 1986, payload package 1 (the highest regular cab rating is 6250 lb; read the door label)",
+   "text": "6100 lb",
+   "conf": "A",
+   "src": [
+    "S802"
+   ],
+   "value": 6100,
+   "unit": "lb"
+  },
+  {
+   "id": "chassis.rail_depth",
+   "label": "Frame side rail depth (1984 F-150 4x4, 116.8 in wheelbase)",
+   "text": "6.93 in",
+   "conf": "B",
+   "src": [
+    "S818"
+   ],
+   "value": 6.93,
+   "unit": "in"
+  },
+  {
+   "id": "chassis.rail_flange",
+   "label": "Frame side rail flange width (1984)",
+   "text": "2.19 in",
+   "conf": "B",
+   "src": [
+    "S818"
+   ],
+   "value": 2.19,
+   "unit": "in"
+  },
+  {
+   "id": "chassis.rail_thickness",
+   "label": "Frame side rail thickness (1984)",
+   "text": "0.146 in",
+   "conf": "B",
+   "src": [
+    "S818"
+   ],
+   "value": 0.146,
+   "unit": "in"
+  },
+  {
+   "id": "truck.wheel_rim_width",
+   "label": "Wheel rim width",
+   "text": "6.0 in",
+   "conf": "A",
+   "src": [
+    "S708"
+   ],
+   "value": 6,
+   "unit": "in"
+  },
+  {
+   "id": "truck.tire_section_width",
+   "label": "Tire section width, from the size P235/75R-15XL",
+   "text": "235 mm",
+   "conf": "A",
+   "src": [
+    "S802"
+   ],
+   "value": 235,
+   "unit": "mm"
+  },
+  {
+   "id": "truck.tire_diameter",
+   "label": "Tire overall diameter, worked out from the size: 15 in plus twice 75 per cent of 235 mm",
+   "text": "28.88 in",
+   "conf": "B",
+   "src": [
+    "S802"
+   ],
+   "value": 28.88,
+   "unit": "in"
+  },
+  {
+   "id": "fuel.mid_tank.capacity",
+   "label": "Midship tank capacity",
+   "text": "16.5 gal",
+   "conf": "A",
+   "src": [
+    "S309",
+    "S802"
+   ],
+   "value": 16.5,
+   "unit": "gal"
+  },
+  {
+   "id": "fuel.aft_tank.capacity",
+   "label": "Aft-of-axle tank capacity",
+   "text": "19 gal",
+   "conf": "A",
+   "src": [
+    "S309"
+   ],
+   "value": 19,
+   "unit": "gal"
+  },
+  {
+   "id": "cooling.capacity",
+   "label": "Cooling system capacity",
+   "text": "13 qt",
+   "conf": "A",
+   "src": [
+    "S206"
+   ],
+   "value": 13,
+   "unit": "qt"
+  },
+  {
+   "id": "brakes.pushrod_gauge",
+   "label": "Booster push rod length from the booster face (0.980 to 0.995 in)",
+   "text": "0.980 in",
+   "conf": "B",
+   "src": [
+    "S805",
+    "S806"
+   ],
+   "value": 0.98,
+   "unit": "in"
+  },
+  {
+   "id": "brakes.booster.diameter",
+   "label": "Vacuum booster housing diameter (replacement boosters for Ford E4TZ 2005-A: 10.879 and 10.9 in; the Ford figure is titled \"11 inch\")",
+   "text": "10.9 in",
+   "conf": "B",
+   "src": [
+    "S821",
+    "S806"
+   ],
+   "value": 10.9,
+   "unit": "in"
+  },
+  {
+   "id": "brakes.master_cylinder.bore",
+   "label": "Master cylinder bore (replacement for Ford D7TZ 2140-C; cast iron body, two outlets)",
+   "text": "1 in",
+   "conf": "B",
+   "src": [
+    "S821"
+   ],
+   "value": 1,
+   "unit": "in"
+  },
+  {
+   "id": "fuel.mid_tank.length",
+   "label": "Midship tank, overall length (three replacement tanks for Ford E5TZ 9002-M)",
+   "text": "42.375 in",
+   "conf": "B",
+   "src": [
+    "S821",
+    "S823"
+   ],
+   "value": 42.375,
+   "unit": "in"
+  },
+  {
+   "id": "fuel.mid_tank.width",
+   "label": "Midship tank, overall width (same tanks)",
+   "text": "14.375 in",
+   "conf": "B",
+   "src": [
+    "S821",
+    "S823"
+   ],
+   "value": 14.375,
+   "unit": "in"
+  },
+  {
+   "id": "fuel.mid_tank.height",
+   "label": "Midship tank, overall height (same tanks). A box of these three sizes holds about 1.7 times the rated 16.5 gal, so they are outside sizes over a stepped, rounded shape",
+   "text": "11 in",
+   "conf": "B",
+   "src": [
+    "S821",
+    "S823"
+   ],
+   "value": 11,
+   "unit": "in"
+  },
+  {
+   "id": "fuel.mid_tank.sender_hole",
+   "label": "Midship tank, sender opening (\"large gauge hole\")",
+   "text": "3.625 in",
+   "conf": "B",
+   "src": [
+    "S823"
+   ],
+   "value": 3.625,
+   "unit": "in"
+  },
+  {
+   "id": "fuel.mid_tank.strap_width",
+   "label": "Midship tank strap width (replacement set: one strap 28.5 in long, one 26.75 in)",
+   "text": "2 in",
+   "conf": "B",
+   "src": [
+    "S821"
+   ],
+   "value": 2,
+   "unit": "in"
+  },
+  {
+   "id": "fuel.aft_tank.length",
+   "label": "Aft tank, longest side (three replacement tanks for Ford E5TZ 9002-E). The retailers call it the length; the model lays it across the truck",
+   "text": "34.75 in",
+   "conf": "B",
+   "src": [
+    "S821"
+   ],
+   "value": 34.75,
+   "unit": "in"
+  },
+  {
+   "id": "fuel.aft_tank.width",
+   "label": "Aft tank, shorter side (same tanks)",
+   "text": "27 in",
+   "conf": "B",
+   "src": [
+    "S821"
+   ],
+   "value": 27,
+   "unit": "in"
+  },
+  {
+   "id": "fuel.aft_tank.height",
+   "label": "Aft tank, overall height (same tanks)",
+   "text": "7.875 in",
+   "conf": "B",
+   "src": [
+    "S821"
+   ],
+   "value": 7.875,
+   "unit": "in"
+  },
+  {
+   "id": "fuel.aft_tank.strap_width",
+   "label": "Aft tank strap width (replacement set: two straps, 31.75 in long)",
+   "text": "4 in",
+   "conf": "B",
+   "src": [
+    "S821"
+   ],
+   "value": 4,
+   "unit": "in"
+  },
+  {
+   "id": "cooling.radiator.core_height",
+   "label": "Radiator core height (replacement for Ford E5TZ 8005-E, no A/C, one row)",
+   "text": "18.125 in",
+   "conf": "B",
+   "src": [
+    "S821"
+   ],
+   "value": 18.125,
+   "unit": "in"
+  },
+  {
+   "id": "cooling.radiator.core_width",
+   "label": "Radiator core width (same radiator)",
+   "text": "27.5625 in",
+   "conf": "B",
+   "src": [
+    "S821"
+   ],
+   "value": 27.5625,
+   "unit": "in"
+  },
+  {
+   "id": "cooling.radiator.core_thickness",
+   "label": "Radiator core thickness (same radiator)",
+   "text": "1 in",
+   "conf": "B",
+   "src": [
+    "S821"
+   ],
+   "value": 1,
+   "unit": "in"
+  },
+  {
+   "id": "cooling.radiator.tank_height",
+   "label": "Radiator end tank height (same radiator; the inlet tank is 1.875 in wide and the outlet tank 3 in)",
+   "text": "18.5 in",
+   "conf": "B",
+   "src": [
+    "S821"
+   ],
+   "value": 18.5,
+   "unit": "in"
+  },
+  {
+   "id": "cooling.radiator.inlet_tank_width",
+   "label": "Radiator inlet tank width (same radiator)",
+   "text": "1.875 in",
+   "conf": "B",
+   "src": [
+    "S821"
+   ],
+   "value": 1.875,
+   "unit": "in"
+  },
+  {
+   "id": "cooling.radiator.outlet_tank_width",
+   "label": "Radiator outlet tank width (same radiator)",
+   "text": "3 in",
+   "conf": "B",
+   "src": [
+    "S821"
+   ],
+   "value": 3,
+   "unit": "in"
+  },
+  {
+   "id": "cooling.upper_hose.bore",
+   "label": "Upper radiator hose inside diameter (Ford hose chart)",
+   "text": "1.5 in",
+   "conf": "A",
+   "src": [
+    "S216"
+   ],
+   "value": 1.5,
+   "unit": "in"
+  },
+  {
+   "id": "cooling.lower_hose.bore",
+   "label": "Lower radiator hose inside diameter (Ford hose chart)",
+   "text": "1.75 in",
+   "conf": "A",
+   "src": [
+    "S216"
+   ],
+   "value": 1.75,
+   "unit": "in"
+  },
+  {
+   "id": "cooling.fan_clutch.diameter",
+   "label": "Fan clutch diameter (replacement for Ford E3TZ 8A616-U, the 300 without A/C)",
+   "text": "7.2 in",
+   "conf": "B",
+   "src": [
+    "S821"
+   ],
+   "value": 7.2,
+   "unit": "in"
+  },
+  {
+   "id": "exhaust.muffler.body_length",
+   "label": "Muffler body length (two replacement mufflers)",
+   "text": "25 in",
+   "conf": "B",
+   "src": [
+    "S821"
+   ],
+   "value": 25,
+   "unit": "in"
+  },
+  {
+   "id": "exhaust.muffler.body_diameter",
+   "label": "Muffler body, round (Walker replacement)",
+   "text": "6 in",
+   "conf": "B",
+   "src": [
+    "S821"
+   ],
+   "value": 6,
+   "unit": "in"
+  },
+  {
+   "id": "exhaust.muffler.inlet",
+   "label": "Muffler inlet diameter (same mufflers)",
+   "text": "2.25 in",
+   "conf": "B",
+   "src": [
+    "S821"
+   ],
+   "value": 2.25,
+   "unit": "in"
+  },
+  {
+   "id": "exhaust.muffler.outlet",
+   "label": "Muffler outlet and tail pipe diameter (Walker replacements)",
+   "text": "2 in",
+   "conf": "B",
+   "src": [
+    "S821"
+   ],
+   "value": 2,
+   "unit": "in"
+  },
+  {
+   "id": "exhaust.tail_pipe.length",
+   "label": "Tail pipe overall length along the pipe (Walker replacement)",
+   "text": "48.5 in",
+   "conf": "B",
+   "src": [
+    "S821"
+   ],
+   "value": 48.5,
+   "unit": "in"
+  },
+  {
+   "id": "steering.pitman_arm_length",
+   "label": "Pitman arm, centre to centre (replacement for Ford E2TZ 3590-C: 5.748 in)",
+   "text": "5.75 in",
+   "conf": "B",
+   "src": [
+    "S821"
+   ],
+   "value": 5.75,
+   "unit": "in"
+  },
+  {
+   "id": "steering.gear.input_diameter",
+   "label": "Steering gear input shaft diameter (replacement gears for Ford E1TZ 3504-A)",
+   "text": "0.75 in",
+   "conf": "B",
+   "src": [
+    "S821"
+   ],
+   "value": 0.75,
+   "unit": "in"
+  },
+  {
+   "id": "steering.gear.sector_diameter",
+   "label": "Steering gear sector shaft diameter, 32 splines (same gears)",
+   "text": "1.31 in",
+   "conf": "B",
+   "src": [
+    "S821"
+   ],
+   "value": 1.31,
+   "unit": "in"
+  },
+  {
+   "id": "body.headlamp.width",
+   "label": "Headlamp lens width: sealed beam H6054, 200 mm (lamp standard, not Ford data)",
+   "text": "7.87 in",
+   "conf": "C",
+   "src": [
+    "S821",
+    "S827"
+   ],
+   "value": 7.87,
+   "unit": "in"
+  },
+  {
+   "id": "body.headlamp.height",
+   "label": "Headlamp lens height: sealed beam H6054, 142 mm",
+   "text": "5.59 in",
+   "conf": "C",
+   "src": [
+    "S821",
+    "S827"
+   ],
+   "value": 5.59,
+   "unit": "in"
+  },
+  {
+   "id": "body.mount.front_cab",
+   "label": "Front cab mount, behind the radiator support mount, along the rail (measured on owners' trucks; \"approximate\")",
+   "text": "46 in",
+   "conf": "C",
+   "src": [
+    "S815"
+   ],
+   "value": 46,
+   "unit": "in"
+  },
+  {
+   "id": "body.mount.rear_cab",
+   "label": "Rear cab mount, behind the radiator support mount (same table: 46 in plus 48 in)",
+   "text": "94 in",
+   "conf": "C",
+   "src": [
+    "S815"
+   ],
+   "value": 94,
+   "unit": "in"
+  },
+  {
+   "id": "body.mount.box_1",
+   "label": "First box bolt, behind the rear cab mount (same table, hole 4)",
+   "text": "6.5 in",
+   "conf": "C",
+   "src": [
+    "S815"
+   ],
+   "value": 6.5,
+   "unit": "in"
+  },
+  {
+   "id": "body.mount.box_2",
+   "label": "Second box bolt, behind the rear cab mount (same table, hole 7)",
+   "text": "50.25 in",
+   "conf": "C",
+   "src": [
+    "S815"
+   ],
+   "value": 50.25,
+   "unit": "in"
+  },
+  {
+   "id": "body.mount.box_3",
+   "label": "Third box bolt, behind the rear cab mount (same table, hole 9)",
+   "text": "81.7 in",
+   "conf": "C",
+   "src": [
+    "S815"
+   ],
+   "value": 81.7,
+   "unit": "in"
+  },
+  {
+   "id": "elec.battery.length",
+   "label": "Battery case length, BCI group 64. The 1986 service data gives group 64 or 62; a battery maker's page shows a group 56 for this truck. Not settled: see Open items",
+   "text": "11.625 in",
+   "conf": "C",
+   "src": [
+    "S824",
+    "S206"
+   ],
+   "value": 11.625,
+   "unit": "in"
+  },
+  {
+   "id": "elec.battery.width",
+   "label": "Battery case width, group 64",
+   "text": "6.375 in",
+   "conf": "C",
+   "src": [
+    "S824"
+   ],
+   "value": 6.375,
+   "unit": "in"
+  },
+  {
+   "id": "elec.battery.height",
+   "label": "Battery case height, group 64",
+   "text": "8.875 in",
+   "conf": "C",
+   "src": [
+    "S824"
+   ],
+   "value": 8.875,
+   "unit": "in"
+  },
+  {
+   "id": "body.box_depth",
+   "label": "Load floor to the top of the box side (unlabelled on the 1982 side view; read from what its extension lines touch)",
+   "text": "19.49 in",
+   "conf": "C",
+   "src": [
+    "S801"
+   ],
+   "value": 19.49,
+   "unit": "in"
+  },
+  {
+   "id": "body.bumper_to_cab_back",
+   "label": "Front of bumper to back of cab, regular cab (1982 chassis-cab drawing, F-250 and F-350 page; the cab is the same)",
+   "text": "105.47 in",
+   "conf": "B",
+   "src": [
+    "S801"
+   ],
+   "value": 105.47,
+   "unit": "in"
+  },
+  {
+   "id": "body.frame_to_roof",
+   "label": "Top of the frame to the top of the cab roof at the cab back (same drawing)",
+   "text": "50.87 in",
+   "conf": "B",
+   "src": [
+    "S801"
+   ],
+   "value": 50.87,
+   "unit": "in"
+  },
+  {
+   "id": "truck.powertrain_angle",
+   "label": "Engine and driveline angle: the crankshaft line falls toward the rear by this much (Ford's figure for F-100 to F-350, 4x2 and 4x4)",
+   "text": "5.5 deg",
+   "conf": "A",
+   "src": [
+    "S508"
+   ],
+   "value": 5.5,
+   "unit": "deg"
+  },
+  {
+   "id": "truck.layout.engine_setback",
+   "label": "Crankshaft centreline at the rear face of the engine block, behind the front axle centreline",
+   "text": "22.75 in",
+   "conf": "U",
+   "src": [],
+   "value": 22.75,
+   "unit": "in"
+  },
+  {
+   "id": "truck.layout.crank_height",
+   "label": "The same point above the ground",
+   "text": "22.5 in",
+   "conf": "U",
+   "src": [],
+   "value": 22.5,
+   "unit": "in"
+  },
+  {
+   "id": "truck.layout.engine_offset",
+   "label": "Crankshaft line to the right of the truck's centreline",
+   "text": "1.8 in",
+   "conf": "U",
+   "src": [],
+   "value": 1.8,
+   "unit": "in"
+  },
+  {
+   "id": "truck.layout.firewall",
+   "label": "Engine side of the dash panel behind the front axle centreline",
+   "text": "26.0 in",
+   "conf": "U",
+   "src": [],
+   "value": 26,
+   "unit": "in"
+  },
+  {
+   "id": "truck.layout.front_frame_width",
+   "label": "Width over the frame rails from the front end to the dash panel",
+   "text": "34.625 in",
+   "conf": "U",
+   "src": [],
+   "value": 34.625,
+   "unit": "in"
+  },
+  {
+   "id": "truck.layout.mid_frame_width",
+   "label": "Width over the frame rails under the cab",
+   "text": "36.0 in",
+   "conf": "U",
+   "src": [],
+   "value": 36,
+   "unit": "in"
+  },
+  {
+   "id": "truck.layout.front_frame_height",
+   "label": "Underside of the frame rail above the front wheel axis at ride height",
+   "text": "6.5 in",
+   "conf": "U",
+   "src": [],
+   "value": 6.5,
+   "unit": "in"
+  },
+  {
+   "id": "truck.layout.rear_frame_width",
+   "label": "Width over the frame rails from the rear kick-up to the rear end",
+   "text": "37.25 in",
+   "conf": "U",
+   "src": [],
+   "value": 37.25,
+   "unit": "in"
+  },
+  {
+   "id": "truck.layout.floor_stack",
+   "label": "Top of the frame to the load floor at the rear (cross sills and floor)",
+   "text": "2.3 in",
+   "conf": "U",
+   "src": [],
+   "value": 2.3,
+   "unit": "in"
+  },
+  {
+   "id": "road.idle",
+   "label": "Curb idle, manual transmission",
+   "text": "650 rpm",
+   "conf": "C",
+   "src": [
+    "S835"
+   ],
+   "value": 650,
+   "unit": "rpm"
+  },
+  {
+   "id": "road.cranking",
+   "label": "Starter cranking speed",
+   "text": "180 rpm",
+   "conf": "C",
+   "src": [
+    "S836"
+   ],
+   "value": 180,
+   "unit": "rpm"
+  },
+  {
+   "id": "road.redline",
+   "label": "Most the engine is run to",
+   "text": "4000 rpm",
+   "conf": "U",
+   "src": [],
+   "value": 4000,
+   "unit": "rpm"
+  },
+  {
+   "id": "road.tire_diameter",
+   "label": "Tire rolling diameter",
+   "text": "27.95 in",
+   "conf": "C",
+   "src": [
+    "S837"
+   ],
+   "value": 27.95,
+   "unit": "in"
+  },
+  {
+   "id": "road.rev_up",
+   "label": "Engine revving up in neutral, gas floored",
+   "text": "5000 rpm/s",
+   "conf": "U",
+   "src": [],
+   "value": 5000,
+   "unit": "rpm/s"
+  },
+  {
+   "id": "road.rev_down",
+   "label": "Engine dropping back in neutral, off the gas",
+   "text": "2000 rpm/s",
+   "conf": "U",
+   "src": [],
+   "value": 2000,
+   "unit": "rpm/s"
+  },
+  {
+   "id": "road.pull",
+   "label": "Pull flat out in top gear, low in the rev range",
+   "text": "0.15 g",
+   "conf": "U",
+   "src": [],
+   "value": 0.15,
+   "unit": "g"
+  },
+  {
+   "id": "road.top_speed",
+   "label": "Top speed",
+   "text": "85 mph",
+   "conf": "U",
+   "src": [],
+   "value": 85,
+   "unit": "mph"
+  }
+ ],
+ "supplies": [
+  {
+   "id": "coolant",
+   "when": [
+    "cooling.upper_hose",
+    "cooling.lower_hose",
+    "cooling.radiator",
+    "cooling.heater_hose_pump",
+    "cooling.heater_hose_outlet"
+   ],
+   "kind": "fluid",
+   "item": "Coolant, 13 qt",
+   "conf": "A",
+   "src": [
+    "S206"
+   ]
+  },
+  {
+   "id": "brake_fluid",
+   "when": [
+    "brakes.master_cylinder",
+    "brakes.combination_valve",
+    "faxle.lh.brake_hose",
+    "faxle.rh.brake_hose",
+    "raxle.lh.wheel_cylinder",
+    "raxle.rh.wheel_cylinder"
+   ],
+   "kind": "fluid",
+   "item": "Ford heavy-duty brake fluid C6AZ-19542",
+   "conf": "B",
+   "src": [
+    "S805"
+   ]
+  },
+  {
+   "id": "grease_yoke",
+   "when": [
+    "driveline.front_shaft",
+    "driveline.rear_shaft"
+   ],
+   "kind": "fluid",
+   "item": "Grease, slip yoke splines",
+   "conf": "A",
+   "src": [
+    "S508"
+   ]
+  },
+  {
+   "id": "puller_wheel",
+   "when": [
+    "steering.wheel"
+   ],
+   "kind": "tool",
+   "item": "Steering wheel puller",
+   "conf": "B",
+   "src": [
+    "S808"
+   ]
+  }
+ ]
+}

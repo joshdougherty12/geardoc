@@ -1,0 +1,2428 @@
+{
+ "id": "np435_4spd",
+ "parts": [
+  {
+   "under": null,
+   "node": {
+    "id": "trans",
+    "label": "Clutch and NP435 transmission",
+    "material": null,
+    "children": [
+     {
+      "id": "trans.clutch",
+      "label": "Clutch and hydraulic control",
+      "material": null,
+      "children": [
+       {
+        "id": "trans.clutch.master",
+        "label": "Clutch master cylinder and reservoir",
+        "material": "plastic_black",
+        "children": [],
+        "kind": "unit"
+       },
+       {
+        "id": "trans.clutch.tube",
+        "label": "Clutch hydraulic tube",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.clutch.slave",
+        "label": "Clutch slave cylinder",
+        "material": "plastic_black",
+        "children": [],
+        "kind": "unit"
+       },
+       {
+        "id": "trans.clutch.dust_shield",
+        "label": "Clutch housing dust shield (boot at the release lever window)",
+        "material": "rubber_black",
+        "children": []
+       },
+       {
+        "id": "trans.clutch.release_lever",
+        "label": "Release lever",
+        "material": "steel_stamped",
+        "children": []
+       },
+       {
+        "id": "trans.clutch.release_bearing",
+        "label": "Release bearing and hub",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.clutch.pivot_stud",
+        "label": "Release lever pivot stud",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.clutch.housing",
+        "label": "Clutch housing",
+        "material": "aluminum_cast",
+        "children": []
+       },
+       {
+        "id": "trans.clutch.pressure_plate",
+        "label": "Pressure plate and cover",
+        "material": "cast_iron_machined",
+        "children": []
+       },
+       {
+        "id": "trans.clutch.disc",
+        "label": "Clutch disc",
+        "material": "friction_lining",
+        "children": []
+       }
+      ]
+     },
+     {
+      "id": "trans.shifter",
+      "label": "Shift lever",
+      "material": null,
+      "children": [
+       {
+        "id": "trans.shifter.boot",
+        "label": "Shift lever boot",
+        "material": "rubber_black",
+        "children": []
+       },
+       {
+        "id": "trans.shifter.cap",
+        "label": "Lever retaining cap",
+        "material": "steel_stamped",
+        "children": []
+       },
+       {
+        "id": "trans.shifter.lever",
+        "label": "Shift lever",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.shifter.spring",
+        "label": "Lever spring and seat",
+        "material": "steel_machined",
+        "children": []
+       }
+      ]
+     },
+     {
+      "id": "trans.top",
+      "label": "Gearshift housing (top cover)",
+      "material": null,
+      "children": [
+       {
+        "id": "trans.top.backup_switch",
+        "label": "Back-up lamp switch",
+        "material": "plastic_black",
+        "children": [],
+        "threaded": true
+       },
+       {
+        "id": "trans.top.housing",
+        "label": "Gearshift housing",
+        "material": "aluminum_cast",
+        "children": []
+       },
+       {
+        "id": "trans.top.gasket",
+        "label": "Gearshift housing gasket",
+        "material": "gasket_paper",
+        "children": [],
+        "kind": "gasket"
+       },
+       {
+        "id": "trans.top.rail_12",
+        "label": "First and second shift rail",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.top.rail_34",
+        "label": "Third and fourth shift rail",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.top.rail_rev",
+        "label": "Reverse shift rail",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.top.fork_12",
+        "label": "First and second shift fork",
+        "material": "cast_iron",
+        "children": []
+       },
+       {
+        "id": "trans.top.fork_34",
+        "label": "Third and fourth shift fork",
+        "material": "cast_iron",
+        "children": []
+       },
+       {
+        "id": "trans.top.fork_insert_12",
+        "label": "First and second fork insert",
+        "material": "plastic_natural",
+        "children": [],
+        "count": 2
+       },
+       {
+        "id": "trans.top.fork_insert_34",
+        "label": "Third and fourth fork insert",
+        "material": "plastic_natural",
+        "children": [],
+        "count": 2
+       },
+       {
+        "id": "trans.top.reverse_arm",
+        "label": "Reverse fork arm",
+        "material": "cast_iron",
+        "children": []
+       },
+       {
+        "id": "trans.top.gate_12",
+        "label": "First and second gate",
+        "material": "cast_iron",
+        "children": []
+       },
+       {
+        "id": "trans.top.gate_rev",
+        "label": "Reverse gate, plunger and spring",
+        "material": "cast_iron",
+        "children": []
+       },
+       {
+        "id": "trans.top.detent",
+        "label": "Detent ball and spring",
+        "material": "steel_machined",
+        "children": [],
+        "count": 3
+       },
+       {
+        "id": "trans.top.interlock_plunger",
+        "label": "Interlock plunger",
+        "material": "steel_machined",
+        "children": [],
+        "count": 2
+       },
+       {
+        "id": "trans.top.interlock_pin",
+        "label": "Interlock pin",
+        "material": "steel_machined",
+        "children": []
+       }
+      ]
+     },
+     {
+      "id": "trans.case",
+      "label": "Case and gear train",
+      "material": null,
+      "children": [
+       {
+        "id": "trans.case.drain_plug",
+        "label": "Drain plug",
+        "material": "zinc_plated",
+        "children": [],
+        "threaded": true
+       },
+       {
+        "id": "trans.case.fill_plug",
+        "label": "Filler plug",
+        "material": "zinc_plated",
+        "children": [],
+        "threaded": true
+       },
+       {
+        "id": "trans.case.pto_cover",
+        "label": "Power take-off cover",
+        "material": "steel_stamped",
+        "children": []
+       },
+       {
+        "id": "trans.case.pto_gasket",
+        "label": "Power take-off cover gasket",
+        "material": "gasket_paper",
+        "children": [],
+        "kind": "gasket"
+       },
+       {
+        "id": "trans.case.adapter",
+        "label": "Transfer case adapter housing",
+        "material": "cast_iron",
+        "children": []
+       },
+       {
+        "id": "trans.case.front_retainer",
+        "label": "Input bearing retainer",
+        "material": "cast_iron",
+        "children": []
+       },
+       {
+        "id": "trans.case.front_retainer_gasket",
+        "label": "Input bearing retainer gaskets",
+        "material": "gasket_paper",
+        "children": [],
+        "kind": "gasket"
+       },
+       {
+        "id": "trans.case.input_shaft",
+        "label": "Input shaft and bearing",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.case.pilot_rollers",
+        "label": "Input pilot rollers, set of 14",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.case.rear_bearing",
+        "label": "Output shaft rear bearing and snap ring",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.case.output_spacer",
+        "label": "Output shaft spacer",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.case.output_thrust_bearing",
+        "label": "Output shaft front roller thrust bearing",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.case.sync_34",
+        "label": "Third and fourth synchronizer",
+        "material": "brass",
+        "children": []
+       },
+       {
+        "id": "trans.case.gear_3rd",
+        "label": "Third-speed gear",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.case.gear_2nd",
+        "label": "Second-speed gear",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.case.sync_2nd",
+        "label": "Second-speed synchronizer",
+        "material": "brass",
+        "children": []
+       },
+       {
+        "id": "trans.case.gear_1st",
+        "label": "First and reverse sliding gear",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.case.output_shaft",
+        "label": "Output shaft",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.case.lock_plate",
+        "label": "Countershaft and idler shaft lock plate",
+        "material": "steel_stamped",
+        "children": []
+       },
+       {
+        "id": "trans.case.idler_shaft",
+        "label": "Reverse idler shaft",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.case.idler_gear",
+        "label": "Reverse idler gear",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.case.counter_cap",
+        "label": "Countershaft rear bearing cap",
+        "material": "cast_iron",
+        "children": []
+       },
+       {
+        "id": "trans.case.counter_cap_gasket",
+        "label": "Countershaft rear cap gasket",
+        "material": "gasket_paper",
+        "children": [],
+        "kind": "gasket"
+       },
+       {
+        "id": "trans.case.countershaft",
+        "label": "Countershaft cluster gear and bearings",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.case.counter_thrust_bearing",
+        "label": "Countershaft rear thrust bearing",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.case.counter_thrust_washer_front",
+        "label": "Countershaft front thrust washer",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.case.counter_thrust_washer_rear",
+        "label": "Countershaft rear thrust washer",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.case.magnet",
+        "label": "Case chip magnet",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.case.housing",
+        "label": "Transmission case",
+        "material": "cast_iron",
+        "children": []
+       }
+      ]
+     },
+     {
+      "id": "trans.support",
+      "label": "Rear support",
+      "material": null,
+      "children": [
+       {
+        "id": "trans.support.gusset_lh",
+        "label": "Left crossmember gusset",
+        "material": "paint_chassis_black",
+        "children": []
+       },
+       {
+        "id": "trans.support.gusset_rh",
+        "label": "Right crossmember gusset",
+        "material": "paint_chassis_black",
+        "children": []
+       },
+       {
+        "id": "trans.support.crossmember",
+        "label": "Rear support crossmember",
+        "material": "paint_chassis_black",
+        "children": []
+       },
+       {
+        "id": "trans.support.insulator",
+        "label": "Rear mount insulator",
+        "material": "rubber_black",
+        "children": []
+       },
+       {
+        "id": "trans.support.damper",
+        "label": "Rear mount damper",
+        "material": "steel_stamped",
+        "children": []
+       },
+       {
+        "id": "trans.support.bracket",
+        "label": "Rear mount bracket",
+        "material": "steel_stamped",
+        "children": []
+       }
+      ]
+     }
+    ],
+    "asset": "np435_4spd"
+   }
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "trans.clutch.master.nut",
+   "label": "Clutch master cylinder to dash panel nuts",
+   "section": "Clutch, NP435 transmission, BorgWarner 1345 transfer case and driveshafts > Fasteners",
+   "qty": 2,
+   "size": "Not published",
+   "torque": "Standard Grade 5/8 fastener torque by diameter",
+   "torqueStandard": true,
+   "order": "any",
+   "conf": "A",
+   "src": [
+    "S504",
+    "S506"
+   ],
+   "notes": "Disconnect the pushrod from the pedal first."
+  },
+  {
+   "id": "trans.clutch.dust_shield.bolt",
+   "label": "Dust shield bolts",
+   "section": "Clutch, NP435 transmission, BorgWarner 1345 transfer case and driveshafts > Fasteners",
+   "qty": null,
+   "size": "Not published",
+   "torque": "Standard Grade 5/8 fastener torque by diameter",
+   "torqueStandard": true,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S503",
+    "S505"
+   ],
+   "notes": "In Ford's clutch figure the dust shield is the rubber boot at the release lever window, and no bolts are drawn for it. The separate engine rear cover plate has its own bolts (12–17 ft-lb on the figure); their count could not be read."
+  },
+  {
+   "id": "trans.clutch.housing.engine_bolt",
+   "label": "Clutch housing to engine bolts",
+   "section": "Clutch, NP435 transmission, BorgWarner 1345 transfer case and driveshafts > Fasteners",
+   "qty": null,
+   "size": "Not published in the clutch section. The 1980 manual's table for a different 4-speed prints 7/16-14 × 1-3/4 in, with another bolt part number.",
+   "torque": "40–50 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "A",
+   "src": [
+    "S503",
+    "S505",
+    "S202"
+   ],
+   "torqueRange": {
+    "min": 40,
+    "max": 50,
+    "unit": "ft-lb"
+   },
+   "notes": "Count not printed. The rating is for the torque."
+  },
+  {
+   "id": "trans.clutch.pressure_plate.bolt",
+   "label": "Pressure plate to flywheel bolts and lock washers",
+   "section": "Clutch, NP435 transmission, BorgWarner 1345 transfer case and driveshafts > Fasteners",
+   "qty": null,
+   "size": "Not published",
+   "torque": "Disputed, both in ft-lb: 20–29 (clutch section) or 12–18 (engine torque chart for 1986)",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S503",
+    "S505",
+    "S206"
+   ],
+   "notes": "Count not printed. Mark the cover and flywheel before removal; centre the disc with an alignment shaft.",
+   "disputed": true
+  },
+  {
+   "id": "trans.top.housing.bolt",
+   "label": "Gearshift housing bolts and lock washers",
+   "section": "Clutch, NP435 transmission, BorgWarner 1345 transfer case and driveshafts > Fasteners",
+   "qty": null,
+   "size": "3/8-16: two shouldered aligning bolts × 1-1/8 in, bolts × 3/4 in with lock washers, and in the 4x4 parts list two plain bolts × 1-1/8 in",
+   "torque": "20–40 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "A",
+   "src": [
+    "S502",
+    "S516"
+   ],
+   "torqueRange": {
+    "min": 20,
+    "max": 40,
+    "unit": "ft-lb"
+   },
+   "notes": "The gasket has 8 holes and specialists say 8 bolts, but the 4x4 parts list itemises 10: two aligning, six short and two long. Count them on the truck. Fit the two aligning bolts first."
+  },
+  {
+   "id": "trans.case.pto_cover.screw",
+   "label": "Power take-off cover screws",
+   "section": "Clutch, NP435 transmission, BorgWarner 1345 transfer case and driveshafts > Fasteners",
+   "qty": 6,
+   "size": "3/8-16",
+   "torque": "12–18 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "A",
+   "src": [
+    "S502",
+    "S516"
+   ],
+   "torqueRange": {
+    "min": 12,
+    "max": 18,
+    "unit": "ft-lb"
+   }
+  },
+  {
+   "id": "trans.case.adapter.bolt",
+   "label": "Adapter housing to case fasteners",
+   "section": "Clutch, NP435 transmission, BorgWarner 1345 transfer case and driveshafts > Fasteners",
+   "qty": null,
+   "size": "3/8-16",
+   "torque": "35–45 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "A",
+   "src": [
+    "S502"
+   ],
+   "torqueRange": {
+    "min": 35,
+    "max": 45,
+    "unit": "ft-lb"
+   },
+   "notes": "Count not printed for the 4x4."
+  },
+  {
+   "id": "trans.case.front_retainer.bolt",
+   "label": "Input bearing retainer bolts",
+   "section": "Clutch, NP435 transmission, BorgWarner 1345 transfer case and driveshafts > Fasteners",
+   "qty": null,
+   "size": "5/16-18 × 3/4 in hex head with seal",
+   "torque": "25–35 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "A",
+   "src": [
+    "S502",
+    "S516"
+   ],
+   "torqueRange": {
+    "min": 25,
+    "max": 35,
+    "unit": "ft-lb"
+   },
+   "notes": "Four in each of the other four versions of the parts list that were read; the 4x4 column is blank in the scan. The gasket pack sets input shaft end play (0.007–0.014 in)."
+  },
+  {
+   "id": "trans.case.counter_cap.bolt",
+   "label": "Countershaft rear bearing cap bolts and lock washers",
+   "section": "Clutch, NP435 transmission, BorgWarner 1345 transfer case and driveshafts > Fasteners",
+   "qty": 4,
+   "size": "3/8-16 × 3/4 in",
+   "torque": "20–40 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "A",
+   "src": [
+    "S502",
+    "S516"
+   ],
+   "torqueRange": {
+    "min": 20,
+    "max": 40,
+    "unit": "ft-lb"
+   }
+  },
+  {
+   "id": "trans.case.lock_plate.bolt",
+   "label": "Idler shaft lock plate bolt and lock washer",
+   "section": "Clutch, NP435 transmission, BorgWarner 1345 transfer case and driveshafts > Fasteners",
+   "qty": 1,
+   "size": "3/8-16",
+   "torque": "20–40 ft-lb",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "A",
+   "src": [
+    "S502",
+    "S516"
+   ],
+   "torqueRange": {
+    "min": 20,
+    "max": 40,
+    "unit": "ft-lb"
+   }
+  },
+  {
+   "id": "trans.case.housing.clutch_housing_bolt",
+   "label": "Transmission to clutch housing bolts",
+   "section": "Clutch, NP435 transmission, BorgWarner 1345 transfer case and driveshafts > Fasteners",
+   "qty": null,
+   "size": "9/16-12 in the specification table",
+   "torque": "Disputed, both in ft-lb: 35–50 (figure) or 70–110 (specification table)",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S502",
+    "S505"
+   ],
+   "notes": "Both figures are in the same Ford section. Use guide studs when fitting.",
+   "disputed": true
+  },
+  {
+   "id": "trans.support.bracket.bolt",
+   "label": "Mount bracket to transfer case bolts",
+   "section": "Clutch, NP435 transmission, BorgWarner 1345 transfer case and driveshafts > Fasteners",
+   "qty": 3,
+   "size": "Not published",
+   "torque": "Standard Grade 5/8 fastener torque by diameter",
+   "torqueStandard": true,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S502",
+    "S514"
+   ],
+   "notes": "Count from the removal steps of the transmission section, which is written around an older mount. Whether that bracket is the 1985–86 catalog's bracket 7A033 is not confirmed."
+  },
+  {
+   "id": "trans.support.insulator.bolt",
+   "label": "Insulator to mount bracket bolts",
+   "section": "Clutch, NP435 transmission, BorgWarner 1345 transfer case and driveshafts > Fasteners",
+   "qty": null,
+   "size": "Not published",
+   "torque": "60–80 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S502",
+    "S514"
+   ],
+   "torqueRange": {
+    "min": 60,
+    "max": 80,
+    "unit": "ft-lb"
+   },
+   "notes": "The torque is printed on a shop manual figure that shows an older mount than the 1985–86 parts drawing."
+  },
+  {
+   "id": "trans.support.insulator.nut",
+   "label": "Insulator stud nuts under the crossmember",
+   "section": "Clutch, NP435 transmission, BorgWarner 1345 transfer case and driveshafts > Fasteners",
+   "qty": null,
+   "size": "Not published",
+   "torque": "Disputed, both in ft-lb: 50–70 (nut 45350 on the 4x2 figure) or 71–94 (a rear support nut on the 1987 4x4 figure)",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S502",
+    "S514",
+    "S203"
+   ],
+   "notes": "The parts drawing puts nut 45350 on these studs, but its torque is printed only on the 4x2 figure. The 1987 figure's nut has a different part number (N621945-S2) and its joint is not stated.",
+   "disputed": true
+  },
+  {
+   "id": "trans.support.crossmember.frame_bolt",
+   "label": "Crossmember to frame bolts and nuts",
+   "section": "Clutch, NP435 transmission, BorgWarner 1345 transfer case and driveshafts > Fasteners",
+   "qty": null,
+   "size": "M12 × 30 hex flange head in one catalog table; another callout in the same catalog differs",
+   "torque": "Standard Grade 5/8 fastener torque by diameter",
+   "torqueStandard": true,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S514"
+   ],
+   "notes": "Two bolts and two nuts are listed without saying whether that is per side. Metric, so the inch chart does not cover it. The shop manual's 4x4 crossmember figure prints 35–45 ft-lb for a bolt (56771) whose joint could not be read."
+  },
+  {
+   "id": "trans.support.gusset_lh.nut",
+   "label": "Left gusset to frame and to crossmember fasteners",
+   "section": "Clutch, NP435 transmission, BorgWarner 1345 transfer case and driveshafts > Fasteners",
+   "qty": null,
+   "size": "Not published",
+   "torque": "Standard Grade 5/8 fastener torque by diameter",
+   "torqueStandard": true,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S502",
+    "S514"
+   ],
+   "notes": "The manual's older figure has two nuts to the frame and one bolt to the support on each side."
+  },
+  {
+   "id": "trans.support.gusset_rh.nut",
+   "label": "Right gusset to frame and to crossmember fasteners",
+   "section": "Clutch, NP435 transmission, BorgWarner 1345 transfer case and driveshafts > Fasteners",
+   "qty": null,
+   "size": "Not published",
+   "torque": "Standard Grade 5/8 fastener torque by diameter",
+   "torqueStandard": true,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S502",
+    "S514"
+   ],
+   "notes": "The manual's older figure has two nuts to the frame and one bolt to the support on each side."
+  }
+ ],
+ "torqueSpecs": {
+  "threadedParts": [
+   {
+    "id": "trans.top.backup_switch",
+    "section": "Clutch, NP435 transmission, BorgWarner 1345 transfer case and driveshafts > Fasteners",
+    "size": "9/16-18",
+    "torque": "20–30 ft-lb",
+    "torqueStandard": false,
+    "conf": "A",
+    "src": [
+     "S502"
+    ],
+    "torqueRange": {
+     "min": 20,
+     "max": 30,
+     "unit": "ft-lb"
+    },
+    "notes": "Disputed: the manual prints 28–54 N·m beside it, which is 20–40 ft-lb; 20–30 satisfies both. Left side of the gearshift housing.",
+    "disputed": true
+   },
+   {
+    "id": "trans.case.drain_plug",
+    "section": "Clutch, NP435 transmission, BorgWarner 1345 transfer case and driveshafts > Fasteners",
+    "size": "3/4-14 in the torque table; the catalog also lists a 3/4-18 plug",
+    "torque": "25–35 ft-lb",
+    "torqueStandard": false,
+    "conf": "A",
+    "src": [
+     "S502",
+     "S516"
+    ],
+    "torqueRange": {
+     "min": 25,
+     "max": 35,
+     "unit": "ft-lb"
+    },
+    "notes": "Position on the case not legible in the figure."
+   },
+   {
+    "id": "trans.case.fill_plug",
+    "section": "Clutch, NP435 transmission, BorgWarner 1345 transfer case and driveshafts > Fasteners",
+    "size": "3/4-14 in the torque table",
+    "torque": "25–35 ft-lb",
+    "torqueStandard": false,
+    "conf": "A",
+    "src": [
+     "S502",
+     "S516"
+    ],
+    "torqueRange": {
+     "min": 25,
+     "max": 35,
+     "unit": "ft-lb"
+    }
+   }
+  ],
+  "sequences": {}
+ },
+ "wiringCircuits": {
+  "wires": [],
+  "connectors": [],
+  "modulePinout": []
+ },
+ "vacuumLines": [],
+ "serviceJobs": [
+  {
+   "id": "transmission_fluid",
+   "title": "Transmission gear oil",
+   "search": [
+    "transmission fluid",
+    "gear oil",
+    "np435 fluid",
+    "drain transmission"
+   ],
+   "src": [
+    "S502",
+    "S511"
+   ],
+   "basis": "Clutch, NP435 transmission, BorgWarner 1345 transfer case and driveshafts > Specifications",
+   "section": "Service jobs > Jobs: tune-up",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "trans.case.fill_plug"
+     ],
+     "text": "filler plug"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.case.drain_plug"
+     ],
+     "text": "drain plug",
+     "install": "Then refill with 6.5 US pt."
+    }
+   ],
+   "order": 6
+  },
+  {
+   "id": "clutch",
+   "title": "Clutch",
+   "search": [
+    "clutch",
+    "clutch replacement",
+    "pressure plate",
+    "clutch disc",
+    "throwout bearing",
+    "release bearing"
+   ],
+   "src": [
+    "S503"
+   ],
+   "basis": "Clutch, NP435 transmission, BorgWarner 1345 transfer case and driveshafts > Procedures > Clutch",
+   "section": "Service jobs > Jobs: clutch and drivetrain",
+   "steps": [
+    {
+     "action": "after",
+     "ids": [
+      "transmission"
+     ],
+     "text": "transmission"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.clutch.dust_shield.bolt",
+      "trans.clutch.dust_shield"
+     ],
+     "text": "dust shield"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.clutch.release_lever"
+     ],
+     "text": "release lever and bearing"
+    },
+    {
+     "action": "note",
+     "ids": [],
+     "text": "Mark the pressure plate and flywheel.",
+     "install": "Line up the marks."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.clutch.pressure_plate.bolt",
+      "trans.clutch.pressure_plate"
+     ],
+     "text": "pressure plate and disc"
+    }
+   ],
+   "order": 46
+  },
+  {
+   "id": "clutch_hydraulics",
+   "title": "Clutch master and slave cylinders",
+   "search": [
+    "clutch master cylinder",
+    "clutch slave cylinder",
+    "slave cylinder",
+    "hydraulic clutch",
+    "clutch pedal to floor"
+   ],
+   "src": [
+    "S504"
+   ],
+   "basis": "Clutch, NP435 transmission, BorgWarner 1345 transfer case and driveshafts > Procedures > Hydraulic clutch control",
+   "section": "Service jobs > Jobs: clutch and drivetrain",
+   "steps": [
+    {
+     "action": "note",
+     "ids": [],
+     "text": "Disconnect the pushrod from the clutch pedal.",
+     "install": "Reconnect the pushrod and pump the pedal ten times."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.clutch.slave"
+     ],
+     "text": "slave cylinder"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.clutch.master.nut",
+      "trans.clutch.master",
+      "trans.clutch.tube"
+     ],
+     "text": "master cylinder and tube"
+    }
+   ],
+   "order": 47
+  },
+  {
+   "id": "transmission",
+   "title": "Remove the NP435 transmission",
+   "search": [
+    "remove transmission",
+    "np435",
+    "transmission removal",
+    "pull transmission",
+    "drop transmission",
+    "remove np435 transmission",
+    "4 speed"
+   ],
+   "src": [
+    "S502",
+    "S504"
+   ],
+   "basis": "Clutch, NP435 transmission, BorgWarner 1345 transfer case and driveshafts > Procedures > Transmission, 4x4",
+   "section": "Service jobs > Jobs: clutch and drivetrain",
+   "steps": [
+    {
+     "action": "note",
+     "ids": [],
+     "text": "Disconnect the pushrod from the clutch pedal.",
+     "install": "Reconnect the pushrod to the clutch pedal."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.shifter.boot",
+      "body.floor_mat",
+      "tcase.shift_lever"
+     ],
+     "text": "boot, floor mat and transfer case lever"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.shifter.cap",
+      "trans.shifter.spring",
+      "trans.shifter.lever"
+     ],
+     "text": "shift lever"
+    },
+    {
+     "action": "note",
+     "ids": [],
+     "text": "Unplug the back-up lamp switch and speedometer cable.",
+     "install": "Reconnect the back-up lamp switch and speedometer cable."
+    },
+    {
+     "action": "after",
+     "ids": [
+      "transfer_case"
+     ],
+     "text": "transfer case"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.clutch.slave"
+     ],
+     "text": "clutch slave cylinder"
+    },
+    {
+     "action": "note",
+     "ids": [],
+     "text": "Support the transmission on a jack.",
+     "install": "Remove the transmission jack."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.support.gusset_lh.nut",
+      "trans.support.gusset_rh.nut",
+      "trans.support.insulator.nut",
+      "trans.support.crossmember.frame_bolt",
+      "trans.support"
+     ],
+     "text": "rear support"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.case.housing.clutch_housing_bolt",
+      "trans.case"
+     ],
+     "text": "transmission"
+    }
+   ],
+   "order": 48
+  },
+  {
+   "id": "shifter",
+   "title": "Shift lever",
+   "search": [
+    "shifter",
+    "shift lever",
+    "gear shift",
+    "shift boot",
+    "loose shifter"
+   ],
+   "src": [
+    "S502"
+   ],
+   "basis": "Clutch, NP435 transmission, BorgWarner 1345 transfer case and driveshafts > Procedures > Transmission, 4x4",
+   "section": "Service jobs > Jobs: clutch and drivetrain",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "trans.shifter.boot"
+     ],
+     "text": "shift boot"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.shifter.cap",
+      "trans.shifter.spring",
+      "trans.shifter.lever"
+     ],
+     "text": "shift lever"
+    }
+   ],
+   "order": 50
+  },
+  {
+   "id": "transfer_case_lever",
+   "title": "Transfer case lever",
+   "search": [
+    "transfer case shifter",
+    "4wd lever",
+    "transfer case lever",
+    "floor mat"
+   ],
+   "src": [
+    "S502"
+   ],
+   "basis": "Clutch, NP435 transmission, BorgWarner 1345 transfer case and driveshafts > Procedures > Transmission, 4x4",
+   "section": "Service jobs > Jobs: clutch and drivetrain",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "trans.shifter.boot"
+     ],
+     "text": "shift boot"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "body.floor_mat"
+     ],
+     "text": "floor mat"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "tcase.shift_lever"
+     ],
+     "text": "transfer case lever"
+    }
+   ],
+   "order": 51
+  },
+  {
+   "id": "np435_top_cover",
+   "title": "NP435 top cover",
+   "search": [
+    "shift forks",
+    "top cover",
+    "shift rails",
+    "gearshift housing",
+    "popping out of gear",
+    "stuck in gear"
+   ],
+   "src": [
+    "S502"
+   ],
+   "basis": "Clutch, NP435 transmission, BorgWarner 1345 transfer case and driveshafts > Procedures > NP435 teardown order",
+   "section": "Service jobs > Jobs: clutch and drivetrain",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "trans.shifter.boot",
+      "body.floor_mat",
+      "tcase.shift_lever"
+     ],
+     "text": "boot, floor mat and transfer case lever"
+    },
+    {
+     "action": "note",
+     "ids": [],
+     "text": "Remove the floor pan cover.",
+     "install": "Refit the floor pan cover."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.shifter.cap",
+      "trans.shifter.spring",
+      "trans.shifter.lever"
+     ],
+     "text": "shift lever"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.top.housing.bolt",
+      "trans.top"
+     ],
+     "text": "top cover"
+    }
+   ],
+   "order": 52
+  },
+  {
+   "id": "np435_teardown",
+   "title": "NP435 teardown",
+   "search": [
+    "np435 rebuild",
+    "transmission rebuild",
+    "np435 teardown",
+    "synchronizer",
+    "cluster gear",
+    "countershaft"
+   ],
+   "src": [
+    "S502"
+   ],
+   "basis": "Clutch, NP435 transmission, BorgWarner 1345 transfer case and driveshafts > Procedures > NP435 teardown order",
+   "section": "Service jobs > Jobs: clutch and drivetrain",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "trans.clutch",
+      "trans.support.bracket.bolt",
+      "trans.support"
+     ],
+     "text": "clutch and rear support"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.shifter.boot",
+      "trans.shifter.cap",
+      "trans.shifter.spring",
+      "trans.shifter.lever"
+     ],
+     "text": "shift lever"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.top.housing.bolt",
+      "trans.top"
+     ],
+     "text": "top cover"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.case.adapter.bolt",
+      "trans.case.adapter"
+     ],
+     "text": "adapter housing"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.case.front_retainer.bolt",
+      "trans.case.front_retainer",
+      "trans.case.front_retainer_gasket"
+     ],
+     "text": "front bearing retainer"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.case.input_shaft"
+     ],
+     "text": "input shaft, notch facing the countershaft"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.case.rear_bearing"
+     ],
+     "text": "output shaft rear bearing"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.case.output_thrust_bearing"
+     ],
+     "text": "output shaft thrust bearing"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.case.sync_34",
+      "trans.case.output_shaft"
+     ],
+     "text": "third and fourth synchronizer and output shaft"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.case.lock_plate.bolt",
+      "trans.case.lock_plate",
+      "trans.case.idler_shaft",
+      "trans.case.idler_gear"
+     ],
+     "text": "reverse idler"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.case.counter_cap.bolt",
+      "trans.case.counter_cap",
+      "trans.case.counter_cap_gasket",
+      "trans.case.countershaft"
+     ],
+     "text": "countershaft"
+    }
+   ],
+   "bench": "trans",
+   "order": 53
+  },
+  {
+   "id": "transmission_mount",
+   "title": "Transmission mount",
+   "search": [
+    "transmission mount",
+    "trans mount",
+    "rear support",
+    "crossmember"
+   ],
+   "src": [
+    "S502"
+   ],
+   "basis": "Clutch, NP435 transmission, BorgWarner 1345 transfer case and driveshafts > Procedures > Rear support",
+   "section": "Service jobs > Jobs: clutch and drivetrain",
+   "steps": [
+    {
+     "action": "note",
+     "ids": [],
+     "text": "Support the transmission on a jack.",
+     "install": "Remove the transmission jack."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.support.gusset_lh.nut",
+      "trans.support.gusset_rh.nut",
+      "trans.support.bracket.bolt",
+      "trans.support.insulator.nut",
+      "trans.support.crossmember.frame_bolt",
+      "trans.support"
+     ],
+     "text": "rear support"
+    }
+   ],
+   "order": 58
+  },
+  {
+   "id": "driveline_switches",
+   "title": "Back-up lamp and 4WD switches",
+   "search": [
+    "reverse light switch",
+    "backup light switch",
+    "4wd light",
+    "4x4 indicator switch"
+   ],
+   "src": [
+    "S502",
+    "S501"
+   ],
+   "basis": "Clutch, NP435 transmission, BorgWarner 1345 transfer case and driveshafts > Fasteners (no printed procedure)",
+   "section": "Service jobs > Jobs: clutch and drivetrain",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "trans.top.backup_switch"
+     ],
+     "text": "back-up lamp switch"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "tcase.switch_4wd"
+     ],
+     "text": "4WD switch"
+    }
+   ],
+   "order": 59
+  }
+ ],
+ "blockers": {
+  "trans.shifter.cap": {
+   "first": [
+    "trans.shifter.boot"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Transmission, 4x4",
+   "conf": "B",
+   "src": [
+    "S502"
+   ]
+  },
+  "trans.shifter.spring": {
+   "first": [
+    "trans.shifter.cap"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Transmission, 4x4",
+   "conf": "B",
+   "src": [
+    "S502"
+   ]
+  },
+  "trans.shifter.lever": {
+   "first": [
+    "trans.shifter.cap",
+    "trans.shifter.spring"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Transmission, 4x4: cap, spring and seat off, then the lever lifts out",
+   "conf": "B",
+   "src": [
+    "S502"
+   ]
+  },
+  "trans.support": {
+   "first": [
+    "trans.support.bracket.bolt"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Rear support: the bracket is bolted to the transfer case",
+   "conf": "B",
+   "src": [
+    "S502"
+   ]
+  },
+  "trans.clutch": {
+   "first": [],
+   "truck": [],
+   "carries": [],
+   "why": "On the truck the clutch housing and clutch stay on the engine when the transmission comes out; on the bench they are set aside first",
+   "conf": "B",
+   "src": [
+    "S502",
+    "S503"
+   ]
+  },
+  "trans.case": {
+   "first": [
+    "tcase",
+    "trans.support",
+    "trans.case.housing.clutch_housing_bolt",
+    "trans.shifter.lever",
+    "trans.clutch.slave",
+    "body.floor_mat"
+   ],
+   "truck": [],
+   "carries": [
+    "trans.top"
+   ],
+   "why": "Transmission, 4x4: lever out, transfer case and rear support off, slave cylinder out, then the bolts to the clutch housing",
+   "conf": "B",
+   "src": [
+    "S502",
+    "S504"
+   ]
+  },
+  "trans.top": {
+   "first": [
+    "trans.shifter.lever",
+    "trans.top.housing.bolt"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "NP435 teardown: the gearshift housing comes off first, after the lever",
+   "conf": "B",
+   "src": [
+    "S502"
+   ]
+  },
+  "trans.case.adapter": {
+   "first": [
+    "tcase"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "NP435 teardown: the adapter housing",
+   "conf": "B",
+   "src": [
+    "S502"
+   ]
+  },
+  "trans.case.front_retainer": {
+   "first": [
+    "trans.clutch"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "NP435 teardown: the front bearing retainer is inside the clutch housing",
+   "conf": "B",
+   "src": [
+    "S502"
+   ]
+  },
+  "trans.case.input_shaft": {
+   "first": [
+    "trans.case.front_retainer",
+    "trans.top"
+   ],
+   "truck": [],
+   "carries": [
+    "trans.case.pilot_rollers"
+   ],
+   "why": "NP435 teardown: notch to the countershaft and withdraw the input gear",
+   "conf": "B",
+   "src": [
+    "S502"
+   ]
+  },
+  "trans.case.rear_bearing": {
+   "first": [
+    "trans.case.adapter"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "NP435 teardown",
+   "conf": "B",
+   "src": [
+    "S502"
+   ]
+  },
+  "trans.case.output_thrust_bearing": {
+   "first": [
+    "trans.case.input_shaft"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "NP435 teardown",
+   "conf": "B",
+   "src": [
+    "S502"
+   ]
+  },
+  "trans.case.sync_34": {
+   "first": [
+    "trans.case.input_shaft",
+    "trans.top"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "NP435 teardown",
+   "conf": "B",
+   "src": [
+    "S502"
+   ]
+  },
+  "trans.case.output_shaft": {
+   "first": [
+    "trans.case.sync_34",
+    "trans.case.rear_bearing",
+    "trans.case.output_thrust_bearing",
+    "trans.top"
+   ],
+   "truck": [],
+   "carries": [
+    "trans.case.gear_3rd",
+    "trans.case.gear_2nd",
+    "trans.case.sync_2nd",
+    "trans.case.gear_1st",
+    "trans.case.output_spacer"
+   ],
+   "why": "NP435 teardown: the output shaft lifts out with its gears",
+   "conf": "B",
+   "src": [
+    "S502"
+   ]
+  },
+  "trans.case.idler_shaft": {
+   "first": [
+    "trans.case.lock_plate"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "NP435 teardown: the lock plate, then the idler shaft",
+   "conf": "B",
+   "src": [
+    "S502"
+   ]
+  },
+  "trans.case.idler_gear": {
+   "first": [
+    "trans.case.idler_shaft"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "NP435 teardown",
+   "conf": "B",
+   "src": [
+    "S502"
+   ]
+  },
+  "trans.case.countershaft": {
+   "first": [
+    "trans.case.counter_cap",
+    "trans.case.output_shaft",
+    "trans.case.lock_plate"
+   ],
+   "truck": [],
+   "carries": [
+    "trans.case.counter_thrust_bearing",
+    "trans.case.counter_thrust_washer_front",
+    "trans.case.counter_thrust_washer_rear"
+   ],
+   "why": "NP435 teardown: the rear cap off, then the cluster gear lifts out",
+   "conf": "B",
+   "src": [
+    "S502"
+   ]
+  },
+  "trans.case.counter_cap_gasket": {
+   "first": [
+    "trans.case.counter_cap"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Under the cap",
+   "conf": "B",
+   "src": [
+    "S502"
+   ]
+  },
+  "trans.clutch.release_lever": {
+   "first": [
+    "trans.case",
+    "trans.clutch.slave",
+    "trans.clutch.dust_shield"
+   ],
+   "truck": [],
+   "carries": [
+    "trans.clutch.release_bearing"
+   ],
+   "why": "Clutch: transmission and slave cylinder out, the dust shield off, the lever taken out",
+   "conf": "B",
+   "src": [
+    "S503"
+   ]
+  },
+  "trans.clutch.pressure_plate": {
+   "first": [
+    "trans.case",
+    "trans.clutch.release_lever"
+   ],
+   "truck": [],
+   "carries": [
+    "trans.clutch.disc"
+   ],
+   "why": "Clutch: the pressure plate comes out with the disc through the bottom of the housing",
+   "conf": "B",
+   "src": [
+    "S503"
+   ]
+  }
+ },
+ "dimensions": [
+  {
+   "id": "trans.clutch.disc_diameter",
+   "label": "Clutch disc outside diameter",
+   "text": "10.00 in",
+   "conf": "A",
+   "src": [
+    "S511",
+    "S512"
+   ],
+   "value": 10,
+   "unit": "in"
+  },
+  {
+   "id": "trans.housing_depth",
+   "label": "Clutch housing, engine face to transmission face (printed in an NP435 table that names no engine; forum figures run from 6-1/4 to 6-3/4 in)",
+   "text": "6.50 in",
+   "conf": "B",
+   "src": [
+    "S522"
+   ],
+   "value": 6.5,
+   "unit": "in"
+  },
+  {
+   "id": "trans.case_length",
+   "label": "Transmission case length (other specialist pages print 10.8, 10-7/8 and 10-3/4 in)",
+   "text": "10.87 in",
+   "conf": "B",
+   "src": [
+    "S522",
+    "S517",
+    "S518"
+   ],
+   "value": 10.87,
+   "unit": "in"
+  },
+  {
+   "id": "trans.front_pattern_width",
+   "label": "Transmission-to-clutch-housing bolt pattern, width",
+   "text": "8.50 in",
+   "conf": "B",
+   "src": [
+    "S522",
+    "S529"
+   ],
+   "value": 8.5,
+   "unit": "in"
+  },
+  {
+   "id": "trans.front_pattern_height",
+   "label": "The same pattern, height (one specialist page says roughly 6-5/16 in)",
+   "text": "6.250 in",
+   "conf": "B",
+   "src": [
+    "S522",
+    "S529"
+   ],
+   "value": 6.25,
+   "unit": "in"
+  },
+  {
+   "id": "trans.retainer_index_diameter",
+   "label": "Input bearing retainer flange, the diameter that centres the transmission in the clutch housing (Ford's parts list prints 4-27/32 in)",
+   "text": "4.848 in",
+   "conf": "B",
+   "src": [
+    "S522",
+    "S516"
+   ],
+   "value": 4.848,
+   "unit": "in"
+  },
+  {
+   "id": "trans.retainer_length",
+   "label": "Input bearing retainer length, 4-31/64 in",
+   "text": "4.484 in",
+   "conf": "A",
+   "src": [
+    "S516"
+   ],
+   "value": 4.484,
+   "unit": "in"
+  },
+  {
+   "id": "trans.retainer_tube_diameter",
+   "label": "Retainer tube that the release bearing slides on",
+   "text": "1.43 in",
+   "conf": "B",
+   "src": [
+    "S517"
+   ],
+   "value": 1.43,
+   "unit": "in"
+  },
+  {
+   "id": "trans.input_stickout",
+   "label": "Input shaft, front face of the case to its tip",
+   "text": "6.50 in",
+   "conf": "B",
+   "src": [
+    "S522",
+    "S517"
+   ],
+   "value": 6.5,
+   "unit": "in"
+  },
+  {
+   "id": "trans.input_shaft_length",
+   "label": "Input shaft overall length",
+   "text": "9 in",
+   "conf": "A",
+   "src": [
+    "S516"
+   ],
+   "value": 9,
+   "unit": "in"
+  },
+  {
+   "id": "trans.input_spline_diameter",
+   "label": "Input shaft diameter at its 10 splines",
+   "text": "1.0625 in",
+   "conf": "B",
+   "src": [
+    "S517",
+    "S522",
+    "S530"
+   ],
+   "value": 1.0625,
+   "unit": "in"
+  },
+  {
+   "id": "trans.input_splines",
+   "label": "Input shaft splines",
+   "text": "10 teeth",
+   "conf": "A",
+   "src": [
+    "S516"
+   ],
+   "value": 10,
+   "unit": "teeth"
+  },
+  {
+   "id": "trans.pilot_diameter",
+   "label": "Input shaft pilot tip diameter",
+   "text": "0.670 in",
+   "conf": "B",
+   "src": [
+    "S522"
+   ],
+   "value": 0.67,
+   "unit": "in"
+  },
+  {
+   "id": "trans.pilot_length",
+   "label": "Input shaft pilot tip length",
+   "text": "0.875 in",
+   "conf": "B",
+   "src": [
+    "S522"
+   ],
+   "value": 0.875,
+   "unit": "in"
+  },
+  {
+   "id": "trans.input_bearing_bore",
+   "label": "Input bearing bore (HM88649 cone, HM88610 cup)",
+   "text": "1.375 in",
+   "conf": "A",
+   "src": [
+    "S718",
+    "S516"
+   ],
+   "value": 1.375,
+   "unit": "in"
+  },
+  {
+   "id": "trans.input_bearing_od",
+   "label": "Input bearing cup outside diameter",
+   "text": "2.8438 in",
+   "conf": "A",
+   "src": [
+    "S718",
+    "S516"
+   ],
+   "value": 2.8438,
+   "unit": "in"
+  },
+  {
+   "id": "trans.input_bearing_width",
+   "label": "Input bearing assembled width",
+   "text": "1.0000 in",
+   "conf": "A",
+   "src": [
+    "S718",
+    "S516"
+   ],
+   "value": 1,
+   "unit": "in"
+  },
+  {
+   "id": "trans.input_teeth",
+   "label": "Input shaft gear, helical teeth",
+   "text": "17 teeth",
+   "conf": "A",
+   "src": [
+    "S516"
+   ],
+   "value": 17,
+   "unit": "teeth"
+  },
+  {
+   "id": "trans.input_clutch_teeth",
+   "label": "Input shaft clutch teeth",
+   "text": "21 teeth",
+   "conf": "A",
+   "src": [
+    "S516"
+   ],
+   "value": 21,
+   "unit": "teeth"
+  },
+  {
+   "id": "trans.cluster_length",
+   "label": "Countershaft cluster gear length, 11-5/16 in",
+   "text": "11.3125 in",
+   "conf": "A",
+   "src": [
+    "S516"
+   ],
+   "value": 11.3125,
+   "unit": "in"
+  },
+  {
+   "id": "trans.cluster_teeth_drive",
+   "label": "Cluster gear, driven gear (meets the input gear)",
+   "text": "43 teeth",
+   "conf": "A",
+   "src": [
+    "S516"
+   ],
+   "value": 43,
+   "unit": "teeth"
+  },
+  {
+   "id": "trans.cluster_teeth_third",
+   "label": "Cluster gear, third-speed gear (also drives a power take-off)",
+   "text": "34 teeth",
+   "conf": "A",
+   "src": [
+    "S516",
+    "S511"
+   ],
+   "value": 34,
+   "unit": "teeth"
+  },
+  {
+   "id": "trans.cluster_teeth_second",
+   "label": "Cluster gear, second-speed gear",
+   "text": "25 teeth",
+   "conf": "A",
+   "src": [
+    "S516"
+   ],
+   "value": 25,
+   "unit": "teeth"
+  },
+  {
+   "id": "trans.cluster_teeth_first",
+   "label": "Cluster gear, first-speed spur gear",
+   "text": "14 teeth",
+   "conf": "A",
+   "src": [
+    "S516"
+   ],
+   "value": 14,
+   "unit": "teeth"
+  },
+  {
+   "id": "trans.third_teeth",
+   "label": "Third-speed gear, helical teeth (and the same number of clutch teeth)",
+   "text": "24 teeth",
+   "conf": "A",
+   "src": [
+    "S516"
+   ],
+   "value": 24,
+   "unit": "teeth"
+  },
+  {
+   "id": "trans.third_od",
+   "label": "Third-speed gear outside diameter",
+   "text": "3.875 in",
+   "conf": "A",
+   "src": [
+    "S516"
+   ],
+   "value": 3.875,
+   "unit": "in"
+  },
+  {
+   "id": "trans.third_width",
+   "label": "Third-speed gear thickness, 1-45/64 in",
+   "text": "1.703 in",
+   "conf": "A",
+   "src": [
+    "S516"
+   ],
+   "value": 1.703,
+   "unit": "in"
+  },
+  {
+   "id": "trans.second_teeth",
+   "label": "Second-speed gear, helical teeth",
+   "text": "33 teeth",
+   "conf": "A",
+   "src": [
+    "S516"
+   ],
+   "value": 33,
+   "unit": "teeth"
+  },
+  {
+   "id": "trans.second_clutch_teeth",
+   "label": "Clutch teeth on the second-speed gear and inside the sliding gear",
+   "text": "27 teeth",
+   "conf": "A",
+   "src": [
+    "S516"
+   ],
+   "value": 27,
+   "unit": "teeth"
+  },
+  {
+   "id": "trans.second_od",
+   "label": "Second-speed gear outside diameter, 5-7/64 in",
+   "text": "5.109 in",
+   "conf": "A",
+   "src": [
+    "S516"
+   ],
+   "value": 5.109,
+   "unit": "in"
+  },
+  {
+   "id": "trans.second_bore",
+   "label": "Second-speed gear bore",
+   "text": "2.125 in",
+   "conf": "A",
+   "src": [
+    "S516"
+   ],
+   "value": 2.125,
+   "unit": "in"
+  },
+  {
+   "id": "trans.first_teeth",
+   "label": "First and reverse sliding gear, spur teeth",
+   "text": "37 teeth",
+   "conf": "A",
+   "src": [
+    "S516"
+   ],
+   "value": 37,
+   "unit": "teeth"
+  },
+  {
+   "id": "trans.first_od",
+   "label": "First and reverse sliding gear outside diameter, 6-13/32 in",
+   "text": "6.406 in",
+   "conf": "A",
+   "src": [
+    "S516"
+   ],
+   "value": 6.406,
+   "unit": "in"
+  },
+  {
+   "id": "trans.sync_sleeve_diameter",
+   "label": "Third and fourth synchronizer sliding sleeve diameter",
+   "text": "5.375 in",
+   "conf": "A",
+   "src": [
+    "S516"
+   ],
+   "value": 5.375,
+   "unit": "in"
+  },
+  {
+   "id": "trans.sync_teeth",
+   "label": "Third and fourth synchronizer hub, sleeve and stop ring teeth",
+   "text": "24 teeth",
+   "conf": "A",
+   "src": [
+    "S516"
+   ],
+   "value": 24,
+   "unit": "teeth"
+  },
+  {
+   "id": "trans.sync_stop_ring_width",
+   "label": "Synchronizer outer stop ring width, 21/32 in",
+   "text": "0.656 in",
+   "conf": "A",
+   "src": [
+    "S516"
+   ],
+   "value": 0.656,
+   "unit": "in"
+  },
+  {
+   "id": "trans.sync_ring_od",
+   "label": "Synchronizer inner stop ring outside diameter",
+   "text": "5.0625 in",
+   "conf": "A",
+   "src": [
+    "S516"
+   ],
+   "value": 5.0625,
+   "unit": "in"
+  },
+  {
+   "id": "trans.idler_teeth",
+   "label": "Reverse idler gear teeth (a replacement gear's listing; the page does not name Ford)",
+   "text": "21 teeth",
+   "conf": "B",
+   "src": [
+    "S523"
+   ],
+   "value": 21,
+   "unit": "teeth"
+  },
+  {
+   "id": "trans.idler_shaft_diameter",
+   "label": "Reverse idler shaft diameter",
+   "text": "1 in",
+   "conf": "A",
+   "src": [
+    "S516"
+   ],
+   "value": 1,
+   "unit": "in"
+  },
+  {
+   "id": "trans.idler_shaft_length",
+   "label": "Reverse idler shaft length, 5-11/32 in",
+   "text": "5.344 in",
+   "conf": "A",
+   "src": [
+    "S516"
+   ],
+   "value": 5.344,
+   "unit": "in"
+  },
+  {
+   "id": "trans.idler_bushing_od",
+   "label": "Reverse idler gear bushing outside diameter, 1-11/64 in (2 in long)",
+   "text": "1.172 in",
+   "conf": "A",
+   "src": [
+    "S516"
+   ],
+   "value": 1.172,
+   "unit": "in"
+  },
+  {
+   "id": "trans.output_shaft_length",
+   "label": "Output shaft length, 4x4, 19-5/32 in",
+   "text": "19.156 in",
+   "conf": "A",
+   "src": [
+    "S516"
+   ],
+   "value": 19.156,
+   "unit": "in"
+  },
+  {
+   "id": "trans.output_splines",
+   "label": "Output shaft splines at the transfer case (Ford's parts list prints \"31-35 serrations\")",
+   "text": "31 teeth",
+   "conf": "B",
+   "src": [
+    "S518",
+    "S522"
+   ],
+   "value": 31,
+   "unit": "teeth"
+  },
+  {
+   "id": "trans.pilot_roller_diameter",
+   "label": "Input pilot rollers, diameter (set of 14, 11/16 in long)",
+   "text": "0.281 in",
+   "conf": "A",
+   "src": [
+    "S516"
+   ],
+   "value": 0.281,
+   "unit": "in"
+  },
+  {
+   "id": "trans.counter_front_bearing_bore",
+   "label": "Countershaft front bearing bore",
+   "text": "1.5 in",
+   "conf": "A",
+   "src": [
+    "S516"
+   ],
+   "value": 1.5,
+   "unit": "in"
+  },
+  {
+   "id": "trans.counter_front_bearing_od",
+   "label": "Countershaft front bearing outside diameter (1 in wide)",
+   "text": "1.875 in",
+   "conf": "A",
+   "src": [
+    "S516"
+   ],
+   "value": 1.875,
+   "unit": "in"
+  },
+  {
+   "id": "trans.counter_rear_bearing_bore",
+   "label": "Countershaft rear bearing bore",
+   "text": "2 in",
+   "conf": "A",
+   "src": [
+    "S516"
+   ],
+   "value": 2,
+   "unit": "in"
+  },
+  {
+   "id": "trans.counter_rear_bearing_od",
+   "label": "Countershaft rear bearing outside diameter (1 in wide)",
+   "text": "2.375 in",
+   "conf": "A",
+   "src": [
+    "S516"
+   ],
+   "value": 2.375,
+   "unit": "in"
+  },
+  {
+   "id": "trans.output_spacer_bore",
+   "label": "Output shaft spacer bore (2-1/4 in outside, 11/32 in wide)",
+   "text": "2 in",
+   "conf": "A",
+   "src": [
+    "S516"
+   ],
+   "value": 2,
+   "unit": "in"
+  },
+  {
+   "id": "trans.pto_pad_offset",
+   "label": "Power take-off pad face to the countershaft centre",
+   "text": "3.636 in",
+   "conf": "A",
+   "src": [
+    "S511",
+    "S512"
+   ],
+   "value": 3.636,
+   "unit": "in"
+  },
+  {
+   "id": "trans.pto_cover_length",
+   "label": "Power take-off cover length",
+   "text": "6.25 in",
+   "conf": "A",
+   "src": [
+    "S516"
+   ],
+   "value": 6.25,
+   "unit": "in"
+  },
+  {
+   "id": "trans.pto_cover_height",
+   "label": "Power take-off cover height",
+   "text": "4.875 in",
+   "conf": "A",
+   "src": [
+    "S516"
+   ],
+   "value": 4.875,
+   "unit": "in"
+  },
+  {
+   "id": "trans.top_gasket_length",
+   "label": "Gearshift housing gasket length, 10-11/16 in",
+   "text": "10.6875 in",
+   "conf": "A",
+   "src": [
+    "S516"
+   ],
+   "value": 10.6875,
+   "unit": "in"
+  },
+  {
+   "id": "trans.top_gasket_width",
+   "label": "Gearshift housing gasket width, 8-5/16 in",
+   "text": "8.3125 in",
+   "conf": "A",
+   "src": [
+    "S516"
+   ],
+   "value": 8.3125,
+   "unit": "in"
+  },
+  {
+   "id": "trans.rail_diameter",
+   "label": "Shift rail diameter",
+   "text": "0.625 in",
+   "conf": "A",
+   "src": [
+    "S516"
+   ],
+   "value": 0.625,
+   "unit": "in"
+  },
+  {
+   "id": "trans.rail_12_length",
+   "label": "First and second shift rail length, 8-5/32 in",
+   "text": "8.156 in",
+   "conf": "A",
+   "src": [
+    "S516"
+   ],
+   "value": 8.156,
+   "unit": "in"
+  },
+  {
+   "id": "trans.rail_34_length",
+   "label": "Third and fourth shift rail length, 8-11/16 in",
+   "text": "8.6875 in",
+   "conf": "A",
+   "src": [
+    "S516"
+   ],
+   "value": 8.6875,
+   "unit": "in"
+  },
+  {
+   "id": "trans.centre_distance",
+   "label": "Mainshaft to countershaft centre distance. Derived, not published: Ford prints a diametral pitch of 6.768 for the countershaft's 34-tooth gear, and with its 24-tooth mate that gives (34 + 24) / (2 × 6.768). Third gear's printed outside diameter is larger than standard teeth at that pitch would give, so the true distance may differ a little.",
+   "text": "4.285 in",
+   "conf": "C",
+   "src": [
+    "S511",
+    "S512",
+    "S516"
+   ],
+   "value": 4.285,
+   "unit": "in"
+  },
+  {
+   "id": "trans.clutch.disc_inside_diameter",
+   "label": "Clutch facing inside diameter",
+   "text": "6.25 in",
+   "conf": "A",
+   "src": [
+    "S511",
+    "S512"
+   ],
+   "value": 6.25,
+   "unit": "in"
+  },
+  {
+   "id": "trans.clutch.facing_thickness",
+   "label": "Clutch facing thickness, each side",
+   "text": "0.136 in",
+   "conf": "A",
+   "src": [
+    "S511",
+    "S512"
+   ],
+   "value": 0.136,
+   "unit": "in"
+  },
+  {
+   "id": "trans.clutch.release_bearing_bore",
+   "label": "Release bearing bore (a replacement bearing's listing, seen only as a search summary)",
+   "text": "1.438 in",
+   "conf": "C",
+   "src": [
+    "S525"
+   ],
+   "value": 1.438,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.engine_plate_thickness",
+   "label": "Engine rear cover plate thickness, as the engine model draws it",
+   "text": "0.075 in",
+   "conf": "U",
+   "src": [],
+   "value": 0.075,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.case_top_height",
+   "label": "Mainshaft centre to the top face of the case",
+   "text": "3.85 in",
+   "conf": "U",
+   "src": [],
+   "value": 3.85,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.case_bottom_depth",
+   "label": "Mainshaft centre to the underside of the case",
+   "text": "8.2 in",
+   "conf": "U",
+   "src": [],
+   "value": 8.2,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.idler_small_teeth",
+   "label": "Teeth on the reverse idler's second gear, the one that meets the sliding gear. Not published: 17 is what Ford's 8.26 reverse ratio needs beside the 21-tooth gear.",
+   "text": "17 teeth",
+   "conf": "U",
+   "src": [],
+   "value": 17,
+   "unit": "teeth"
+  },
+  {
+   "id": "trans.layout.tower_height",
+   "label": "Top face of the case to the top of the shift tower",
+   "text": "4.7 in",
+   "conf": "U",
+   "src": [],
+   "value": 4.7,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.lever_height",
+   "label": "Shift lever pivot to the top of the knob",
+   "text": "23 in",
+   "conf": "U",
+   "src": [],
+   "value": 23,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.adapter_length",
+   "label": "Adapter housing, case rear face to transfer case face (chosen so that the 19-5/32 in output shaft ends about 3 in inside the transfer case input)",
+   "text": "7.0 in",
+   "conf": "U",
+   "src": [],
+   "value": 7,
+   "unit": "in"
+  }
+ ],
+ "supplies": [
+  {
+   "id": "gear_oil_np435",
+   "when": [
+    "trans.case.drain_plug",
+    "trans"
+   ],
+   "kind": "fluid",
+   "item": "NP435 gear oil, SAE 85W-90, 6.5 US pt",
+   "conf": "B",
+   "src": [
+    "S204",
+    "S502"
+   ]
+  },
+  {
+   "id": "clutch_fluid",
+   "when": [
+    "trans.clutch.slave",
+    "trans.clutch.master"
+   ],
+   "kind": "fluid",
+   "item": "DOT 3 fluid (clutch)",
+   "conf": "B",
+   "src": [
+    "S204",
+    "S504"
+   ]
+  }
+ ]
+}

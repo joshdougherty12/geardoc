@@ -1,0 +1,5546 @@
+{
+ "id": "ford_toploader_4spd",
+ "parts": [
+  {
+   "under": null,
+   "node": {
+    "id": "trans",
+    "label": "Clutch, Toploader and shifter",
+    "material": null,
+    "children": [
+     {
+      "id": "trans.clutch",
+      "label": "Clutch and bellhousing",
+      "material": null,
+      "children": [
+       {
+        "id": "trans.clutch.dust_shield",
+        "label": "Clutch fork boot",
+        "material": "rubber_black",
+        "children": []
+       },
+       {
+        "id": "trans.clutch.release_bearing",
+        "label": "Release bearing and hub",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.clutch.release_lever",
+        "label": "Clutch fork",
+        "material": "steel_black_oxide",
+        "children": []
+       },
+       {
+        "id": "trans.clutch.fork_spring",
+        "label": "Clutch fork retaining spring",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.clutch.fulcrum",
+        "label": "Clutch fork fulcrum bracket",
+        "material": "steel_stamped",
+        "children": []
+       },
+       {
+        "id": "trans.clutch.housing",
+        "label": "Bellhousing",
+        "material": "cast_iron",
+        "children": []
+       },
+       {
+        "id": "trans.clutch.pressure_plate",
+        "label": "Clutch cover and springs",
+        "material": "steel_black_oxide",
+        "children": []
+       },
+       {
+        "id": "trans.clutch.release_finger_1",
+        "label": "Clutch release lever 1",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.clutch.release_finger_2",
+        "label": "Clutch release lever 2",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.clutch.release_finger_3",
+        "label": "Clutch release lever 3",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.clutch.pressure_ring",
+        "label": "Pressure plate",
+        "material": "cast_iron_machined",
+        "children": []
+       },
+       {
+        "id": "trans.clutch.disc",
+        "label": "Clutch disc",
+        "material": "friction_lining",
+        "children": []
+       }
+      ]
+     },
+     {
+      "id": "trans.shifter",
+      "label": "Floor shifter and rods",
+      "material": null,
+      "children": [
+       {
+        "id": "trans.shifter.knob",
+        "label": "Shift knob",
+        "material": "woodgrain",
+        "children": []
+       },
+       {
+        "id": "trans.shifter.t_handle",
+        "label": "Reverse lockout T-handle",
+        "material": "chrome",
+        "children": []
+       },
+       {
+        "id": "trans.shifter.lockout_rod",
+        "label": "Reverse lockout rod",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.shifter.lockout_plunger",
+        "label": "Reverse lockout plunger and spring",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.shifter.lever",
+        "label": "Shift lever",
+        "material": "chrome",
+        "children": []
+       },
+       {
+        "id": "trans.shifter.trunnion",
+        "label": "Shift lever trunnion",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.shifter.pivot_pin_long",
+        "label": "Trunnion pivot pin",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.shifter.pivot_pin_short",
+        "label": "Selector shaft pin",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.shifter.selector_snap_ring",
+        "label": "Selector shaft snap ring",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.shifter.selector_washer",
+        "label": "Selector shaft washer",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.shifter.selector_spring",
+        "label": "Selector shaft spring",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.shifter.selector_retainer",
+        "label": "Selector lever retainer",
+        "material": "steel_stamped",
+        "children": []
+       },
+       {
+        "id": "trans.shifter.selector_34",
+        "label": "Third and fourth selector lever",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.shifter.selector_12",
+        "label": "First and second selector lever",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.shifter.neutral_plate",
+        "label": "Neutral index plate",
+        "material": "steel_stamped",
+        "children": []
+       },
+       {
+        "id": "trans.shifter.selector_rev",
+        "label": "Reverse selector lever",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.shifter.selector_shaft",
+        "label": "Selector shaft",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.shifter.bracket",
+        "label": "Shifter bracket",
+        "material": "steel_black_oxide",
+        "children": []
+       },
+       {
+        "id": "trans.shifter.brace",
+        "label": "Shifter brace rod",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.shifter.backup_bracket",
+        "label": "Back-up lamp switch bracket",
+        "material": "steel_stamped",
+        "children": []
+       },
+       {
+        "id": "trans.shifter.rod_34",
+        "label": "Third and fourth shift rod",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.shifter.rod_12",
+        "label": "First and second shift rod",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.shifter.rod_rev",
+        "label": "Reverse shift rod",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.shifter.rod_clip_34",
+        "label": "Third and fourth rod clip and washers",
+        "material": "zinc_plated",
+        "children": []
+       },
+       {
+        "id": "trans.shifter.rod_clip_12",
+        "label": "First and second rod clip and washers",
+        "material": "zinc_plated",
+        "children": []
+       },
+       {
+        "id": "trans.shifter.rod_clip_rev",
+        "label": "Reverse rod clip and washers",
+        "material": "zinc_plated",
+        "children": []
+       },
+       {
+        "id": "trans.shifter.rod_stud_34",
+        "label": "Third and fourth rod adjusting stud",
+        "material": "zinc_plated",
+        "children": []
+       },
+       {
+        "id": "trans.shifter.rod_stud_12",
+        "label": "First and second rod adjusting stud",
+        "material": "zinc_plated",
+        "children": []
+       },
+       {
+        "id": "trans.shifter.rod_stud_rev",
+        "label": "Reverse rod adjusting stud",
+        "material": "zinc_plated",
+        "children": []
+       }
+      ]
+     },
+     {
+      "id": "trans.top",
+      "label": "Top cover, forks and rails",
+      "material": null,
+      "children": [
+       {
+        "id": "trans.top.cover",
+        "label": "Case top cover",
+        "material": "steel_stamped",
+        "children": []
+       },
+       {
+        "id": "trans.top.gasket",
+        "label": "Top cover gasket",
+        "material": "gasket_paper",
+        "children": [],
+        "kind": "gasket"
+       },
+       {
+        "id": "trans.top.lever_34",
+        "label": "Third and fourth outside shift lever",
+        "material": "steel_black_oxide",
+        "children": []
+       },
+       {
+        "id": "trans.top.lever_rev",
+        "label": "Reverse outside shift lever",
+        "material": "steel_black_oxide",
+        "children": []
+       },
+       {
+        "id": "trans.top.lever_12",
+        "label": "First and second outside shift lever",
+        "material": "steel_black_oxide",
+        "children": []
+       },
+       {
+        "id": "trans.top.cam_34",
+        "label": "Third and fourth shift shaft and inside arm",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.top.cam_rev",
+        "label": "Reverse shift shaft and inside arm",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.top.cam_12",
+        "label": "First and second shift shaft and inside arm",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.top.cam_seal_34",
+        "label": "Third and fourth shift shaft O-ring",
+        "material": "rubber_black",
+        "children": [],
+        "kind": "gasket"
+       },
+       {
+        "id": "trans.top.cam_seal_rev",
+        "label": "Reverse shift shaft O-ring",
+        "material": "rubber_black",
+        "children": [],
+        "kind": "gasket"
+       },
+       {
+        "id": "trans.top.cam_seal_12",
+        "label": "First and second shift shaft O-ring",
+        "material": "rubber_black",
+        "children": [],
+        "kind": "gasket"
+       },
+       {
+        "id": "trans.top.rail_12",
+        "label": "First and second shift rail",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.top.rail_34",
+        "label": "Third and fourth shift rail",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.top.rail_rev",
+        "label": "Reverse shift rail",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.top.fork_12",
+        "label": "First and second shift fork",
+        "material": "cast_iron_machined",
+        "children": []
+       },
+       {
+        "id": "trans.top.fork_34",
+        "label": "Third and fourth shift fork",
+        "material": "cast_iron_machined",
+        "children": []
+       },
+       {
+        "id": "trans.top.fork_rev",
+        "label": "Reverse shift fork",
+        "material": "cast_iron_machined",
+        "children": []
+       },
+       {
+        "id": "trans.top.rail_plug",
+        "label": "Expansion plug, 3-4 rail",
+        "material": "steel_stamped",
+        "children": []
+       },
+       {
+        "id": "trans.top.detent_bolt",
+        "label": "3-4 rail detent bolt",
+        "material": "steel_black_oxide",
+        "children": [],
+        "threaded": true
+       },
+       {
+        "id": "trans.top.detent_spring_top",
+        "label": "Top detent spring",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.top.detent_spring_side",
+        "label": "Side detent spring",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.top.detent_spring_bottom",
+        "label": "Bottom detent spring",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.top.detent_plug_top",
+        "label": "Top detent plug",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.top.detent_plug_side",
+        "label": "Side detent plug",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.top.detent_plug_bottom",
+        "label": "Bottom detent plug",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.top.interlock_plug_upper",
+        "label": "Upper interlock plug",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.top.interlock_plug_lower",
+        "label": "Lower interlock plug",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.top.interlock_pin",
+        "label": "Interlock pin",
+        "material": "steel_machined",
+        "children": []
+       }
+      ]
+     },
+     {
+      "id": "trans.case",
+      "label": "Toploader case and gears",
+      "material": null,
+      "children": [
+       {
+        "id": "trans.case.tag",
+        "label": "Transmission tag",
+        "material": "zinc_plated",
+        "children": []
+       },
+       {
+        "id": "trans.case.fill_plug",
+        "label": "Filler plug",
+        "material": "steel_black_oxide",
+        "children": [],
+        "threaded": true
+       },
+       {
+        "id": "trans.case.drain_plug",
+        "label": "Magnetic drain plug",
+        "material": "steel_black_oxide",
+        "children": [],
+        "threaded": true
+       },
+       {
+        "id": "trans.case.front_retainer",
+        "label": "Input bearing retainer",
+        "material": "cast_iron_machined",
+        "children": []
+       },
+       {
+        "id": "trans.case.front_retainer_gasket",
+        "label": "Input bearing retainer gasket",
+        "material": "gasket_paper",
+        "children": [],
+        "kind": "gasket"
+       },
+       {
+        "id": "trans.case.front_seal",
+        "label": "Input shaft seal",
+        "material": "rubber_black",
+        "children": [],
+        "kind": "gasket"
+       },
+       {
+        "id": "trans.case.tailhousing",
+        "label": "Tailhousing",
+        "material": "aluminum_cast",
+        "children": []
+       },
+       {
+        "id": "trans.case.tailhousing_gasket",
+        "label": "Tailhousing gasket",
+        "material": "gasket_paper",
+        "children": [],
+        "kind": "gasket"
+       },
+       {
+        "id": "trans.case.tail_bushing",
+        "label": "Tailhousing bushing",
+        "material": "brass",
+        "children": []
+       },
+       {
+        "id": "trans.case.rear_seal",
+        "label": "Tailhousing oil seal",
+        "material": "rubber_black",
+        "children": [],
+        "kind": "gasket"
+       },
+       {
+        "id": "trans.case.speedo_retainer",
+        "label": "Speedometer cable retainer",
+        "material": "steel_stamped",
+        "children": []
+       },
+       {
+        "id": "trans.case.speedo_driven",
+        "label": "Speedometer driven gear and O-ring",
+        "material": "plastic_natural",
+        "children": []
+       },
+       {
+        "id": "trans.case.speedo_snap_ring",
+        "label": "Speedometer gear snap ring",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.case.speedo_drive",
+        "label": "Speedometer drive gear",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.case.speedo_ball",
+        "label": "Speedometer gear ball",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.case.rear_bearing_rim_ring",
+        "label": "Rear bearing rim snap ring",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.case.rear_bearing_snap_ring",
+        "label": "Rear bearing shaft snap ring",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.case.rear_bearing",
+        "label": "Output shaft bearing",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.case.input_rim_ring",
+        "label": "Input bearing rim snap ring",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.case.input_snap_ring",
+        "label": "Input shaft snap ring",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.case.input_bearing",
+        "label": "Input shaft bearing",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.case.input_shaft",
+        "label": "Input shaft and gear",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.case.pilot_rollers",
+        "label": "Output shaft pilot roller",
+        "material": "steel_machined",
+        "children": [],
+        "count": 15
+       },
+       {
+        "id": "trans.case.blocker_4",
+        "label": "Fourth blocker ring",
+        "material": "brass",
+        "children": []
+       },
+       {
+        "id": "trans.case.blocker_3",
+        "label": "Third blocker ring",
+        "material": "brass",
+        "children": []
+       },
+       {
+        "id": "trans.case.blocker_2",
+        "label": "Second blocker ring",
+        "material": "brass",
+        "children": []
+       },
+       {
+        "id": "trans.case.blocker_1",
+        "label": "First blocker ring",
+        "material": "brass",
+        "children": []
+       },
+       {
+        "id": "trans.case.sync_34_snap_ring",
+        "label": "3-4 synchronizer snap ring",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.case.sync_34_hub",
+        "label": "3-4 synchronizer hub",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.case.sync_34_sleeve",
+        "label": "3-4 synchronizer sleeve",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.case.sync_34_insert",
+        "label": "3-4 synchronizer insert",
+        "material": "steel_machined",
+        "children": [],
+        "count": 3
+       },
+       {
+        "id": "trans.case.sync_34_spring",
+        "label": "3-4 insert spring",
+        "material": "steel_machined",
+        "children": [],
+        "count": 2
+       },
+       {
+        "id": "trans.case.gear_3rd",
+        "label": "Third gear",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.case.gear_2nd_snap_ring",
+        "label": "Second gear snap ring",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.case.gear_2nd_washer",
+        "label": "Second gear thrust washer",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.case.gear_2nd",
+        "label": "Second gear",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.case.sync_12_snap_ring",
+        "label": "1-2 synchronizer snap ring",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.case.sync_12_hub",
+        "label": "1-2 synchronizer hub",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.case.sync_12_sleeve",
+        "label": "1-2 synchronizer sleeve with reverse teeth",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.case.sync_12_insert",
+        "label": "1-2 synchronizer insert",
+        "material": "steel_machined",
+        "children": [],
+        "count": 3
+       },
+       {
+        "id": "trans.case.sync_12_spring",
+        "label": "1-2 insert spring",
+        "material": "steel_machined",
+        "children": [],
+        "count": 2
+       },
+       {
+        "id": "trans.case.gear_1st",
+        "label": "First gear",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.case.gear_1st_washer",
+        "label": "First gear thrust washer",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.case.output_seal",
+        "label": "Output shaft spline seal",
+        "material": "rubber_black",
+        "children": [],
+        "kind": "gasket"
+       },
+       {
+        "id": "trans.case.output_shaft",
+        "label": "Output shaft",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.case.idler_shaft",
+        "label": "Reverse idler shaft",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.case.idler_gear",
+        "label": "Reverse idler gear",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.case.reverse_slider",
+        "label": "Reverse sliding gear",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.case.idler_rollers",
+        "label": "Reverse idler roller",
+        "material": "steel_machined",
+        "children": [],
+        "count": 44
+       },
+       {
+        "id": "trans.case.idler_roller_washer",
+        "label": "Reverse idler roller washer",
+        "material": "steel_machined",
+        "children": [],
+        "count": 2
+       },
+       {
+        "id": "trans.case.idler_thrust_washer_front",
+        "label": "Reverse idler front thrust washer",
+        "material": "brass",
+        "children": []
+       },
+       {
+        "id": "trans.case.idler_thrust_washer_rear",
+        "label": "Reverse idler rear thrust washer",
+        "material": "brass",
+        "children": []
+       },
+       {
+        "id": "trans.case.countershaft",
+        "label": "Countershaft",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.case.cluster_gear",
+        "label": "Cluster gear",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "trans.case.cluster_rollers",
+        "label": "Cluster gear roller",
+        "material": "steel_machined",
+        "children": [],
+        "count": 42
+       },
+       {
+        "id": "trans.case.cluster_roller_washer",
+        "label": "Cluster gear roller washer",
+        "material": "steel_machined",
+        "children": [],
+        "count": 2
+       },
+       {
+        "id": "trans.case.counter_thrust_washer_front",
+        "label": "Cluster gear front thrust washer",
+        "material": "brass",
+        "children": []
+       },
+       {
+        "id": "trans.case.counter_thrust_washer_rear",
+        "label": "Cluster gear rear thrust washer",
+        "material": "brass",
+        "children": []
+       },
+       {
+        "id": "trans.case.housing",
+        "label": "Transmission case",
+        "material": "cast_iron",
+        "children": []
+       }
+      ]
+     },
+     {
+      "id": "trans.support",
+      "label": "Rear mount and crossmember",
+      "material": null,
+      "children": [
+       {
+        "id": "trans.support.crossmember",
+        "label": "Transmission crossmember",
+        "material": "paint_chassis_black",
+        "children": []
+       },
+       {
+        "id": "trans.support.insulator",
+        "label": "Transmission mount",
+        "material": "rubber_black",
+        "children": []
+       }
+      ]
+     }
+    ],
+    "asset": "ford_toploader_4spd"
+   }
+  },
+  {
+   "under": null,
+   "node": {
+    "id": "driveline",
+    "label": "Driveshaft",
+    "material": null,
+    "children": [
+     {
+      "id": "driveline.u_bolt_1",
+      "label": "Rear joint U-bolt 1",
+      "material": "zinc_plated",
+      "children": []
+     },
+     {
+      "id": "driveline.u_bolt_2",
+      "label": "Rear joint U-bolt 2",
+      "material": "zinc_plated",
+      "children": []
+     },
+     {
+      "id": "driveline.slip_yoke",
+      "label": "Slip yoke",
+      "material": "steel_machined",
+      "children": []
+     },
+     {
+      "id": "driveline.rear_joint_case",
+      "label": "Front universal joint",
+      "material": "steel_machined",
+      "children": []
+     },
+     {
+      "id": "driveline.rear_joint_case_clips",
+      "label": "Front joint cap clip",
+      "material": "steel_machined",
+      "children": [],
+      "count": 4
+     },
+     {
+      "id": "driveline.rear_joint_axle",
+      "label": "Rear universal joint",
+      "material": "steel_machined",
+      "children": []
+     },
+     {
+      "id": "driveline.rear_joint_axle_clips",
+      "label": "Rear joint cap clip",
+      "material": "steel_machined",
+      "children": [],
+      "count": 2
+     },
+     {
+      "id": "driveline.rear_shaft",
+      "label": "Driveshaft",
+      "material": "steel_machined",
+      "children": []
+     }
+    ],
+    "asset": "ford_toploader_4spd"
+   }
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "trans.clutch.housing.engine_bolt",
+   "label": "Bellhousing to engine bolts",
+   "section": "Clutch, Toploader, shifter and driveshaft > Fasteners",
+   "qty": 6,
+   "size": "7/16-14 with lock washers: four 2-1/4 in, two 1-1/2 in",
+   "torque": "40–50 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S4001",
+    "S4010",
+    "S4015"
+   ],
+   "torqueRange": {
+    "min": 40,
+    "max": 50,
+    "unit": "ft-lb"
+   },
+   "notes": "The bellhousing's two dowels must be in the block."
+  },
+  {
+   "id": "trans.clutch.housing.plate_bolt",
+   "label": "Engine rear plate to bellhousing bolts",
+   "section": "Clutch, Toploader, shifter and driveshaft > Fasteners",
+   "qty": null,
+   "size": "Not published",
+   "torque": "Standard Grade 5/8 fastener torque by diameter",
+   "torqueStandard": true,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ],
+   "notes": "Count not found: at the lower front of the bellhousing, screwed in from the front."
+  },
+  {
+   "id": "trans.clutch.pressure_plate.bolt",
+   "label": "Clutch cover to flywheel bolts",
+   "section": "Clutch, Toploader, shifter and driveshaft > Fasteners",
+   "qty": 6,
+   "size": "5/16-18 × 13/16 in, shouldered, grade 5, with lock washers",
+   "torque": "12–20 ft-lb",
+   "torqueStandard": false,
+   "order": "sequence",
+   "conf": "B",
+   "src": [
+    "S4001",
+    "S4012"
+   ],
+   "torqueRange": {
+    "min": 12,
+    "max": 20,
+    "unit": "ft-lb"
+   },
+   "notes": "Disputed: Ford's 1967 manual 12–20; sellers of the bolts print 23–28, 30–35 and 35. Mark the cover and flywheel first; center the disc with an arbor.",
+   "disputed": true
+  },
+  {
+   "id": "trans.case.housing.clutch_housing_bolt",
+   "label": "Transmission to bellhousing bolts",
+   "section": "Clutch, Toploader, shifter and driveshaft > Fasteners",
+   "qty": 4,
+   "size": "1/2 in with lock washers",
+   "torque": "37–42 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S4001",
+    "S4010",
+    "S4022"
+   ],
+   "torqueRange": {
+    "min": 37,
+    "max": 42,
+    "unit": "ft-lb"
+   },
+   "notes": "Never let the gearbox hang by the input shaft. Pull it up by hand, not with the bolts."
+  },
+  {
+   "id": "trans.top.cover.bolt",
+   "label": "Top cover bolts",
+   "section": "Clutch, Toploader, shifter and driveshaft > Fasteners",
+   "qty": 10,
+   "size": "Eight short, two long; hex head; thread not published",
+   "torque": "14–19 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S4001",
+    "S4009",
+    "S4010"
+   ],
+   "torqueRange": {
+    "min": 14,
+    "max": 19,
+    "unit": "ft-lb"
+   },
+   "notes": "Sealer on the threads."
+  },
+  {
+   "id": "trans.case.front_retainer.bolt",
+   "label": "Input bearing retainer bolts",
+   "section": "Clutch, Toploader, shifter and driveshaft > Fasteners",
+   "qty": 4,
+   "size": "Not published",
+   "torque": "19–25 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S4001",
+    "S4007",
+    "S4022"
+   ],
+   "torqueRange": {
+    "min": 19,
+    "max": 25,
+    "unit": "ft-lb"
+   },
+   "notes": "Sealer on the threads."
+  },
+  {
+   "id": "trans.case.tailhousing.bolt",
+   "label": "Tailhousing bolts",
+   "section": "Clutch, Toploader, shifter and driveshaft > Fasteners",
+   "qty": 5,
+   "size": "Not published; with lock washers",
+   "torque": "42–50 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S4001",
+    "S4010",
+    "S4022"
+   ],
+   "torqueRange": {
+    "min": 42,
+    "max": 50,
+    "unit": "ft-lb"
+   },
+   "notes": "Sealer on the threads. One article says four; the kit and the gasket have five."
+  },
+  {
+   "id": "trans.top.fork_12.set_screw",
+   "label": "First and second fork set screw",
+   "section": "Clutch, Toploader, shifter and driveshaft > Fasteners",
+   "qty": 1,
+   "size": "Square head",
+   "torque": "10–18 ft-lb",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ],
+   "torqueRange": {
+    "min": 10,
+    "max": 18,
+    "unit": "ft-lb"
+   }
+  },
+  {
+   "id": "trans.top.fork_34.set_screw",
+   "label": "Third and fourth fork set screw",
+   "section": "Clutch, Toploader, shifter and driveshaft > Fasteners",
+   "qty": 1,
+   "size": "Square head",
+   "torque": "10–18 ft-lb",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ],
+   "torqueRange": {
+    "min": 10,
+    "max": 18,
+    "unit": "ft-lb"
+   }
+  },
+  {
+   "id": "trans.top.fork_rev.set_screw",
+   "label": "Reverse fork set screw",
+   "section": "Clutch, Toploader, shifter and driveshaft > Fasteners",
+   "qty": 1,
+   "size": "Square head",
+   "torque": "10–18 ft-lb",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ],
+   "torqueRange": {
+    "min": 10,
+    "max": 18,
+    "unit": "ft-lb"
+   }
+  },
+  {
+   "id": "trans.top.lever_34.nut",
+   "label": "Third and fourth outside lever nut",
+   "section": "Clutch, Toploader, shifter and driveshaft > Fasteners",
+   "qty": 1,
+   "size": "Hex nut with lock washer and flat washer",
+   "torque": "18–23 ft-lb",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "B",
+   "src": [
+    "S4001",
+    "S4010"
+   ],
+   "torqueRange": {
+    "min": 18,
+    "max": 23,
+    "unit": "ft-lb"
+   }
+  },
+  {
+   "id": "trans.top.lever_rev.nut",
+   "label": "Reverse outside lever nut",
+   "section": "Clutch, Toploader, shifter and driveshaft > Fasteners",
+   "qty": 1,
+   "size": "Hex nut with lock washer and flat washer",
+   "torque": "18–23 ft-lb",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "B",
+   "src": [
+    "S4001",
+    "S4010"
+   ],
+   "torqueRange": {
+    "min": 18,
+    "max": 23,
+    "unit": "ft-lb"
+   }
+  },
+  {
+   "id": "trans.top.lever_12.nut",
+   "label": "First and second outside lever nut",
+   "section": "Clutch, Toploader, shifter and driveshaft > Fasteners",
+   "qty": 1,
+   "size": "Hex nut with lock washer and flat washer",
+   "torque": "18–23 ft-lb",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "B",
+   "src": [
+    "S4001",
+    "S4010"
+   ],
+   "torqueRange": {
+    "min": 18,
+    "max": 23,
+    "unit": "ft-lb"
+   }
+  },
+  {
+   "id": "trans.case.speedo_retainer.bolt",
+   "label": "Speedometer cable retainer bolt",
+   "section": "Clutch, Toploader, shifter and driveshaft > Fasteners",
+   "qty": null,
+   "size": "Not published",
+   "torque": "3.0–4.5 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S4001",
+    "S4022"
+   ],
+   "torqueRange": {
+    "min": 3,
+    "max": 4.5,
+    "unit": "ft-lb"
+   },
+   "notes": "Count not found; one is usual."
+  },
+  {
+   "id": "trans.shifter.bracket.bolt",
+   "label": "Shifter bracket to tailhousing bolts",
+   "section": "Clutch, Toploader, shifter and driveshaft > Fasteners",
+   "qty": 3,
+   "size": "Hex flange head",
+   "torque": "96–144 in-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S4001",
+    "S4006",
+    "S4011"
+   ],
+   "torqueRange": {
+    "min": 96,
+    "max": 144,
+    "unit": "in-lb"
+   },
+   "notes": "That is 8–12 ft-lb."
+  },
+  {
+   "id": "trans.shifter.selector_retainer.bolt",
+   "label": "Selector lever retainer bolts",
+   "section": "Clutch, Toploader, shifter and driveshaft > Fasteners",
+   "qty": 2,
+   "size": "Not published",
+   "torque": "Standard Grade 5/8 fastener torque by diameter",
+   "torqueStandard": true,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  {
+   "id": "trans.shifter.lever.bolt",
+   "label": "Shift lever bolts",
+   "section": "Clutch, Toploader, shifter and driveshaft > Fasteners",
+   "qty": 2,
+   "size": "Shoulder bolts with washers, 2 in apart",
+   "torque": "Standard Grade 5/8 fastener torque by diameter",
+   "torqueStandard": true,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S4001",
+    "S4011"
+   ],
+   "notes": "Above the floor, under the boot."
+  },
+  {
+   "id": "trans.shifter.rod_34.nut",
+   "label": "Third and fourth shift rod nut",
+   "section": "Clutch, Toploader, shifter and driveshaft > Fasteners",
+   "qty": 1,
+   "size": "Flanged lock nut",
+   "torque": "Standard Grade 5/8 fastener torque by diameter",
+   "torqueStandard": true,
+   "order": "single",
+   "conf": "B",
+   "src": [
+    "S4001",
+    "S4011"
+   ],
+   "notes": "The adjustment: tighten with the gauge pin in."
+  },
+  {
+   "id": "trans.shifter.rod_12.nut",
+   "label": "First and second shift rod nut",
+   "section": "Clutch, Toploader, shifter and driveshaft > Fasteners",
+   "qty": 1,
+   "size": "Flanged lock nut",
+   "torque": "Standard Grade 5/8 fastener torque by diameter",
+   "torqueStandard": true,
+   "order": "single",
+   "conf": "B",
+   "src": [
+    "S4001",
+    "S4011"
+   ],
+   "notes": "The adjustment: tighten with the gauge pin in."
+  },
+  {
+   "id": "trans.shifter.rod_rev.nut",
+   "label": "Reverse shift rod nut",
+   "section": "Clutch, Toploader, shifter and driveshaft > Fasteners",
+   "qty": 1,
+   "size": "Flanged lock nut",
+   "torque": "Standard Grade 5/8 fastener torque by diameter",
+   "torqueStandard": true,
+   "order": "single",
+   "conf": "B",
+   "src": [
+    "S4001",
+    "S4011"
+   ],
+   "notes": "The adjustment: tighten with the gauge pin in."
+  },
+  {
+   "id": "trans.shifter.knob.nut",
+   "label": "Shift knob lock nut",
+   "section": "Clutch, Toploader, shifter and driveshaft > Fasteners",
+   "qty": 1,
+   "size": "1/2-20, chrome",
+   "torque": "No published torque",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "B",
+   "src": [
+    "S4011"
+   ]
+  },
+  {
+   "id": "trans.shifter.backup_bracket.screw",
+   "label": "Back-up switch bracket screws",
+   "section": "Clutch, Toploader, shifter and driveshaft > Fasteners",
+   "qty": null,
+   "size": "Not published",
+   "torque": "No published torque",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S4011"
+   ],
+   "notes": "Count not found."
+  },
+  {
+   "id": "trans.support.insulator.bolt",
+   "label": "Mount to tailhousing bolts",
+   "section": "Clutch, Toploader, shifter and driveshaft > Fasteners",
+   "qty": 2,
+   "size": "Hex head with captive lock washer",
+   "torque": "30–42 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S4001",
+    "S4013"
+   ],
+   "torqueRange": {
+    "min": 30,
+    "max": 42,
+    "unit": "ft-lb"
+   },
+   "notes": "Ford's 1967 figure for a 289 Mustang."
+  },
+  {
+   "id": "trans.support.insulator.nut",
+   "label": "Mount to crossmember nuts",
+   "section": "Clutch, Toploader, shifter and driveshaft > Fasteners",
+   "qty": 2,
+   "size": "Hex nut with flat washer",
+   "torque": "25–35 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S4001",
+    "S4013"
+   ],
+   "torqueRange": {
+    "min": 25,
+    "max": 35,
+    "unit": "ft-lb"
+   }
+  },
+  {
+   "id": "trans.support.crossmember.bolt",
+   "label": "Crossmember bolts and nuts",
+   "section": "Clutch, Toploader, shifter and driveshaft > Fasteners",
+   "qty": 2,
+   "size": "Long flange-head bolts; a flat washer on the right side only",
+   "torque": "20–30 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S4001",
+    "S4013"
+   ],
+   "torqueRange": {
+    "min": 20,
+    "max": 30,
+    "unit": "ft-lb"
+   },
+   "notes": "Ford's 1967 figure for a 289 Mustang with a manual transmission. Leave loose until the mount lines up."
+  },
+  {
+   "id": "driveline.u_bolt_1.nut",
+   "label": "Rear joint U-bolt 1 nuts",
+   "section": "Clutch, Toploader, shifter and driveshaft > Fasteners",
+   "qty": 2,
+   "size": "5/16-24 lock nut",
+   "torque": "12–15 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S4001",
+    "S4014"
+   ],
+   "torqueRange": {
+    "min": 12,
+    "max": 15,
+    "unit": "ft-lb"
+   },
+   "notes": "Turn them down evenly. Too tight crushes the caps."
+  },
+  {
+   "id": "driveline.u_bolt_2.nut",
+   "label": "Rear joint U-bolt 2 nuts",
+   "section": "Clutch, Toploader, shifter and driveshaft > Fasteners",
+   "qty": 2,
+   "size": "5/16-24 lock nut",
+   "torque": "12–15 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S4001",
+    "S4014"
+   ],
+   "torqueRange": {
+    "min": 12,
+    "max": 15,
+    "unit": "ft-lb"
+   },
+   "notes": "Turn them down evenly. Too tight crushes the caps."
+  }
+ ],
+ "torqueSpecs": {
+  "threadedParts": [
+   {
+    "id": "trans.case.fill_plug",
+    "section": "Clutch, Toploader, shifter and driveshaft > Fasteners",
+    "size": "Square head; thread not published",
+    "torque": "10–20 ft-lb",
+    "torqueStandard": false,
+    "conf": "B",
+    "src": [
+     "S4001"
+    ],
+    "torqueRange": {
+     "min": 10,
+     "max": 20,
+     "unit": "ft-lb"
+    },
+    "notes": "Right side of the case."
+   },
+   {
+    "id": "trans.case.drain_plug",
+    "section": "Clutch, Toploader, shifter and driveshaft > Fasteners",
+    "size": "Magnetic; thread not published",
+    "torque": "20–30 ft-lb",
+    "torqueStandard": false,
+    "conf": "B",
+    "src": [
+     "S4001",
+     "S4005"
+    ],
+    "torqueRange": {
+     "min": 20,
+     "max": 30,
+     "unit": "ft-lb"
+    },
+    "notes": "Bottom of the case."
+   },
+   {
+    "id": "trans.top.detent_bolt",
+    "section": "Clutch, Toploader, shifter and driveshaft > Fasteners",
+    "size": "Hex head; thread not published",
+    "torque": "10–18 ft-lb",
+    "torqueStandard": false,
+    "conf": "B",
+    "src": [
+     "S4001",
+     "S4006"
+    ],
+    "torqueRange": {
+     "min": 10,
+     "max": 18,
+     "unit": "ft-lb"
+    },
+    "notes": "Disputed: Ford 10–18, a specialist 10–15. Left side of the case; the spring pushes out.",
+    "disputed": true
+   }
+  ],
+  "sequences": {
+   "trans.clutch.pressure_plate.bolt": {
+    "positions": "1 just right of the top, then clockwise to 6, seen from the rear",
+    "tighten": [
+     1,
+     4,
+     2,
+     5,
+     3,
+     6
+    ],
+    "loosen": [
+     1,
+     4,
+     2,
+     5,
+     3,
+     6
+    ],
+    "steps": [
+     "A few turns each until the cover meets the flywheel",
+     "12–20 ft-lb"
+    ]
+   }
+  }
+ },
+ "wiringCircuits": {
+  "wires": [],
+  "connectors": [],
+  "modulePinout": []
+ },
+ "vacuumLines": [],
+ "serviceJobs": [
+  {
+   "id": "transmission",
+   "title": "Remove the Toploader",
+   "search": [
+    "remove transmission",
+    "transmission removal",
+    "pull transmission",
+    "trans",
+    "tranny",
+    "drop transmission",
+    "toploader removal",
+    "remove toploader",
+    "4 speed",
+    "gearbox out"
+   ],
+   "src": [
+    "S4001",
+    "S8002"
+   ],
+   "basis": "Clutch, Toploader, shifter and driveshaft > Procedures > Transmission out; Transmission in",
+   "section": "Service jobs > Jobs: clutch and transmission",
+   "steps": [
+    {
+     "action": "note",
+     "ids": [],
+     "text": "-",
+     "install": "Set the shift rods and clutch free travel. Fill: 4 US pints."
+    },
+    {
+     "action": "after",
+     "ids": [
+      "driveshaft"
+     ],
+     "text": "driveshaft"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.case.speedo_retainer.bolt",
+      "trans.case.speedo_retainer",
+      "trans.case.speedo_driven"
+     ],
+     "text": "speedometer cable retainer and gear"
+    },
+    {
+     "action": "note",
+     "ids": [],
+     "text": "Unplug the back-up lamp switch.",
+     "install": "Plug in the back-up lamp switch."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.shifter.rod_clip_34",
+      "trans.shifter.rod_clip_12",
+      "trans.shifter.rod_clip_rev",
+      "trans.shifter.bracket.bolt"
+     ],
+     "text": "shift rod clips and shifter bolts"
+    },
+    {
+     "action": "after",
+     "ids": [
+      "h_pipe"
+     ],
+     "text": "H-pipe"
+    },
+    {
+     "action": "note",
+     "ids": [],
+     "text": "Jacks under the engine and the transmission.",
+     "install": "Take the jacks away."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.support.insulator.nut",
+      "trans.support.crossmember.bolt",
+      "trans.support.crossmember"
+     ],
+     "text": "crossmember",
+     "install": "Bolts loose until the mount lines up."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.case.housing.clutch_housing_bolt",
+      "trans.case"
+     ],
+     "text": "transmission",
+     "install": "Push it home by hand, never with the bolts."
+    }
+   ],
+   "order": 73
+  },
+  {
+   "id": "toploader_teardown",
+   "title": "Toploader 4-speed rebuild",
+   "search": [
+    "toploader rebuild",
+    "transmission rebuild",
+    "4 speed rebuild",
+    "rebuild transmission",
+    "toploader teardown",
+    "cluster gear",
+    "countershaft",
+    "reverse idler",
+    "gear noise"
+   ],
+   "src": [
+    "S4001",
+    "S4004"
+   ],
+   "basis": "Clutch, Toploader, shifter and driveshaft > Procedures > Toploader, taking down; Toploader, building up",
+   "section": "Service jobs > Jobs: clutch and transmission",
+   "steps": [
+    {
+     "action": "after",
+     "ids": [
+      "toploader_shift_forks"
+     ],
+     "text": "shift forks"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.case.output_shaft"
+     ],
+     "text": "output shaft and gears, through the top"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.top.fork_rev.set_screw",
+      "trans.top.rail_rev",
+      "trans.top.fork_rev",
+      "trans.top.detent_plug_bottom",
+      "trans.top.detent_spring_bottom"
+     ],
+     "text": "reverse rail, fork and detent"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.case.idler_shaft",
+      "trans.case.idler_gear",
+      "trans.case.cluster_gear"
+     ],
+     "text": "reverse idler and cluster gear",
+     "install": "22 rollers each end of the idler, 21 of the cluster."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.top.lever_34.nut",
+      "trans.top.lever_rev.nut",
+      "trans.top.lever_12.nut",
+      "trans.top.lever_34",
+      "trans.top.lever_rev",
+      "trans.top.lever_12",
+      "trans.top.cam_34",
+      "trans.top.cam_rev",
+      "trans.top.cam_12"
+     ],
+     "text": "shift levers and shafts",
+     "install": "New O-rings."
+    }
+   ],
+   "bench": "trans",
+   "order": 74
+  },
+  {
+   "id": "toploader_top_cover",
+   "title": "Toploader top cover",
+   "search": [
+    "top cover",
+    "top cover gasket",
+    "transmission cover",
+    "toploader lid",
+    "detent spring"
+   ],
+   "src": [
+    "S4001",
+    "S4009"
+   ],
+   "basis": "Clutch, Toploader, shifter and driveshaft > Procedures > Toploader, taking down",
+   "section": "Service jobs > Jobs: clutch and transmission",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "trans.top.cover.bolt",
+      "trans.top.cover",
+      "trans.top.gasket"
+     ],
+     "text": "top cover",
+     "install": "Pour oil over the gears first."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.top.detent_spring_top",
+      "trans.top.detent_plug_top"
+     ],
+     "text": "top detent spring and plug"
+    }
+   ],
+   "bench": "trans",
+   "order": 75
+  },
+  {
+   "id": "toploader_tailhousing",
+   "title": "Toploader tailhousing",
+   "search": [
+    "tailhousing",
+    "tail housing",
+    "extension housing",
+    "tailhousing gasket",
+    "tailshaft housing"
+   ],
+   "src": [
+    "S4001"
+   ],
+   "basis": "Clutch, Toploader, shifter and driveshaft > Procedures > Toploader, taking down",
+   "section": "Service jobs > Jobs: clutch and transmission",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "trans.support.insulator.nut",
+      "trans.support.crossmember.bolt",
+      "trans.support.crossmember",
+      "trans.support.insulator.bolt",
+      "trans.support.insulator"
+     ],
+     "text": "crossmember and mount"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.shifter.lever.bolt",
+      "trans.shifter.lever",
+      "trans.shifter.rod_clip_34",
+      "trans.shifter.rod_clip_12",
+      "trans.shifter.rod_clip_rev",
+      "trans.shifter.bracket.bolt",
+      "trans.shifter.bracket"
+     ],
+     "text": "shifter and rods"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.case.tailhousing.bolt",
+      "trans.case.tailhousing",
+      "trans.case.tailhousing_gasket"
+     ],
+     "text": "tailhousing"
+    }
+   ],
+   "bench": "trans",
+   "order": 76
+  },
+  {
+   "id": "toploader_input_seal",
+   "title": "Toploader input bearing retainer and seal",
+   "search": [
+    "input shaft seal",
+    "front seal",
+    "bearing retainer",
+    "input bearing retainer",
+    "oil on the clutch",
+    "transmission front leak"
+   ],
+   "src": [
+    "S4001"
+   ],
+   "basis": "Clutch, Toploader, shifter and driveshaft > Procedures > Toploader, taking down",
+   "section": "Service jobs > Jobs: clutch and transmission",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "trans.support.insulator.nut",
+      "trans.support.crossmember.bolt",
+      "trans.support.crossmember",
+      "trans.support.insulator.bolt",
+      "trans.support.insulator"
+     ],
+     "text": "crossmember and mount"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.case.housing.clutch_housing_bolt",
+      "trans.clutch"
+     ],
+     "text": "bellhousing and clutch"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.case.front_retainer.bolt",
+      "trans.case.front_retainer",
+      "trans.case.front_retainer_gasket"
+     ],
+     "text": "input bearing retainer and seal",
+     "install": "Oil slot over the hole in the case."
+    }
+   ],
+   "bench": "trans",
+   "order": 77
+  },
+  {
+   "id": "toploader_input_shaft",
+   "title": "Toploader input shaft",
+   "search": [
+    "input shaft",
+    "input bearing",
+    "main drive gear",
+    "pilot rollers",
+    "input gear"
+   ],
+   "src": [
+    "S4001"
+   ],
+   "basis": "Clutch, Toploader, shifter and driveshaft > Procedures > Toploader, taking down",
+   "section": "Service jobs > Jobs: clutch and transmission",
+   "steps": [
+    {
+     "action": "note",
+     "ids": [],
+     "text": "Drain the oil.",
+     "install": "Fill with 4 US pints."
+    },
+    {
+     "action": "after",
+     "ids": [
+      "toploader_tailhousing"
+     ],
+     "text": "tailhousing"
+    },
+    {
+     "action": "after",
+     "ids": [
+      "toploader_top_cover"
+     ],
+     "text": "top cover"
+    },
+    {
+     "action": "after",
+     "ids": [
+      "toploader_input_seal"
+     ],
+     "text": "input bearing retainer"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.case.countershaft"
+     ],
+     "text": "countershaft, through the back",
+     "install": "Raise the cluster to it. End play 0.004–0.018 in."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.case.speedo_snap_ring",
+      "trans.case.speedo_drive",
+      "trans.case.rear_bearing_snap_ring",
+      "trans.case.rear_bearing_rim_ring",
+      "trans.case.rear_bearing"
+     ],
+     "text": "speedometer gear and rear bearing"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.case.input_shaft"
+     ],
+     "text": "input shaft and fourth's blocker ring",
+     "install": "15 rollers in its bore, held in grease."
+    }
+   ],
+   "bench": "trans",
+   "order": 78
+  },
+  {
+   "id": "toploader_shift_forks",
+   "title": "Toploader shift forks and rails",
+   "search": [
+    "shift forks",
+    "shift rails",
+    "interlock",
+    "detent",
+    "jumps out of gear",
+    "popping out of gear",
+    "stuck in two gears"
+   ],
+   "src": [
+    "S4001"
+   ],
+   "basis": "Clutch, Toploader, shifter and driveshaft > Procedures > Toploader, taking down",
+   "section": "Service jobs > Jobs: clutch and transmission",
+   "steps": [
+    {
+     "action": "note",
+     "ids": [],
+     "text": "Drain the oil.",
+     "install": "Fill with 4 US pints."
+    },
+    {
+     "action": "after",
+     "ids": [
+      "toploader_tailhousing"
+     ],
+     "text": "tailhousing"
+    },
+    {
+     "action": "after",
+     "ids": [
+      "toploader_top_cover"
+     ],
+     "text": "top cover"
+    },
+    {
+     "action": "after",
+     "ids": [
+      "toploader_input_seal"
+     ],
+     "text": "input bearing retainer"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.case.countershaft"
+     ],
+     "text": "countershaft, through the back",
+     "install": "Raise the cluster to it. End play 0.004–0.018 in."
+    },
+    {
+     "action": "note",
+     "ids": [],
+     "text": "Put 3-4 in third, the others in neutral."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.top.detent_bolt",
+      "trans.top.detent_spring_side",
+      "trans.top.detent_plug_side",
+      "trans.top.fork_34.set_screw",
+      "trans.top.rail_34"
+     ],
+     "text": "side detent and 3-4 rail, through the front",
+     "install": "New expansion plug, with sealer."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.top.fork_12.set_screw",
+      "trans.top.rail_12",
+      "trans.top.interlock_plug_upper",
+      "trans.top.interlock_plug_lower"
+     ],
+     "text": "interlock plugs and 1-2 rail, through the back"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.case.speedo_snap_ring",
+      "trans.case.speedo_drive",
+      "trans.case.rear_bearing_snap_ring",
+      "trans.case.rear_bearing_rim_ring",
+      "trans.case.rear_bearing"
+     ],
+     "text": "speedometer gear and rear bearing"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.case.input_shaft"
+     ],
+     "text": "input shaft and fourth's blocker ring",
+     "install": "15 rollers in its bore, held in grease."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.top.fork_34",
+      "trans.top.fork_12"
+     ],
+     "text": "shift forks"
+    }
+   ],
+   "bench": "trans",
+   "order": 79
+  },
+  {
+   "id": "toploader_synchronizers",
+   "title": "Toploader synchronizers",
+   "search": [
+    "synchronizer",
+    "synchros",
+    "synchro rings",
+    "blocker rings",
+    "grinding gears",
+    "second gear grind",
+    "mainshaft",
+    "output shaft"
+   ],
+   "src": [
+    "S4001"
+   ],
+   "basis": "Clutch, Toploader, shifter and driveshaft > Procedures > Toploader, output shaft",
+   "section": "Service jobs > Jobs: clutch and transmission",
+   "steps": [
+    {
+     "action": "after",
+     "ids": [
+      "toploader_shift_forks"
+     ],
+     "text": "shift forks"
+    },
+    {
+     "action": "note",
+     "ids": [],
+     "text": "Lift the output shaft out through the top.",
+     "install": "Lower the output shaft in through the top."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.case.sync_34_snap_ring",
+      "trans.case.sync_34_hub"
+     ],
+     "text": "3-4 synchronizer",
+     "install": "Both insert springs' bent ends in one insert."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.case.gear_3rd",
+      "trans.case.gear_2nd_snap_ring",
+      "trans.case.gear_2nd_washer",
+      "trans.case.gear_2nd"
+     ],
+     "text": "third and second gears"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.case.gear_1st_washer",
+      "trans.case.gear_1st"
+     ],
+     "text": "first gear"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.case.sync_12_snap_ring",
+      "trans.case.sync_12_hub"
+     ],
+     "text": "1-2 synchronizer, a press fit",
+     "install": "Reverse teeth to the front."
+    }
+   ],
+   "bench": "trans",
+   "order": 80
+  },
+  {
+   "id": "tailhousing_seal",
+   "title": "Tailhousing seal and bushing",
+   "search": [
+    "tailhousing seal",
+    "rear seal",
+    "tail shaft seal",
+    "output seal",
+    "transmission leak",
+    "tailhousing bushing"
+   ],
+   "src": [
+    "S4001"
+   ],
+   "basis": "Clutch, Toploader, shifter and driveshaft > Procedures > Rear seal and bushing",
+   "section": "Service jobs > Jobs: clutch and transmission",
+   "steps": [
+    {
+     "action": "after",
+     "ids": [
+      "driveshaft"
+     ],
+     "text": "driveshaft"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.case.rear_seal"
+     ],
+     "text": "tailhousing seal"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.case.tail_bushing"
+     ],
+     "text": "tailhousing bushing"
+    }
+   ],
+   "order": 81
+  },
+  {
+   "id": "shifter",
+   "title": "Floor shifter",
+   "search": [
+    "shifter",
+    "shift lever",
+    "gear shift",
+    "t-handle",
+    "reverse lockout",
+    "loose shifter",
+    "shifter removal"
+   ],
+   "src": [
+    "S4001",
+    "S4011"
+   ],
+   "basis": "Clutch, Toploader, shifter and driveshaft > Procedures > Transmission out",
+   "section": "Service jobs > Jobs: clutch and transmission",
+   "steps": [
+    {
+     "action": "note",
+     "ids": [],
+     "text": "-",
+     "install": "Set the shift rods."
+    },
+    {
+     "action": "after",
+     "ids": [
+      "shift_boot"
+     ],
+     "text": "console and shift boot"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.shifter.t_handle",
+      "trans.shifter.lever.bolt",
+      "trans.shifter.lever"
+     ],
+     "text": "T-handle and shift lever"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "elec.backup_switch"
+     ],
+     "text": "back-up lamp switch"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.shifter.rod_clip_34",
+      "trans.shifter.rod_clip_12",
+      "trans.shifter.rod_clip_rev",
+      "trans.shifter.bracket.bolt",
+      "trans.shifter.bracket"
+     ],
+     "text": "shifter and rods, from below"
+    }
+   ],
+   "order": 82
+  },
+  {
+   "id": "shifter_rebuild",
+   "title": "Shifter rebuild",
+   "search": [
+    "shifter rebuild",
+    "sloppy shifter",
+    "shifter bushings",
+    "selector levers",
+    "trunnion"
+   ],
+   "src": [
+    "S4001",
+    "S4011"
+   ],
+   "basis": "Clutch, Toploader, shifter and driveshaft > Procedures > Shifter, stripping",
+   "section": "Service jobs > Jobs: clutch and transmission",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "trans.shifter.lever.bolt",
+      "trans.shifter.lever",
+      "trans.shifter.lockout_plunger"
+     ],
+     "text": "shift lever and lockout plunger"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.shifter.rod_clip_34",
+      "trans.shifter.rod_clip_12",
+      "trans.shifter.rod_clip_rev",
+      "trans.shifter.rod_34.nut",
+      "trans.shifter.rod_12.nut",
+      "trans.shifter.rod_rev.nut",
+      "trans.shifter.rod_34",
+      "trans.shifter.rod_12",
+      "trans.shifter.rod_rev"
+     ],
+     "text": "shift rods"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.shifter.selector_snap_ring",
+      "trans.shifter.selector_washer",
+      "trans.shifter.selector_spring"
+     ],
+     "text": "snap ring, washer and spring"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.shifter.selector_retainer.bolt",
+      "trans.shifter.selector_retainer"
+     ],
+     "text": "selector lever retainer"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.shifter.selector_34",
+      "trans.shifter.selector_12",
+      "trans.shifter.neutral_plate",
+      "trans.shifter.selector_rev"
+     ],
+     "text": "selector levers and neutral plate",
+     "install": "Grease every part."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.shifter.pivot_pin_long",
+      "trans.shifter.trunnion",
+      "trans.shifter.selector_shaft"
+     ],
+     "text": "pins, trunnion and shaft"
+    }
+   ],
+   "bench": "trans",
+   "order": 83
+  },
+  {
+   "id": "shift_rods",
+   "title": "Shift rods",
+   "search": [
+    "shift rods",
+    "shift linkage",
+    "shifter linkage",
+    "linkage rods",
+    "rod clips",
+    "linkage bushings"
+   ],
+   "src": [
+    "S4001",
+    "S4011"
+   ],
+   "basis": "Clutch, Toploader, shifter and driveshaft > Procedures > Transmission out; Shift rods, adjusting",
+   "section": "Service jobs > Jobs: clutch and transmission",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "trans.shifter.rod_clip_34",
+      "trans.shifter.rod_clip_12",
+      "trans.shifter.rod_clip_rev"
+     ],
+     "text": "clips at the gearbox"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.shifter.rod_34.nut",
+      "trans.shifter.rod_12.nut",
+      "trans.shifter.rod_rev.nut",
+      "trans.shifter.rod_34",
+      "trans.shifter.rod_12",
+      "trans.shifter.rod_rev"
+     ],
+     "text": "rod nuts and rods",
+     "install": "In neutral, with the 1/4 in gauge pin in the levers."
+    }
+   ],
+   "order": 84
+  },
+  {
+   "id": "shift_rod_adjustment",
+   "title": "Shift rod adjustment",
+   "search": [
+    "adjust shifter",
+    "shift linkage adjustment",
+    "shifter adjustment",
+    "hard to shift",
+    "shifter alignment"
+   ],
+   "src": [
+    "S4001"
+   ],
+   "basis": "Clutch, Toploader, shifter and driveshaft > Procedures > Shift rods, adjusting",
+   "section": "Service jobs > Jobs: clutch and transmission",
+   "steps": [
+    {
+     "action": "note",
+     "ids": [],
+     "text": "Put everything in neutral.",
+     "install": "Pull the pin. Run through the gears."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.shifter.rod_34.nut",
+      "trans.shifter.rod_12.nut",
+      "trans.shifter.rod_rev.nut"
+     ],
+     "text": "rod nuts, at the shifter",
+     "install": "Hold the levers with a 1/4 in gauge pin."
+    }
+   ],
+   "order": 85
+  },
+  {
+   "id": "transmission_mount",
+   "title": "Transmission mount",
+   "search": [
+    "transmission mount",
+    "trans mount",
+    "rear mount",
+    "crossmember",
+    "engine rear support"
+   ],
+   "src": [
+    "S4001",
+    "S4013"
+   ],
+   "basis": "Clutch, Toploader, shifter and driveshaft > Procedures > Transmission out",
+   "section": "Service jobs > Jobs: clutch and transmission",
+   "steps": [
+    {
+     "action": "note",
+     "ids": [],
+     "text": "Jack up under the engine.",
+     "install": "Take the jack away."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.support.insulator.nut",
+      "trans.support.crossmember.bolt",
+      "trans.support.crossmember"
+     ],
+     "text": "crossmember",
+     "install": "Bolts loose until the mount lines up."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.support.insulator.bolt",
+      "trans.support.insulator"
+     ],
+     "text": "transmission mount"
+    }
+   ],
+   "order": 88
+  },
+  {
+   "id": "driveshaft",
+   "title": "Driveshaft",
+   "search": [
+    "driveshaft",
+    "drive shaft",
+    "remove driveshaft",
+    "slip yoke",
+    "u-bolts",
+    "driveline vibration"
+   ],
+   "src": [
+    "S4001"
+   ],
+   "basis": "Clutch, Toploader, shifter and driveshaft > Procedures > Driveshaft, out and in",
+   "section": "Service jobs > Jobs: clutch and transmission",
+   "steps": [
+    {
+     "action": "note",
+     "ids": [],
+     "text": "Mark the rear yoke and the pinion flange."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "driveline.u_bolt_1.nut",
+      "driveline.u_bolt_2.nut",
+      "driveline.u_bolt_1",
+      "driveline.u_bolt_2",
+      "driveline.rear_shaft"
+     ],
+     "text": "driveshaft",
+     "install": "Lubricate the splines; line up the marks."
+    }
+   ],
+   "order": 89
+  },
+  {
+   "id": "u_joints",
+   "title": "Universal joints",
+   "search": [
+    "u-joints",
+    "u joint",
+    "universal joint",
+    "driveshaft clunk",
+    "driveshaft vibration"
+   ],
+   "src": [
+    "S4001"
+   ],
+   "basis": "Clutch, Toploader, shifter and driveshaft > Procedures > Universal joints",
+   "section": "Service jobs > Jobs: clutch and transmission",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "driveline.u_bolt_1.nut",
+      "driveline.u_bolt_2.nut",
+      "driveline.u_bolt_1",
+      "driveline.u_bolt_2"
+     ],
+     "text": "U-bolts"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "driveline.rear_joint_axle_clips",
+      "driveline.rear_joint_axle"
+     ],
+     "text": "rear universal joint",
+     "install": "It must swing freely."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "driveline.rear_joint_case_clips",
+      "driveline.rear_joint_case",
+      "driveline.slip_yoke"
+     ],
+     "text": "front universal joint and slip yoke",
+     "install": "It must swing freely."
+    }
+   ],
+   "bench": "driveline",
+   "order": 90
+  },
+  {
+   "id": "speedometer_cable",
+   "title": "Speedometer cable",
+   "search": [
+    "speedometer cable",
+    "speedo cable",
+    "speedometer not working",
+    "bouncing speedometer",
+    "speedometer gear"
+   ],
+   "src": [
+    "S4001",
+    "S8070"
+   ],
+   "basis": "Clutch, Toploader, shifter and driveshaft > Fasteners (no printed procedure)",
+   "section": "Service jobs > Jobs: clutch and transmission",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "trans.case.speedo_retainer.bolt",
+      "trans.case.speedo_retainer",
+      "trans.case.speedo_driven"
+     ],
+     "text": "retainer and driven gear"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "cruise.speedo_cable_lower.nut",
+      "cruise.speedo_cable_lower"
+     ],
+     "text": "lower cable"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "cruise.speedo_cable_upper.nut",
+      "cruise.speedo_cable_upper"
+     ],
+     "text": "upper cable"
+    }
+   ],
+   "order": 91
+  },
+  {
+   "id": "console",
+   "title": "Console",
+   "search": [
+    "console",
+    "center console",
+    "armrest",
+    "console removal"
+   ],
+   "src": [
+    "S7519"
+   ],
+   "basis": "Interior > Procedures > Console",
+   "section": "Service jobs > Jobs: interior",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "trans.shifter.knob.nut",
+      "trans.shifter.knob"
+     ],
+     "text": "shift knob"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "cabin.console.lid.screw",
+      "cabin.console.lid"
+     ],
+     "text": "armrest lid"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "cabin.console.box.screw",
+      "cabin.console.box"
+     ],
+     "text": "box liner"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "cabin.console.ash_tray.screw",
+      "cabin.console.ash_tray"
+     ],
+     "text": "ash tray"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "cabin.console.trim_plate.screw",
+      "cabin.console.trim_plate"
+     ],
+     "text": "top plate"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "cabin.console.screw",
+      "cabin.console"
+     ],
+     "text": "console"
+    }
+   ],
+   "order": 247
+  }
+ ],
+ "blockers": {
+  "driveline.rear_shaft": {
+   "first": [
+    "driveline.u_bolt_1",
+    "driveline.u_bolt_2"
+   ],
+   "truck": [],
+   "carries": [
+    "driveline.slip_yoke",
+    "driveline.rear_joint_case",
+    "driveline.rear_joint_case_clips",
+    "driveline.rear_joint_axle",
+    "driveline.rear_joint_axle_clips"
+   ],
+   "why": "The shaft drops at the rear, then slides out of the tailhousing with its joints and slip yoke",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "driveline.rear_joint_case": {
+   "first": [
+    "driveline.rear_joint_case_clips"
+   ],
+   "truck": [
+    "driveline.rear_shaft"
+   ],
+   "carries": [],
+   "why": "Pressed out on the bench, clips first",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "driveline.rear_joint_axle": {
+   "first": [
+    "driveline.rear_joint_axle_clips",
+    "driveline.u_bolt_1",
+    "driveline.u_bolt_2"
+   ],
+   "truck": [
+    "driveline.rear_shaft"
+   ],
+   "carries": [],
+   "why": "Pressed out on the bench, clips first",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "driveline.slip_yoke": {
+   "first": [
+    "driveline.rear_joint_case"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "The joint holds it to the shaft",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.support.crossmember": {
+   "first": [
+    "trans.support.insulator.nut"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Rear support: the mount's two nuts first, with a jack under the engine",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.support.insulator": {
+   "first": [
+    "trans.support.crossmember"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Between the gearbox and the crossmember",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.case": {
+   "first": [
+    "trans.shifter.rod_clip_34",
+    "trans.shifter.rod_clip_12",
+    "trans.shifter.rod_clip_rev",
+    "trans.shifter.bracket.bolt",
+    "trans.support.crossmember",
+    "trans.case.housing.clutch_housing_bolt"
+   ],
+   "truck": [
+    "driveline.rear_shaft",
+    "trans.case.speedo_retainer",
+    "exhaust.inlet_pipe"
+   ],
+   "carries": [
+    "trans.top",
+    "trans.support.insulator"
+   ],
+   "why": "Transmission: driveshaft and speedometer cable off, the H-pipe that passes under it down, rods unclipped, shifter unbolted and left hanging in the tunnel, crossmember off, then the four bolts to the bellhousing",
+   "conf": "B",
+   "src": [
+    "S4001",
+    "S8002"
+   ]
+  },
+  "trans.case.housing.clutch_housing_bolt": {
+   "first": [
+    "trans.support.crossmember"
+   ],
+   "truck": [
+    "driveline.rear_shaft"
+   ],
+   "carries": [],
+   "why": "Transmission: the last thing undone, with a jack under the case",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.clutch": {
+   "first": [
+    "trans.case.housing.clutch_housing_bolt"
+   ],
+   "truck": [
+    "trans.case",
+    "trans.clutch.housing",
+    "trans.clutch.pressure_plate"
+   ],
+   "carries": [],
+   "why": "In the car the bellhousing and clutch stay on the engine when the transmission comes out; on the bench they are set aside first",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.clutch.housing": {
+   "first": [
+    "trans.case"
+   ],
+   "truck": [
+    "eng.acc.starter",
+    "clutch.fork_spring",
+    "clutch.lower_rod"
+   ],
+   "carries": [
+    "trans.clutch.release_lever",
+    "trans.clutch.release_bearing",
+    "trans.clutch.dust_shield",
+    "trans.clutch.fork_spring",
+    "trans.clutch.fulcrum"
+   ],
+   "why": "Clutch: transmission and starter out, the release rod and spring off the fork; the bellhousing comes away with the fork and bearing in it",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.clutch.housing.engine_bolt": {
+   "first": [],
+   "truck": [
+    "eng.acc.starter"
+   ],
+   "carries": [],
+   "why": "The starter goes through the bellhousing. With the transmission held up, the engine can part from it here",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.clutch.release_bearing": {
+   "first": [
+    "trans.case"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Slides off the retainer sleeve once the gearbox is back",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.clutch.release_lever": {
+   "first": [
+    "trans.clutch.release_bearing",
+    "trans.clutch.dust_shield"
+   ],
+   "truck": [
+    "clutch.fork_spring",
+    "clutch.lower_rod"
+   ],
+   "carries": [
+    "trans.clutch.fork_spring"
+   ],
+   "why": "The bearing sits in its yoke and the boot is round it; the release rod and spring are on its end",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.clutch.fulcrum": {
+   "first": [
+    "trans.clutch.release_lever"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Riveted inside the bellhousing, behind the fork",
+   "conf": "B",
+   "src": [
+    "S4012"
+   ]
+  },
+  "trans.clutch.pressure_plate": {
+   "first": [
+    "trans.clutch.housing"
+   ],
+   "truck": [],
+   "carries": [
+    "trans.clutch.disc",
+    "trans.clutch.pressure_ring",
+    "trans.clutch.release_finger_1",
+    "trans.clutch.release_finger_2",
+    "trans.clutch.release_finger_3"
+   ],
+   "why": "Clutch: inside the bellhousing; the disc falls free as the cover comes away",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.clutch.pressure_plate.bolt": {
+   "first": [
+    "trans.clutch.housing"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Inside the bellhousing",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.shifter.t_handle": {
+   "first": [
+    "trans.shifter.knob"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Slides up the lever",
+   "conf": "C",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.shifter.lockout_rod": {
+   "first": [
+    "trans.shifter.t_handle"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Hangs from the T-handle",
+   "conf": "C",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.shifter.lever": {
+   "first": [],
+   "truck": [
+    "cabin.shift_boot"
+   ],
+   "carries": [
+    "trans.shifter.knob",
+    "trans.shifter.t_handle",
+    "trans.shifter.lockout_rod"
+   ],
+   "why": "Its two bolts are under the boot",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.shifter.lever.bolt": {
+   "first": [],
+   "truck": [
+    "cabin.shift_boot"
+   ],
+   "carries": [],
+   "why": "Under the boot",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.shifter.lockout_plunger": {
+   "first": [
+    "trans.shifter.lever"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "In the lever's foot",
+   "conf": "U",
+   "src": []
+  },
+  "trans.shifter.rod_34": {
+   "first": [
+    "trans.shifter.rod_clip_34"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "The clip keeps its pin in the outside lever",
+   "conf": "B",
+   "src": [
+    "S4011"
+   ]
+  },
+  "trans.shifter.rod_12": {
+   "first": [
+    "trans.shifter.rod_clip_12"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "The clip keeps its pin in the outside lever",
+   "conf": "B",
+   "src": [
+    "S4011"
+   ]
+  },
+  "trans.shifter.rod_rev": {
+   "first": [
+    "trans.shifter.rod_clip_rev"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "The clip keeps its pin in the outside lever",
+   "conf": "B",
+   "src": [
+    "S4011"
+   ]
+  },
+  "trans.shifter.rod_stud_34": {
+   "first": [
+    "trans.shifter.rod_34"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "The rod's slot is over it",
+   "conf": "B",
+   "src": [
+    "S4011"
+   ]
+  },
+  "trans.shifter.rod_stud_12": {
+   "first": [
+    "trans.shifter.rod_12"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "The rod's slot is over it",
+   "conf": "B",
+   "src": [
+    "S4011"
+   ]
+  },
+  "trans.shifter.rod_stud_rev": {
+   "first": [
+    "trans.shifter.rod_rev"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "The rod's slot is over it",
+   "conf": "B",
+   "src": [
+    "S4011"
+   ]
+  },
+  "trans.shifter.bracket": {
+   "first": [
+    "trans.shifter.rod_clip_34",
+    "trans.shifter.rod_clip_12",
+    "trans.shifter.rod_clip_rev"
+   ],
+   "truck": [
+    "trans.shifter.lever",
+    "elec.backup_switch"
+   ],
+   "carries": [
+    "trans.shifter.trunnion",
+    "trans.shifter.pivot_pin_long",
+    "trans.shifter.pivot_pin_short",
+    "trans.shifter.selector_snap_ring",
+    "trans.shifter.selector_washer",
+    "trans.shifter.selector_spring",
+    "trans.shifter.selector_retainer",
+    "trans.shifter.selector_34",
+    "trans.shifter.selector_12",
+    "trans.shifter.selector_rev",
+    "trans.shifter.neutral_plate",
+    "trans.shifter.selector_shaft",
+    "trans.shifter.rod_34",
+    "trans.shifter.rod_12",
+    "trans.shifter.rod_rev",
+    "trans.shifter.rod_stud_34",
+    "trans.shifter.rod_stud_12",
+    "trans.shifter.rod_stud_rev",
+    "trans.shifter.lockout_plunger",
+    "trans.shifter.backup_bracket",
+    "trans.shifter.brace"
+   ],
+   "why": "Shifter: rods unclipped at the gearbox, then three bolts; it comes away with the rods hanging from it",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.shifter.selector_washer": {
+   "first": [
+    "trans.shifter.selector_snap_ring"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Behind the snap ring",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.shifter.selector_spring": {
+   "first": [
+    "trans.shifter.selector_washer"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Behind the washer",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.shifter.selector_retainer": {
+   "first": [
+    "trans.shifter.selector_spring"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Behind the spring",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.shifter.selector_34": {
+   "first": [
+    "trans.shifter.selector_retainer",
+    "trans.shifter.rod_34.nut"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Behind the retainer",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.shifter.selector_12": {
+   "first": [
+    "trans.shifter.selector_34",
+    "trans.shifter.rod_12.nut"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Behind the 3-4 lever",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.shifter.neutral_plate": {
+   "first": [
+    "trans.shifter.selector_12"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Behind the 1-2 lever",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.shifter.selector_rev": {
+   "first": [
+    "trans.shifter.neutral_plate",
+    "trans.shifter.rod_rev.nut"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Innermost on the shaft",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.shifter.selector_shaft": {
+   "first": [
+    "trans.shifter.selector_rev",
+    "trans.shifter.pivot_pin_long"
+   ],
+   "truck": [],
+   "carries": [
+    "trans.shifter.pivot_pin_short"
+   ],
+   "why": "All the levers are on it",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.shifter.trunnion": {
+   "first": [
+    "trans.shifter.lever",
+    "trans.shifter.pivot_pin_long"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "The pin joins it to the selector shaft",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.top.lever_34": {
+   "first": [
+    "trans.shifter.rod_34"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "The rod's pin is in it",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.top.lever_rev": {
+   "first": [
+    "trans.shifter.rod_rev"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "The rod's pin is in it",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.top.lever_12": {
+   "first": [
+    "trans.shifter.rod_12"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "The rod's pin is in it",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.top.cover": {
+   "first": [],
+   "truck": [
+    "trans.support.crossmember"
+   ],
+   "carries": [],
+   "why": "The tunnel is close above it: lower or remove the gearbox first",
+   "conf": "U",
+   "src": []
+  },
+  "trans.top.gasket": {
+   "first": [
+    "trans.top.cover"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Under the cover",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.top.detent_spring_top": {
+   "first": [
+    "trans.top.cover"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "The cover holds it down",
+   "conf": "B",
+   "src": [
+    "S4001",
+    "S4009"
+   ]
+  },
+  "trans.top.detent_plug_top": {
+   "first": [
+    "trans.top.detent_spring_top"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Under the spring",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.top.detent_spring_side": {
+   "first": [
+    "trans.top.detent_bolt"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Behind the bolt",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.top.detent_plug_side": {
+   "first": [
+    "trans.top.detent_spring_side"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Behind the spring",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.top.fork_12.set_screw": {
+   "first": [
+    "trans.top.cover"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Inside the case",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.top.fork_34.set_screw": {
+   "first": [
+    "trans.top.cover"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Inside the case",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.top.rail_34": {
+   "first": [
+    "trans.top.cover",
+    "trans.top.fork_34.set_screw",
+    "trans.top.detent_plug_side",
+    "trans.top.detent_plug_top",
+    "trans.clutch"
+   ],
+   "truck": [],
+   "carries": [
+    "trans.top.rail_plug",
+    "trans.top.interlock_pin"
+   ],
+   "why": "Toploader teardown: drawn out through the front of the case, pushing its plug ahead of it",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.top.rail_plug": {
+   "first": [
+    "trans.clutch"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "In the front face, behind the bellhousing",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.top.rail_12": {
+   "first": [
+    "trans.top.rail_34",
+    "trans.top.fork_12.set_screw",
+    "trans.case.tailhousing"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Toploader teardown: drawn out of the back of the case",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.top.interlock_plug_upper": {
+   "first": [
+    "trans.top.rail_12",
+    "trans.top.rail_34"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Between the rails; lifted out with a magnet",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.top.interlock_plug_lower": {
+   "first": [
+    "trans.top.rail_12",
+    "trans.top.rail_34"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Between the rails; lifted out with a magnet",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.case.tailhousing": {
+   "first": [
+    "trans.support.insulator",
+    "trans.shifter.bracket"
+   ],
+   "truck": [
+    "driveline.rear_shaft"
+   ],
+   "carries": [
+    "trans.case.tail_bushing",
+    "trans.case.rear_seal",
+    "trans.case.speedo_retainer",
+    "trans.case.speedo_driven"
+   ],
+   "why": "Toploader teardown: the shifter and mount are bolted to it",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.case.tailhousing_gasket": {
+   "first": [
+    "trans.case.tailhousing"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Between it and the case",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.case.rear_seal": {
+   "first": [],
+   "truck": [
+    "driveline.rear_shaft"
+   ],
+   "carries": [],
+   "why": "Round the slip yoke",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.case.tail_bushing": {
+   "first": [
+    "trans.case.rear_seal"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "In front of the seal",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.case.speedo_driven": {
+   "first": [
+    "trans.case.speedo_retainer"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Held in by the retainer",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.case.front_retainer": {
+   "first": [
+    "trans.clutch"
+   ],
+   "truck": [],
+   "carries": [
+    "trans.case.front_seal"
+   ],
+   "why": "Toploader teardown: inside the bellhousing",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.case.front_retainer.bolt": {
+   "first": [
+    "trans.clutch"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Inside the bellhousing",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.case.front_retainer_gasket": {
+   "first": [
+    "trans.case.front_retainer"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Behind it",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.case.front_seal": {
+   "first": [
+    "trans.case.front_retainer"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Pressed into it",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.case.countershaft": {
+   "first": [
+    "trans.top.cover",
+    "trans.case.tailhousing"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Toploader teardown: pushed out of the back of the case by a dummy shaft, which lets the cluster drop clear",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.case.speedo_snap_ring": {
+   "first": [
+    "trans.case.tailhousing"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "On the output shaft, inside the tailhousing",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.case.speedo_drive": {
+   "first": [
+    "trans.case.speedo_snap_ring"
+   ],
+   "truck": [],
+   "carries": [
+    "trans.case.speedo_ball"
+   ],
+   "why": "Behind the snap ring",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.case.rear_bearing_snap_ring": {
+   "first": [
+    "trans.case.speedo_drive"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "In front of the speedometer gear",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.case.rear_bearing_rim_ring": {
+   "first": [
+    "trans.case.tailhousing"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "The tailhousing covers it",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.case.rear_bearing": {
+   "first": [
+    "trans.case.rear_bearing_snap_ring",
+    "trans.case.rear_bearing_rim_ring"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Pulled off the shaft and out of the case",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.case.input_shaft": {
+   "first": [
+    "trans.case.front_retainer",
+    "trans.case.countershaft",
+    "trans.case.rear_bearing"
+   ],
+   "truck": [],
+   "carries": [
+    "trans.case.input_bearing",
+    "trans.case.input_rim_ring",
+    "trans.case.input_snap_ring",
+    "trans.case.pilot_rollers",
+    "trans.case.blocker_4"
+   ],
+   "why": "Toploader teardown: drawn out of the front once the cluster has dropped",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.case.input_rim_ring": {
+   "first": [
+    "trans.case.front_retainer"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Behind the retainer",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.case.input_snap_ring": {
+   "first": [
+    "trans.case.front_retainer"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Behind the retainer",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.case.input_bearing": {
+   "first": [
+    "trans.case.input_shaft",
+    "trans.case.input_snap_ring"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Pressed off on the bench",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.top.fork_34": {
+   "first": [
+    "trans.top.rail_34",
+    "trans.case.input_shaft"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Turned out of the sleeve's groove with the output shaft pushed to the right",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.top.fork_12": {
+   "first": [
+    "trans.top.rail_12",
+    "trans.case.input_shaft"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Turned out of the sleeve's groove with the output shaft pushed to the right",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.case.output_shaft": {
+   "first": [
+    "trans.top.fork_12",
+    "trans.top.fork_34",
+    "trans.case.rear_bearing",
+    "trans.case.input_shaft"
+   ],
+   "truck": [],
+   "carries": [
+    "trans.case.sync_34_snap_ring",
+    "trans.case.sync_34_hub",
+    "trans.case.sync_34_sleeve",
+    "trans.case.sync_34_insert",
+    "trans.case.sync_34_spring",
+    "trans.case.blocker_3",
+    "trans.case.blocker_2",
+    "trans.case.blocker_1",
+    "trans.case.gear_3rd",
+    "trans.case.gear_2nd_snap_ring",
+    "trans.case.gear_2nd_washer",
+    "trans.case.gear_2nd",
+    "trans.case.sync_12_snap_ring",
+    "trans.case.sync_12_hub",
+    "trans.case.sync_12_sleeve",
+    "trans.case.sync_12_insert",
+    "trans.case.sync_12_spring",
+    "trans.case.gear_1st",
+    "trans.case.gear_1st_washer",
+    "trans.case.output_seal"
+   ],
+   "why": "Toploader teardown: lifts out of the top with its gears",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.case.sync_34_snap_ring": {
+   "first": [
+    "trans.top.fork_12",
+    "trans.top.fork_34",
+    "trans.case.rear_bearing",
+    "trans.case.input_shaft"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "On the bench, with the output shaft out through the top",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.case.sync_34_hub": {
+   "first": [
+    "trans.case.sync_34_snap_ring"
+   ],
+   "truck": [],
+   "carries": [
+    "trans.case.sync_34_sleeve",
+    "trans.case.sync_34_insert",
+    "trans.case.sync_34_spring"
+   ],
+   "why": "Slides off the front of the shaft",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.case.gear_3rd": {
+   "first": [
+    "trans.case.sync_34_hub"
+   ],
+   "truck": [],
+   "carries": [
+    "trans.case.blocker_3"
+   ],
+   "why": "Behind the 3-4 synchronizer",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.case.gear_2nd_snap_ring": {
+   "first": [
+    "trans.case.gear_3rd"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Behind third gear",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.case.gear_2nd_washer": {
+   "first": [
+    "trans.case.gear_2nd_snap_ring"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Behind the snap ring",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.case.gear_2nd": {
+   "first": [
+    "trans.case.gear_2nd_washer"
+   ],
+   "truck": [],
+   "carries": [
+    "trans.case.blocker_2"
+   ],
+   "why": "Behind the thrust washer",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.case.sync_12_snap_ring": {
+   "first": [
+    "trans.case.gear_2nd"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Behind second gear",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.case.gear_1st_washer": {
+   "first": [
+    "trans.top.fork_12",
+    "trans.top.fork_34",
+    "trans.case.rear_bearing",
+    "trans.case.input_shaft"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Loose at the rear once the bearing is off and the shaft is out",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.case.gear_1st": {
+   "first": [
+    "trans.case.gear_1st_washer"
+   ],
+   "truck": [],
+   "carries": [
+    "trans.case.blocker_1"
+   ],
+   "why": "Off the rear of the shaft",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.case.sync_12_hub": {
+   "first": [
+    "trans.case.sync_12_snap_ring",
+    "trans.case.gear_1st"
+   ],
+   "truck": [],
+   "carries": [
+    "trans.case.sync_12_sleeve",
+    "trans.case.sync_12_insert",
+    "trans.case.sync_12_spring"
+   ],
+   "why": "Pressed on the shaft: pressed off, never hammered",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.top.fork_rev.set_screw": {
+   "first": [
+    "trans.case.output_shaft"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Low in the case, under the gears",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.top.rail_rev": {
+   "first": [
+    "trans.top.fork_rev.set_screw",
+    "trans.case.tailhousing",
+    "trans.top.rail_12"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Turned a quarter turn, then out of the back",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.top.fork_rev": {
+   "first": [
+    "trans.top.rail_rev"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Free once the rail is out",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.top.detent_plug_bottom": {
+   "first": [
+    "trans.top.rail_rev"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Under the reverse rail",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.top.detent_spring_bottom": {
+   "first": [
+    "trans.top.detent_plug_bottom"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Under the plug",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.top.cam_34": {
+   "first": [
+    "trans.top.lever_34",
+    "trans.top.fork_34"
+   ],
+   "truck": [],
+   "carries": [
+    "trans.top.cam_seal_34"
+   ],
+   "why": "Pushed into the case and lifted out",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.top.cam_12": {
+   "first": [
+    "trans.top.lever_12",
+    "trans.top.fork_12"
+   ],
+   "truck": [],
+   "carries": [
+    "trans.top.cam_seal_12"
+   ],
+   "why": "Pushed into the case and lifted out",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.top.cam_rev": {
+   "first": [
+    "trans.top.lever_rev",
+    "trans.top.fork_rev"
+   ],
+   "truck": [],
+   "carries": [
+    "trans.top.cam_seal_rev"
+   ],
+   "why": "Pushed into the case and lifted out",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.case.idler_shaft": {
+   "first": [
+    "trans.case.output_shaft",
+    "trans.case.tailhousing"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Toploader teardown: drawn out of the back",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.case.idler_gear": {
+   "first": [
+    "trans.case.idler_shaft",
+    "trans.top.fork_rev"
+   ],
+   "truck": [],
+   "carries": [
+    "trans.case.reverse_slider",
+    "trans.case.idler_rollers",
+    "trans.case.idler_roller_washer",
+    "trans.case.idler_thrust_washer_front",
+    "trans.case.idler_thrust_washer_rear"
+   ],
+   "why": "Lifts out with the sliding gear and its rollers",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  "trans.case.cluster_gear": {
+   "first": [
+    "trans.case.countershaft",
+    "trans.case.idler_gear"
+   ],
+   "truck": [],
+   "carries": [
+    "trans.case.cluster_rollers",
+    "trans.case.cluster_roller_washer",
+    "trans.case.counter_thrust_washer_front",
+    "trans.case.counter_thrust_washer_rear"
+   ],
+   "why": "Last out of the case",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  }
+ },
+ "dimensions": [
+  {
+   "id": "trans.input_teeth",
+   "label": "Input shaft gear",
+   "text": "23 teeth",
+   "conf": "A",
+   "src": [
+    "S4002",
+    "S4006"
+   ],
+   "value": 23,
+   "unit": "teeth"
+  },
+  {
+   "id": "trans.cluster_teeth_drive",
+   "label": "Cluster gear, driven by the input",
+   "text": "25 teeth",
+   "conf": "A",
+   "src": [
+    "S4002",
+    "S4006"
+   ],
+   "value": 25,
+   "unit": "teeth"
+  },
+  {
+   "id": "trans.cluster_teeth_third",
+   "label": "Cluster gear, third",
+   "text": "21 teeth",
+   "conf": "A",
+   "src": [
+    "S4002",
+    "S4006"
+   ],
+   "value": 21,
+   "unit": "teeth"
+  },
+  {
+   "id": "trans.cluster_teeth_second",
+   "label": "Cluster gear, second",
+   "text": "18 teeth",
+   "conf": "A",
+   "src": [
+    "S4002",
+    "S4006"
+   ],
+   "value": 18,
+   "unit": "teeth"
+  },
+  {
+   "id": "trans.cluster_teeth_first",
+   "label": "Cluster gear, first; also drives the reverse idler",
+   "text": "15 teeth",
+   "conf": "A",
+   "src": [
+    "S4002",
+    "S4006"
+   ],
+   "value": 15,
+   "unit": "teeth"
+  },
+  {
+   "id": "trans.third_teeth",
+   "label": "Third gear on the mainshaft",
+   "text": "25 teeth",
+   "conf": "A",
+   "src": [
+    "S4002",
+    "S4006"
+   ],
+   "value": 25,
+   "unit": "teeth"
+  },
+  {
+   "id": "trans.second_teeth",
+   "label": "Second gear on the mainshaft",
+   "text": "28 teeth",
+   "conf": "A",
+   "src": [
+    "S4002",
+    "S4006"
+   ],
+   "value": 28,
+   "unit": "teeth"
+  },
+  {
+   "id": "trans.first_teeth",
+   "label": "First gear on the mainshaft",
+   "text": "32 teeth",
+   "conf": "A",
+   "src": [
+    "S4002",
+    "S4006"
+   ],
+   "value": 32,
+   "unit": "teeth"
+  },
+  {
+   "id": "trans.idler_teeth",
+   "label": "Reverse idler's helical gear (a seller's listing)",
+   "text": "19 teeth",
+   "conf": "C",
+   "src": [
+    "S4025"
+   ],
+   "value": 19,
+   "unit": "teeth"
+  },
+  {
+   "id": "trans.reverse_slider_teeth",
+   "label": "Reverse sliding gear. Derived: Ford prints the ratio but leaves the teeth blank; 22 with the 19 and 37 gives 2.316",
+   "text": "22 teeth",
+   "conf": "U",
+   "src": [],
+   "value": 22,
+   "unit": "teeth"
+  },
+  {
+   "id": "trans.sleeve_reverse_teeth",
+   "label": "Teeth round the outside of the 1-2 sleeve, counted on a photograph, give or take one",
+   "text": "37 teeth",
+   "conf": "C",
+   "src": [
+    "S4009"
+   ],
+   "value": 37,
+   "unit": "teeth"
+  },
+  {
+   "id": "trans.input_splines",
+   "label": "Input shaft splines",
+   "text": "10 teeth",
+   "conf": "B",
+   "src": [
+    "S4005",
+    "S4012"
+   ],
+   "value": 10,
+   "unit": "teeth"
+  },
+  {
+   "id": "trans.input_spline_diameter",
+   "label": "Input shaft at its splines",
+   "text": "1.0625 in",
+   "conf": "B",
+   "src": [
+    "S4005",
+    "S4012"
+   ],
+   "value": 1.0625,
+   "unit": "in"
+  },
+  {
+   "id": "trans.output_splines",
+   "label": "Output shaft splines",
+   "text": "28 teeth",
+   "conf": "B",
+   "src": [
+    "S4005"
+   ],
+   "value": 28,
+   "unit": "teeth"
+  },
+  {
+   "id": "trans.centre_distance",
+   "label": "Mainshaft to countershaft centers",
+   "text": "3.03 in",
+   "conf": "C",
+   "src": [
+    "S4021"
+   ],
+   "value": 3.03,
+   "unit": "in"
+  },
+  {
+   "id": "trans.tailhousing_length",
+   "label": "Tailhousing length",
+   "text": "14 in",
+   "conf": "B",
+   "src": [
+    "S4005",
+    "S4008"
+   ],
+   "value": 14,
+   "unit": "in"
+  },
+  {
+   "id": "trans.mount_station",
+   "label": "Front of the case to the rear mount",
+   "text": "13.25 in",
+   "conf": "B",
+   "src": [
+    "S4016"
+   ],
+   "value": 13.25,
+   "unit": "in"
+  },
+  {
+   "id": "trans.output_station",
+   "label": "Front of the case to the end of the output shaft",
+   "text": "24.125 in",
+   "conf": "B",
+   "src": [
+    "S4016"
+   ],
+   "value": 24.125,
+   "unit": "in"
+  },
+  {
+   "id": "trans.retainer_index_diameter",
+   "label": "Input bearing retainer flange, which centers the gearbox in the bellhousing",
+   "text": "4.875 in",
+   "conf": "B",
+   "src": [
+    "S4005"
+   ],
+   "value": 4.875,
+   "unit": "in"
+  },
+  {
+   "id": "trans.bell_depth",
+   "label": "Bellhousing, engine face to gearbox face",
+   "text": "6.25 in",
+   "conf": "B",
+   "src": [
+    "S4018"
+   ],
+   "value": 6.25,
+   "unit": "in"
+  },
+  {
+   "id": "trans.clutch.disc_diameter",
+   "label": "Clutch lining outside diameter",
+   "text": "10.0 in",
+   "conf": "A",
+   "src": [
+    "S4002"
+   ],
+   "value": 10,
+   "unit": "in"
+  },
+  {
+   "id": "trans.clutch.disc_inside_diameter",
+   "label": "Clutch lining inside diameter",
+   "text": "6.75 in",
+   "conf": "A",
+   "src": [
+    "S4002"
+   ],
+   "value": 6.75,
+   "unit": "in"
+  },
+  {
+   "id": "trans.clutch.fork_length",
+   "label": "Clutch fork length",
+   "text": "10.5 in",
+   "conf": "B",
+   "src": [
+    "S4012"
+   ],
+   "value": 10.5,
+   "unit": "in"
+  },
+  {
+   "id": "trans.shifter.gauge_pin",
+   "label": "Gauge pin for setting the shifter",
+   "text": "0.25 in",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ],
+   "value": 0.25,
+   "unit": "in"
+  },
+  {
+   "id": "trans.shifter.handle_bolt_spacing",
+   "label": "The two handle bolts, center to center",
+   "text": "2.0 in",
+   "conf": "B",
+   "src": [
+    "S4011"
+   ],
+   "value": 2,
+   "unit": "in"
+  },
+  {
+   "id": "driveline.length",
+   "label": "Driveshaft, joint center to joint center (50-7/32)",
+   "text": "50.22 in",
+   "conf": "C",
+   "src": [
+    "S4020"
+   ],
+   "value": 50.22,
+   "unit": "in"
+  },
+  {
+   "id": "driveline.slip_yoke_barrel",
+   "label": "Slip yoke barrel outside diameter",
+   "text": "1.50 in",
+   "conf": "B",
+   "src": [
+    "S4014"
+   ],
+   "value": 1.5,
+   "unit": "in"
+  },
+  {
+   "id": "driveline.slip_yoke_length",
+   "label": "Slip yoke overall length (8-3/32)",
+   "text": "8.094 in",
+   "conf": "B",
+   "src": [
+    "S4014"
+   ],
+   "value": 8.094,
+   "unit": "in"
+  },
+  {
+   "id": "driveline.cap_small",
+   "label": "Joint caps, all but the pair at the pinion",
+   "text": "1.0625 in",
+   "conf": "B",
+   "src": [
+    "S4014"
+   ],
+   "value": 1.0625,
+   "unit": "in"
+  },
+  {
+   "id": "driveline.cap_large",
+   "label": "Joint caps at the pinion",
+   "text": "1.125 in",
+   "conf": "B",
+   "src": [
+    "S4014"
+   ],
+   "value": 1.125,
+   "unit": "in"
+  },
+  {
+   "id": "driveline.cap_span",
+   "label": "Joint, across a pair of caps",
+   "text": "3.219 in",
+   "conf": "B",
+   "src": [
+    "S4014"
+   ],
+   "value": 3.219,
+   "unit": "in"
+  },
+  {
+   "id": "driveline.u_bolt_spacing",
+   "label": "U-bolt legs, center to center",
+   "text": "1.625 in",
+   "conf": "B",
+   "src": [
+    "S4014"
+   ],
+   "value": 1.625,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.flywheel_face",
+   "label": "Flywheel's clutch face (from the engine section's crank flange, flywheel and rear plate)",
+   "text": "1.42 in",
+   "conf": "U",
+   "src": [],
+   "value": 1.42,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.input_tip",
+   "label": "Input shaft tip, inside the pilot bushing",
+   "text": "-0.35 in",
+   "conf": "U",
+   "src": [],
+   "value": -0.35,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.pilot_diameter",
+   "label": "Input shaft pilot diameter, from the tip to Y 0.45",
+   "text": "0.668 in",
+   "conf": "U",
+   "src": [],
+   "value": 0.668,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.input_spline_start",
+   "label": "Input splines begin (Y) and run into the retainer sleeve",
+   "text": "0.60 in",
+   "conf": "U",
+   "src": [],
+   "value": 0.6,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.case_front",
+   "label": "Front face of the case and back of the bellhousing (Y)",
+   "text": "6.25 in",
+   "conf": "B",
+   "src": [
+    "S4018"
+   ],
+   "value": 6.25,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.case_rear",
+   "label": "Rear face of the case (Y)",
+   "text": "16.25 in",
+   "conf": "C",
+   "src": [
+    "S4003"
+   ],
+   "value": 16.25,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.mount_y",
+   "label": "Rear mount center (Y)",
+   "text": "19.5 in",
+   "conf": "B",
+   "src": [
+    "S4016"
+   ],
+   "value": 19.5,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.tail_end",
+   "label": "End of the tailhousing (Y)",
+   "text": "30.25 in",
+   "conf": "B",
+   "src": [
+    "S4005",
+    "S4016"
+   ],
+   "value": 30.25,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.slip_joint_y",
+   "label": "Front universal joint center (Y)",
+   "text": "33.8 in",
+   "conf": "U",
+   "src": [],
+   "value": 33.8,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.case_top",
+   "label": "Case top face, where the cover sits (Z)",
+   "text": "2.65 in",
+   "conf": "C",
+   "src": [
+    "S4009"
+   ],
+   "value": 2.65,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.case_bottom",
+   "label": "Case underside (Z)",
+   "text": "-5.6 in",
+   "conf": "C",
+   "src": [
+    "S4003"
+   ],
+   "value": -5.6,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.case_left",
+   "label": "Case left wall, outside (X); the shift shaft bosses stand out to X 4.6",
+   "text": "3.9 in",
+   "conf": "C",
+   "src": [
+    "S4009"
+   ],
+   "value": 3.9,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.case_right",
+   "label": "Case right wall, outside (X)",
+   "text": "-3.75 in",
+   "conf": "C",
+   "src": [
+    "S4009"
+   ],
+   "value": -3.75,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.case_wall",
+   "label": "Case wall thickness",
+   "text": "0.30 in",
+   "conf": "U",
+   "src": [],
+   "value": 0.3,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.flange_thickness",
+   "label": "Case front flange thickness",
+   "text": "0.60 in",
+   "conf": "U",
+   "src": [],
+   "value": 0.6,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.flange_top",
+   "label": "Front flange top edge (Z), half-width 4.73",
+   "text": "2.8 in",
+   "conf": "C",
+   "src": [
+    "S4009"
+   ],
+   "value": 2.8,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.flange_waist",
+   "label": "Front flange half-width at its waist, at Z -1.0",
+   "text": "3.2 in",
+   "conf": "C",
+   "src": [
+    "S4009"
+   ],
+   "value": 3.2,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.flange_bottom",
+   "label": "Front flange bottom edge (Z), half-width 4.7",
+   "text": "-5.1 in",
+   "conf": "C",
+   "src": [
+    "S4009"
+   ],
+   "value": -5.1,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.bell_bolt_x",
+   "label": "Gearbox to bellhousing bolts, each way from center",
+   "text": "4.2 in",
+   "conf": "C",
+   "src": [
+    "S4009"
+   ],
+   "value": 4.2,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.bell_bolt_z_upper",
+   "label": "The upper pair (Z)",
+   "text": "1.95 in",
+   "conf": "C",
+   "src": [
+    "S4009"
+   ],
+   "value": 1.95,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.bell_bolt_z_lower",
+   "label": "The lower pair (Z)",
+   "text": "-4.3 in",
+   "conf": "C",
+   "src": [
+    "S4009"
+   ],
+   "value": -4.3,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.retainer_bolt_circle",
+   "label": "Input bearing retainer bolts, at 45° to the upright, circle diameter",
+   "text": "3.8 in",
+   "conf": "C",
+   "src": [
+    "S4009"
+   ],
+   "value": 3.8,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.retainer_tube",
+   "label": "Retainer sleeve outside diameter; the release bearing slides on it",
+   "text": "1.4375 in",
+   "conf": "U",
+   "src": [],
+   "value": 1.4375,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.retainer_tip",
+   "label": "Retainer sleeve's front end (Y)",
+   "text": "2.4 in",
+   "conf": "U",
+   "src": [],
+   "value": 2.4,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.tail_collar",
+   "label": "Tailhousing diameter at the rear seal",
+   "text": "2.9 in",
+   "conf": "C",
+   "src": [
+    "S4003"
+   ],
+   "value": 2.9,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.mount_pad_z",
+   "label": "Mount pad under the tailhousing (Z)",
+   "text": "-2.55 in",
+   "conf": "C",
+   "src": [
+    "S4003"
+   ],
+   "value": -2.55,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.shifter_boss_front",
+   "label": "Shifter boss, upper front: Y (Z 1.05, X 2.15)",
+   "text": "21.3 in",
+   "conf": "C",
+   "src": [
+    "S4003"
+   ],
+   "value": 21.3,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.shifter_boss_rear",
+   "label": "Shifter bosses, upper rear and lower rear: Y (Z 1.05 and -1.1, X 2.15)",
+   "text": "24.9 in",
+   "conf": "C",
+   "src": [
+    "S4003"
+   ],
+   "value": 24.9,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.fill_plug_y",
+   "label": "Filler plug, right wall (Y; Z -1.7)",
+   "text": "12.45 in",
+   "conf": "U",
+   "src": [],
+   "value": 12.45,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.tag_y",
+   "label": "Gearbox tag, right wall near the front (Y; Z -0.8)",
+   "text": "7.6 in",
+   "conf": "C",
+   "src": [
+    "S4005"
+   ],
+   "value": 7.6,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.disc_thickness",
+   "label": "Clutch disc, clamped",
+   "text": "0.33 in",
+   "conf": "U",
+   "src": [],
+   "value": 0.33,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.pressure_ring_rear",
+   "label": "Pressure plate's iron ring, clamped: from Y 1.75 back to",
+   "text": "2.35 in",
+   "conf": "U",
+   "src": [],
+   "value": 2.35,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.cover_rear",
+   "label": "Clutch cover's highest point (Y)",
+   "text": "3.35 in",
+   "conf": "U",
+   "src": [],
+   "value": 3.35,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.cover_bolt_circle",
+   "label": "Clutch cover bolts, circle diameter (the engine model's flywheel is drilled to it)",
+   "text": "11.8 in",
+   "conf": "U",
+   "src": [],
+   "value": 11.8,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.finger_tip_y",
+   "label": "Release lever tips, clutch engaged (Y), 1.1 in out from the center",
+   "text": "3.10 in",
+   "conf": "U",
+   "src": [],
+   "value": 3.1,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.bearing_face_y",
+   "label": "Release bearing face, pedal up (Y); the hub is 1.3 in long behind it",
+   "text": "3.20 in",
+   "conf": "U",
+   "src": [],
+   "value": 3.2,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.bearing_travel",
+   "label": "Release bearing, forward, full pedal (the first 0.10 in is free)",
+   "text": "0.40 in",
+   "conf": "U",
+   "src": [],
+   "value": 0.4,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.fork_pivot_x",
+   "label": "Fork's pivot on the fulcrum bracket (X; Z 0)",
+   "text": "2.6 in",
+   "conf": "U",
+   "src": [],
+   "value": 2.6,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.fork_pivot_y",
+   "label": "Fork's pivot (Y)",
+   "text": "4.55 in",
+   "conf": "U",
+   "src": [],
+   "value": 4.55,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.fork_tip_x",
+   "label": "Fork's outer tip (X; Y 4.4, Z 0)",
+   "text": "10.0 in",
+   "conf": "U",
+   "src": [],
+   "value": 10,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.fork_swing",
+   "label": "Fork swing, full pedal: the outer tip goes 1.1 in back, the yoke 0.40 in forward",
+   "text": "8.7 deg",
+   "conf": "U",
+   "src": [],
+   "value": 8.7,
+   "unit": "deg"
+  },
+  {
+   "id": "trans.layout.ring_lift",
+   "label": "Pressure ring, backward, full pedal",
+   "text": "0.06 in",
+   "conf": "U",
+   "src": [],
+   "value": 0.06,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.fork_window_y",
+   "label": "Window in the left wall, middle (Y); 2.2 in long, 2.0 high, at X 6.6",
+   "text": "4.7 in",
+   "conf": "U",
+   "src": [],
+   "value": 4.7,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.input_gear_pd",
+   "label": "Input gear pitch diameter (Y 6.90 to 7.67)",
+   "text": "2.904 in",
+   "conf": "U",
+   "src": [],
+   "value": 2.904,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.cluster_drive_pd",
+   "label": "Cluster 25-tooth gear (Y 6.87 to 7.70)",
+   "text": "3.156 in",
+   "conf": "U",
+   "src": [],
+   "value": 3.156,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.third_pd",
+   "label": "Third gear, mainshaft (Y 9.80 to 10.83)",
+   "text": "3.293 in",
+   "conf": "U",
+   "src": [],
+   "value": 3.293,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.cluster_third_pd",
+   "label": "Cluster 21-tooth gear",
+   "text": "2.767 in",
+   "conf": "U",
+   "src": [],
+   "value": 2.767,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.second_pd",
+   "label": "Second gear, mainshaft (Y 10.91 to 12.01)",
+   "text": "3.689 in",
+   "conf": "U",
+   "src": [],
+   "value": 3.689,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.cluster_second_pd",
+   "label": "Cluster 18-tooth gear",
+   "text": "2.371 in",
+   "conf": "U",
+   "src": [],
+   "value": 2.371,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.first_pd",
+   "label": "First gear, mainshaft (Y 14.35 to 15.40)",
+   "text": "4.126 in",
+   "conf": "U",
+   "src": [],
+   "value": 4.126,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.cluster_first_pd",
+   "label": "Cluster 15-tooth gear (same Y)",
+   "text": "1.934 in",
+   "conf": "U",
+   "src": [],
+   "value": 1.934,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.idler_pd",
+   "label": "Reverse idler's helical gear (Y 14.35 to 15.40), meshing with the cluster's 15-tooth gear",
+   "text": "2.45 in",
+   "conf": "U",
+   "src": [],
+   "value": 2.45,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.slider_pd",
+   "label": "Reverse sliding gear",
+   "text": "2.647 in",
+   "conf": "U",
+   "src": [],
+   "value": 2.647,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.sleeve_reverse_pd",
+   "label": "Reverse teeth on the 1-2 sleeve",
+   "text": "4.451 in",
+   "conf": "U",
+   "src": [],
+   "value": 4.451,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.sleeve_34_od",
+   "label": "3-4 sleeve outside diameter",
+   "text": "3.6 in",
+   "conf": "U",
+   "src": [],
+   "value": 3.6,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.shaft_diameter",
+   "label": "Countershaft and idler shaft diameter",
+   "text": "0.80 in",
+   "conf": "U",
+   "src": [],
+   "value": 0.8,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.rail_diameter",
+   "label": "Shift rail diameter",
+   "text": "0.625 in",
+   "conf": "U",
+   "src": [],
+   "value": 0.625,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.rail_x",
+   "label": "Shift rails (X)",
+   "text": "2.70 in",
+   "conf": "C",
+   "src": [
+    "S4009"
+   ],
+   "value": 2.7,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.rail_12_z",
+   "label": "1-2 rail (Z); it runs from Y 9.65 to 16.65",
+   "text": "0.35 in",
+   "conf": "C",
+   "src": [
+    "S4009"
+   ],
+   "value": 0.35,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.rail_34_z",
+   "label": "3-4 rail (Z); it runs from Y 6.75 to 11.35, behind a plug in the case front",
+   "text": "-0.40 in",
+   "conf": "C",
+   "src": [
+    "S4009"
+   ],
+   "value": -0.4,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.rail_rev_z",
+   "label": "Reverse rail (Z); it runs from Y 9.95 to 16.22",
+   "text": "-1.23 in",
+   "conf": "C",
+   "src": [
+    "S4009"
+   ],
+   "value": -1.23,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.detent_y",
+   "label": "Detent and interlock bore, straight down through the rails (Y)",
+   "text": "10.75 in",
+   "conf": "C",
+   "src": [
+    "S4003"
+   ],
+   "value": 10.75,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.detent_bolt_z",
+   "label": "3-4 detent bolt in the left wall at the same Y (Z)",
+   "text": "-0.56 in",
+   "conf": "C",
+   "src": [
+    "S4003"
+   ],
+   "value": -0.56,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.sleeve_travel",
+   "label": "1-2 and 3-4 sleeves, forks and rails, each way from neutral",
+   "text": "0.40 in",
+   "conf": "U",
+   "src": [],
+   "value": 0.4,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.slider_travel",
+   "label": "Reverse sliding gear, fork and rail, forward only",
+   "text": "1.00 in",
+   "conf": "U",
+   "src": [],
+   "value": 1,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.cam_arm",
+   "label": "Arm inside the case, shaft center to the rail's notch",
+   "text": "1.3 in",
+   "conf": "U",
+   "src": [],
+   "value": 1.3,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.lever_34_y",
+   "label": "3-4 lever shaft (Y)",
+   "text": "8.75 in",
+   "conf": "C",
+   "src": [
+    "S4003"
+   ],
+   "value": 8.75,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.lever_rev_y",
+   "label": "Reverse lever shaft (Y)",
+   "text": "12.45 in",
+   "conf": "C",
+   "src": [
+    "S4003"
+   ],
+   "value": 12.45,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.lever_12_y",
+   "label": "1-2 lever shaft (Y)",
+   "text": "13.75 in",
+   "conf": "C",
+   "src": [
+    "S4003"
+   ],
+   "value": 13.75,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.lever_x",
+   "label": "Plane of the levers (X)",
+   "text": "4.6 in",
+   "conf": "C",
+   "src": [
+    "S4009"
+   ],
+   "value": 4.6,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.lever_length",
+   "label": "3-4 and 1-2 levers, shaft to rod pin",
+   "text": "2.5 in",
+   "conf": "C",
+   "src": [
+    "S4003"
+   ],
+   "value": 2.5,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.lever_rev_length",
+   "label": "Reverse lever, shaft to rod pin",
+   "text": "1.6 in",
+   "conf": "C",
+   "src": [
+    "S4003"
+   ],
+   "value": 1.6,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.lever_34_lean",
+   "label": "3-4 lever in neutral, leaning back from straight up (the photograph shows about 55°, taken to be third gear)",
+   "text": "35 deg",
+   "conf": "U",
+   "src": [],
+   "value": 35,
+   "unit": "deg"
+  },
+  {
+   "id": "trans.layout.lever_12_lean",
+   "label": "1-2 lever in neutral, leaning back from straight up",
+   "text": "23 deg",
+   "conf": "C",
+   "src": [
+    "S4003"
+   ],
+   "value": 23,
+   "unit": "deg"
+  },
+  {
+   "id": "trans.layout.lever_rev_lean",
+   "label": "Reverse lever in neutral, leaning back from straight down",
+   "text": "22 deg",
+   "conf": "C",
+   "src": [
+    "S4003"
+   ],
+   "value": 22,
+   "unit": "deg"
+  },
+  {
+   "id": "trans.layout.lever_swing",
+   "label": "3-4 and 1-2 levers, each way",
+   "text": "18 deg",
+   "conf": "U",
+   "src": [],
+   "value": 18,
+   "unit": "deg"
+  },
+  {
+   "id": "trans.layout.lever_rev_swing",
+   "label": "Reverse lever, forward only",
+   "text": "45 deg",
+   "conf": "U",
+   "src": [],
+   "value": 45,
+   "unit": "deg"
+  },
+  {
+   "id": "trans.layout.rod_34_length",
+   "label": "3-4 rod, end to end: the longest, arched upward near its front",
+   "text": "17.4 in",
+   "conf": "C",
+   "src": [
+    "S4011"
+   ],
+   "value": 17.4,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.rod_12_length",
+   "label": "1-2 rod, nearly straight",
+   "text": "12.5 in",
+   "conf": "B",
+   "src": [
+    "S4011"
+   ],
+   "value": 12.5,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.rod_rev_length",
+   "label": "Reverse rod, cranked up toward the shifter (15-3/8)",
+   "text": "15.375 in",
+   "conf": "B",
+   "src": [
+    "S4011"
+   ],
+   "value": 15.375,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.rod_diameter",
+   "label": "Rod diameter",
+   "text": "0.375 in",
+   "conf": "U",
+   "src": [],
+   "value": 0.375,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.rod_plane_34",
+   "label": "Planes of the rods (X) at the gearbox: 3-4 outermost at this, 1-2 and reverse at 5.0; at the shifter 4.37, 3.62 and 2.82",
+   "text": "5.5 in",
+   "conf": "U",
+   "src": [],
+   "value": 5.5,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.shifter_pivot_y",
+   "label": "Shifter's cross-shaft (Y; X 1.8 to 4.3, its end held in the trunnion)",
+   "text": "27.0 in",
+   "conf": "U",
+   "src": [],
+   "value": 27,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.shifter_pivot_z",
+   "label": "Shifter's cross-shaft (Z): kept low, under the tunnel",
+   "text": "2.1 in",
+   "conf": "U",
+   "src": [],
+   "value": 2.1,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.selector_arm",
+   "label": "1-2 and 3-4 selector levers, cross-shaft down to the rod stud",
+   "text": "2.45 in",
+   "conf": "U",
+   "src": [],
+   "value": 2.45,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.selector_rev_arm",
+   "label": "Reverse selector lever, down and 10° back",
+   "text": "3.3 in",
+   "conf": "U",
+   "src": [],
+   "value": 3.3,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.handle_bolt_z",
+   "label": "The two handle bolts, at X 1.75, up the handle, which leans back 12° (the upper one's Z; the other is 2 in below it)",
+   "text": "5.9 in",
+   "conf": "U",
+   "src": [],
+   "value": 5.9,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.knob_y",
+   "label": "Knob center, neutral (Y; X 0.7)",
+   "text": "33.4 in",
+   "conf": "U",
+   "src": [],
+   "value": 33.4,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.knob_z",
+   "label": "Knob center, neutral (Z)",
+   "text": "15.6 in",
+   "conf": "U",
+   "src": [],
+   "value": 15.6,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.throw",
+   "label": "Shift lever, each way from neutral, fore and aft (the knob moves about 4.3 in)",
+   "text": "18 deg",
+   "conf": "U",
+   "src": [],
+   "value": 18,
+   "unit": "deg"
+  },
+  {
+   "id": "trans.layout.throw_reverse",
+   "label": "Shift lever, back from neutral, for reverse",
+   "text": "21 deg",
+   "conf": "U",
+   "src": [],
+   "value": 21,
+   "unit": "deg"
+  },
+  {
+   "id": "trans.layout.gate_spacing",
+   "label": "Knob, sideways between the 1-2 and 3-4 gates",
+   "text": "1.1 in",
+   "conf": "U",
+   "src": [],
+   "value": 1.1,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.gate_reverse",
+   "label": "Knob, sideways from the 1-2 gate to the reverse gate, farther left",
+   "text": "1.3 in",
+   "conf": "U",
+   "src": [],
+   "value": 1.3,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.t_handle_lift",
+   "label": "T-handle, lifted to clear the lockout",
+   "text": "0.6 in",
+   "conf": "U",
+   "src": [],
+   "value": 0.6,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.insulator_bottom",
+   "label": "Mount, from the pad at Z -2.55 down to",
+   "text": "-4.2 in",
+   "conf": "U",
+   "src": [],
+   "value": -4.2,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.crossmember_bottom",
+   "label": "Crossmember underside (Z)",
+   "text": "-5.7 in",
+   "conf": "U",
+   "src": [],
+   "value": -5.7,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.crossmember_span",
+   "label": "Crossmember, end to end",
+   "text": "22 in",
+   "conf": "C",
+   "src": [
+    "S4013"
+   ],
+   "value": 22,
+   "unit": "in"
+  },
+  {
+   "id": "trans.layout.crossmember_bolt_x",
+   "label": "The bolt through each end, lying fore and aft (X, each way; Z -5.9)",
+   "text": "10.5 in",
+   "conf": "U",
+   "src": [],
+   "value": 10.5,
+   "unit": "in"
+  },
+  {
+   "id": "driveline.layout.tube_diameter",
+   "label": "Driveshaft tube diameter",
+   "text": "3.0 in",
+   "conf": "U",
+   "src": [],
+   "value": 3,
+   "unit": "in"
+  },
+  {
+   "id": "driveline.layout.rear_joint_x",
+   "label": "Rear joint center, on the gearbox's axes (X)",
+   "text": "-1.0 in",
+   "conf": "U",
+   "src": [],
+   "value": -1,
+   "unit": "in"
+  },
+  {
+   "id": "driveline.layout.rear_joint_y",
+   "label": "Rear joint center (Y)",
+   "text": "84.0 in",
+   "conf": "U",
+   "src": [],
+   "value": 84,
+   "unit": "in"
+  },
+  {
+   "id": "driveline.layout.rear_joint_z",
+   "label": "Rear joint center (Z)",
+   "text": "2.0 in",
+   "conf": "U",
+   "src": [],
+   "value": 2,
+   "unit": "in"
+  }
+ ],
+ "supplies": [
+  {
+   "id": "gear_oil_trans",
+   "when": [
+    "trans.case"
+   ],
+   "kind": "fluid",
+   "item": "Gear oil, 4 US pt: 80W-90 GL-4",
+   "conf": "B",
+   "src": [
+    "S4001",
+    "S4009"
+   ]
+  },
+  {
+   "id": "yoke_plug_trans",
+   "when": [
+    "driveline.rear_shaft"
+   ],
+   "kind": "tool",
+   "item": "Plug for the tailhousing: oil runs out with the driveshaft off",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  {
+   "id": "trans_jack",
+   "when": [
+    "trans.case"
+   ],
+   "kind": "tool",
+   "item": "Transmission jack, and a second jack under the engine",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  {
+   "id": "guide_pins_trans",
+   "when": [
+    "trans.case.housing.clutch_housing_bolt"
+   ],
+   "kind": "tool",
+   "item": "Two guide pins for the lower bolt holes",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  {
+   "id": "clutch_arbor",
+   "when": [
+    "trans.clutch.pressure_plate"
+   ],
+   "kind": "tool",
+   "item": "Clutch aligning arbor, 1-1/16 in by 10 splines",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  {
+   "id": "clutch_grease",
+   "when": [
+    "trans.clutch.release_bearing"
+   ],
+   "kind": "fluid",
+   "item": "Lithium grease, a thin film on the retainer sleeve",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  {
+   "id": "shift_gauge_pin",
+   "when": [
+    "trans.shifter.rod_34.nut",
+    "trans.shifter.rod_12.nut",
+    "trans.shifter.rod_rev.nut"
+   ],
+   "kind": "tool",
+   "item": "1/4 in drill rod bent to an L, legs 1-1/2 and 3-3/4 in",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  {
+   "id": "dummy_countershaft",
+   "when": [
+    "trans.case.countershaft",
+    "trans.case.idler_shaft"
+   ],
+   "kind": "tool",
+   "item": "Dummy shafts as long as the cluster and the idler, to keep the rollers in",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  {
+   "id": "snap_ring_pliers_trans",
+   "when": [
+    "trans.case.output_shaft",
+    "trans.case.rear_bearing",
+    "trans.case.input_bearing"
+   ],
+   "kind": "tool",
+   "item": "Snap ring pliers and a bearing puller",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  {
+   "id": "press_trans",
+   "when": [
+    "trans.case.sync_12_hub",
+    "trans.case.input_bearing"
+   ],
+   "kind": "tool",
+   "item": "Arbor press",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  {
+   "id": "magnet_trans",
+   "when": [
+    "trans.top.interlock_plug_upper",
+    "trans.top.interlock_plug_lower",
+    "trans.top.detent_plug_top",
+    "trans.top.detent_plug_side",
+    "trans.top.detent_plug_bottom"
+   ],
+   "kind": "tool",
+   "item": "Pencil magnet",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  {
+   "id": "gaskets_trans",
+   "when": [
+    "trans.top.gasket",
+    "trans.case.tailhousing_gasket",
+    "trans.case.front_retainer_gasket"
+   ],
+   "kind": "part",
+   "item": "Toploader gasket set",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  {
+   "id": "seals_trans",
+   "when": [
+    "trans.case.rear_seal",
+    "trans.case.front_seal",
+    "trans.top.cam_seal_34",
+    "trans.top.cam_seal_rev",
+    "trans.top.cam_seal_12"
+   ],
+   "kind": "part",
+   "item": "Front and rear seals, three shift shaft O-rings",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  {
+   "id": "plug_trans",
+   "when": [
+    "trans.top.rail_plug"
+   ],
+   "kind": "part",
+   "item": "Expansion plug",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  {
+   "id": "bolt_sealer_trans",
+   "when": [
+    "trans.top.cover.bolt",
+    "trans.case.front_retainer.bolt",
+    "trans.case.tailhousing.bolt",
+    "trans.top.rail_plug"
+   ],
+   "kind": "sealant",
+   "item": "Oil-resistant thread sealer",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  {
+   "id": "roller_grease_trans",
+   "when": [
+    "trans.case.pilot_rollers",
+    "trans.case.cluster_rollers",
+    "trans.case.idler_rollers"
+   ],
+   "kind": "fluid",
+   "item": "Light grease, to hold the rollers while assembling",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  {
+   "id": "yoke_lube",
+   "when": [
+    "driveline.slip_yoke"
+   ],
+   "kind": "fluid",
+   "item": "Spline lubricant B8A-19589-A or equivalent",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  },
+  {
+   "id": "u_joint_press",
+   "when": [
+    "driveline.rear_joint_case",
+    "driveline.rear_joint_axle"
+   ],
+   "kind": "tool",
+   "item": "Universal joint press, or a vise and sockets",
+   "conf": "B",
+   "src": [
+    "S4001"
+   ]
+  }
+ ]
+}

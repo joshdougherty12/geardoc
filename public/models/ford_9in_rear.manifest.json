@@ -1,0 +1,1953 @@
+{
+  "asset": "ford_9in_rear",
+  "blender": "4.2.23 LTS",
+  "units": "metres",
+  "axes": "glTF: +Y up, +Z vehicle front, +X vehicle left (driver side)",
+  "totals": {
+    "nodes": 223,
+    "meshNodes": 218,
+    "uniqueMeshes": 123,
+    "trianglesDrawn": 144032,
+    "materials": 22
+  },
+  "nodes": [
+    {
+      "id": "raxle",
+      "kind": "assembly",
+      "label": "Rear axle, brakes and suspension",
+      "parent": null
+    },
+    {
+      "id": "raxle.brake_hose",
+      "kind": "hose",
+      "label": "Rear brake hose and block",
+      "parent": "raxle",
+      "mesh": "raxle_brake_hose",
+      "tris": 628
+    },
+    {
+      "id": "raxle.brake_hose.bolt.01",
+      "kind": "fastener",
+      "label": "Brake hose block bolt 1",
+      "parent": "raxle.brake_hose",
+      "group": "raxle.brake_hose.bolt",
+      "seq": 1,
+      "mesh": "bolt_lock_3-8x1_af0.562_steel_black_oxide",
+      "tris": 368
+    },
+    {
+      "id": "raxle.carrier",
+      "kind": "part",
+      "label": "Differential carrier (third member)",
+      "parent": "raxle",
+      "mesh": "raxle_carrier",
+      "tris": 4644
+    },
+    {
+      "id": "raxle.carrier.nut.01",
+      "kind": "fastener",
+      "label": "Carrier nut 1",
+      "parent": "raxle.carrier",
+      "group": "raxle.carrier.nut",
+      "seq": 1,
+      "mesh": "hex_nut_3-8_af0.562_zinc_plated",
+      "tris": 68
+    },
+    {
+      "id": "raxle.carrier.nut.02",
+      "kind": "fastener",
+      "label": "Carrier nut 2",
+      "parent": "raxle.carrier",
+      "group": "raxle.carrier.nut",
+      "seq": 2,
+      "mesh": "hex_nut_3-8_af0.562_zinc_plated",
+      "tris": 68
+    },
+    {
+      "id": "raxle.carrier.nut.03",
+      "kind": "fastener",
+      "label": "Carrier nut 3",
+      "parent": "raxle.carrier",
+      "group": "raxle.carrier.nut",
+      "seq": 3,
+      "mesh": "hex_nut_3-8_af0.562_zinc_plated",
+      "tris": 68
+    },
+    {
+      "id": "raxle.carrier.nut.04",
+      "kind": "fastener",
+      "label": "Carrier nut 4",
+      "parent": "raxle.carrier",
+      "group": "raxle.carrier.nut",
+      "seq": 4,
+      "mesh": "hex_nut_3-8_af0.562_zinc_plated",
+      "tris": 68
+    },
+    {
+      "id": "raxle.carrier.nut.05",
+      "kind": "fastener",
+      "label": "Carrier nut 5",
+      "parent": "raxle.carrier",
+      "group": "raxle.carrier.nut",
+      "seq": 5,
+      "mesh": "hex_nut_3-8_af0.562_zinc_plated",
+      "tris": 68
+    },
+    {
+      "id": "raxle.carrier.nut.06",
+      "kind": "fastener",
+      "label": "Carrier nut 6",
+      "parent": "raxle.carrier",
+      "group": "raxle.carrier.nut",
+      "seq": 6,
+      "mesh": "hex_nut_3-8_af0.562_zinc_plated",
+      "tris": 68
+    },
+    {
+      "id": "raxle.carrier.nut.07",
+      "kind": "fastener",
+      "label": "Carrier nut 7",
+      "parent": "raxle.carrier",
+      "group": "raxle.carrier.nut",
+      "seq": 7,
+      "mesh": "hex_nut_3-8_af0.562_zinc_plated",
+      "tris": 68
+    },
+    {
+      "id": "raxle.carrier.nut.08",
+      "kind": "fastener",
+      "label": "Carrier nut 8",
+      "parent": "raxle.carrier",
+      "group": "raxle.carrier.nut",
+      "seq": 8,
+      "mesh": "hex_nut_3-8_af0.562_zinc_plated",
+      "tris": 68
+    },
+    {
+      "id": "raxle.carrier.nut.09",
+      "kind": "fastener",
+      "label": "Carrier nut 9",
+      "parent": "raxle.carrier",
+      "group": "raxle.carrier.nut",
+      "seq": 9,
+      "mesh": "hex_nut_3-8_af0.562_zinc_plated",
+      "tris": 68
+    },
+    {
+      "id": "raxle.carrier.nut.10",
+      "kind": "fastener",
+      "label": "Carrier nut 10",
+      "parent": "raxle.carrier",
+      "group": "raxle.carrier.nut",
+      "seq": 10,
+      "mesh": "hex_nut_3-8_af0.562_zinc_plated",
+      "tris": 68
+    },
+    {
+      "id": "raxle.carrier_gasket",
+      "kind": "gasket",
+      "label": "Carrier gasket",
+      "parent": "raxle",
+      "mesh": "raxle_carrier_gasket",
+      "tris": 744
+    },
+    {
+      "id": "raxle.carrier_washers",
+      "kind": "part",
+      "label": "Copper washers, carrier nuts (set)",
+      "parent": "raxle",
+      "mesh": "raxle_carrier_washers",
+      "tris": 960
+    },
+    {
+      "id": "raxle.diff",
+      "kind": "assembly",
+      "label": "Differential",
+      "parent": "raxle"
+    },
+    {
+      "id": "raxle.diff.adjuster_lh",
+      "kind": "part",
+      "label": "Left side bearing adjusting nut",
+      "parent": "raxle.diff",
+      "mesh": "raxle9_adjuster",
+      "tris": 540
+    },
+    {
+      "id": "raxle.diff.adjuster_lock_lh",
+      "kind": "part",
+      "label": "Left adjusting nut lock",
+      "parent": "raxle.diff",
+      "mesh": "raxle_diff_adjuster_lock_lh",
+      "tris": 56
+    },
+    {
+      "id": "raxle.diff.adjuster_lock_lh.bolt.01",
+      "kind": "fastener",
+      "label": "Left adjusting nut lock bolt 1",
+      "parent": "raxle.diff.adjuster_lock_lh",
+      "group": "raxle.diff.adjuster_lock_lh.bolt",
+      "seq": 1,
+      "mesh": "bolt_lock_5-16x0.625_af0.500_steel_black_oxide",
+      "tris": 368
+    },
+    {
+      "id": "raxle.diff.adjuster_lock_rh",
+      "kind": "part",
+      "label": "Right adjusting nut lock",
+      "parent": "raxle.diff",
+      "mesh": "raxle_diff_adjuster_lock_rh",
+      "tris": 56
+    },
+    {
+      "id": "raxle.diff.adjuster_lock_rh.bolt.01",
+      "kind": "fastener",
+      "label": "Right adjusting nut lock bolt 1",
+      "parent": "raxle.diff.adjuster_lock_rh",
+      "group": "raxle.diff.adjuster_lock_rh.bolt",
+      "seq": 1,
+      "mesh": "bolt_lock_5-16x0.625_af0.500_steel_black_oxide",
+      "tris": 368
+    },
+    {
+      "id": "raxle.diff.adjuster_rh",
+      "kind": "part",
+      "label": "Right side bearing adjusting nut",
+      "parent": "raxle.diff",
+      "mesh": "raxle9_adjuster",
+      "tris": 540
+    },
+    {
+      "id": "raxle.diff.bearing_cap_lh",
+      "kind": "part",
+      "label": "Left bearing cap",
+      "parent": "raxle.diff",
+      "mesh": "raxle_diff_bearing_cap_lh",
+      "tris": 270
+    },
+    {
+      "id": "raxle.diff.bearing_cap_lh.bolt.01",
+      "kind": "fastener",
+      "label": "Left differential bearing cap bolt 1",
+      "parent": "raxle.diff.bearing_cap_lh",
+      "group": "raxle.diff.bearing_cap_lh.bolt",
+      "seq": 1,
+      "mesh": "hex_bolt_1-2x1.875_af0.750_steel_black_oxide",
+      "tris": 280
+    },
+    {
+      "id": "raxle.diff.bearing_cap_lh.bolt.02",
+      "kind": "fastener",
+      "label": "Left differential bearing cap bolt 2",
+      "parent": "raxle.diff.bearing_cap_lh",
+      "group": "raxle.diff.bearing_cap_lh.bolt",
+      "seq": 2,
+      "mesh": "hex_bolt_1-2x1.875_af0.750_steel_black_oxide",
+      "tris": 280
+    },
+    {
+      "id": "raxle.diff.bearing_cap_rh",
+      "kind": "part",
+      "label": "Right bearing cap",
+      "parent": "raxle.diff",
+      "mesh": "raxle_diff_bearing_cap_rh",
+      "tris": 306
+    },
+    {
+      "id": "raxle.diff.bearing_cap_rh.bolt.01",
+      "kind": "fastener",
+      "label": "Right differential bearing cap bolt 1",
+      "parent": "raxle.diff.bearing_cap_rh",
+      "group": "raxle.diff.bearing_cap_rh.bolt",
+      "seq": 1,
+      "mesh": "hex_bolt_1-2x1.875_af0.750_steel_black_oxide",
+      "tris": 280
+    },
+    {
+      "id": "raxle.diff.bearing_cap_rh.bolt.02",
+      "kind": "fastener",
+      "label": "Right differential bearing cap bolt 2",
+      "parent": "raxle.diff.bearing_cap_rh",
+      "group": "raxle.diff.bearing_cap_rh.bolt",
+      "seq": 2,
+      "mesh": "hex_bolt_1-2x1.875_af0.750_steel_black_oxide",
+      "tris": 280
+    },
+    {
+      "id": "raxle.diff.bearing_cup_lh",
+      "kind": "part",
+      "label": "Left side bearing cup",
+      "parent": "raxle.diff",
+      "mesh": "raxle9_side_cup",
+      "tris": 224
+    },
+    {
+      "id": "raxle.diff.bearing_cup_rh",
+      "kind": "part",
+      "label": "Right side bearing cup",
+      "parent": "raxle.diff",
+      "mesh": "raxle9_side_cup",
+      "tris": 224
+    },
+    {
+      "id": "raxle.diff.bearing_lh",
+      "kind": "part",
+      "label": "Left side bearing",
+      "parent": "raxle.diff",
+      "mesh": "raxle9_side_cone",
+      "tris": 728
+    },
+    {
+      "id": "raxle.diff.bearing_rh",
+      "kind": "part",
+      "label": "Right side bearing",
+      "parent": "raxle.diff",
+      "mesh": "raxle9_side_cone",
+      "tris": 728
+    },
+    {
+      "id": "raxle.diff.case",
+      "kind": "part",
+      "label": "Differential case",
+      "parent": "raxle.diff",
+      "mesh": "raxle_diff_case",
+      "tris": 2740
+    },
+    {
+      "id": "raxle.diff.case_cover",
+      "kind": "part",
+      "label": "Differential case cover",
+      "parent": "raxle.diff",
+      "mesh": "raxle_diff_case_cover",
+      "tris": 1696
+    },
+    {
+      "id": "raxle.diff.pinion_gear_1",
+      "kind": "part",
+      "label": "Differential pinion gear 1",
+      "parent": "raxle.diff",
+      "mesh": "raxle9_spider",
+      "tris": 512
+    },
+    {
+      "id": "raxle.diff.pinion_gear_2",
+      "kind": "part",
+      "label": "Differential pinion gear 2",
+      "parent": "raxle.diff",
+      "mesh": "raxle9_spider",
+      "tris": 512
+    },
+    {
+      "id": "raxle.diff.pinion_gear_washer_1",
+      "kind": "part",
+      "label": "Differential pinion thrust washer 1",
+      "parent": "raxle.diff",
+      "mesh": "raxle9_spider_washer",
+      "tris": 160
+    },
+    {
+      "id": "raxle.diff.pinion_gear_washer_2",
+      "kind": "part",
+      "label": "Differential pinion thrust washer 2",
+      "parent": "raxle.diff",
+      "mesh": "raxle9_spider_washer",
+      "tris": 160
+    },
+    {
+      "id": "raxle.diff.pinion_shaft",
+      "kind": "part",
+      "label": "Differential pinion shaft",
+      "parent": "raxle.diff",
+      "mesh": "raxle_diff_pinion_shaft",
+      "tris": 200
+    },
+    {
+      "id": "raxle.diff.pinion_shaft_pin",
+      "kind": "part",
+      "label": "Differential pinion shaft lock pin",
+      "parent": "raxle.diff",
+      "mesh": "raxle_diff_pinion_shaft_pin",
+      "tris": 36
+    },
+    {
+      "id": "raxle.diff.ring_gear",
+      "kind": "part",
+      "label": "Ring gear",
+      "parent": "raxle.diff",
+      "mesh": "raxle_diff_ring_gear",
+      "tris": 3880
+    },
+    {
+      "id": "raxle.diff.ring_gear.bolt.01",
+      "kind": "fastener",
+      "label": "Ring gear bolt 1",
+      "parent": "raxle.diff.ring_gear",
+      "group": "raxle.diff.ring_gear.bolt",
+      "seq": 1,
+      "mesh": "hex_bolt_7-16x1.3_af0.625_steel_black_oxide",
+      "tris": 280
+    },
+    {
+      "id": "raxle.diff.ring_gear.bolt.02",
+      "kind": "fastener",
+      "label": "Ring gear bolt 2",
+      "parent": "raxle.diff.ring_gear",
+      "group": "raxle.diff.ring_gear.bolt",
+      "seq": 2,
+      "mesh": "hex_bolt_7-16x1.3_af0.625_steel_black_oxide",
+      "tris": 280
+    },
+    {
+      "id": "raxle.diff.ring_gear.bolt.03",
+      "kind": "fastener",
+      "label": "Ring gear bolt 3",
+      "parent": "raxle.diff.ring_gear",
+      "group": "raxle.diff.ring_gear.bolt",
+      "seq": 3,
+      "mesh": "hex_bolt_7-16x1.3_af0.625_steel_black_oxide",
+      "tris": 280
+    },
+    {
+      "id": "raxle.diff.ring_gear.bolt.04",
+      "kind": "fastener",
+      "label": "Ring gear bolt 4",
+      "parent": "raxle.diff.ring_gear",
+      "group": "raxle.diff.ring_gear.bolt",
+      "seq": 4,
+      "mesh": "hex_bolt_7-16x1.3_af0.625_steel_black_oxide",
+      "tris": 280
+    },
+    {
+      "id": "raxle.diff.ring_gear.bolt.05",
+      "kind": "fastener",
+      "label": "Ring gear bolt 5",
+      "parent": "raxle.diff.ring_gear",
+      "group": "raxle.diff.ring_gear.bolt",
+      "seq": 5,
+      "mesh": "hex_bolt_7-16x1.3_af0.625_steel_black_oxide",
+      "tris": 280
+    },
+    {
+      "id": "raxle.diff.ring_gear.bolt.06",
+      "kind": "fastener",
+      "label": "Ring gear bolt 6",
+      "parent": "raxle.diff.ring_gear",
+      "group": "raxle.diff.ring_gear.bolt",
+      "seq": 6,
+      "mesh": "hex_bolt_7-16x1.3_af0.625_steel_black_oxide",
+      "tris": 280
+    },
+    {
+      "id": "raxle.diff.ring_gear.bolt.07",
+      "kind": "fastener",
+      "label": "Ring gear bolt 7",
+      "parent": "raxle.diff.ring_gear",
+      "group": "raxle.diff.ring_gear.bolt",
+      "seq": 7,
+      "mesh": "hex_bolt_7-16x1.3_af0.625_steel_black_oxide",
+      "tris": 280
+    },
+    {
+      "id": "raxle.diff.ring_gear.bolt.08",
+      "kind": "fastener",
+      "label": "Ring gear bolt 8",
+      "parent": "raxle.diff.ring_gear",
+      "group": "raxle.diff.ring_gear.bolt",
+      "seq": 8,
+      "mesh": "hex_bolt_7-16x1.3_af0.625_steel_black_oxide",
+      "tris": 280
+    },
+    {
+      "id": "raxle.diff.ring_gear.bolt.09",
+      "kind": "fastener",
+      "label": "Ring gear bolt 9",
+      "parent": "raxle.diff.ring_gear",
+      "group": "raxle.diff.ring_gear.bolt",
+      "seq": 9,
+      "mesh": "hex_bolt_7-16x1.3_af0.625_steel_black_oxide",
+      "tris": 280
+    },
+    {
+      "id": "raxle.diff.ring_gear.bolt.10",
+      "kind": "fastener",
+      "label": "Ring gear bolt 10",
+      "parent": "raxle.diff.ring_gear",
+      "group": "raxle.diff.ring_gear.bolt",
+      "seq": 10,
+      "mesh": "hex_bolt_7-16x1.3_af0.625_steel_black_oxide",
+      "tris": 280
+    },
+    {
+      "id": "raxle.diff.side_gear_lh",
+      "kind": "part",
+      "label": "Left side gear",
+      "parent": "raxle.diff",
+      "mesh": "raxle9_side_gear",
+      "tris": 1152
+    },
+    {
+      "id": "raxle.diff.side_gear_rh",
+      "kind": "part",
+      "label": "Right side gear",
+      "parent": "raxle.diff",
+      "mesh": "raxle9_side_gear",
+      "tris": 1152
+    },
+    {
+      "id": "raxle.diff.side_gear_washer_lh",
+      "kind": "part",
+      "label": "Left side gear thrust washer",
+      "parent": "raxle.diff",
+      "mesh": "raxle9_side_washer",
+      "tris": 256
+    },
+    {
+      "id": "raxle.diff.side_gear_washer_rh",
+      "kind": "part",
+      "label": "Right side gear thrust washer",
+      "parent": "raxle.diff",
+      "mesh": "raxle9_side_washer",
+      "tris": 256
+    },
+    {
+      "id": "raxle.fill_plug",
+      "kind": "part",
+      "label": "Axle filler plug",
+      "parent": "raxle",
+      "threaded": true,
+      "mesh": "raxle_fill_plug",
+      "tris": 324
+    },
+    {
+      "id": "raxle.hose_bracket",
+      "kind": "part",
+      "label": "Brake hose block strap",
+      "parent": "raxle",
+      "mesh": "raxle_hose_bracket",
+      "tris": 168
+    },
+    {
+      "id": "raxle.housing",
+      "kind": "part",
+      "label": "Axle housing",
+      "parent": "raxle",
+      "mesh": "raxle_housing",
+      "tris": 8986
+    },
+    {
+      "id": "raxle.lh",
+      "kind": "assembly",
+      "label": "Left rear wheel end",
+      "parent": "raxle"
+    },
+    {
+      "id": "raxle.lh.adjuster",
+      "kind": "part",
+      "label": "Star-wheel adjusting screw",
+      "parent": "raxle.lh",
+      "mesh": "raxle_lh_adjuster",
+      "tris": 514
+    },
+    {
+      "id": "raxle.lh.adjuster_cable",
+      "kind": "part",
+      "label": "Self-adjuster cable",
+      "parent": "raxle.lh",
+      "mesh": "raxle_lh_adjuster_cable",
+      "tris": 244
+    },
+    {
+      "id": "raxle.lh.adjuster_lever",
+      "kind": "part",
+      "label": "Adjusting lever",
+      "parent": "raxle.lh",
+      "mesh": "raxle_lh_adjuster_lever",
+      "tris": 134
+    },
+    {
+      "id": "raxle.lh.adjuster_spring",
+      "kind": "part",
+      "label": "Adjuster spring",
+      "parent": "raxle.lh",
+      "mesh": "raxle_lh_adjuster_spring",
+      "tris": 766
+    },
+    {
+      "id": "raxle.lh.adjusting_hole_plug",
+      "kind": "part",
+      "label": "Adjusting hole plug",
+      "parent": "raxle.lh",
+      "mesh": "raxle_lh_adjusting_hole_plug",
+      "tris": 88
+    },
+    {
+      "id": "raxle.lh.anchor_plate",
+      "kind": "part",
+      "label": "Anchor pin guide plate",
+      "parent": "raxle.lh",
+      "mesh": "raxle_lh_anchor_plate",
+      "tris": 112
+    },
+    {
+      "id": "raxle.lh.axle_bumper",
+      "kind": "part",
+      "label": "Axle bumper",
+      "parent": "raxle.lh",
+      "mesh": "raxle_lh_axle_bumper",
+      "tris": 248
+    },
+    {
+      "id": "raxle.lh.axle_seal",
+      "kind": "part",
+      "label": "Left axle seal",
+      "parent": "raxle.lh",
+      "mesh": "raxle9_axle_seal",
+      "tris": 512
+    },
+    {
+      "id": "raxle.lh.axle_shaft",
+      "kind": "part",
+      "label": "Left axle shaft and studs",
+      "parent": "raxle.lh",
+      "mesh": "raxle_lh_axle_shaft",
+      "tris": 2320
+    },
+    {
+      "id": "raxle.lh.backing_gasket",
+      "kind": "gasket",
+      "label": "Backing plate gasket",
+      "parent": "raxle.lh",
+      "mesh": "raxle_lh_backing_gasket",
+      "tris": 392
+    },
+    {
+      "id": "raxle.lh.backing_plate",
+      "kind": "part",
+      "label": "Left backing plate",
+      "parent": "raxle.lh",
+      "mesh": "raxle_lh_backing_plate",
+      "tris": 1636
+    },
+    {
+      "id": "raxle.lh.bearing_retainer",
+      "kind": "part",
+      "label": "Left axle bearing retainer plate",
+      "parent": "raxle.lh",
+      "mesh": "raxle_lh_bearing_retainer",
+      "tris": 844
+    },
+    {
+      "id": "raxle.lh.bearing_retainer.nut.01",
+      "kind": "fastener",
+      "label": "Left axle bearing retainer nut 1",
+      "parent": "raxle.lh.bearing_retainer",
+      "group": "raxle.lh.bearing_retainer.nut",
+      "seq": 1,
+      "mesh": "hex_nut_3-8_af0.562_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "raxle.lh.bearing_retainer.nut.02",
+      "kind": "fastener",
+      "label": "Left axle bearing retainer nut 2",
+      "parent": "raxle.lh.bearing_retainer",
+      "group": "raxle.lh.bearing_retainer.nut",
+      "seq": 2,
+      "mesh": "hex_nut_3-8_af0.562_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "raxle.lh.bearing_retainer.nut.03",
+      "kind": "fastener",
+      "label": "Left axle bearing retainer nut 3",
+      "parent": "raxle.lh.bearing_retainer",
+      "group": "raxle.lh.bearing_retainer.nut",
+      "seq": 3,
+      "mesh": "hex_nut_3-8_af0.562_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "raxle.lh.bearing_retainer.nut.04",
+      "kind": "fastener",
+      "label": "Left axle bearing retainer nut 4",
+      "parent": "raxle.lh.bearing_retainer",
+      "group": "raxle.lh.bearing_retainer.nut",
+      "seq": 4,
+      "mesh": "hex_nut_3-8_af0.562_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "raxle.lh.bearing_ring",
+      "kind": "part",
+      "label": "Left axle bearing retainer ring",
+      "parent": "raxle.lh",
+      "mesh": "raxle_lh_bearing_ring",
+      "tris": 224
+    },
+    {
+      "id": "raxle.lh.bleeder",
+      "kind": "part",
+      "label": "Left rear bleeder screw",
+      "parent": "raxle.lh",
+      "threaded": true,
+      "mesh": "raxle9_bleeder",
+      "tris": 220
+    },
+    {
+      "id": "raxle.lh.brake_tube",
+      "kind": "part",
+      "label": "Left axle brake tube",
+      "parent": "raxle.lh",
+      "threaded": true,
+      "mesh": "raxle_lh_brake_tube",
+      "tris": 396
+    },
+    {
+      "id": "raxle.lh.cable_guide",
+      "kind": "part",
+      "label": "Self-adjuster cable guide",
+      "parent": "raxle.lh",
+      "mesh": "raxle_lh_cable_guide",
+      "tris": 292
+    },
+    {
+      "id": "raxle.lh.cylinder_link.1",
+      "kind": "part",
+      "label": "Wheel cylinder push rod 1",
+      "parent": "raxle.lh",
+      "mesh": "raxle9_cylinder_link",
+      "tris": 44
+    },
+    {
+      "id": "raxle.lh.cylinder_link.2",
+      "kind": "part",
+      "label": "Wheel cylinder push rod 2",
+      "parent": "raxle.lh",
+      "mesh": "raxle9_cylinder_link",
+      "tris": 44
+    },
+    {
+      "id": "raxle.lh.drum",
+      "kind": "part",
+      "label": "Left brake drum",
+      "parent": "raxle.lh",
+      "mesh": "raxle9_drum",
+      "tris": 2052
+    },
+    {
+      "id": "raxle.lh.drum.retainer.01",
+      "kind": "fastener",
+      "label": "Left drum push nut 1",
+      "parent": "raxle.lh.drum",
+      "group": "raxle.lh.drum.retainer",
+      "seq": 1,
+      "mesh": "raxle9_push_nut",
+      "tris": 272
+    },
+    {
+      "id": "raxle.lh.drum.retainer.02",
+      "kind": "fastener",
+      "label": "Left drum push nut 2",
+      "parent": "raxle.lh.drum",
+      "group": "raxle.lh.drum.retainer",
+      "seq": 2,
+      "mesh": "raxle9_push_nut",
+      "tris": 272
+    },
+    {
+      "id": "raxle.lh.drum.retainer.03",
+      "kind": "fastener",
+      "label": "Left drum push nut 3",
+      "parent": "raxle.lh.drum",
+      "group": "raxle.lh.drum.retainer",
+      "seq": 3,
+      "mesh": "raxle9_push_nut",
+      "tris": 272
+    },
+    {
+      "id": "raxle.lh.hold_down.1",
+      "kind": "part",
+      "label": "Hold-down pin, spring and cup 1",
+      "parent": "raxle.lh",
+      "mesh": "raxle9_hold_down",
+      "tris": 608
+    },
+    {
+      "id": "raxle.lh.hold_down.2",
+      "kind": "part",
+      "label": "Hold-down pin, spring and cup 2",
+      "parent": "raxle.lh",
+      "mesh": "raxle9_hold_down",
+      "tris": 608
+    },
+    {
+      "id": "raxle.lh.leaf_spring",
+      "kind": "part",
+      "label": "Left leaf spring",
+      "parent": "raxle.lh",
+      "mesh": "raxle_lh_leaf_spring",
+      "tris": 1024
+    },
+    {
+      "id": "raxle.lh.leaf_spring.front_bolt.01",
+      "kind": "fastener",
+      "label": "Left spring front eye bolt 1",
+      "parent": "raxle.lh.leaf_spring",
+      "group": "raxle.lh.leaf_spring.front_bolt",
+      "seq": 1,
+      "mesh": "bolt_nut_1-2x3.6_g3_steel_black_oxide",
+      "tris": 444
+    },
+    {
+      "id": "raxle.lh.parking_cable",
+      "kind": "part",
+      "label": "Left rear parking brake cable",
+      "parent": "raxle.lh",
+      "mesh": "raxle_lh_parking_cable",
+      "tris": 1508
+    },
+    {
+      "id": "raxle.lh.parking_lever",
+      "kind": "part",
+      "label": "Parking brake lever",
+      "parent": "raxle.lh",
+      "mesh": "raxle_lh_parking_lever",
+      "tris": 188
+    },
+    {
+      "id": "raxle.lh.parking_lever_clip",
+      "kind": "part",
+      "label": "Parking lever clip and spring washer",
+      "parent": "raxle.lh",
+      "mesh": "raxle_lh_parking_lever_clip",
+      "tris": 140
+    },
+    {
+      "id": "raxle.lh.parking_strut",
+      "kind": "part",
+      "label": "Parking brake link and spring",
+      "parent": "raxle.lh",
+      "mesh": "raxle_lh_parking_strut",
+      "tris": 420
+    },
+    {
+      "id": "raxle.lh.shackle",
+      "kind": "part",
+      "label": "Spring shackle, outer bar and studs",
+      "parent": "raxle.lh",
+      "mesh": "raxle_lh_shackle",
+      "tris": 484
+    },
+    {
+      "id": "raxle.lh.shackle_bar",
+      "kind": "part",
+      "label": "Spring shackle inner bar",
+      "parent": "raxle.lh",
+      "mesh": "raxle_lh_shackle_bar",
+      "tris": 190
+    },
+    {
+      "id": "raxle.lh.shackle_bar.nut.01",
+      "kind": "fastener",
+      "label": "Left shackle nut 1",
+      "parent": "raxle.lh.shackle_bar",
+      "group": "raxle.lh.shackle_bar.nut",
+      "seq": 1,
+      "mesh": "hex_nut_7-16_af0.688_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "raxle.lh.shackle_bar.nut.02",
+      "kind": "fastener",
+      "label": "Left shackle nut 2",
+      "parent": "raxle.lh.shackle_bar",
+      "group": "raxle.lh.shackle_bar.nut",
+      "seq": 2,
+      "mesh": "hex_nut_7-16_af0.688_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "raxle.lh.shackle_bushing_inner.1",
+      "kind": "part",
+      "label": "Shackle inner bushing 1",
+      "parent": "raxle.lh",
+      "mesh": "raxle9_shackle_bushing",
+      "tris": 308
+    },
+    {
+      "id": "raxle.lh.shackle_bushing_inner.2",
+      "kind": "part",
+      "label": "Shackle inner bushing 2",
+      "parent": "raxle.lh",
+      "mesh": "raxle9_shackle_bushing",
+      "tris": 308
+    },
+    {
+      "id": "raxle.lh.shackle_bushing_outer.1",
+      "kind": "part",
+      "label": "Shackle outer bushing 1",
+      "parent": "raxle.lh",
+      "mesh": "raxle9_shackle_bushing",
+      "tris": 308
+    },
+    {
+      "id": "raxle.lh.shackle_bushing_outer.2",
+      "kind": "part",
+      "label": "Shackle outer bushing 2",
+      "parent": "raxle.lh",
+      "mesh": "raxle9_shackle_bushing",
+      "tris": 308
+    },
+    {
+      "id": "raxle.lh.shock",
+      "kind": "unit",
+      "label": "Left rear shock absorber",
+      "parent": "raxle.lh",
+      "mesh": "raxle_lh_shock",
+      "tris": 528
+    },
+    {
+      "id": "raxle.lh.shock.lower_nut.01",
+      "kind": "fastener",
+      "label": "Left rear shock lower nut 1",
+      "parent": "raxle.lh.shock",
+      "group": "raxle.lh.shock.lower_nut",
+      "seq": 1,
+      "mesh": "hex_nut_3-8_af0.562_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "raxle.lh.shock.upper_nut.01",
+      "kind": "fastener",
+      "label": "Left rear shock upper nut 1",
+      "parent": "raxle.lh.shock",
+      "group": "raxle.lh.shock.upper_nut",
+      "seq": 1,
+      "mesh": "hex_nut_3-8_af0.562_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "raxle.lh.shock_cover",
+      "kind": "part",
+      "label": "Shock access cover, trunk floor",
+      "parent": "raxle.lh",
+      "mesh": "raxle_lh_shock_cover",
+      "tris": 444
+    },
+    {
+      "id": "raxle.lh.shock_lower_bushing",
+      "kind": "part",
+      "label": "Shock lower bushings and washers (set)",
+      "parent": "raxle.lh",
+      "mesh": "raxle_lh_shock_lower_bushing",
+      "tris": 560
+    },
+    {
+      "id": "raxle.lh.shock_upper_bushing",
+      "kind": "part",
+      "label": "Shock upper bushings and washers (set)",
+      "parent": "raxle.lh",
+      "mesh": "raxle_lh_shock_upper_bushing",
+      "tris": 560
+    },
+    {
+      "id": "raxle.lh.shoe_primary",
+      "kind": "part",
+      "label": "Primary brake shoe",
+      "parent": "raxle.lh",
+      "mesh": "raxle_lh_shoe_primary",
+      "tris": 432
+    },
+    {
+      "id": "raxle.lh.shoe_secondary",
+      "kind": "part",
+      "label": "Secondary brake shoe",
+      "parent": "raxle.lh",
+      "mesh": "raxle_lh_shoe_secondary",
+      "tris": 432
+    },
+    {
+      "id": "raxle.lh.spring_bushing",
+      "kind": "part",
+      "label": "Spring front eye bushing",
+      "parent": "raxle.lh",
+      "mesh": "raxle9_eye_bushing",
+      "tris": 304
+    },
+    {
+      "id": "raxle.lh.spring_plate",
+      "kind": "part",
+      "label": "Left spring and shock plate",
+      "parent": "raxle.lh",
+      "mesh": "raxle_lh_spring_plate",
+      "tris": 464
+    },
+    {
+      "id": "raxle.lh.spring_plate.nut.01",
+      "kind": "fastener",
+      "label": "Left spring U-bolt nut 1",
+      "parent": "raxle.lh.spring_plate",
+      "group": "raxle.lh.spring_plate.nut",
+      "seq": 1,
+      "mesh": "hex_nut_7-16_af0.688_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "raxle.lh.spring_plate.nut.02",
+      "kind": "fastener",
+      "label": "Left spring U-bolt nut 2",
+      "parent": "raxle.lh.spring_plate",
+      "group": "raxle.lh.spring_plate.nut",
+      "seq": 2,
+      "mesh": "hex_nut_7-16_af0.688_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "raxle.lh.spring_plate.nut.03",
+      "kind": "fastener",
+      "label": "Left spring U-bolt nut 3",
+      "parent": "raxle.lh.spring_plate",
+      "group": "raxle.lh.spring_plate.nut",
+      "seq": 3,
+      "mesh": "hex_nut_7-16_af0.688_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "raxle.lh.spring_plate.nut.04",
+      "kind": "fastener",
+      "label": "Left spring U-bolt nut 4",
+      "parent": "raxle.lh.spring_plate",
+      "group": "raxle.lh.spring_plate.nut",
+      "seq": 4,
+      "mesh": "hex_nut_7-16_af0.688_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "raxle.lh.spring_primary",
+      "kind": "part",
+      "label": "Primary shoe retracting spring",
+      "parent": "raxle.lh",
+      "mesh": "raxle_lh_spring_primary",
+      "tris": 766
+    },
+    {
+      "id": "raxle.lh.spring_secondary",
+      "kind": "part",
+      "label": "Secondary shoe retracting spring",
+      "parent": "raxle.lh",
+      "mesh": "raxle_lh_spring_secondary",
+      "tris": 766
+    },
+    {
+      "id": "raxle.lh.u_bolt.1",
+      "kind": "part",
+      "label": "Spring U-bolt 1",
+      "parent": "raxle.lh",
+      "mesh": "raxle9_u_bolt",
+      "tris": 356
+    },
+    {
+      "id": "raxle.lh.u_bolt.2",
+      "kind": "part",
+      "label": "Spring U-bolt 2",
+      "parent": "raxle.lh",
+      "mesh": "raxle9_u_bolt",
+      "tris": 356
+    },
+    {
+      "id": "raxle.lh.wheel",
+      "kind": "part",
+      "label": "Left rear wheel, tire and GT cap",
+      "parent": "raxle.lh",
+      "mesh": "mustang_road_wheel",
+      "tris": 15332
+    },
+    {
+      "id": "raxle.lh.wheel.lug_nut.01",
+      "kind": "fastener",
+      "label": "Left rear wheel lug nut 1",
+      "parent": "raxle.lh.wheel",
+      "group": "raxle.lh.wheel.lug_nut",
+      "seq": 1,
+      "mesh": "mustang_lug_nut_chrome",
+      "tris": 158
+    },
+    {
+      "id": "raxle.lh.wheel.lug_nut.02",
+      "kind": "fastener",
+      "label": "Left rear wheel lug nut 2",
+      "parent": "raxle.lh.wheel",
+      "group": "raxle.lh.wheel.lug_nut",
+      "seq": 2,
+      "mesh": "mustang_lug_nut_chrome",
+      "tris": 158
+    },
+    {
+      "id": "raxle.lh.wheel.lug_nut.03",
+      "kind": "fastener",
+      "label": "Left rear wheel lug nut 3",
+      "parent": "raxle.lh.wheel",
+      "group": "raxle.lh.wheel.lug_nut",
+      "seq": 3,
+      "mesh": "mustang_lug_nut_chrome",
+      "tris": 158
+    },
+    {
+      "id": "raxle.lh.wheel.lug_nut.04",
+      "kind": "fastener",
+      "label": "Left rear wheel lug nut 4",
+      "parent": "raxle.lh.wheel",
+      "group": "raxle.lh.wheel.lug_nut",
+      "seq": 4,
+      "mesh": "mustang_lug_nut_chrome",
+      "tris": 158
+    },
+    {
+      "id": "raxle.lh.wheel.lug_nut.05",
+      "kind": "fastener",
+      "label": "Left rear wheel lug nut 5",
+      "parent": "raxle.lh.wheel",
+      "group": "raxle.lh.wheel.lug_nut",
+      "seq": 5,
+      "mesh": "mustang_lug_nut_chrome",
+      "tris": 158
+    },
+    {
+      "id": "raxle.lh.wheel_bearing",
+      "kind": "part",
+      "label": "Left axle bearing",
+      "parent": "raxle.lh",
+      "mesh": "raxle9_wheel_bearing",
+      "tris": 956
+    },
+    {
+      "id": "raxle.lh.wheel_cylinder",
+      "kind": "part",
+      "label": "Left rear wheel cylinder",
+      "parent": "raxle.lh",
+      "mesh": "raxle_lh_wheel_cylinder",
+      "tris": 984
+    },
+    {
+      "id": "raxle.lh.wheel_cylinder.bolt.01",
+      "kind": "fastener",
+      "label": "Left wheel cylinder bolt 1",
+      "parent": "raxle.lh.wheel_cylinder",
+      "group": "raxle.lh.wheel_cylinder.bolt",
+      "seq": 1,
+      "mesh": "bolt_lock_5-16x0.5_af0.500_steel_black_oxide",
+      "tris": 368
+    },
+    {
+      "id": "raxle.lh.wheel_cylinder.bolt.02",
+      "kind": "fastener",
+      "label": "Left wheel cylinder bolt 2",
+      "parent": "raxle.lh.wheel_cylinder",
+      "group": "raxle.lh.wheel_cylinder.bolt",
+      "seq": 2,
+      "mesh": "bolt_lock_5-16x0.5_af0.500_steel_black_oxide",
+      "tris": 368
+    },
+    {
+      "id": "raxle.pinion",
+      "kind": "assembly",
+      "label": "Drive pinion",
+      "parent": "raxle"
+    },
+    {
+      "id": "raxle.pinion.flange",
+      "kind": "part",
+      "label": "Pinion flange and deflector",
+      "parent": "raxle.pinion",
+      "mesh": "raxle_pinion_flange",
+      "tris": 1310
+    },
+    {
+      "id": "raxle.pinion.flange.nut.01",
+      "kind": "fastener",
+      "label": "Pinion nut 1",
+      "parent": "raxle.pinion.flange",
+      "group": "raxle.pinion.flange.nut",
+      "seq": 1,
+      "mesh": "raxle9_pinion_nut",
+      "tris": 176
+    },
+    {
+      "id": "raxle.pinion.front_bearing",
+      "kind": "part",
+      "label": "Front pinion bearing",
+      "parent": "raxle.pinion",
+      "mesh": "raxle_pinion_front_bearing",
+      "tris": 728
+    },
+    {
+      "id": "raxle.pinion.gear",
+      "kind": "part",
+      "label": "Drive pinion",
+      "parent": "raxle.pinion",
+      "mesh": "raxle_pinion_gear",
+      "tris": 4532
+    },
+    {
+      "id": "raxle.pinion.pilot_bearing",
+      "kind": "part",
+      "label": "Pinion pilot bearing",
+      "parent": "raxle.pinion",
+      "mesh": "raxle_pinion_pilot_bearing",
+      "tris": 732
+    },
+    {
+      "id": "raxle.pinion.pilot_retainer",
+      "kind": "part",
+      "label": "Pilot bearing retainer",
+      "parent": "raxle.pinion",
+      "mesh": "raxle_pinion_pilot_retainer",
+      "tris": 288
+    },
+    {
+      "id": "raxle.pinion.rear_bearing",
+      "kind": "part",
+      "label": "Rear pinion bearing",
+      "parent": "raxle.pinion",
+      "mesh": "raxle_pinion_rear_bearing",
+      "tris": 768
+    },
+    {
+      "id": "raxle.pinion.retainer",
+      "kind": "part",
+      "label": "Pinion retainer and bearing cups",
+      "parent": "raxle.pinion",
+      "mesh": "raxle_pinion_retainer",
+      "tris": 3046
+    },
+    {
+      "id": "raxle.pinion.retainer.bolt.01",
+      "kind": "fastener",
+      "label": "Pinion retainer bolt 1",
+      "parent": "raxle.pinion.retainer",
+      "group": "raxle.pinion.retainer.bolt",
+      "seq": 1,
+      "mesh": "hex_bolt_3-8x1.25_af0.562_steel_black_oxide",
+      "tris": 280
+    },
+    {
+      "id": "raxle.pinion.retainer.bolt.02",
+      "kind": "fastener",
+      "label": "Pinion retainer bolt 2",
+      "parent": "raxle.pinion.retainer",
+      "group": "raxle.pinion.retainer.bolt",
+      "seq": 2,
+      "mesh": "hex_bolt_3-8x1.25_af0.562_steel_black_oxide",
+      "tris": 280
+    },
+    {
+      "id": "raxle.pinion.retainer.bolt.03",
+      "kind": "fastener",
+      "label": "Pinion retainer bolt 3",
+      "parent": "raxle.pinion.retainer",
+      "group": "raxle.pinion.retainer.bolt",
+      "seq": 3,
+      "mesh": "hex_bolt_3-8x1.25_af0.562_steel_black_oxide",
+      "tris": 280
+    },
+    {
+      "id": "raxle.pinion.retainer.bolt.04",
+      "kind": "fastener",
+      "label": "Pinion retainer bolt 4",
+      "parent": "raxle.pinion.retainer",
+      "group": "raxle.pinion.retainer.bolt",
+      "seq": 4,
+      "mesh": "hex_bolt_3-8x1.25_af0.562_steel_black_oxide",
+      "tris": 280
+    },
+    {
+      "id": "raxle.pinion.retainer.bolt.05",
+      "kind": "fastener",
+      "label": "Pinion retainer bolt 5",
+      "parent": "raxle.pinion.retainer",
+      "group": "raxle.pinion.retainer.bolt",
+      "seq": 5,
+      "mesh": "hex_bolt_3-8x1.25_af0.562_steel_black_oxide",
+      "tris": 280
+    },
+    {
+      "id": "raxle.pinion.retainer_oring",
+      "kind": "gasket",
+      "label": "Pinion retainer O-ring",
+      "parent": "raxle.pinion",
+      "mesh": "raxle_pinion_retainer_oring",
+      "tris": 384
+    },
+    {
+      "id": "raxle.pinion.seal",
+      "kind": "part",
+      "label": "Pinion seal",
+      "parent": "raxle.pinion",
+      "mesh": "raxle_pinion_seal",
+      "tris": 512
+    },
+    {
+      "id": "raxle.pinion.shim",
+      "kind": "part",
+      "label": "Pinion locating shim",
+      "parent": "raxle.pinion",
+      "mesh": "raxle_pinion_shim",
+      "tris": 704
+    },
+    {
+      "id": "raxle.pinion.slinger",
+      "kind": "part",
+      "label": "Oil slinger",
+      "parent": "raxle.pinion",
+      "mesh": "raxle_pinion_slinger",
+      "tris": 288
+    },
+    {
+      "id": "raxle.pinion.spacer",
+      "kind": "part",
+      "label": "Collapsible spacer",
+      "parent": "raxle.pinion",
+      "mesh": "raxle_pinion_spacer",
+      "tris": 480
+    },
+    {
+      "id": "raxle.ratio_tag",
+      "kind": "part",
+      "label": "Axle ratio tag",
+      "parent": "raxle",
+      "mesh": "raxle_ratio_tag",
+      "tris": 82
+    },
+    {
+      "id": "raxle.rh",
+      "kind": "assembly",
+      "label": "Right rear wheel end",
+      "parent": "raxle"
+    },
+    {
+      "id": "raxle.rh.adjuster",
+      "kind": "part",
+      "label": "Star-wheel adjusting screw",
+      "parent": "raxle.rh",
+      "mesh": "raxle_rh_adjuster",
+      "tris": 514
+    },
+    {
+      "id": "raxle.rh.adjuster_cable",
+      "kind": "part",
+      "label": "Self-adjuster cable",
+      "parent": "raxle.rh",
+      "mesh": "raxle_rh_adjuster_cable",
+      "tris": 244
+    },
+    {
+      "id": "raxle.rh.adjuster_lever",
+      "kind": "part",
+      "label": "Adjusting lever",
+      "parent": "raxle.rh",
+      "mesh": "raxle_rh_adjuster_lever",
+      "tris": 134
+    },
+    {
+      "id": "raxle.rh.adjuster_spring",
+      "kind": "part",
+      "label": "Adjuster spring",
+      "parent": "raxle.rh",
+      "mesh": "raxle_rh_adjuster_spring",
+      "tris": 766
+    },
+    {
+      "id": "raxle.rh.adjusting_hole_plug",
+      "kind": "part",
+      "label": "Adjusting hole plug",
+      "parent": "raxle.rh",
+      "mesh": "raxle_rh_adjusting_hole_plug",
+      "tris": 88
+    },
+    {
+      "id": "raxle.rh.anchor_plate",
+      "kind": "part",
+      "label": "Anchor pin guide plate",
+      "parent": "raxle.rh",
+      "mesh": "raxle_rh_anchor_plate",
+      "tris": 112
+    },
+    {
+      "id": "raxle.rh.axle_bumper",
+      "kind": "part",
+      "label": "Axle bumper",
+      "parent": "raxle.rh",
+      "mesh": "raxle_rh_axle_bumper",
+      "tris": 248
+    },
+    {
+      "id": "raxle.rh.axle_seal",
+      "kind": "part",
+      "label": "Right axle seal",
+      "parent": "raxle.rh",
+      "mesh": "raxle9_axle_seal",
+      "tris": 512
+    },
+    {
+      "id": "raxle.rh.axle_shaft",
+      "kind": "part",
+      "label": "Right axle shaft and studs",
+      "parent": "raxle.rh",
+      "mesh": "raxle_rh_axle_shaft",
+      "tris": 2320
+    },
+    {
+      "id": "raxle.rh.backing_gasket",
+      "kind": "gasket",
+      "label": "Backing plate gasket",
+      "parent": "raxle.rh",
+      "mesh": "raxle_rh_backing_gasket",
+      "tris": 392
+    },
+    {
+      "id": "raxle.rh.backing_plate",
+      "kind": "part",
+      "label": "Right backing plate",
+      "parent": "raxle.rh",
+      "mesh": "raxle_rh_backing_plate",
+      "tris": 1636
+    },
+    {
+      "id": "raxle.rh.bearing_retainer",
+      "kind": "part",
+      "label": "Right axle bearing retainer plate",
+      "parent": "raxle.rh",
+      "mesh": "raxle_rh_bearing_retainer",
+      "tris": 846
+    },
+    {
+      "id": "raxle.rh.bearing_retainer.nut.01",
+      "kind": "fastener",
+      "label": "Right axle bearing retainer nut 1",
+      "parent": "raxle.rh.bearing_retainer",
+      "group": "raxle.rh.bearing_retainer.nut",
+      "seq": 1,
+      "mesh": "hex_nut_3-8_af0.562_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "raxle.rh.bearing_retainer.nut.02",
+      "kind": "fastener",
+      "label": "Right axle bearing retainer nut 2",
+      "parent": "raxle.rh.bearing_retainer",
+      "group": "raxle.rh.bearing_retainer.nut",
+      "seq": 2,
+      "mesh": "hex_nut_3-8_af0.562_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "raxle.rh.bearing_retainer.nut.03",
+      "kind": "fastener",
+      "label": "Right axle bearing retainer nut 3",
+      "parent": "raxle.rh.bearing_retainer",
+      "group": "raxle.rh.bearing_retainer.nut",
+      "seq": 3,
+      "mesh": "hex_nut_3-8_af0.562_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "raxle.rh.bearing_retainer.nut.04",
+      "kind": "fastener",
+      "label": "Right axle bearing retainer nut 4",
+      "parent": "raxle.rh.bearing_retainer",
+      "group": "raxle.rh.bearing_retainer.nut",
+      "seq": 4,
+      "mesh": "hex_nut_3-8_af0.562_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "raxle.rh.bearing_ring",
+      "kind": "part",
+      "label": "Right axle bearing retainer ring",
+      "parent": "raxle.rh",
+      "mesh": "raxle_rh_bearing_ring",
+      "tris": 224
+    },
+    {
+      "id": "raxle.rh.bleeder",
+      "kind": "part",
+      "label": "Right rear bleeder screw",
+      "parent": "raxle.rh",
+      "threaded": true,
+      "mesh": "raxle9_bleeder",
+      "tris": 220
+    },
+    {
+      "id": "raxle.rh.brake_tube",
+      "kind": "part",
+      "label": "Right axle brake tube",
+      "parent": "raxle.rh",
+      "threaded": true,
+      "mesh": "raxle_rh_brake_tube",
+      "tris": 1116
+    },
+    {
+      "id": "raxle.rh.cable_guide",
+      "kind": "part",
+      "label": "Self-adjuster cable guide",
+      "parent": "raxle.rh",
+      "mesh": "raxle_rh_cable_guide",
+      "tris": 292
+    },
+    {
+      "id": "raxle.rh.cylinder_link.1",
+      "kind": "part",
+      "label": "Wheel cylinder push rod 1",
+      "parent": "raxle.rh",
+      "mesh": "raxle9_cylinder_link",
+      "tris": 44
+    },
+    {
+      "id": "raxle.rh.cylinder_link.2",
+      "kind": "part",
+      "label": "Wheel cylinder push rod 2",
+      "parent": "raxle.rh",
+      "mesh": "raxle9_cylinder_link",
+      "tris": 44
+    },
+    {
+      "id": "raxle.rh.drum",
+      "kind": "part",
+      "label": "Right brake drum",
+      "parent": "raxle.rh",
+      "mesh": "raxle9_drum",
+      "tris": 2052
+    },
+    {
+      "id": "raxle.rh.drum.retainer.01",
+      "kind": "fastener",
+      "label": "Right drum push nut 1",
+      "parent": "raxle.rh.drum",
+      "group": "raxle.rh.drum.retainer",
+      "seq": 1,
+      "mesh": "raxle9_push_nut",
+      "tris": 272
+    },
+    {
+      "id": "raxle.rh.drum.retainer.02",
+      "kind": "fastener",
+      "label": "Right drum push nut 2",
+      "parent": "raxle.rh.drum",
+      "group": "raxle.rh.drum.retainer",
+      "seq": 2,
+      "mesh": "raxle9_push_nut",
+      "tris": 272
+    },
+    {
+      "id": "raxle.rh.drum.retainer.03",
+      "kind": "fastener",
+      "label": "Right drum push nut 3",
+      "parent": "raxle.rh.drum",
+      "group": "raxle.rh.drum.retainer",
+      "seq": 3,
+      "mesh": "raxle9_push_nut",
+      "tris": 272
+    },
+    {
+      "id": "raxle.rh.hold_down.1",
+      "kind": "part",
+      "label": "Hold-down pin, spring and cup 1",
+      "parent": "raxle.rh",
+      "mesh": "raxle9_hold_down",
+      "tris": 608
+    },
+    {
+      "id": "raxle.rh.hold_down.2",
+      "kind": "part",
+      "label": "Hold-down pin, spring and cup 2",
+      "parent": "raxle.rh",
+      "mesh": "raxle9_hold_down",
+      "tris": 608
+    },
+    {
+      "id": "raxle.rh.leaf_spring",
+      "kind": "part",
+      "label": "Right leaf spring",
+      "parent": "raxle.rh",
+      "mesh": "raxle_rh_leaf_spring",
+      "tris": 1024
+    },
+    {
+      "id": "raxle.rh.leaf_spring.front_bolt.01",
+      "kind": "fastener",
+      "label": "Right spring front eye bolt 1",
+      "parent": "raxle.rh.leaf_spring",
+      "group": "raxle.rh.leaf_spring.front_bolt",
+      "seq": 1,
+      "mesh": "bolt_nut_1-2x3.6_g3_steel_black_oxide",
+      "tris": 444
+    },
+    {
+      "id": "raxle.rh.parking_cable",
+      "kind": "part",
+      "label": "Right rear parking brake cable",
+      "parent": "raxle.rh",
+      "mesh": "raxle_rh_parking_cable",
+      "tris": 1508
+    },
+    {
+      "id": "raxle.rh.parking_lever",
+      "kind": "part",
+      "label": "Parking brake lever",
+      "parent": "raxle.rh",
+      "mesh": "raxle_rh_parking_lever",
+      "tris": 188
+    },
+    {
+      "id": "raxle.rh.parking_lever_clip",
+      "kind": "part",
+      "label": "Parking lever clip and spring washer",
+      "parent": "raxle.rh",
+      "mesh": "raxle_rh_parking_lever_clip",
+      "tris": 140
+    },
+    {
+      "id": "raxle.rh.parking_strut",
+      "kind": "part",
+      "label": "Parking brake link and spring",
+      "parent": "raxle.rh",
+      "mesh": "raxle_rh_parking_strut",
+      "tris": 420
+    },
+    {
+      "id": "raxle.rh.shackle",
+      "kind": "part",
+      "label": "Spring shackle, outer bar and studs",
+      "parent": "raxle.rh",
+      "mesh": "raxle_rh_shackle",
+      "tris": 484
+    },
+    {
+      "id": "raxle.rh.shackle_bar",
+      "kind": "part",
+      "label": "Spring shackle inner bar",
+      "parent": "raxle.rh",
+      "mesh": "raxle_rh_shackle_bar",
+      "tris": 190
+    },
+    {
+      "id": "raxle.rh.shackle_bar.nut.01",
+      "kind": "fastener",
+      "label": "Right shackle nut 1",
+      "parent": "raxle.rh.shackle_bar",
+      "group": "raxle.rh.shackle_bar.nut",
+      "seq": 1,
+      "mesh": "hex_nut_7-16_af0.688_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "raxle.rh.shackle_bar.nut.02",
+      "kind": "fastener",
+      "label": "Right shackle nut 2",
+      "parent": "raxle.rh.shackle_bar",
+      "group": "raxle.rh.shackle_bar.nut",
+      "seq": 2,
+      "mesh": "hex_nut_7-16_af0.688_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "raxle.rh.shackle_bushing_inner.1",
+      "kind": "part",
+      "label": "Shackle inner bushing 1",
+      "parent": "raxle.rh",
+      "mesh": "raxle9_shackle_bushing",
+      "tris": 308
+    },
+    {
+      "id": "raxle.rh.shackle_bushing_inner.2",
+      "kind": "part",
+      "label": "Shackle inner bushing 2",
+      "parent": "raxle.rh",
+      "mesh": "raxle9_shackle_bushing",
+      "tris": 308
+    },
+    {
+      "id": "raxle.rh.shackle_bushing_outer.1",
+      "kind": "part",
+      "label": "Shackle outer bushing 1",
+      "parent": "raxle.rh",
+      "mesh": "raxle9_shackle_bushing",
+      "tris": 308
+    },
+    {
+      "id": "raxle.rh.shackle_bushing_outer.2",
+      "kind": "part",
+      "label": "Shackle outer bushing 2",
+      "parent": "raxle.rh",
+      "mesh": "raxle9_shackle_bushing",
+      "tris": 308
+    },
+    {
+      "id": "raxle.rh.shock",
+      "kind": "unit",
+      "label": "Right rear shock absorber",
+      "parent": "raxle.rh",
+      "mesh": "raxle_rh_shock",
+      "tris": 528
+    },
+    {
+      "id": "raxle.rh.shock.lower_nut.01",
+      "kind": "fastener",
+      "label": "Right rear shock lower nut 1",
+      "parent": "raxle.rh.shock",
+      "group": "raxle.rh.shock.lower_nut",
+      "seq": 1,
+      "mesh": "hex_nut_3-8_af0.562_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "raxle.rh.shock.upper_nut.01",
+      "kind": "fastener",
+      "label": "Right rear shock upper nut 1",
+      "parent": "raxle.rh.shock",
+      "group": "raxle.rh.shock.upper_nut",
+      "seq": 1,
+      "mesh": "hex_nut_3-8_af0.562_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "raxle.rh.shock_cover",
+      "kind": "part",
+      "label": "Shock access cover, trunk floor",
+      "parent": "raxle.rh",
+      "mesh": "raxle_rh_shock_cover",
+      "tris": 444
+    },
+    {
+      "id": "raxle.rh.shock_lower_bushing",
+      "kind": "part",
+      "label": "Shock lower bushings and washers (set)",
+      "parent": "raxle.rh",
+      "mesh": "raxle_rh_shock_lower_bushing",
+      "tris": 560
+    },
+    {
+      "id": "raxle.rh.shock_upper_bushing",
+      "kind": "part",
+      "label": "Shock upper bushings and washers (set)",
+      "parent": "raxle.rh",
+      "mesh": "raxle_rh_shock_upper_bushing",
+      "tris": 560
+    },
+    {
+      "id": "raxle.rh.shoe_primary",
+      "kind": "part",
+      "label": "Primary brake shoe",
+      "parent": "raxle.rh",
+      "mesh": "raxle_rh_shoe_primary",
+      "tris": 432
+    },
+    {
+      "id": "raxle.rh.shoe_secondary",
+      "kind": "part",
+      "label": "Secondary brake shoe",
+      "parent": "raxle.rh",
+      "mesh": "raxle_rh_shoe_secondary",
+      "tris": 432
+    },
+    {
+      "id": "raxle.rh.spring_bushing",
+      "kind": "part",
+      "label": "Spring front eye bushing",
+      "parent": "raxle.rh",
+      "mesh": "raxle9_eye_bushing",
+      "tris": 304
+    },
+    {
+      "id": "raxle.rh.spring_plate",
+      "kind": "part",
+      "label": "Right spring and shock plate",
+      "parent": "raxle.rh",
+      "mesh": "raxle_rh_spring_plate",
+      "tris": 482
+    },
+    {
+      "id": "raxle.rh.spring_plate.nut.01",
+      "kind": "fastener",
+      "label": "Right spring U-bolt nut 1",
+      "parent": "raxle.rh.spring_plate",
+      "group": "raxle.rh.spring_plate.nut",
+      "seq": 1,
+      "mesh": "hex_nut_7-16_af0.688_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "raxle.rh.spring_plate.nut.02",
+      "kind": "fastener",
+      "label": "Right spring U-bolt nut 2",
+      "parent": "raxle.rh.spring_plate",
+      "group": "raxle.rh.spring_plate.nut",
+      "seq": 2,
+      "mesh": "hex_nut_7-16_af0.688_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "raxle.rh.spring_plate.nut.03",
+      "kind": "fastener",
+      "label": "Right spring U-bolt nut 3",
+      "parent": "raxle.rh.spring_plate",
+      "group": "raxle.rh.spring_plate.nut",
+      "seq": 3,
+      "mesh": "hex_nut_7-16_af0.688_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "raxle.rh.spring_plate.nut.04",
+      "kind": "fastener",
+      "label": "Right spring U-bolt nut 4",
+      "parent": "raxle.rh.spring_plate",
+      "group": "raxle.rh.spring_plate.nut",
+      "seq": 4,
+      "mesh": "hex_nut_7-16_af0.688_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "raxle.rh.spring_primary",
+      "kind": "part",
+      "label": "Primary shoe retracting spring",
+      "parent": "raxle.rh",
+      "mesh": "raxle_rh_spring_primary",
+      "tris": 766
+    },
+    {
+      "id": "raxle.rh.spring_secondary",
+      "kind": "part",
+      "label": "Secondary shoe retracting spring",
+      "parent": "raxle.rh",
+      "mesh": "raxle_rh_spring_secondary",
+      "tris": 766
+    },
+    {
+      "id": "raxle.rh.u_bolt.1",
+      "kind": "part",
+      "label": "Spring U-bolt 1",
+      "parent": "raxle.rh",
+      "mesh": "raxle9_u_bolt",
+      "tris": 356
+    },
+    {
+      "id": "raxle.rh.u_bolt.2",
+      "kind": "part",
+      "label": "Spring U-bolt 2",
+      "parent": "raxle.rh",
+      "mesh": "raxle9_u_bolt",
+      "tris": 356
+    },
+    {
+      "id": "raxle.rh.wheel",
+      "kind": "part",
+      "label": "Right rear wheel, tire and GT cap",
+      "parent": "raxle.rh",
+      "mesh": "mustang_road_wheel",
+      "tris": 15332
+    },
+    {
+      "id": "raxle.rh.wheel.lug_nut.01",
+      "kind": "fastener",
+      "label": "Right rear wheel lug nut 1",
+      "parent": "raxle.rh.wheel",
+      "group": "raxle.rh.wheel.lug_nut",
+      "seq": 1,
+      "mesh": "mustang_lug_nut_chrome",
+      "tris": 158
+    },
+    {
+      "id": "raxle.rh.wheel.lug_nut.02",
+      "kind": "fastener",
+      "label": "Right rear wheel lug nut 2",
+      "parent": "raxle.rh.wheel",
+      "group": "raxle.rh.wheel.lug_nut",
+      "seq": 2,
+      "mesh": "mustang_lug_nut_chrome",
+      "tris": 158
+    },
+    {
+      "id": "raxle.rh.wheel.lug_nut.03",
+      "kind": "fastener",
+      "label": "Right rear wheel lug nut 3",
+      "parent": "raxle.rh.wheel",
+      "group": "raxle.rh.wheel.lug_nut",
+      "seq": 3,
+      "mesh": "mustang_lug_nut_chrome",
+      "tris": 158
+    },
+    {
+      "id": "raxle.rh.wheel.lug_nut.04",
+      "kind": "fastener",
+      "label": "Right rear wheel lug nut 4",
+      "parent": "raxle.rh.wheel",
+      "group": "raxle.rh.wheel.lug_nut",
+      "seq": 4,
+      "mesh": "mustang_lug_nut_chrome",
+      "tris": 158
+    },
+    {
+      "id": "raxle.rh.wheel.lug_nut.05",
+      "kind": "fastener",
+      "label": "Right rear wheel lug nut 5",
+      "parent": "raxle.rh.wheel",
+      "group": "raxle.rh.wheel.lug_nut",
+      "seq": 5,
+      "mesh": "mustang_lug_nut_chrome",
+      "tris": 158
+    },
+    {
+      "id": "raxle.rh.wheel_bearing",
+      "kind": "part",
+      "label": "Right axle bearing",
+      "parent": "raxle.rh",
+      "mesh": "raxle9_wheel_bearing",
+      "tris": 956
+    },
+    {
+      "id": "raxle.rh.wheel_cylinder",
+      "kind": "part",
+      "label": "Right rear wheel cylinder",
+      "parent": "raxle.rh",
+      "mesh": "raxle_rh_wheel_cylinder",
+      "tris": 984
+    },
+    {
+      "id": "raxle.rh.wheel_cylinder.bolt.01",
+      "kind": "fastener",
+      "label": "Right wheel cylinder bolt 1",
+      "parent": "raxle.rh.wheel_cylinder",
+      "group": "raxle.rh.wheel_cylinder.bolt",
+      "seq": 1,
+      "mesh": "bolt_lock_5-16x0.5_af0.500_steel_black_oxide",
+      "tris": 368
+    },
+    {
+      "id": "raxle.rh.wheel_cylinder.bolt.02",
+      "kind": "fastener",
+      "label": "Right wheel cylinder bolt 2",
+      "parent": "raxle.rh.wheel_cylinder",
+      "group": "raxle.rh.wheel_cylinder.bolt",
+      "seq": 2,
+      "mesh": "bolt_lock_5-16x0.5_af0.500_steel_black_oxide",
+      "tris": 368
+    },
+    {
+      "id": "raxle.vent",
+      "kind": "part",
+      "label": "Axle vent and lockwasher",
+      "parent": "raxle",
+      "threaded": true,
+      "mesh": "raxle_vent",
+      "tris": 352
+    },
+    {
+      "id": "raxle.vent_hose",
+      "kind": "hose",
+      "label": "Axle vent hose",
+      "parent": "raxle",
+      "mesh": "raxle_vent_hose",
+      "tris": 316
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "_comment": "Registry of GLB assets. `vehicle` is the registry vehicle the asset belongs to; `builder` is the module in blender/assets; `status` is planned | built | fixture. Budgets are checked by `npm run models:check`.",
+  "assets": [
+    {
+      "name": "pipeline_check",
+      "builder": "pipeline_check",
+      "label": "Pipeline check plate (test fixture, not a truck part)",
+      "phase": 1,
+      "status": "fixture",
+      "roots": ["fixture"],
+      "budget": { "maxKB": 200, "maxTriangles": 20000 }
+    },
+    {
+      "name": "300_i6",
+      "builder": "engine_300_i6",
+      "label": "4.9L 300 inline six with its ignition, accessories and manifolds",
+      "phase": 2,
+      "status": "built",
+      "roots": ["eng"],
+      "budget": { "maxKB": 6000, "maxTriangles": 900000 },
+      "vehicle": "1986_ford_f150_4wd"
+    },
+    {
+      "name": "carter_yfa_1bbl",
+      "builder": "carter_yfa",
+      "label": "Carter YFA one-barrel carburetor and its mounting stack",
+      "phase": 2,
+      "status": "built",
+      "roots": ["eng.carb", "eng.carb_stack"],
+      "budget": { "maxKB": 800, "maxTriangles": 120000 },
+      "vehicle": "1986_ford_f150_4wd"
+    },
+    {
+      "name": "ford_1986_stock_options",
+      "builder": "ford_1986_stock_options",
+      "label": "1986 factory TFI-IV ignition, feedback carburetor controls and air pump (shown with a mod switched off)",
+      "phase": 6,
+      "status": "built",
+      "roots": ["eng.tfi", "eng.smog", "eng.carb.feedback"],
+      "budget": { "maxKB": 600, "maxTriangles": 90000 },
+      "vehicle": "1986_ford_f150_4wd"
+    },
+    {
+      "name": "np435_4spd",
+      "builder": "np435",
+      "label": "NP435 4-speed, clutch and rear support",
+      "phase": 3,
+      "status": "built",
+      "roots": ["trans"],
+      "budget": { "maxKB": 3500, "maxTriangles": 450000 },
+      "vehicle": "1986_ford_f150_4wd"
+    },
+    {
+      "name": "bw1345_tcase",
+      "builder": "bw1345",
+      "label": "BorgWarner 1345 transfer case",
+      "phase": 3,
+      "status": "built",
+      "roots": ["tcase"],
+      "budget": { "maxKB": 2500, "maxTriangles": 350000 },
+      "vehicle": "1986_ford_f150_4wd"
+    },
+    {
+      "name": "f150_driveshafts",
+      "builder": "f150_driveshafts",
+      "label": "Front and rear driveshafts",
+      "phase": 3,
+      "status": "built",
+      "roots": ["driveline"],
+      "budget": { "maxKB": 500, "maxTriangles": 80000 },
+      "vehicle": "1986_ford_f150_4wd"
+    },
+    {
+      "name": "dana44_ttb",
+      "builder": "axle_dana44_ttb",
+      "label": "Dana 44 TTB front axle, hubs, brakes, suspension and steering linkage",
+      "phase": 3,
+      "status": "built",
+      "roots": ["faxle"],
+      "budget": { "maxKB": 4000, "maxTriangles": 600000 },
+      "vehicle": "1986_ford_f150_4wd"
+    },
+    {
+      "name": "ford_88_rear",
+      "builder": "axle_ford_88",
+      "label": "Ford 8.8 rear axle, drum brakes and leaf springs",
+      "phase": 3,
+      "status": "built",
+      "roots": ["raxle"],
+      "budget": { "maxKB": 3500, "maxTriangles": 500000 },
+      "vehicle": "1986_ford_f150_4wd"
+    },
+    {
+      "name": "chassis_body",
+      "builder": "chassis_body",
+      "label": "Frame, fuel system, cooling, exhaust, brakes and steering hydraulics, cab, bed and wiring",
+      "phase": 4,
+      "status": "built",
+      "roots": ["chassis", "fuel", "cooling", "exhaust", "brakes", "steering", "body", "elec"],
+      "budget": { "maxKB": 8000, "maxTriangles": 1200000 },
+      "vehicle": "1986_ford_f150_4wd"
+    },
+    {
+      "name": "351w_v8",
+      "vehicle": "1969_ford_mustang_gt",
+      "builder": "mustang.engine_351w",
+      "label": "351 Windsor V8 long block",
+      "phase": 2,
+      "status": "built",
+      "roots": ["eng"],
+      "budget": { "maxKB": 2000, "maxTriangles": 320000 }
+    },
+    {
+      "name": "351w_induction",
+      "vehicle": "1969_ford_mustang_gt",
+      "builder": "mustang.induction_351w",
+      "label": "Intake and exhaust manifolds, air cleaner, fuel pump, ignition and engine vacuum hoses",
+      "phase": 2,
+      "status": "built",
+      "roots": ["eng.intake", "eng.exh", "eng.fuel_pump", "eng.ign", "eng.vac", "eng.air"],
+      "budget": { "maxKB": 800, "maxTriangles": 110000 }
+    },
+    {
+      "name": "autolite_4300_4v",
+      "vehicle": "1969_ford_mustang_gt",
+      "builder": "mustang.autolite_4300",
+      "label": "Autolite 4300 four-barrel carburetor",
+      "phase": 2,
+      "status": "built",
+      "roots": ["eng.carb"],
+      "budget": { "maxKB": 500, "maxTriangles": 60000 }
+    },
+    {
+      "name": "351w_accessories",
+      "vehicle": "1969_ford_mustang_gt",
+      "builder": "mustang.accessories_351w",
+      "label": "Front drive: water pump, fan, alternator, power steering pump, A/C compressor, starter",
+      "phase": 2,
+      "status": "built",
+      "roots": ["eng.cool", "eng.acc"],
+      "budget": { "maxKB": 900, "maxTriangles": 110000 }
+    },
+    {
+      "name": "ford_toploader_4spd",
+      "vehicle": "1969_ford_mustang_gt",
+      "builder": "mustang.toploader",
+      "label": "Toploader 4-speed, clutch, shifter and driveshaft",
+      "phase": 3,
+      "status": "built",
+      "roots": ["trans", "driveline"],
+      "budget": { "maxKB": 1000, "maxTriangles": 150000 }
+    },
+    {
+      "name": "ford_9in_rear",
+      "vehicle": "1969_ford_mustang_gt",
+      "builder": "mustang.axle_9in",
+      "label": "Ford 9-inch rear axle, drum brakes, leaf springs and staggered shocks",
+      "phase": 3,
+      "status": "built",
+      "roots": ["raxle"],
+      "budget": { "maxKB": 1200, "maxTriangles": 170000 }
+    },
+    {
+      "name": "mustang_front_end",
+      "vehicle": "1969_ford_mustang_gt",
+      "builder": "mustang.front_end",
+      "label": "Front suspension, disc brakes and power steering linkage",
+      "phase": 3,
+      "status": "built",
+      "roots": ["faxle", "steering"],
+      "budget": { "maxKB": 1200, "maxTriangles": 190000 }
+    },
+    {
+      "name": "mustang_body",
+      "vehicle": "1969_ford_mustang_gt",
+      "builder": "mustang.body",
+      "label": "SportsRoof body, glass, trim and lamps",
+      "phase": 4,
+      "status": "built",
+      "roots": ["body"],
+      "budget": { "maxKB": 2400, "maxTriangles": 280000 }
+    },
+    {
+      "name": "mustang_interior",
+      "vehicle": "1969_ford_mustang_gt",
+      "builder": "mustang.interior",
+      "label": "Interior: seats, console, dash, column and pedals",
+      "phase": 4,
+      "status": "built",
+      "roots": ["cabin"],
+      "budget": { "maxKB": 1200, "maxTriangles": 160000 }
+    },
+    {
+      "name": "mustang_cooling",
+      "vehicle": "1969_ford_mustang_gt",
+      "builder": "mustang.cooling",
+      "label": "Radiator, hoses, heater and air conditioning",
+      "phase": 4,
+      "status": "built",
+      "roots": ["cooling", "ac"],
+      "budget": { "maxKB": 1200, "maxTriangles": 90000 }
+    },
+    {
+      "name": "mustang_chassis",
+      "vehicle": "1969_ford_mustang_gt",
+      "builder": "mustang.chassis",
+      "label": "Fuel, exhaust, brake hydraulics, clutch linkage and speed control",
+      "phase": 4,
+      "status": "built",
+      "roots": ["fuel", "exhaust", "brakes", "cruise", "clutch"],
+      "budget": { "maxKB": 1000, "maxTriangles": 130000 }
+    },
+    {
+      "name": "mustang_electrical",
+      "vehicle": "1969_ford_mustang_gt",
+      "builder": "mustang.electrical",
+      "label": "Battery, regulator, fuse panel and wiring",
+      "phase": 4,
+      "status": "built",
+      "roots": ["elec"],
+      "budget": { "maxKB": 1000, "maxTriangles": 110000 }
+    }
+  ]
+}

@@ -1,0 +1,996 @@
+{
+  "asset": "autolite_4300_4v",
+  "blender": "4.2.23 LTS",
+  "units": "metres",
+  "axes": "glTF: +Y up, +Z vehicle front, +X vehicle left (driver side)",
+  "totals": {
+    "nodes": 109,
+    "meshNodes": 108,
+    "uniqueMeshes": 70,
+    "trianglesDrawn": 47290,
+    "materials": 11
+  },
+  "nodes": [
+    {
+      "id": "eng.carb",
+      "kind": "assembly",
+      "label": "Autolite 4300 carburetor",
+      "parent": null
+    },
+    {
+      "id": "eng.carb.air_cleaner_stud",
+      "kind": "part",
+      "label": "Air cleaner stud",
+      "parent": "eng.carb",
+      "threaded": true,
+      "mesh": "eng_carb_air_cleaner_stud",
+      "tris": 68
+    },
+    {
+      "id": "eng.carb.air_horn",
+      "kind": "part",
+      "label": "Air horn, with the booster venturis",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_air_horn",
+      "tris": 7596
+    },
+    {
+      "id": "eng.carb.air_horn.screw.01",
+      "kind": "fastener",
+      "label": "Air horn screw 1",
+      "parent": "eng.carb.air_horn",
+      "group": "eng.carb.air_horn.screw",
+      "seq": 1,
+      "mesh": "carb_screw_0.19x0.6_zinc_plated_1",
+      "tris": 204
+    },
+    {
+      "id": "eng.carb.air_horn.screw.02",
+      "kind": "fastener",
+      "label": "Air horn screw 2",
+      "parent": "eng.carb.air_horn",
+      "group": "eng.carb.air_horn.screw",
+      "seq": 2,
+      "mesh": "carb_screw_0.19x0.6_zinc_plated_1",
+      "tris": 204
+    },
+    {
+      "id": "eng.carb.air_horn.screw.03",
+      "kind": "fastener",
+      "label": "Air horn screw 3",
+      "parent": "eng.carb.air_horn",
+      "group": "eng.carb.air_horn.screw",
+      "seq": 3,
+      "mesh": "carb_screw_0.19x0.6_zinc_plated_1",
+      "tris": 204
+    },
+    {
+      "id": "eng.carb.air_horn.screw.04",
+      "kind": "fastener",
+      "label": "Air horn screw 4",
+      "parent": "eng.carb.air_horn",
+      "group": "eng.carb.air_horn.screw",
+      "seq": 4,
+      "mesh": "carb_screw_0.19x0.6_zinc_plated_1",
+      "tris": 204
+    },
+    {
+      "id": "eng.carb.air_horn.screw.05",
+      "kind": "fastener",
+      "label": "Air horn screw 5",
+      "parent": "eng.carb.air_horn",
+      "group": "eng.carb.air_horn.screw",
+      "seq": 5,
+      "mesh": "carb_screw_0.19x0.6_zinc_plated_1",
+      "tris": 204
+    },
+    {
+      "id": "eng.carb.air_horn.screw.06",
+      "kind": "fastener",
+      "label": "Air horn screw 6",
+      "parent": "eng.carb.air_horn",
+      "group": "eng.carb.air_horn.screw",
+      "seq": 6,
+      "mesh": "carb_screw_0.19x0.6_zinc_plated_1",
+      "tris": 204
+    },
+    {
+      "id": "eng.carb.air_horn.screw.07",
+      "kind": "fastener",
+      "label": "Air horn screw 7",
+      "parent": "eng.carb.air_horn",
+      "group": "eng.carb.air_horn.screw",
+      "seq": 7,
+      "mesh": "carb_screw_0.19x0.6_zinc_plated_1",
+      "tris": 204
+    },
+    {
+      "id": "eng.carb.air_horn.screw.08",
+      "kind": "fastener",
+      "label": "Air horn screw 8",
+      "parent": "eng.carb.air_horn",
+      "group": "eng.carb.air_horn.screw",
+      "seq": 8,
+      "mesh": "carb_screw_0.19x0.6_zinc_plated_1",
+      "tris": 204
+    },
+    {
+      "id": "eng.carb.air_horn.screw.09",
+      "kind": "fastener",
+      "label": "Air horn screw 9",
+      "parent": "eng.carb.air_horn",
+      "group": "eng.carb.air_horn.screw",
+      "seq": 9,
+      "mesh": "carb_screw_0.19x0.6_zinc_plated_1",
+      "tris": 204
+    },
+    {
+      "id": "eng.carb.air_horn.screw.10",
+      "kind": "fastener",
+      "label": "Air horn screw 10",
+      "parent": "eng.carb.air_horn",
+      "group": "eng.carb.air_horn.screw",
+      "seq": 10,
+      "mesh": "carb_screw_0.19x0.6_zinc_plated_1",
+      "tris": 204
+    },
+    {
+      "id": "eng.carb.air_horn.screw.11",
+      "kind": "fastener",
+      "label": "Air horn screw 11",
+      "parent": "eng.carb.air_horn",
+      "group": "eng.carb.air_horn.screw",
+      "seq": 11,
+      "mesh": "carb_screw_0.19x1_zinc_plated_1",
+      "tris": 204
+    },
+    {
+      "id": "eng.carb.air_horn_gasket",
+      "kind": "gasket",
+      "label": "Air horn gasket",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_air_horn_gasket",
+      "tris": 1002
+    },
+    {
+      "id": "eng.carb.air_valve_lh",
+      "kind": "part",
+      "label": "Left air valve plate",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_air_valve_lh",
+      "tris": 36
+    },
+    {
+      "id": "eng.carb.air_valve_lh.screw.01",
+      "kind": "fastener",
+      "label": "Air valve screw 1",
+      "parent": "eng.carb.air_valve_lh",
+      "group": "eng.carb.air_valve_lh.screw",
+      "seq": 1,
+      "mesh": "carb_screw_0.112x0.16_zinc_plated_0",
+      "tris": 152
+    },
+    {
+      "id": "eng.carb.air_valve_lh.screw.02",
+      "kind": "fastener",
+      "label": "Air valve screw 2",
+      "parent": "eng.carb.air_valve_lh",
+      "group": "eng.carb.air_valve_lh.screw",
+      "seq": 2,
+      "mesh": "carb_screw_0.112x0.16_zinc_plated_0",
+      "tris": 152
+    },
+    {
+      "id": "eng.carb.air_valve_rh",
+      "kind": "part",
+      "label": "Right air valve plate",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_air_valve_rh",
+      "tris": 36
+    },
+    {
+      "id": "eng.carb.air_valve_rh.screw.01",
+      "kind": "fastener",
+      "label": "Air valve screw 1",
+      "parent": "eng.carb.air_valve_rh",
+      "group": "eng.carb.air_valve_rh.screw",
+      "seq": 1,
+      "mesh": "carb_screw_0.112x0.16_zinc_plated_0",
+      "tris": 152
+    },
+    {
+      "id": "eng.carb.air_valve_rh.screw.02",
+      "kind": "fastener",
+      "label": "Air valve screw 2",
+      "parent": "eng.carb.air_valve_rh",
+      "group": "eng.carb.air_valve_rh.screw",
+      "seq": 2,
+      "mesh": "carb_screw_0.112x0.16_zinc_plated_0",
+      "tris": 152
+    },
+    {
+      "id": "eng.carb.air_valve_shaft",
+      "kind": "part",
+      "label": "Air valve shaft and lever",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_air_valve_shaft",
+      "tris": 128
+    },
+    {
+      "id": "eng.carb.air_valve_spring",
+      "kind": "part",
+      "label": "Air valve spring, drum and retainer",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_air_valve_spring",
+      "tris": 476
+    },
+    {
+      "id": "eng.carb.air_valve_spring.screw.01",
+      "kind": "fastener",
+      "label": "Air valve spring retainer screw 1",
+      "parent": "eng.carb.air_valve_spring",
+      "group": "eng.carb.air_valve_spring.screw",
+      "seq": 1,
+      "mesh": "carb_screw_0.138x0.3_zinc_plated_0",
+      "tris": 152
+    },
+    {
+      "id": "eng.carb.aux_valve",
+      "kind": "part",
+      "label": "Auxiliary inlet valve",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_aux_valve",
+      "tris": 80
+    },
+    {
+      "id": "eng.carb.choke_cap",
+      "kind": "part",
+      "label": "Choke thermostat cap and retainer",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_choke_cap",
+      "tris": 1290
+    },
+    {
+      "id": "eng.carb.choke_cap.screw.01",
+      "kind": "fastener",
+      "label": "Choke cap screw 1",
+      "parent": "eng.carb.choke_cap",
+      "group": "eng.carb.choke_cap.screw",
+      "seq": 1,
+      "mesh": "carb_screw_0.138x0.4_zinc_plated_0",
+      "tris": 152
+    },
+    {
+      "id": "eng.carb.choke_cap.screw.02",
+      "kind": "fastener",
+      "label": "Choke cap screw 2",
+      "parent": "eng.carb.choke_cap",
+      "group": "eng.carb.choke_cap.screw",
+      "seq": 2,
+      "mesh": "carb_screw_0.138x0.4_zinc_plated_0",
+      "tris": 152
+    },
+    {
+      "id": "eng.carb.choke_cap.screw.03",
+      "kind": "fastener",
+      "label": "Choke cap screw 3",
+      "parent": "eng.carb.choke_cap",
+      "group": "eng.carb.choke_cap.screw",
+      "seq": 3,
+      "mesh": "carb_screw_0.138x0.4_zinc_plated_0",
+      "tris": 152
+    },
+    {
+      "id": "eng.carb.choke_cap_gasket",
+      "kind": "gasket",
+      "label": "Choke cap gasket",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_choke_cap_gasket",
+      "tris": 288
+    },
+    {
+      "id": "eng.carb.choke_lever",
+      "kind": "part",
+      "label": "Choke lever and shaft, at the housing",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_choke_lever",
+      "tris": 128
+    },
+    {
+      "id": "eng.carb.choke_lever.screw.01",
+      "kind": "fastener",
+      "label": "Choke lever screw 1",
+      "parent": "eng.carb.choke_lever",
+      "group": "eng.carb.choke_lever.screw",
+      "seq": 1,
+      "mesh": "carb_screw_0.138x0.3_zinc_plated_1",
+      "tris": 204
+    },
+    {
+      "id": "eng.carb.choke_link",
+      "kind": "part",
+      "label": "Choke rod",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_choke_link",
+      "tris": 436
+    },
+    {
+      "id": "eng.carb.choke_link.clip.01",
+      "kind": "fastener",
+      "label": "Choke rod clip 1",
+      "parent": "eng.carb.choke_link",
+      "group": "eng.carb.choke_link.clip",
+      "seq": 1,
+      "mesh": "carb_e_clip",
+      "tris": 116
+    },
+    {
+      "id": "eng.carb.choke_link.clip.02",
+      "kind": "fastener",
+      "label": "Choke rod clip 2",
+      "parent": "eng.carb.choke_link",
+      "group": "eng.carb.choke_link.clip",
+      "seq": 2,
+      "mesh": "carb_e_clip",
+      "tris": 116
+    },
+    {
+      "id": "eng.carb.choke_plate",
+      "kind": "part",
+      "label": "Choke plate",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_choke_plate",
+      "tris": 168
+    },
+    {
+      "id": "eng.carb.choke_plate.screw.01",
+      "kind": "fastener",
+      "label": "Choke plate screw 1",
+      "parent": "eng.carb.choke_plate",
+      "group": "eng.carb.choke_plate.screw",
+      "seq": 1,
+      "mesh": "carb_screw_0.112x0.16_zinc_plated_0",
+      "tris": 152
+    },
+    {
+      "id": "eng.carb.choke_plate.screw.02",
+      "kind": "fastener",
+      "label": "Choke plate screw 2",
+      "parent": "eng.carb.choke_plate",
+      "group": "eng.carb.choke_plate.screw",
+      "seq": 2,
+      "mesh": "carb_screw_0.112x0.16_zinc_plated_0",
+      "tris": 152
+    },
+    {
+      "id": "eng.carb.choke_shaft",
+      "kind": "part",
+      "label": "Choke shaft and lever",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_choke_shaft",
+      "tris": 128
+    },
+    {
+      "id": "eng.carb.dampener_lever",
+      "kind": "part",
+      "label": "Air valve damper lever",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_dampener_lever",
+      "tris": 280
+    },
+    {
+      "id": "eng.carb.dampener_link",
+      "kind": "part",
+      "label": "Air valve damper link",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_dampener_link",
+      "tris": 156
+    },
+    {
+      "id": "eng.carb.dampener_piston",
+      "kind": "part",
+      "label": "Air valve damper piston and rod",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_dampener_piston",
+      "tris": 344
+    },
+    {
+      "id": "eng.carb.dashpot",
+      "kind": "unit",
+      "label": "Throttle dashpot and bracket",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_dashpot",
+      "tris": 772
+    },
+    {
+      "id": "eng.carb.dashpot.nut.01",
+      "kind": "fastener",
+      "label": "Dashpot locknut 1",
+      "parent": "eng.carb.dashpot",
+      "group": "eng.carb.dashpot.nut",
+      "seq": 1,
+      "mesh": "carb_nut_0.38_zinc_plated",
+      "tris": 56
+    },
+    {
+      "id": "eng.carb.dashpot_plunger",
+      "kind": "part",
+      "label": "Dashpot plunger",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_dashpot_plunger",
+      "tris": 700
+    },
+    {
+      "id": "eng.carb.fast_idle_cam",
+      "kind": "part",
+      "label": "Fast idle cam",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_fast_idle_cam",
+      "tris": 152
+    },
+    {
+      "id": "eng.carb.fast_idle_lever",
+      "kind": "part",
+      "label": "Fast idle lever",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_fast_idle_lever",
+      "tris": 140
+    },
+    {
+      "id": "eng.carb.fast_idle_lever.nut.01",
+      "kind": "fastener",
+      "label": "Fast idle lever nut 1",
+      "parent": "eng.carb.fast_idle_lever",
+      "group": "eng.carb.fast_idle_lever.nut",
+      "seq": 1,
+      "mesh": "carb_nut_0.18_zinc_plated",
+      "tris": 116
+    },
+    {
+      "id": "eng.carb.fast_idle_screw",
+      "kind": "part",
+      "label": "Fast idle adjusting screw",
+      "parent": "eng.carb",
+      "threaded": true,
+      "mesh": "eng_carb_fast_idle_screw",
+      "tris": 698
+    },
+    {
+      "id": "eng.carb.flange_gasket",
+      "kind": "gasket",
+      "label": "Throttle body gasket",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_flange_gasket",
+      "tris": 816
+    },
+    {
+      "id": "eng.carb.float",
+      "kind": "part",
+      "label": "Float and lever",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_float",
+      "tris": 744
+    },
+    {
+      "id": "eng.carb.float_pin",
+      "kind": "part",
+      "label": "Float shaft",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_float_pin",
+      "tris": 36
+    },
+    {
+      "id": "eng.carb.fuel_filter",
+      "kind": "part",
+      "label": "Fuel filter",
+      "parent": "eng.carb",
+      "threaded": true,
+      "mesh": "eng_carb_fuel_filter",
+      "tris": 786
+    },
+    {
+      "id": "eng.carb.idle_air_screw",
+      "kind": "part",
+      "label": "Idle air adjusting screw and spring",
+      "parent": "eng.carb",
+      "threaded": true,
+      "mesh": "eng_carb_idle_air_screw",
+      "tris": 698
+    },
+    {
+      "id": "eng.carb.idle_compensator",
+      "kind": "part",
+      "label": "Hot idle compensator",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_idle_compensator",
+      "tris": 184
+    },
+    {
+      "id": "eng.carb.idle_compensator.screw.01",
+      "kind": "fastener",
+      "label": "Idle compensator screw 1",
+      "parent": "eng.carb.idle_compensator",
+      "group": "eng.carb.idle_compensator.screw",
+      "seq": 1,
+      "mesh": "carb_screw_0.138x0.3_zinc_plated_0",
+      "tris": 152
+    },
+    {
+      "id": "eng.carb.idle_compensator.screw.02",
+      "kind": "fastener",
+      "label": "Idle compensator screw 2",
+      "parent": "eng.carb.idle_compensator",
+      "group": "eng.carb.idle_compensator.screw",
+      "seq": 2,
+      "mesh": "carb_screw_0.138x0.3_zinc_plated_0",
+      "tris": 152
+    },
+    {
+      "id": "eng.carb.idle_compensator_gasket",
+      "kind": "gasket",
+      "label": "Hot idle compensator gasket",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_idle_compensator_gasket",
+      "tris": 72
+    },
+    {
+      "id": "eng.carb.idle_screw",
+      "kind": "part",
+      "label": "Idle speed screw",
+      "parent": "eng.carb",
+      "threaded": true,
+      "mesh": "eng_carb_idle_screw",
+      "tris": 698
+    },
+    {
+      "id": "eng.carb.lockout_lever",
+      "kind": "part",
+      "label": "Secondary lockout lever",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_lockout_lever",
+      "tris": 272
+    },
+    {
+      "id": "eng.carb.lockout_lever.screw.01",
+      "kind": "fastener",
+      "label": "Lockout lever shoulder screw 1",
+      "parent": "eng.carb.lockout_lever",
+      "group": "eng.carb.lockout_lever.screw",
+      "seq": 1,
+      "mesh": "carb_screw_0.16x0.45_zinc_plated_0",
+      "tris": 152
+    },
+    {
+      "id": "eng.carb.main_body",
+      "kind": "part",
+      "label": "Main body and float bowl",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_main_body",
+      "tris": 5740
+    },
+    {
+      "id": "eng.carb.main_jet_lh",
+      "kind": "part",
+      "label": "Left main jet",
+      "parent": "eng.carb",
+      "threaded": true,
+      "mesh": "eng_carb_main_jet_lh",
+      "tris": 208
+    },
+    {
+      "id": "eng.carb.main_jet_rh",
+      "kind": "part",
+      "label": "Right main jet",
+      "parent": "eng.carb",
+      "threaded": true,
+      "mesh": "eng_carb_main_jet_rh",
+      "tris": 208
+    },
+    {
+      "id": "eng.carb.mixture_screw_lh",
+      "kind": "part",
+      "label": "Left idle mixture screw and spring",
+      "parent": "eng.carb",
+      "threaded": true,
+      "mesh": "eng_carb_mixture_screw_lh",
+      "tris": 698
+    },
+    {
+      "id": "eng.carb.mixture_screw_rh",
+      "kind": "part",
+      "label": "Right idle mixture screw and spring",
+      "parent": "eng.carb",
+      "threaded": true,
+      "mesh": "eng_carb_mixture_screw_rh",
+      "tris": 698
+    },
+    {
+      "id": "eng.carb.needle_seat",
+      "kind": "part",
+      "label": "Fuel inlet valve and seat",
+      "parent": "eng.carb",
+      "threaded": true,
+      "mesh": "eng_carb_needle_seat",
+      "tris": 164
+    },
+    {
+      "id": "eng.carb.nut.01",
+      "kind": "fastener",
+      "label": "Carburetor nut 1",
+      "parent": "eng.carb",
+      "group": "eng.carb.nut",
+      "seq": 1,
+      "mesh": "nut_lock_5-16_af0.500_zinc_plated",
+      "tris": 346
+    },
+    {
+      "id": "eng.carb.nut.02",
+      "kind": "fastener",
+      "label": "Carburetor nut 2",
+      "parent": "eng.carb",
+      "group": "eng.carb.nut",
+      "seq": 2,
+      "mesh": "nut_lock_5-16_af0.500_zinc_plated",
+      "tris": 346
+    },
+    {
+      "id": "eng.carb.nut.03",
+      "kind": "fastener",
+      "label": "Carburetor nut 3",
+      "parent": "eng.carb",
+      "group": "eng.carb.nut",
+      "seq": 3,
+      "mesh": "nut_lock_5-16_af0.500_zinc_plated",
+      "tris": 346
+    },
+    {
+      "id": "eng.carb.nut.04",
+      "kind": "fastener",
+      "label": "Carburetor nut 4",
+      "parent": "eng.carb",
+      "group": "eng.carb.nut",
+      "seq": 4,
+      "mesh": "nut_lock_5-16_af0.500_zinc_plated",
+      "tris": 346
+    },
+    {
+      "id": "eng.carb.power_piston",
+      "kind": "part",
+      "label": "Power valve vacuum piston and rod",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_power_piston",
+      "tris": 216
+    },
+    {
+      "id": "eng.carb.power_valve",
+      "kind": "part",
+      "label": "Power valve",
+      "parent": "eng.carb",
+      "threaded": true,
+      "mesh": "eng_carb_power_valve",
+      "tris": 108
+    },
+    {
+      "id": "eng.carb.pulldown",
+      "kind": "part",
+      "label": "Choke pulldown piston and lever",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_pulldown",
+      "tris": 304
+    },
+    {
+      "id": "eng.carb.pump_discharge",
+      "kind": "part",
+      "label": "Pump discharge needle",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_pump_discharge",
+      "tris": 72
+    },
+    {
+      "id": "eng.carb.pump_inlet_check",
+      "kind": "part",
+      "label": "Pump inlet check ball and retainer",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_pump_inlet_check",
+      "tris": 360
+    },
+    {
+      "id": "eng.carb.pump_link",
+      "kind": "part",
+      "label": "Accelerator pump lever",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_pump_link",
+      "tris": 248
+    },
+    {
+      "id": "eng.carb.pump_piston",
+      "kind": "part",
+      "label": "Accelerator pump piston, cup and spring",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_pump_piston",
+      "tris": 840
+    },
+    {
+      "id": "eng.carb.pump_rod",
+      "kind": "part",
+      "label": "Accelerator pump rod",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_pump_rod",
+      "tris": 292
+    },
+    {
+      "id": "eng.carb.secondary_lever",
+      "kind": "part",
+      "label": "Secondary pickup lever",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_secondary_lever",
+      "tris": 506
+    },
+    {
+      "id": "eng.carb.secondary_link",
+      "kind": "part",
+      "label": "Secondary throttle rod",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_secondary_link",
+      "tris": 436
+    },
+    {
+      "id": "eng.carb.secondary_link.clip.01",
+      "kind": "fastener",
+      "label": "Secondary rod clip 1",
+      "parent": "eng.carb.secondary_link",
+      "group": "eng.carb.secondary_link.clip",
+      "seq": 1,
+      "mesh": "carb_e_clip",
+      "tris": 116
+    },
+    {
+      "id": "eng.carb.secondary_link.clip.02",
+      "kind": "fastener",
+      "label": "Secondary rod clip 2",
+      "parent": "eng.carb.secondary_link",
+      "group": "eng.carb.secondary_link.clip",
+      "seq": 2,
+      "mesh": "carb_e_clip",
+      "tris": 116
+    },
+    {
+      "id": "eng.carb.secondary_plate_lh",
+      "kind": "part",
+      "label": "Left secondary throttle plate",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_secondary_plate_lh",
+      "tris": 140
+    },
+    {
+      "id": "eng.carb.secondary_plate_lh.screw.01",
+      "kind": "fastener",
+      "label": "Left secondary plate screw 1",
+      "parent": "eng.carb.secondary_plate_lh",
+      "group": "eng.carb.secondary_plate_lh.screw",
+      "seq": 1,
+      "mesh": "carb_screw_0.112x0.2_zinc_plated_0",
+      "tris": 152
+    },
+    {
+      "id": "eng.carb.secondary_plate_lh.screw.02",
+      "kind": "fastener",
+      "label": "Left secondary plate screw 2",
+      "parent": "eng.carb.secondary_plate_lh",
+      "group": "eng.carb.secondary_plate_lh.screw",
+      "seq": 2,
+      "mesh": "carb_screw_0.112x0.2_zinc_plated_0",
+      "tris": 152
+    },
+    {
+      "id": "eng.carb.secondary_plate_rh",
+      "kind": "part",
+      "label": "Right secondary throttle plate",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_secondary_plate_rh",
+      "tris": 140
+    },
+    {
+      "id": "eng.carb.secondary_plate_rh.screw.01",
+      "kind": "fastener",
+      "label": "Right secondary plate screw 1",
+      "parent": "eng.carb.secondary_plate_rh",
+      "group": "eng.carb.secondary_plate_rh.screw",
+      "seq": 1,
+      "mesh": "carb_screw_0.112x0.2_zinc_plated_0",
+      "tris": 152
+    },
+    {
+      "id": "eng.carb.secondary_plate_rh.screw.02",
+      "kind": "fastener",
+      "label": "Right secondary plate screw 2",
+      "parent": "eng.carb.secondary_plate_rh",
+      "group": "eng.carb.secondary_plate_rh.screw",
+      "seq": 2,
+      "mesh": "carb_screw_0.112x0.2_zinc_plated_0",
+      "tris": 152
+    },
+    {
+      "id": "eng.carb.secondary_shaft",
+      "kind": "part",
+      "label": "Secondary throttle shaft and lever",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_secondary_shaft",
+      "tris": 614
+    },
+    {
+      "id": "eng.carb.secondary_spring",
+      "kind": "part",
+      "label": "Secondary over-travel spring",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_secondary_spring",
+      "tris": 368
+    },
+    {
+      "id": "eng.carb.throttle_body",
+      "kind": "part",
+      "label": "Throttle body, with the choke housing",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_throttle_body",
+      "tris": 4356
+    },
+    {
+      "id": "eng.carb.throttle_body.screw.01",
+      "kind": "fastener",
+      "label": "Throttle body screw 1",
+      "parent": "eng.carb.throttle_body",
+      "group": "eng.carb.throttle_body.screw",
+      "seq": 1,
+      "mesh": "carb_screw_0.19x1_zinc_plated_1",
+      "tris": 204
+    },
+    {
+      "id": "eng.carb.throttle_body.screw.02",
+      "kind": "fastener",
+      "label": "Throttle body screw 2",
+      "parent": "eng.carb.throttle_body",
+      "group": "eng.carb.throttle_body.screw",
+      "seq": 2,
+      "mesh": "carb_screw_0.19x1_zinc_plated_1",
+      "tris": 204
+    },
+    {
+      "id": "eng.carb.throttle_body.screw.03",
+      "kind": "fastener",
+      "label": "Throttle body screw 3",
+      "parent": "eng.carb.throttle_body",
+      "group": "eng.carb.throttle_body.screw",
+      "seq": 3,
+      "mesh": "carb_screw_0.19x1_zinc_plated_1",
+      "tris": 204
+    },
+    {
+      "id": "eng.carb.throttle_body.screw.04",
+      "kind": "fastener",
+      "label": "Throttle body screw 4",
+      "parent": "eng.carb.throttle_body",
+      "group": "eng.carb.throttle_body.screw",
+      "seq": 4,
+      "mesh": "carb_screw_0.19x1_zinc_plated_1",
+      "tris": 204
+    },
+    {
+      "id": "eng.carb.throttle_body.screw.05",
+      "kind": "fastener",
+      "label": "Throttle body screw 5",
+      "parent": "eng.carb.throttle_body",
+      "group": "eng.carb.throttle_body.screw",
+      "seq": 5,
+      "mesh": "carb_screw_0.19x1_zinc_plated_1",
+      "tris": 204
+    },
+    {
+      "id": "eng.carb.throttle_body.screw.06",
+      "kind": "fastener",
+      "label": "Throttle body screw 6",
+      "parent": "eng.carb.throttle_body",
+      "group": "eng.carb.throttle_body.screw",
+      "seq": 6,
+      "mesh": "carb_screw_0.19x1_zinc_plated_1",
+      "tris": 204
+    },
+    {
+      "id": "eng.carb.throttle_plate_lh",
+      "kind": "part",
+      "label": "Left primary throttle plate",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_throttle_plate_lh",
+      "tris": 140
+    },
+    {
+      "id": "eng.carb.throttle_plate_lh.screw.01",
+      "kind": "fastener",
+      "label": "Left primary plate screw 1",
+      "parent": "eng.carb.throttle_plate_lh",
+      "group": "eng.carb.throttle_plate_lh.screw",
+      "seq": 1,
+      "mesh": "carb_screw_0.112x0.2_zinc_plated_0",
+      "tris": 152
+    },
+    {
+      "id": "eng.carb.throttle_plate_lh.screw.02",
+      "kind": "fastener",
+      "label": "Left primary plate screw 2",
+      "parent": "eng.carb.throttle_plate_lh",
+      "group": "eng.carb.throttle_plate_lh.screw",
+      "seq": 2,
+      "mesh": "carb_screw_0.112x0.2_zinc_plated_0",
+      "tris": 152
+    },
+    {
+      "id": "eng.carb.throttle_plate_rh",
+      "kind": "part",
+      "label": "Right primary throttle plate",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_throttle_plate_rh",
+      "tris": 140
+    },
+    {
+      "id": "eng.carb.throttle_plate_rh.screw.01",
+      "kind": "fastener",
+      "label": "Right primary plate screw 1",
+      "parent": "eng.carb.throttle_plate_rh",
+      "group": "eng.carb.throttle_plate_rh.screw",
+      "seq": 1,
+      "mesh": "carb_screw_0.112x0.2_zinc_plated_0",
+      "tris": 152
+    },
+    {
+      "id": "eng.carb.throttle_plate_rh.screw.02",
+      "kind": "fastener",
+      "label": "Right primary plate screw 2",
+      "parent": "eng.carb.throttle_plate_rh",
+      "group": "eng.carb.throttle_plate_rh.screw",
+      "seq": 2,
+      "mesh": "carb_screw_0.112x0.2_zinc_plated_0",
+      "tris": 152
+    },
+    {
+      "id": "eng.carb.throttle_shaft",
+      "kind": "part",
+      "label": "Primary throttle shaft and lever",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_throttle_shaft",
+      "tris": 1310
+    },
+    {
+      "id": "eng.carb.throttle_spring",
+      "kind": "part",
+      "label": "Primary throttle spring",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_throttle_spring",
+      "tris": 368
+    },
+    {
+      "id": "eng.carb.throttle_stop",
+      "kind": "part",
+      "label": "Secondary shaft lever, right end",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_throttle_stop",
+      "tris": 96
+    },
+    {
+      "id": "eng.carb.throttle_stop.nut.01",
+      "kind": "fastener",
+      "label": "Secondary lever nut 1",
+      "parent": "eng.carb.throttle_stop",
+      "group": "eng.carb.throttle_stop.nut",
+      "seq": 1,
+      "mesh": "carb_nut_0.18_zinc_plated",
+      "tris": 116
+    },
+    {
+      "id": "eng.carb.vent_valve",
+      "kind": "part",
+      "label": "Bowl vent valve and arm",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_vent_valve",
+      "tris": 112
+    }
+  ]
+}

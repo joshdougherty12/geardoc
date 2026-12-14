@@ -1,0 +1,66 @@
+{
+  "fixture": true,
+  "description": "Fastener groups and one threaded part for the Phase 1 pipeline check plate. Test data only: nothing here describes the truck.",
+  "fasteners": [
+    {
+      "id": "fixture.plate.size_bolt",
+      "label": "Size-reference bolts, 1/4 in to 3/4 in",
+      "section": "Fixture",
+      "qty": 8,
+      "size": "1/4-20, 5/16-18, 3/8-16, 7/16-14, 1/2-13, 9/16-12, 5/8-11, 3/4-10 hex cap screws x 1 in (7/16 to 1-1/8 in wrench)",
+      "torque": "Not applicable (test fixture)",
+      "torqueStandard": false,
+      "order": "any",
+      "conf": "A",
+      "src": []
+    },
+    {
+      "id": "fixture.cover.bolt",
+      "label": "Round cover bolts",
+      "section": "Fixture",
+      "qty": 6,
+      "size": "3/8-16 x 1 in hex cap screw (9/16 in socket)",
+      "torque": "Not applicable (test fixture)",
+      "torqueStandard": false,
+      "order": "sequence",
+      "conf": "A",
+      "src": []
+    },
+    {
+      "id": "fixture.plate.edge_bolt",
+      "label": "Edge bolts (horizontal)",
+      "section": "Fixture",
+      "qty": 2,
+      "size": "5/16-18 x 1 in hex cap screw (1/2 in socket)",
+      "torque": "Not applicable (test fixture)",
+      "torqueStandard": false,
+      "order": "any",
+      "conf": "A",
+      "src": []
+    }
+  ],
+  "sequences": {
+    "fixture.cover.bolt": {
+      "positions": "Numbered 1-6 counter-clockwise seen from above, starting at the +X side.",
+      "tighten": [
+        1,
+        4,
+        2,
+        5,
+        3,
+        6
+      ]
+    }
+  },
+  "threadedParts": [
+    {
+      "id": "fixture.plate.plug",
+      "section": "Fixture",
+      "size": "1/2-13 hex-head plug (3/4 in socket)",
+      "torque": "Not applicable (test fixture)",
+      "torqueStandard": false,
+      "conf": "A",
+      "src": []
+    }
+  ]
+}

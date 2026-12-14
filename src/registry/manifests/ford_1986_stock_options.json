@@ -1,0 +1,1103 @@
+{
+ "id": "ford_1986_stock_options",
+ "parts": [
+  {
+   "under": "eng.carb",
+   "node": {
+    "id": "eng.carb.feedback",
+    "label": "Feedback carburetor controls",
+    "material": null,
+    "children": [
+     {
+      "id": "eng.carb.feedback.solenoid",
+      "label": "Feedback (mixture) solenoid",
+      "material": "zinc_dichromate",
+      "children": [],
+      "kind": "unit"
+     },
+     {
+      "id": "eng.carb.feedback.tps",
+      "label": "Throttle position sensor",
+      "material": "plastic_black",
+      "children": [],
+      "kind": "unit"
+     },
+     {
+      "id": "eng.carb.feedback.isc",
+      "label": "Idle speed motor",
+      "material": "zinc_plated",
+      "children": [],
+      "kind": "unit"
+     },
+     {
+      "id": "eng.carb.feedback.w361",
+      "label": "Solenoid feed wire (circuit 361)",
+      "material": "rubber_black",
+      "children": [],
+      "kind": "wire",
+      "wire": "elec.fbc.w361"
+     },
+     {
+      "id": "eng.carb.feedback.w97",
+      "label": "Solenoid control wire (circuit 97)",
+      "material": "rubber_black",
+      "children": [],
+      "kind": "wire",
+      "wire": "elec.fbc.w97"
+     },
+     {
+      "id": "eng.carb.feedback.w351",
+      "label": "Throttle sensor reference wire (circuit 351)",
+      "material": "rubber_black",
+      "children": [],
+      "kind": "wire",
+      "wire": "elec.fbc.w351"
+     },
+     {
+      "id": "eng.carb.feedback.w355",
+      "label": "Throttle sensor signal wire (circuit 355)",
+      "material": "rubber_black",
+      "children": [],
+      "kind": "wire",
+      "wire": "elec.fbc.w355"
+     },
+     {
+      "id": "eng.carb.feedback.w359",
+      "label": "Sensor return wire (circuit 359)",
+      "material": "rubber_black",
+      "children": [],
+      "kind": "wire",
+      "wire": "elec.fbc.w359"
+     },
+     {
+      "id": "eng.carb.feedback.w95",
+      "label": "Idle motor wire (circuit 95)",
+      "material": "rubber_black",
+      "children": [],
+      "kind": "wire",
+      "wire": "elec.fbc.w95"
+     },
+     {
+      "id": "eng.carb.feedback.w96",
+      "label": "Idle motor wire (circuit 96)",
+      "material": "rubber_black",
+      "children": [],
+      "kind": "wire",
+      "wire": "elec.fbc.w96"
+     },
+     {
+      "id": "eng.carb.feedback.w98",
+      "label": "Idle motor wire (circuit 98)",
+      "material": "rubber_black",
+      "children": [],
+      "kind": "wire",
+      "wire": "elec.fbc.w98"
+     }
+    ],
+    "asset": "ford_1986_stock_options"
+   }
+  },
+  {
+   "under": "eng",
+   "node": {
+    "id": "eng.tfi",
+    "label": "Factory TFI-IV ignition",
+    "material": null,
+    "children": [
+     {
+      "id": "eng.tfi.module_plug",
+      "label": "TFI module connector",
+      "material": "plastic_black",
+      "children": [],
+      "kind": "connector"
+     },
+     {
+      "id": "eng.tfi.module",
+      "label": "TFI-IV ignition module",
+      "material": "plastic_black",
+      "children": [],
+      "kind": "unit"
+     },
+     {
+      "id": "eng.tfi.stator",
+      "label": "Stator (Hall-effect pickup)",
+      "material": "plastic_black",
+      "children": []
+     },
+     {
+      "id": "eng.tfi.distributor",
+      "label": "TFI distributor",
+      "material": "aluminum_cast",
+      "children": []
+     },
+     {
+      "id": "eng.tfi.spout",
+      "label": "SPOUT connector C170",
+      "material": "plastic_black",
+      "children": [],
+      "kind": "connector"
+     },
+     {
+      "id": "eng.tfi.coil_plug",
+      "label": "Coil connector",
+      "material": "plastic_black",
+      "children": [],
+      "kind": "connector"
+     },
+     {
+      "id": "eng.tfi.coil",
+      "label": "Ignition coil, TFI",
+      "material": "plastic_black",
+      "children": [],
+      "kind": "unit"
+     },
+     {
+      "id": "eng.tfi.coil_bracket",
+      "label": "Coil bracket",
+      "material": "steel_stamped",
+      "children": []
+     },
+     {
+      "id": "eng.tfi.w20",
+      "label": "Module run power wire (circuit 20)",
+      "material": "rubber_black",
+      "children": [],
+      "kind": "wire",
+      "wire": "elec.tfi.w20"
+     },
+     {
+      "id": "eng.tfi.w20_coil",
+      "label": "Coil feed wire (circuit 20)",
+      "material": "rubber_black",
+      "children": [],
+      "kind": "wire",
+      "wire": "elec.tfi.w20_coil"
+     },
+     {
+      "id": "eng.tfi.w32",
+      "label": "Module start wire (circuit 32)",
+      "material": "rubber_black",
+      "children": [],
+      "kind": "wire",
+      "wire": "elec.tfi.w32"
+     },
+     {
+      "id": "eng.tfi.w11",
+      "label": "Coil switching wire (circuit 11)",
+      "material": "rubber_black",
+      "children": [],
+      "kind": "wire",
+      "wire": "elec.tfi.w11"
+     },
+     {
+      "id": "eng.tfi.w57",
+      "label": "Ignition ground wire (circuit 57)",
+      "material": "rubber_black",
+      "children": [],
+      "kind": "wire",
+      "wire": "elec.tfi.w57"
+     },
+     {
+      "id": "eng.tfi.w324",
+      "label": "SPOUT wire (circuit 324)",
+      "material": "rubber_black",
+      "children": [],
+      "kind": "wire",
+      "wire": "elec.tfi.w324"
+     },
+     {
+      "id": "eng.tfi.w349",
+      "label": "PIP wire (circuit 349)",
+      "material": "rubber_black",
+      "children": [],
+      "kind": "wire",
+      "wire": "elec.tfi.w349"
+     }
+    ],
+    "asset": "ford_1986_stock_options"
+   }
+  },
+  {
+   "under": "eng",
+   "node": {
+    "id": "eng.smog",
+    "label": "Thermactor air pump and plumbing",
+    "material": null,
+    "children": [
+     {
+      "id": "eng.smog.belt",
+      "label": "Air pump belt, 1/2 x 38-1/8 in",
+      "material": "rubber_black",
+      "children": []
+     },
+     {
+      "id": "eng.smog.pulley",
+      "label": "Air pump pulley",
+      "material": "steel_stamped",
+      "children": []
+     },
+     {
+      "id": "eng.smog.hose_pump",
+      "label": "Hose, pump to air valve",
+      "material": "rubber_black",
+      "children": [],
+      "kind": "hose"
+     },
+     {
+      "id": "eng.smog.hose_upper",
+      "label": "Hose, air valve to upper check valve",
+      "material": "rubber_black",
+      "children": [],
+      "kind": "hose"
+     },
+     {
+      "id": "eng.smog.hose_lower",
+      "label": "Hose, air valve to lower check valve",
+      "material": "rubber_black",
+      "children": [],
+      "kind": "hose"
+     },
+     {
+      "id": "eng.smog.check_upper",
+      "label": "Upper check valve",
+      "material": "steel_machined",
+      "children": [],
+      "threaded": true
+     },
+     {
+      "id": "eng.smog.check_lower",
+      "label": "Lower check valve and pipe",
+      "material": "steel_machined",
+      "children": [],
+      "threaded": true
+     },
+     {
+      "id": "eng.smog.valve",
+      "label": "Air control valve",
+      "material": "aluminum_cast",
+      "children": [],
+      "kind": "unit"
+     },
+     {
+      "id": "eng.smog.valve_bracket",
+      "label": "Air valve bracket",
+      "material": "steel_stamped",
+      "children": []
+     },
+     {
+      "id": "eng.smog.arm",
+      "label": "Air pump adjusting arm",
+      "material": "steel_stamped",
+      "children": []
+     },
+     {
+      "id": "eng.smog.pump",
+      "label": "Thermactor air pump",
+      "material": "aluminum_cast",
+      "children": [],
+      "kind": "unit"
+     },
+     {
+      "id": "eng.smog.bracket",
+      "label": "Air pump bracket",
+      "material": "steel_stamped",
+      "children": []
+     }
+    ],
+    "asset": "ford_1986_stock_options"
+   }
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "eng.tfi.module.screw",
+   "label": "TFI module screws",
+   "section": "Factory equipment the build replaces > Fasteners",
+   "qty": 2,
+   "size": "Not published",
+   "torque": "9–35 in-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S206"
+   ],
+   "torqueRange": {
+    "min": 9,
+    "max": 35,
+    "unit": "in-lb"
+   },
+   "notes": "Coat the module's metal base with silicone grease."
+  },
+  {
+   "id": "eng.tfi.coil_bracket.bolt",
+   "label": "Coil bracket bolts",
+   "section": "Factory equipment the build replaces > Fasteners",
+   "qty": null,
+   "size": "Not published",
+   "torque": "Standard Grade 5/8 fastener torque by diameter",
+   "torqueStandard": true,
+   "order": "any",
+   "conf": "U",
+   "src": []
+  },
+  {
+   "id": "eng.smog.pump.pivot_bolt",
+   "label": "Air pump pivot bolt",
+   "section": "Factory equipment the build replaces > Fasteners",
+   "qty": 1,
+   "size": "Not published",
+   "torque": "30–35 ft-lb",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "A",
+   "src": [
+    "S206",
+    "S230"
+   ],
+   "torqueRange": {
+    "min": 30,
+    "max": 35,
+    "unit": "ft-lb"
+   },
+   "notes": "One drawn, with a spacer."
+  },
+  {
+   "id": "eng.smog.arm.bolt",
+   "label": "Adjusting arm bolts",
+   "section": "Factory equipment the build replaces > Fasteners",
+   "qty": 2,
+   "size": "Not published",
+   "torque": "22–32 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "A",
+   "src": [
+    "S206",
+    "S230"
+   ],
+   "torqueRange": {
+    "min": 22,
+    "max": 32,
+    "unit": "ft-lb"
+   },
+   "notes": "Count read off the drawing: arm to pump, arm to bracket."
+  },
+  {
+   "id": "eng.smog.bracket.bolt",
+   "label": "Air pump bracket to block bolts",
+   "section": "Factory equipment the build replaces > Fasteners",
+   "qty": 3,
+   "size": "3/8-16 × 1-3/4 in (2); the third not published",
+   "torque": "22–32 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S206",
+    "S210",
+    "S230"
+   ],
+   "torqueRange": {
+    "min": 22,
+    "max": 32,
+    "unit": "ft-lb"
+   },
+   "notes": "Count read off the drawing."
+  },
+  {
+   "id": "eng.smog.pulley.bolt",
+   "label": "Air pump pulley bolts",
+   "section": "Factory equipment the build replaces > Fasteners",
+   "qty": null,
+   "size": "Not published",
+   "torque": "150–220 in-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "A",
+   "src": [
+    "S206"
+   ],
+   "torqueRange": {
+    "min": 150,
+    "max": 220,
+    "unit": "in-lb"
+   }
+  },
+  {
+   "id": "eng.smog.valve.bolt",
+   "label": "Air valve to bracket bolts",
+   "section": "Factory equipment the build replaces > Fasteners",
+   "qty": 3,
+   "size": "Not published",
+   "torque": "Standard Grade 5/8 fastener torque by diameter",
+   "torqueStandard": true,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S230"
+   ],
+   "notes": "Count read off the drawing."
+  },
+  {
+   "id": "eng.smog.valve_bracket.bolt",
+   "label": "Air valve bracket bolt",
+   "section": "Factory equipment the build replaces > Fasteners",
+   "qty": 1,
+   "size": "3/8-16 × 1-3/4 in",
+   "torque": "Standard Grade 5/8 fastener torque by diameter",
+   "torqueStandard": true,
+   "order": "single",
+   "conf": "B",
+   "src": [
+    "S210",
+    "S230"
+   ],
+   "notes": "Count read off the drawing."
+  },
+  {
+   "id": "eng.carb.feedback.solenoid.screw",
+   "label": "Feedback solenoid screws",
+   "section": "Factory equipment the build replaces > Fasteners",
+   "qty": null,
+   "size": "Not published",
+   "torque": "45–50 in-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "A",
+   "src": [
+    "S301"
+   ],
+   "torqueRange": {
+    "min": 45,
+    "max": 50,
+    "unit": "in-lb"
+   }
+  },
+  {
+   "id": "eng.carb.feedback.tps.screw",
+   "label": "Throttle position sensor screws",
+   "section": "Factory equipment the build replaces > Fasteners",
+   "qty": null,
+   "size": "Not published",
+   "torque": "11–16 in-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "A",
+   "src": [
+    "S301"
+   ],
+   "torqueRange": {
+    "min": 11,
+    "max": 16,
+    "unit": "in-lb"
+   }
+  },
+  {
+   "id": "eng.carb.feedback.isc.screw",
+   "label": "Idle speed motor screws",
+   "section": "Factory equipment the build replaces > Fasteners",
+   "qty": null,
+   "size": "Not published",
+   "torque": "32–40 in-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "A",
+   "src": [
+    "S301"
+   ],
+   "torqueRange": {
+    "min": 32,
+    "max": 40,
+    "unit": "in-lb"
+   }
+  }
+ ],
+ "torqueSpecs": {
+  "threadedParts": [
+   {
+    "id": "eng.smog.check_upper",
+    "section": "Factory equipment the build replaces > Fasteners",
+    "size": "Not published",
+    "torque": "16–19 ft-lb",
+    "torqueStandard": false,
+    "conf": "A",
+    "src": [
+     "S206"
+    ],
+    "torqueRange": {
+     "min": 16,
+     "max": 19,
+     "unit": "ft-lb"
+    },
+    "notes": "Check valve to air manifold; whether the lower one takes the same figure is not stated."
+   },
+   {
+    "id": "eng.smog.check_lower",
+    "section": "Factory equipment the build replaces > Fasteners",
+    "size": "Not published",
+    "torque": "16–19 ft-lb",
+    "torqueStandard": false,
+    "conf": "A",
+    "src": [
+     "S206"
+    ],
+    "torqueRange": {
+     "min": 16,
+     "max": 19,
+     "unit": "ft-lb"
+    },
+    "notes": "Check valve to air manifold; whether the lower one takes the same figure is not stated."
+   }
+  ],
+  "sequences": {}
+ },
+ "wiringCircuits": {
+  "wires": [],
+  "connectors": [],
+  "modulePinout": []
+ },
+ "vacuumLines": [],
+ "serviceJobs": [
+  {
+   "id": "timing_cover",
+   "title": "Timing cover and front seal",
+   "search": [
+    "timing cover",
+    "front cover",
+    "front main seal",
+    "crankshaft seal",
+    "timing cover gasket",
+    "harmonic balancer",
+    "damper"
+   ],
+   "src": [
+    "S201",
+    "S206"
+   ],
+   "basis": "Engine long block > Procedures > Timing cover",
+   "section": "Service jobs > Jobs: engine",
+   "steps": [
+    {
+     "action": "note",
+     "ids": [],
+     "text": "Drain the coolant.",
+     "install": "Refill with 13 qt of coolant."
+    },
+    {
+     "action": "after",
+     "ids": [
+      "radiator"
+     ],
+     "text": "radiator"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.smog.belt",
+      "eng.ps.belt",
+      "eng.alt.belt"
+     ],
+     "text": "belts"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.cool.pulley.bolt",
+      "eng.cool.fan",
+      "eng.cool.fan_clutch",
+      "eng.cool.pulley"
+     ],
+     "text": "fan and pulley"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.front.pulley.bolt",
+      "eng.front.pulley"
+     ],
+     "text": "crankshaft pulley"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.front.damper.bolt",
+      "eng.front.damper"
+     ],
+     "text": "damper"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.front.cover.bolt",
+      "eng.front.cover"
+     ],
+     "text": "timing cover",
+     "install": "Centre it. Tighten the front oil pan screws before the cover bolts."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.front.cover_gasket"
+     ],
+     "text": "gasket"
+    }
+   ],
+   "order": 13
+  },
+  {
+   "id": "crankshaft",
+   "title": "Crankshaft, engine out",
+   "search": [
+    "crankshaft",
+    "crank",
+    "main bearings",
+    "engine rebuild",
+    "short block"
+   ],
+   "src": [
+    "S201"
+   ],
+   "basis": "Engine long block > Procedures > Crankshaft",
+   "section": "Service jobs > Jobs: engine",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "eng.smog.belt",
+      "eng.ps.belt",
+      "eng.alt.belt"
+     ],
+     "text": "belts"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.front.pulley.bolt",
+      "eng.front.pulley",
+      "eng.front.damper.bolt",
+      "eng.front.damper"
+     ],
+     "text": "pulley and damper"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.front.cover.bolt",
+      "eng.front.cover",
+      "eng.front.cover_gasket"
+     ],
+     "text": "timing cover"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.front.slinger",
+      "eng.front.crank_gear"
+     ],
+     "text": "crankshaft gear",
+     "install": "Line up the timing marks."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.rot.flywheel.bolt",
+      "eng.rot.flywheel"
+     ],
+     "text": "flywheel"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.rot.rear_plate.bolt",
+      "eng.rot.rear_plate"
+     ],
+     "text": "rear plate"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.oil.pan.screw"
+     ],
+     "text": "oil pan screws"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.oil.pickup.screw",
+      "eng.oil.pickup.nut",
+      "eng.oil.pan"
+     ],
+     "text": "oil pan"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.oil.pump.bolt",
+      "eng.oil.pump"
+     ],
+     "text": "oil pump"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.rot.cyl_1.rod_cap.nut",
+      "eng.rot.cyl_2.rod_cap.nut",
+      "eng.rot.cyl_3.rod_cap.nut",
+      "eng.rot.cyl_4.rod_cap.nut",
+      "eng.rot.cyl_5.rod_cap.nut",
+      "eng.rot.cyl_6.rod_cap.nut",
+      "eng.rot.cyl_1.rod_cap",
+      "eng.rot.cyl_2.rod_cap",
+      "eng.rot.cyl_3.rod_cap",
+      "eng.rot.cyl_4.rod_cap",
+      "eng.rot.cyl_5.rod_cap",
+      "eng.rot.cyl_6.rod_cap"
+     ],
+     "text": "rod caps, kept with their rods"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.rot.main_cap_1.bolt",
+      "eng.rot.main_cap_2.bolt",
+      "eng.rot.main_cap_3.bolt",
+      "eng.rot.main_cap_4.bolt",
+      "eng.rot.main_cap_5.bolt",
+      "eng.rot.main_cap_6.bolt",
+      "eng.rot.main_cap_7.bolt",
+      "eng.rot.main_cap_1",
+      "eng.rot.main_cap_2",
+      "eng.rot.main_cap_3",
+      "eng.rot.main_cap_4",
+      "eng.rot.main_cap_5",
+      "eng.rot.main_cap_6",
+      "eng.rot.main_cap_7"
+     ],
+     "text": "main caps, kept in order"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.rot.rear_seal",
+      "eng.rot.pilot_bearing",
+      "eng.rot.crankshaft"
+     ],
+     "text": "crankshaft"
+    }
+   ],
+   "bench": "eng",
+   "order": 24
+  },
+  {
+   "id": "drive_belts",
+   "title": "Drive belts",
+   "search": [
+    "belts",
+    "fan belt",
+    "alternator belt",
+    "power steering belt",
+    "squealing belt",
+    "drive belt"
+   ],
+   "src": [
+    "S201",
+    "S206"
+   ],
+   "basis": "Engine long block > Procedures > Timing cover",
+   "section": "Service jobs > Jobs: cooling and belts",
+   "steps": [
+    {
+     "action": "note",
+     "ids": [],
+     "text": "Loosen the alternator and power steering pump.",
+     "install": "Tension both belts. Do not pry on the pump's reservoir."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.smog.belt"
+     ],
+     "text": "air pump belt"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.ps.belt"
+     ],
+     "text": "power steering belt"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.alt.belt"
+     ],
+     "text": "alternator belt"
+    }
+   ],
+   "order": 31
+  },
+  {
+   "id": "tfi_module",
+   "title": "TFI-IV ignition module",
+   "search": [
+    "tfi module",
+    "ignition module",
+    "no spark",
+    "hot stall"
+   ],
+   "src": [
+    "S206"
+   ],
+   "basis": "Factory equipment the build replaces",
+   "section": "Service jobs > Jobs: electrical",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "eng.tfi.module_plug"
+     ],
+     "text": "module connector"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.tfi.module.screw",
+      "eng.tfi.module"
+     ],
+     "text": "module",
+     "install": "Silicone grease on the module's metal base."
+    }
+   ],
+   "build": [
+    "-duraspark2"
+   ],
+   "order": 113
+  },
+  {
+   "id": "air_pump",
+   "title": "Thermactor air pump",
+   "search": [
+    "air pump",
+    "smog pump",
+    "thermactor",
+    "air pump belt"
+   ],
+   "src": [
+    "S206",
+    "S230"
+   ],
+   "basis": "Factory equipment the build replaces (no printed procedure)",
+   "section": "Service jobs > Jobs: electrical",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "eng.smog.belt"
+     ],
+     "text": "belt"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.smog.hose_pump"
+     ],
+     "text": "hose"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.smog.arm.bolt",
+      "eng.smog.arm"
+     ],
+     "text": "adjusting arm"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.smog.pump.pivot_bolt",
+      "eng.smog.pump"
+     ],
+     "text": "air pump"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "eng.smog.bracket.bolt",
+      "eng.smog.bracket"
+     ],
+     "text": "bracket"
+    }
+   ],
+   "build": [
+    "-air_delete"
+   ],
+   "order": 114
+  }
+ ],
+ "blockers": {
+  "eng.tfi.module": {
+   "first": [
+    "eng.tfi.module_plug"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Unplugged first",
+   "conf": "B",
+   "src": [
+    "S206"
+   ]
+  },
+  "eng.tfi.stator": {
+   "first": [
+    "eng.ign.rotor",
+    "eng.tfi.module"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Inside the bowl, under the rotor; the module plugs into it",
+   "conf": "B",
+   "src": [
+    "S206"
+   ]
+  },
+  "eng.tfi.distributor": {
+   "first": [
+    "eng.ign.cap",
+    "eng.ign.dist_clamp",
+    "eng.tfi.module_plug"
+   ],
+   "truck": [],
+   "carries": [
+    "eng.ign.rotor",
+    "eng.ign.cap_adapter",
+    "eng.ign.dist_o_ring",
+    "eng.tfi.module",
+    "eng.tfi.stator"
+   ],
+   "why": "The cap, plug and hold-down clamp off; the module and stator come out with it",
+   "conf": "B",
+   "src": [
+    "S206"
+   ]
+  },
+  "eng.tfi.coil": {
+   "first": [
+    "eng.tfi.coil_plug",
+    "eng.ign.coil_wire"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Unplugged first",
+   "conf": "C",
+   "src": [
+    "S426"
+   ]
+  },
+  "eng.smog.pulley": {
+   "first": [
+    "eng.smog.belt"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "The belt runs on it",
+   "conf": "C",
+   "src": [
+    "S230"
+   ]
+  },
+  "eng.smog.pump": {
+   "first": [
+    "eng.smog.belt",
+    "eng.smog.hose_pump",
+    "eng.smog.arm"
+   ],
+   "truck": [],
+   "carries": [
+    "eng.smog.pulley"
+   ],
+   "why": "Belt, hose and adjusting arm off, then the pivot bolt",
+   "conf": "C",
+   "src": [
+    "S230"
+   ]
+  },
+  "eng.smog.bracket": {
+   "first": [
+    "eng.smog.pump"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "The pump hangs on it",
+   "conf": "C",
+   "src": [
+    "S230"
+   ]
+  },
+  "eng.smog.valve": {
+   "first": [
+    "eng.smog.hose_pump",
+    "eng.smog.hose_upper",
+    "eng.smog.hose_lower"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Its hoses off first",
+   "conf": "C",
+   "src": [
+    "S230"
+   ]
+  },
+  "eng.smog.valve_bracket": {
+   "first": [
+    "eng.smog.valve"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "The valve is bolted to it",
+   "conf": "C",
+   "src": [
+    "S230"
+   ]
+  },
+  "eng.smog.check_upper": {
+   "first": [
+    "eng.smog.hose_upper"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Its hose off first",
+   "conf": "C",
+   "src": [
+    "S230"
+   ]
+  },
+  "eng.smog.check_lower": {
+   "first": [
+    "eng.smog.hose_lower"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Its hose off first",
+   "conf": "C",
+   "src": [
+    "S230"
+   ]
+  }
+ },
+ "dimensions": [],
+ "supplies": [
+  {
+   "id": "grease_module",
+   "when": [
+    "eng.tfi.module"
+   ],
+   "kind": "sealant",
+   "item": "Silicone grease, module base",
+   "conf": "B",
+   "src": [
+    "S206"
+   ]
+  }
+ ]
+}

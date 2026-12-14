@@ -1,0 +1,515 @@
+{
+  "asset": "bw1345_tcase",
+  "blender": "4.2.23 LTS",
+  "units": "metres",
+  "axes": "glTF: +Y up, +Z vehicle front, +X vehicle left (driver side)",
+  "totals": {
+    "nodes": 56,
+    "meshNodes": 55,
+    "uniqueMeshes": 34,
+    "trianglesDrawn": 48971,
+    "materials": 9
+  },
+  "nodes": [
+    {
+      "id": "tcase",
+      "kind": "assembly",
+      "label": "BorgWarner 1345 transfer case",
+      "parent": null
+    },
+    {
+      "id": "tcase.adapter_gasket",
+      "kind": "gasket",
+      "label": "Transmission adapter gasket",
+      "parent": "tcase",
+      "mesh": "tcase_adapter_gasket",
+      "tris": 680
+    },
+    {
+      "id": "tcase.breather",
+      "kind": "part",
+      "label": "Breather barb",
+      "parent": "tcase",
+      "threaded": true,
+      "mesh": "tcase_breather",
+      "tris": 340
+    },
+    {
+      "id": "tcase.case",
+      "kind": "part",
+      "label": "Transfer case (front half)",
+      "parent": "tcase",
+      "mesh": "tcase_case",
+      "tris": 7107
+    },
+    {
+      "id": "tcase.case.adapter_bolt.01",
+      "kind": "fastener",
+      "label": "Adapter to transfer case bolt 1",
+      "parent": "tcase.case",
+      "group": "tcase.case.adapter_bolt",
+      "seq": 1,
+      "mesh": "hex_bolt_3-8x1.25_af0.562_steel_black_oxide",
+      "tris": 280
+    },
+    {
+      "id": "tcase.case.adapter_bolt.02",
+      "kind": "fastener",
+      "label": "Adapter to transfer case bolt 2",
+      "parent": "tcase.case",
+      "group": "tcase.case.adapter_bolt",
+      "seq": 2,
+      "mesh": "hex_bolt_3-8x1.25_af0.562_steel_black_oxide",
+      "tris": 280
+    },
+    {
+      "id": "tcase.case.adapter_bolt.03",
+      "kind": "fastener",
+      "label": "Adapter to transfer case bolt 3",
+      "parent": "tcase.case",
+      "group": "tcase.case.adapter_bolt",
+      "seq": 3,
+      "mesh": "hex_bolt_3-8x1.25_af0.562_steel_black_oxide",
+      "tris": 280
+    },
+    {
+      "id": "tcase.case.adapter_bolt.04",
+      "kind": "fastener",
+      "label": "Adapter to transfer case bolt 4",
+      "parent": "tcase.case",
+      "group": "tcase.case.adapter_bolt",
+      "seq": 4,
+      "mesh": "hex_bolt_3-8x1.25_af0.562_steel_black_oxide",
+      "tris": 280
+    },
+    {
+      "id": "tcase.case.adapter_bolt.05",
+      "kind": "fastener",
+      "label": "Adapter to transfer case bolt 5",
+      "parent": "tcase.case",
+      "group": "tcase.case.adapter_bolt",
+      "seq": 5,
+      "mesh": "hex_bolt_3-8x1.25_af0.562_steel_black_oxide",
+      "tris": 280
+    },
+    {
+      "id": "tcase.case.adapter_bolt.06",
+      "kind": "fastener",
+      "label": "Adapter to transfer case bolt 6",
+      "parent": "tcase.case",
+      "group": "tcase.case.adapter_bolt",
+      "seq": 6,
+      "mesh": "hex_bolt_3-8x1.25_af0.562_steel_black_oxide",
+      "tris": 280
+    },
+    {
+      "id": "tcase.chain",
+      "kind": "part",
+      "label": "Drive chain",
+      "parent": "tcase",
+      "mesh": "tcase_chain",
+      "tris": 1344
+    },
+    {
+      "id": "tcase.cover",
+      "kind": "part",
+      "label": "Case cover (rear half)",
+      "parent": "tcase",
+      "mesh": "tcase_cover",
+      "tris": 7072
+    },
+    {
+      "id": "tcase.cover.bolt.01",
+      "kind": "fastener",
+      "label": "Case cover bolt 1",
+      "parent": "tcase.cover",
+      "group": "tcase.cover.bolt",
+      "seq": 1,
+      "mesh": "bolt_flange_3-8x1.25_af0.562_steel_black_oxide",
+      "tris": 448
+    },
+    {
+      "id": "tcase.cover.bolt.02",
+      "kind": "fastener",
+      "label": "Case cover bolt 2",
+      "parent": "tcase.cover",
+      "group": "tcase.cover.bolt",
+      "seq": 2,
+      "mesh": "bolt_flange_3-8x1.25_af0.562_steel_black_oxide",
+      "tris": 448
+    },
+    {
+      "id": "tcase.cover.bolt.03",
+      "kind": "fastener",
+      "label": "Case cover bolt 3",
+      "parent": "tcase.cover",
+      "group": "tcase.cover.bolt",
+      "seq": 3,
+      "mesh": "bolt_flange_3-8x1.25_af0.562_steel_black_oxide",
+      "tris": 448
+    },
+    {
+      "id": "tcase.cover.bolt.04",
+      "kind": "fastener",
+      "label": "Case cover bolt 4",
+      "parent": "tcase.cover",
+      "group": "tcase.cover.bolt",
+      "seq": 4,
+      "mesh": "bolt_flange_3-8x1.25_af0.562_steel_black_oxide",
+      "tris": 448
+    },
+    {
+      "id": "tcase.cover.bolt.05",
+      "kind": "fastener",
+      "label": "Case cover bolt 5",
+      "parent": "tcase.cover",
+      "group": "tcase.cover.bolt",
+      "seq": 5,
+      "mesh": "bolt_flange_3-8x1.25_af0.562_steel_black_oxide",
+      "tris": 448
+    },
+    {
+      "id": "tcase.cover.bolt.06",
+      "kind": "fastener",
+      "label": "Case cover bolt 6",
+      "parent": "tcase.cover",
+      "group": "tcase.cover.bolt",
+      "seq": 6,
+      "mesh": "bolt_flange_3-8x1.25_af0.562_steel_black_oxide",
+      "tris": 448
+    },
+    {
+      "id": "tcase.cover.bolt.07",
+      "kind": "fastener",
+      "label": "Case cover bolt 7",
+      "parent": "tcase.cover",
+      "group": "tcase.cover.bolt",
+      "seq": 7,
+      "mesh": "bolt_flange_3-8x1.25_af0.562_steel_black_oxide",
+      "tris": 448
+    },
+    {
+      "id": "tcase.cover.bolt.08",
+      "kind": "fastener",
+      "label": "Case cover bolt 8",
+      "parent": "tcase.cover",
+      "group": "tcase.cover.bolt",
+      "seq": 8,
+      "mesh": "bolt_flange_3-8x1.25_af0.562_steel_black_oxide",
+      "tris": 448
+    },
+    {
+      "id": "tcase.cover.bolt.09",
+      "kind": "fastener",
+      "label": "Case cover bolt 9",
+      "parent": "tcase.cover",
+      "group": "tcase.cover.bolt",
+      "seq": 9,
+      "mesh": "bolt_flange_3-8x1.25_af0.562_steel_black_oxide",
+      "tris": 448
+    },
+    {
+      "id": "tcase.cover.bolt.10",
+      "kind": "fastener",
+      "label": "Case cover bolt 10",
+      "parent": "tcase.cover",
+      "group": "tcase.cover.bolt",
+      "seq": 10,
+      "mesh": "bolt_flange_3-8x1.25_af0.562_steel_black_oxide",
+      "tris": 448
+    },
+    {
+      "id": "tcase.cover.bolt.11",
+      "kind": "fastener",
+      "label": "Case cover bolt 11",
+      "parent": "tcase.cover",
+      "group": "tcase.cover.bolt",
+      "seq": 11,
+      "mesh": "bolt_flange_3-8x1.25_af0.562_steel_black_oxide",
+      "tris": 448
+    },
+    {
+      "id": "tcase.cover.bolt.12",
+      "kind": "fastener",
+      "label": "Case cover bolt 12",
+      "parent": "tcase.cover",
+      "group": "tcase.cover.bolt",
+      "seq": 12,
+      "mesh": "bolt_flange_3-8x1.25_af0.562_steel_black_oxide",
+      "tris": 448
+    },
+    {
+      "id": "tcase.drain_plug",
+      "kind": "part",
+      "label": "Drain plug",
+      "parent": "tcase",
+      "threaded": true,
+      "mesh": "tcase_pipe_plug",
+      "tris": 324
+    },
+    {
+      "id": "tcase.drive_sprocket",
+      "kind": "part",
+      "label": "Drive sprocket",
+      "parent": "tcase",
+      "mesh": "tcase_drive_sprocket",
+      "tris": 1928
+    },
+    {
+      "id": "tcase.driven_sprocket",
+      "kind": "part",
+      "label": "Driven sprocket",
+      "parent": "tcase",
+      "mesh": "tcase_driven_sprocket",
+      "tris": 1336
+    },
+    {
+      "id": "tcase.front_yoke",
+      "kind": "part",
+      "label": "Front output yoke",
+      "parent": "tcase",
+      "mesh": "tcase_front_yoke",
+      "tris": 516
+    },
+    {
+      "id": "tcase.front_yoke.nut.01",
+      "kind": "fastener",
+      "label": "Front output yoke nut 1",
+      "parent": "tcase.front_yoke",
+      "group": "tcase.front_yoke.nut",
+      "seq": 1,
+      "mesh": "nut_washer_3-4_af1.125_steel_black_oxide",
+      "tris": 368
+    },
+    {
+      "id": "tcase.input_shaft",
+      "kind": "part",
+      "label": "Input shaft",
+      "parent": "tcase",
+      "mesh": "tcase_input_shaft",
+      "tris": 2728
+    },
+    {
+      "id": "tcase.level_plug",
+      "kind": "part",
+      "label": "Fluid level plug",
+      "parent": "tcase",
+      "threaded": true,
+      "mesh": "tcase_pipe_plug",
+      "tris": 324
+    },
+    {
+      "id": "tcase.lockup_collar",
+      "kind": "part",
+      "label": "Lockup shift collar and spring",
+      "parent": "tcase",
+      "mesh": "tcase_lockup_collar",
+      "tris": 1224
+    },
+    {
+      "id": "tcase.lockup_fork",
+      "kind": "part",
+      "label": "Lockup fork",
+      "parent": "tcase",
+      "mesh": "tcase_lockup_fork",
+      "tris": 576
+    },
+    {
+      "id": "tcase.lockup_hub",
+      "kind": "part",
+      "label": "Lockup shift hub",
+      "parent": "tcase",
+      "mesh": "tcase_lockup_hub",
+      "tris": 864
+    },
+    {
+      "id": "tcase.lower_output",
+      "kind": "part",
+      "label": "Lower (front) output shaft",
+      "parent": "tcase",
+      "mesh": "tcase_lower_output",
+      "tris": 1192
+    },
+    {
+      "id": "tcase.magnet",
+      "kind": "part",
+      "label": "Chip magnet",
+      "parent": "tcase",
+      "mesh": "tcase_magnet",
+      "tris": 44
+    },
+    {
+      "id": "tcase.oil_filter",
+      "kind": "part",
+      "label": "Pump filter and hose",
+      "parent": "tcase",
+      "mesh": "tcase_oil_filter",
+      "tris": 648
+    },
+    {
+      "id": "tcase.oil_pump",
+      "kind": "part",
+      "label": "Oil pump",
+      "parent": "tcase",
+      "mesh": "tcase_oil_pump",
+      "tris": 1010
+    },
+    {
+      "id": "tcase.oil_pump.screw.01",
+      "kind": "fastener",
+      "label": "Oil pump screw 1",
+      "parent": "tcase.oil_pump",
+      "group": "tcase.oil_pump.screw",
+      "seq": 1,
+      "mesh": "hex_bolt_1-4x0.75_af0.438_steel_black_oxide",
+      "tris": 216
+    },
+    {
+      "id": "tcase.oil_pump.screw.02",
+      "kind": "fastener",
+      "label": "Oil pump screw 2",
+      "parent": "tcase.oil_pump",
+      "group": "tcase.oil_pump.screw",
+      "seq": 2,
+      "mesh": "hex_bolt_1-4x0.75_af0.438_steel_black_oxide",
+      "tris": 216
+    },
+    {
+      "id": "tcase.oil_pump.screw.03",
+      "kind": "fastener",
+      "label": "Oil pump screw 3",
+      "parent": "tcase.oil_pump",
+      "group": "tcase.oil_pump.screw",
+      "seq": 3,
+      "mesh": "hex_bolt_1-4x0.75_af0.438_steel_black_oxide",
+      "tris": 216
+    },
+    {
+      "id": "tcase.oil_pump.screw.04",
+      "kind": "fastener",
+      "label": "Oil pump screw 4",
+      "parent": "tcase.oil_pump",
+      "group": "tcase.oil_pump.screw",
+      "seq": 4,
+      "mesh": "hex_bolt_1-4x0.75_af0.438_steel_black_oxide",
+      "tris": 216
+    },
+    {
+      "id": "tcase.planetary",
+      "kind": "part",
+      "label": "Planetary reduction set and ring gear",
+      "parent": "tcase",
+      "mesh": "tcase_planetary",
+      "tris": 4080
+    },
+    {
+      "id": "tcase.rear_yoke",
+      "kind": "part",
+      "label": "Rear output yoke",
+      "parent": "tcase",
+      "mesh": "tcase_rear_yoke",
+      "tris": 516
+    },
+    {
+      "id": "tcase.rear_yoke.nut.01",
+      "kind": "fastener",
+      "label": "Rear output yoke nut 1",
+      "parent": "tcase.rear_yoke",
+      "group": "tcase.rear_yoke.nut",
+      "seq": 1,
+      "mesh": "nut_washer_3-4_af1.125_steel_black_oxide",
+      "tris": 368
+    },
+    {
+      "id": "tcase.reduction_fork",
+      "kind": "part",
+      "label": "Reduction shift fork",
+      "parent": "tcase",
+      "mesh": "tcase_reduction_fork",
+      "tris": 578
+    },
+    {
+      "id": "tcase.retainer_plate",
+      "kind": "part",
+      "label": "Bearing retainer plate",
+      "parent": "tcase",
+      "mesh": "tcase_retainer_plate",
+      "tris": 464
+    },
+    {
+      "id": "tcase.shift_cam",
+      "kind": "part",
+      "label": "Shift cam and lever shaft",
+      "parent": "tcase",
+      "mesh": "tcase_shift_cam",
+      "tris": 172
+    },
+    {
+      "id": "tcase.shift_cam.setscrew.01",
+      "kind": "fastener",
+      "label": "Shift cam setscrew 1",
+      "parent": "tcase.shift_cam",
+      "group": "tcase.shift_cam.setscrew",
+      "seq": 1,
+      "mesh": "tcase_setscrew",
+      "tris": 120
+    },
+    {
+      "id": "tcase.shift_lever",
+      "kind": "part",
+      "label": "Floor shift lever and knob",
+      "parent": "tcase",
+      "mesh": "tcase_shift_lever",
+      "tris": 820
+    },
+    {
+      "id": "tcase.shift_link",
+      "kind": "part",
+      "label": "Shift link",
+      "parent": "tcase",
+      "mesh": "tcase_shift_link",
+      "tris": 236
+    },
+    {
+      "id": "tcase.shift_rail",
+      "kind": "part",
+      "label": "Lockup rail",
+      "parent": "tcase",
+      "mesh": "tcase_shift_rail",
+      "tris": 124
+    },
+    {
+      "id": "tcase.skid_plate",
+      "kind": "part",
+      "label": "Transfer case skid plate (optional equipment)",
+      "parent": "tcase",
+      "mesh": "tcase_skid_plate",
+      "tris": 200
+    },
+    {
+      "id": "tcase.speedo_gear",
+      "kind": "part",
+      "label": "Speedometer gear",
+      "parent": "tcase",
+      "mesh": "tcase_speedo_gear",
+      "tris": 524
+    },
+    {
+      "id": "tcase.switch_4wd",
+      "kind": "part",
+      "label": "Four-wheel-drive indicator switch",
+      "parent": "tcase",
+      "threaded": true,
+      "mesh": "tcase_switch_4wd",
+      "tris": 368
+    },
+    {
+      "id": "tcase.upper_output",
+      "kind": "part",
+      "label": "Upper (rear) output shaft",
+      "parent": "tcase",
+      "mesh": "tcase_upper_output",
+      "tris": 2856
+    }
+  ]
+}

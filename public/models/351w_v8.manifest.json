@@ -1,0 +1,3409 @@
+{
+  "asset": "351w_v8",
+  "blender": "4.2.23 LTS",
+  "units": "metres",
+  "axes": "glTF: +Y up, +Z vehicle front, +X vehicle left (driver side)",
+  "totals": {
+    "nodes": 395,
+    "meshNodes": 377,
+    "uniqueMeshes": 94,
+    "trianglesDrawn": 220732,
+    "materials": 16
+  },
+  "nodes": [
+    {
+      "id": "eng",
+      "kind": "assembly",
+      "label": "351W V8 engine",
+      "parent": null
+    },
+    {
+      "id": "eng.block",
+      "kind": "part",
+      "label": "Cylinder block",
+      "parent": "eng",
+      "mesh": "eng_block",
+      "tris": 13294
+    },
+    {
+      "id": "eng.block.drain_plug_lh",
+      "kind": "part",
+      "label": "Left block coolant drain plug",
+      "parent": "eng.block",
+      "threaded": true,
+      "mesh": "block_drain_plug",
+      "tris": 236
+    },
+    {
+      "id": "eng.block.drain_plug_rh",
+      "kind": "part",
+      "label": "Right block coolant drain plug",
+      "parent": "eng.block",
+      "threaded": true,
+      "mesh": "block_drain_plug",
+      "tris": 236
+    },
+    {
+      "id": "eng.block.gallery_plug_1",
+      "kind": "part",
+      "label": "Front oil gallery plug 1",
+      "parent": "eng.block",
+      "threaded": true,
+      "mesh": "gallery_plug",
+      "tris": 76
+    },
+    {
+      "id": "eng.block.gallery_plug_2",
+      "kind": "part",
+      "label": "Front oil gallery plug 2",
+      "parent": "eng.block",
+      "threaded": true,
+      "mesh": "gallery_plug",
+      "tris": 76
+    },
+    {
+      "id": "eng.block.gallery_plug_3",
+      "kind": "part",
+      "label": "Front oil gallery plug 3",
+      "parent": "eng.block",
+      "threaded": true,
+      "mesh": "gallery_plug",
+      "tris": 76
+    },
+    {
+      "id": "eng.cam",
+      "kind": "assembly",
+      "label": "Camshaft",
+      "parent": "eng"
+    },
+    {
+      "id": "eng.cam.bearing.1",
+      "kind": "part",
+      "label": "Camshaft bearing 1",
+      "parent": "eng.cam",
+      "mesh": "cam_bearing",
+      "tris": 256
+    },
+    {
+      "id": "eng.cam.bearing.2",
+      "kind": "part",
+      "label": "Camshaft bearing 2",
+      "parent": "eng.cam",
+      "mesh": "cam_bearing",
+      "tris": 256
+    },
+    {
+      "id": "eng.cam.bearing.3",
+      "kind": "part",
+      "label": "Camshaft bearing 3",
+      "parent": "eng.cam",
+      "mesh": "cam_bearing",
+      "tris": 256
+    },
+    {
+      "id": "eng.cam.bearing.4",
+      "kind": "part",
+      "label": "Camshaft bearing 4",
+      "parent": "eng.cam",
+      "mesh": "cam_bearing",
+      "tris": 256
+    },
+    {
+      "id": "eng.cam.bearing.5",
+      "kind": "part",
+      "label": "Camshaft bearing 5",
+      "parent": "eng.cam",
+      "mesh": "cam_bearing",
+      "tris": 256
+    },
+    {
+      "id": "eng.cam.camshaft",
+      "kind": "part",
+      "label": "Camshaft",
+      "parent": "eng.cam",
+      "mesh": "eng_cam_camshaft",
+      "tris": 5088
+    },
+    {
+      "id": "eng.cam.rear_plug",
+      "kind": "part",
+      "label": "Camshaft rear bearing plug",
+      "parent": "eng.cam",
+      "mesh": "eng_cam_rear_plug",
+      "tris": 320
+    },
+    {
+      "id": "eng.front",
+      "kind": "assembly",
+      "label": "Timing cover, chain and damper",
+      "parent": "eng"
+    },
+    {
+      "id": "eng.front.cam_sprocket",
+      "kind": "part",
+      "label": "Camshaft sprocket (aluminum with nylon teeth)",
+      "parent": "eng.front",
+      "mesh": "eng_front_cam_sprocket",
+      "tris": 1964
+    },
+    {
+      "id": "eng.front.chain",
+      "kind": "part",
+      "label": "Timing chain",
+      "parent": "eng.front",
+      "mesh": "eng_front_chain",
+      "tris": 3132
+    },
+    {
+      "id": "eng.front.cover",
+      "kind": "part",
+      "label": "Timing cover",
+      "parent": "eng.front",
+      "mesh": "eng_front_cover",
+      "tris": 4338
+    },
+    {
+      "id": "eng.front.cover.bolt.01",
+      "kind": "fastener",
+      "label": "Timing cover bolt 1",
+      "parent": "eng.front.cover",
+      "group": "eng.front.cover.bolt",
+      "seq": 1,
+      "mesh": "bolt_washer_5-16x0.875_af0.500_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "eng.front.cover.bolt.02",
+      "kind": "fastener",
+      "label": "Timing cover bolt 2",
+      "parent": "eng.front.cover",
+      "group": "eng.front.cover.bolt",
+      "seq": 2,
+      "mesh": "bolt_washer_5-16x0.875_af0.500_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "eng.front.cover.bolt.03",
+      "kind": "fastener",
+      "label": "Timing cover bolt 3",
+      "parent": "eng.front.cover",
+      "group": "eng.front.cover.bolt",
+      "seq": 3,
+      "mesh": "bolt_washer_5-16x0.875_af0.500_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "eng.front.cover.bolt.04",
+      "kind": "fastener",
+      "label": "Timing cover bolt 4",
+      "parent": "eng.front.cover",
+      "group": "eng.front.cover.bolt",
+      "seq": 4,
+      "mesh": "bolt_washer_5-16x0.875_af0.500_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "eng.front.cover.long_bolt.01",
+      "kind": "fastener",
+      "label": "Timing cover bolt, long 1",
+      "parent": "eng.front.cover",
+      "group": "eng.front.cover.long_bolt",
+      "seq": 1,
+      "mesh": "bolt_washer_5-16x2_af0.500_steel_black_oxide",
+      "tris": 448
+    },
+    {
+      "id": "eng.front.cover.long_bolt.02",
+      "kind": "fastener",
+      "label": "Timing cover bolt, long 2",
+      "parent": "eng.front.cover",
+      "group": "eng.front.cover.long_bolt",
+      "seq": 2,
+      "mesh": "bolt_washer_5-16x2_af0.500_steel_black_oxide",
+      "tris": 448
+    },
+    {
+      "id": "eng.front.cover_gasket",
+      "kind": "gasket",
+      "label": "Timing cover gasket",
+      "parent": "eng.front",
+      "mesh": "eng_front_cover_gasket",
+      "tris": 1812
+    },
+    {
+      "id": "eng.front.crank_key",
+      "kind": "part",
+      "label": "Crankshaft key",
+      "parent": "eng.front",
+      "mesh": "eng_front_crank_key",
+      "tris": 12
+    },
+    {
+      "id": "eng.front.crank_seal",
+      "kind": "part",
+      "label": "Crankshaft front seal",
+      "parent": "eng.front",
+      "mesh": "eng_front_crank_seal",
+      "tris": 504
+    },
+    {
+      "id": "eng.front.crank_sprocket",
+      "kind": "part",
+      "label": "Crankshaft sprocket",
+      "parent": "eng.front",
+      "mesh": "eng_front_crank_sprocket",
+      "tris": 816
+    },
+    {
+      "id": "eng.front.damper",
+      "kind": "part",
+      "label": "Vibration damper",
+      "parent": "eng.front",
+      "mesh": "eng_front_damper",
+      "tris": 1988
+    },
+    {
+      "id": "eng.front.damper.bolt.01",
+      "kind": "fastener",
+      "label": "Damper bolt 1",
+      "parent": "eng.front.damper",
+      "group": "eng.front.damper.bolt",
+      "seq": 1,
+      "mesh": "bolt_washer_5-8x2_af0.938_steel_black_oxide",
+      "tris": 452
+    },
+    {
+      "id": "eng.front.eccentric",
+      "kind": "part",
+      "label": "Fuel pump eccentric",
+      "parent": "eng.front",
+      "mesh": "eng_front_eccentric",
+      "tris": 418
+    },
+    {
+      "id": "eng.front.eccentric.bolt.01",
+      "kind": "fastener",
+      "label": "Cam sprocket and eccentric bolt 1",
+      "parent": "eng.front.eccentric",
+      "group": "eng.front.eccentric.bolt",
+      "seq": 1,
+      "mesh": "hex_bolt_3-8x1.75_af0.562_steel_black_oxide",
+      "tris": 280
+    },
+    {
+      "id": "eng.front.pointer",
+      "kind": "part",
+      "label": "Timing pointer",
+      "parent": "eng.front",
+      "mesh": "eng_front_pointer",
+      "tris": 20
+    },
+    {
+      "id": "eng.front.pointer.screw.01",
+      "kind": "fastener",
+      "label": "Timing pointer screw 1",
+      "parent": "eng.front.pointer",
+      "group": "eng.front.pointer.screw",
+      "seq": 1,
+      "mesh": "hex_bolt_1-4x0.5_af0.438_steel_black_oxide",
+      "tris": 216
+    },
+    {
+      "id": "eng.front.slinger",
+      "kind": "part",
+      "label": "Oil slinger",
+      "parent": "eng.front",
+      "mesh": "eng_front_slinger",
+      "tris": 384
+    },
+    {
+      "id": "eng.front.thrust_plate",
+      "kind": "part",
+      "label": "Camshaft thrust plate",
+      "parent": "eng.front",
+      "mesh": "eng_front_thrust_plate",
+      "tris": 338
+    },
+    {
+      "id": "eng.front.thrust_plate.bolt.01",
+      "kind": "fastener",
+      "label": "Thrust plate bolt 1",
+      "parent": "eng.front.thrust_plate",
+      "group": "eng.front.thrust_plate.bolt",
+      "seq": 1,
+      "mesh": "hex_bolt_1-4x0.75_af0.438_steel_black_oxide",
+      "tris": 216
+    },
+    {
+      "id": "eng.front.thrust_plate.bolt.02",
+      "kind": "fastener",
+      "label": "Thrust plate bolt 2",
+      "parent": "eng.front.thrust_plate",
+      "group": "eng.front.thrust_plate.bolt",
+      "seq": 2,
+      "mesh": "hex_bolt_1-4x0.75_af0.438_steel_black_oxide",
+      "tris": 216
+    },
+    {
+      "id": "eng.head_lh",
+      "kind": "assembly",
+      "label": "Left cylinder head",
+      "parent": "eng"
+    },
+    {
+      "id": "eng.head_lh.casting",
+      "kind": "part",
+      "label": "Left cylinder head",
+      "parent": "eng.head_lh",
+      "mesh": "head_casting",
+      "tris": 9682
+    },
+    {
+      "id": "eng.head_lh.casting.bolt.01",
+      "kind": "fastener",
+      "label": "Left cylinder head bolt 1",
+      "parent": "eng.head_lh.casting",
+      "group": "eng.head_lh.casting.bolt",
+      "seq": 1,
+      "mesh": "hex_bolt_1-2x4.6_af0.750_steel_black_oxide",
+      "tris": 280
+    },
+    {
+      "id": "eng.head_lh.casting.bolt.02",
+      "kind": "fastener",
+      "label": "Left cylinder head bolt 2",
+      "parent": "eng.head_lh.casting",
+      "group": "eng.head_lh.casting.bolt",
+      "seq": 2,
+      "mesh": "hex_bolt_1-2x4.6_af0.750_steel_black_oxide",
+      "tris": 280
+    },
+    {
+      "id": "eng.head_lh.casting.bolt.03",
+      "kind": "fastener",
+      "label": "Left cylinder head bolt 3",
+      "parent": "eng.head_lh.casting",
+      "group": "eng.head_lh.casting.bolt",
+      "seq": 3,
+      "mesh": "hex_bolt_1-2x4.6_af0.750_steel_black_oxide",
+      "tris": 280
+    },
+    {
+      "id": "eng.head_lh.casting.bolt.04",
+      "kind": "fastener",
+      "label": "Left cylinder head bolt 4",
+      "parent": "eng.head_lh.casting",
+      "group": "eng.head_lh.casting.bolt",
+      "seq": 4,
+      "mesh": "hex_bolt_1-2x4.6_af0.750_steel_black_oxide",
+      "tris": 280
+    },
+    {
+      "id": "eng.head_lh.casting.bolt.05",
+      "kind": "fastener",
+      "label": "Left cylinder head bolt 5",
+      "parent": "eng.head_lh.casting",
+      "group": "eng.head_lh.casting.bolt",
+      "seq": 5,
+      "mesh": "hex_bolt_1-2x4.6_af0.750_steel_black_oxide",
+      "tris": 280
+    },
+    {
+      "id": "eng.head_lh.casting.bolt.06",
+      "kind": "fastener",
+      "label": "Left cylinder head bolt 6",
+      "parent": "eng.head_lh.casting",
+      "group": "eng.head_lh.casting.bolt",
+      "seq": 6,
+      "mesh": "hex_bolt_1-2x3.1_af0.750_paint_ford_blue",
+      "tris": 280
+    },
+    {
+      "id": "eng.head_lh.casting.bolt.07",
+      "kind": "fastener",
+      "label": "Left cylinder head bolt 7",
+      "parent": "eng.head_lh.casting",
+      "group": "eng.head_lh.casting.bolt",
+      "seq": 7,
+      "mesh": "hex_bolt_1-2x3.1_af0.750_paint_ford_blue",
+      "tris": 280
+    },
+    {
+      "id": "eng.head_lh.casting.bolt.08",
+      "kind": "fastener",
+      "label": "Left cylinder head bolt 8",
+      "parent": "eng.head_lh.casting",
+      "group": "eng.head_lh.casting.bolt",
+      "seq": 8,
+      "mesh": "hex_bolt_1-2x3.1_af0.750_paint_ford_blue",
+      "tris": 280
+    },
+    {
+      "id": "eng.head_lh.casting.bolt.09",
+      "kind": "fastener",
+      "label": "Left cylinder head bolt 9",
+      "parent": "eng.head_lh.casting",
+      "group": "eng.head_lh.casting.bolt",
+      "seq": 9,
+      "mesh": "hex_bolt_1-2x3.1_af0.750_paint_ford_blue",
+      "tris": 280
+    },
+    {
+      "id": "eng.head_lh.casting.bolt.10",
+      "kind": "fastener",
+      "label": "Left cylinder head bolt 10",
+      "parent": "eng.head_lh.casting",
+      "group": "eng.head_lh.casting.bolt",
+      "seq": 10,
+      "mesh": "hex_bolt_1-2x3.1_af0.750_paint_ford_blue",
+      "tris": 280
+    },
+    {
+      "id": "eng.head_lh.gasket",
+      "kind": "gasket",
+      "label": "Left cylinder head gasket",
+      "parent": "eng.head_lh",
+      "mesh": "head_gasket",
+      "tris": 1830
+    },
+    {
+      "id": "eng.head_lh.retainer_1",
+      "kind": "part",
+      "label": "Valve spring retainer and keys, No. 5 exhaust",
+      "parent": "eng.head_lh",
+      "mesh": "spring_retainer",
+      "tris": 384
+    },
+    {
+      "id": "eng.head_lh.retainer_2",
+      "kind": "part",
+      "label": "Valve spring retainer and keys, No. 5 intake",
+      "parent": "eng.head_lh",
+      "mesh": "spring_retainer",
+      "tris": 384
+    },
+    {
+      "id": "eng.head_lh.retainer_3",
+      "kind": "part",
+      "label": "Valve spring retainer and keys, No. 6 exhaust",
+      "parent": "eng.head_lh",
+      "mesh": "spring_retainer",
+      "tris": 384
+    },
+    {
+      "id": "eng.head_lh.retainer_4",
+      "kind": "part",
+      "label": "Valve spring retainer and keys, No. 6 intake",
+      "parent": "eng.head_lh",
+      "mesh": "spring_retainer",
+      "tris": 384
+    },
+    {
+      "id": "eng.head_lh.retainer_5",
+      "kind": "part",
+      "label": "Valve spring retainer and keys, No. 7 exhaust",
+      "parent": "eng.head_lh",
+      "mesh": "spring_retainer",
+      "tris": 384
+    },
+    {
+      "id": "eng.head_lh.retainer_6",
+      "kind": "part",
+      "label": "Valve spring retainer and keys, No. 7 intake",
+      "parent": "eng.head_lh",
+      "mesh": "spring_retainer",
+      "tris": 384
+    },
+    {
+      "id": "eng.head_lh.retainer_7",
+      "kind": "part",
+      "label": "Valve spring retainer and keys, No. 8 exhaust",
+      "parent": "eng.head_lh",
+      "mesh": "spring_retainer",
+      "tris": 384
+    },
+    {
+      "id": "eng.head_lh.retainer_8",
+      "kind": "part",
+      "label": "Valve spring retainer and keys, No. 8 intake",
+      "parent": "eng.head_lh",
+      "mesh": "spring_retainer",
+      "tris": 384
+    },
+    {
+      "id": "eng.head_lh.rocker_stud.1",
+      "kind": "part",
+      "label": "Rocker stud, pressed in 1",
+      "parent": "eng.head_lh",
+      "mesh": "rocker_stud",
+      "tris": 68
+    },
+    {
+      "id": "eng.head_lh.rocker_stud.2",
+      "kind": "part",
+      "label": "Rocker stud, pressed in 2",
+      "parent": "eng.head_lh",
+      "mesh": "rocker_stud",
+      "tris": 68
+    },
+    {
+      "id": "eng.head_lh.rocker_stud.3",
+      "kind": "part",
+      "label": "Rocker stud, pressed in 3",
+      "parent": "eng.head_lh",
+      "mesh": "rocker_stud",
+      "tris": 68
+    },
+    {
+      "id": "eng.head_lh.rocker_stud.4",
+      "kind": "part",
+      "label": "Rocker stud, pressed in 4",
+      "parent": "eng.head_lh",
+      "mesh": "rocker_stud",
+      "tris": 68
+    },
+    {
+      "id": "eng.head_lh.rocker_stud.5",
+      "kind": "part",
+      "label": "Rocker stud, pressed in 5",
+      "parent": "eng.head_lh",
+      "mesh": "rocker_stud",
+      "tris": 68
+    },
+    {
+      "id": "eng.head_lh.rocker_stud.6",
+      "kind": "part",
+      "label": "Rocker stud, pressed in 6",
+      "parent": "eng.head_lh",
+      "mesh": "rocker_stud",
+      "tris": 68
+    },
+    {
+      "id": "eng.head_lh.rocker_stud.7",
+      "kind": "part",
+      "label": "Rocker stud, pressed in 7",
+      "parent": "eng.head_lh",
+      "mesh": "rocker_stud",
+      "tris": 68
+    },
+    {
+      "id": "eng.head_lh.rocker_stud.8",
+      "kind": "part",
+      "label": "Rocker stud, pressed in 8",
+      "parent": "eng.head_lh",
+      "mesh": "rocker_stud",
+      "tris": 68
+    },
+    {
+      "id": "eng.head_lh.stem_seal_1",
+      "kind": "part",
+      "label": "Valve stem seal, No. 5 exhaust",
+      "parent": "eng.head_lh",
+      "mesh": "stem_seal",
+      "tris": 280
+    },
+    {
+      "id": "eng.head_lh.stem_seal_2",
+      "kind": "part",
+      "label": "Valve stem seal, No. 5 intake",
+      "parent": "eng.head_lh",
+      "mesh": "stem_seal",
+      "tris": 280
+    },
+    {
+      "id": "eng.head_lh.stem_seal_3",
+      "kind": "part",
+      "label": "Valve stem seal, No. 6 exhaust",
+      "parent": "eng.head_lh",
+      "mesh": "stem_seal",
+      "tris": 280
+    },
+    {
+      "id": "eng.head_lh.stem_seal_4",
+      "kind": "part",
+      "label": "Valve stem seal, No. 6 intake",
+      "parent": "eng.head_lh",
+      "mesh": "stem_seal",
+      "tris": 280
+    },
+    {
+      "id": "eng.head_lh.stem_seal_5",
+      "kind": "part",
+      "label": "Valve stem seal, No. 7 exhaust",
+      "parent": "eng.head_lh",
+      "mesh": "stem_seal",
+      "tris": 280
+    },
+    {
+      "id": "eng.head_lh.stem_seal_6",
+      "kind": "part",
+      "label": "Valve stem seal, No. 7 intake",
+      "parent": "eng.head_lh",
+      "mesh": "stem_seal",
+      "tris": 280
+    },
+    {
+      "id": "eng.head_lh.stem_seal_7",
+      "kind": "part",
+      "label": "Valve stem seal, No. 8 exhaust",
+      "parent": "eng.head_lh",
+      "mesh": "stem_seal",
+      "tris": 280
+    },
+    {
+      "id": "eng.head_lh.stem_seal_8",
+      "kind": "part",
+      "label": "Valve stem seal, No. 8 intake",
+      "parent": "eng.head_lh",
+      "mesh": "stem_seal",
+      "tris": 280
+    },
+    {
+      "id": "eng.head_lh.valve_1",
+      "kind": "part",
+      "label": "Exhaust valve No. 5",
+      "parent": "eng.head_lh",
+      "mesh": "exhaust_valve",
+      "tris": 480
+    },
+    {
+      "id": "eng.head_lh.valve_2",
+      "kind": "part",
+      "label": "Intake valve No. 5",
+      "parent": "eng.head_lh",
+      "mesh": "intake_valve",
+      "tris": 480
+    },
+    {
+      "id": "eng.head_lh.valve_3",
+      "kind": "part",
+      "label": "Exhaust valve No. 6",
+      "parent": "eng.head_lh",
+      "mesh": "exhaust_valve",
+      "tris": 480
+    },
+    {
+      "id": "eng.head_lh.valve_4",
+      "kind": "part",
+      "label": "Intake valve No. 6",
+      "parent": "eng.head_lh",
+      "mesh": "intake_valve",
+      "tris": 480
+    },
+    {
+      "id": "eng.head_lh.valve_5",
+      "kind": "part",
+      "label": "Exhaust valve No. 7",
+      "parent": "eng.head_lh",
+      "mesh": "exhaust_valve",
+      "tris": 480
+    },
+    {
+      "id": "eng.head_lh.valve_6",
+      "kind": "part",
+      "label": "Intake valve No. 7",
+      "parent": "eng.head_lh",
+      "mesh": "intake_valve",
+      "tris": 480
+    },
+    {
+      "id": "eng.head_lh.valve_7",
+      "kind": "part",
+      "label": "Exhaust valve No. 8",
+      "parent": "eng.head_lh",
+      "mesh": "exhaust_valve",
+      "tris": 480
+    },
+    {
+      "id": "eng.head_lh.valve_8",
+      "kind": "part",
+      "label": "Intake valve No. 8",
+      "parent": "eng.head_lh",
+      "mesh": "intake_valve",
+      "tris": 480
+    },
+    {
+      "id": "eng.head_lh.valve_spring_1",
+      "kind": "part",
+      "label": "Valve spring, No. 5 exhaust",
+      "parent": "eng.head_lh",
+      "mesh": "valve_spring.003",
+      "tris": 800
+    },
+    {
+      "id": "eng.head_lh.valve_spring_2",
+      "kind": "part",
+      "label": "Valve spring, No. 5 intake",
+      "parent": "eng.head_lh",
+      "mesh": "valve_spring",
+      "tris": 800
+    },
+    {
+      "id": "eng.head_lh.valve_spring_3",
+      "kind": "part",
+      "label": "Valve spring, No. 6 exhaust",
+      "parent": "eng.head_lh",
+      "mesh": "valve_spring.004",
+      "tris": 800
+    },
+    {
+      "id": "eng.head_lh.valve_spring_4",
+      "kind": "part",
+      "label": "Valve spring, No. 6 intake",
+      "parent": "eng.head_lh",
+      "mesh": "valve_spring.005",
+      "tris": 800
+    },
+    {
+      "id": "eng.head_lh.valve_spring_5",
+      "kind": "part",
+      "label": "Valve spring, No. 7 exhaust",
+      "parent": "eng.head_lh",
+      "mesh": "valve_spring",
+      "tris": 800
+    },
+    {
+      "id": "eng.head_lh.valve_spring_6",
+      "kind": "part",
+      "label": "Valve spring, No. 7 intake",
+      "parent": "eng.head_lh",
+      "mesh": "valve_spring.006",
+      "tris": 800
+    },
+    {
+      "id": "eng.head_lh.valve_spring_7",
+      "kind": "part",
+      "label": "Valve spring, No. 8 exhaust",
+      "parent": "eng.head_lh",
+      "mesh": "valve_spring",
+      "tris": 800
+    },
+    {
+      "id": "eng.head_lh.valve_spring_8",
+      "kind": "part",
+      "label": "Valve spring, No. 8 intake",
+      "parent": "eng.head_lh",
+      "mesh": "valve_spring",
+      "tris": 800
+    },
+    {
+      "id": "eng.head_rh",
+      "kind": "assembly",
+      "label": "Right cylinder head",
+      "parent": "eng"
+    },
+    {
+      "id": "eng.head_rh.casting",
+      "kind": "part",
+      "label": "Right cylinder head",
+      "parent": "eng.head_rh",
+      "mesh": "head_casting",
+      "tris": 9682
+    },
+    {
+      "id": "eng.head_rh.casting.bolt.01",
+      "kind": "fastener",
+      "label": "Right cylinder head bolt 1",
+      "parent": "eng.head_rh.casting",
+      "group": "eng.head_rh.casting.bolt",
+      "seq": 1,
+      "mesh": "hex_bolt_1-2x4.6_af0.750_steel_black_oxide",
+      "tris": 280
+    },
+    {
+      "id": "eng.head_rh.casting.bolt.02",
+      "kind": "fastener",
+      "label": "Right cylinder head bolt 2",
+      "parent": "eng.head_rh.casting",
+      "group": "eng.head_rh.casting.bolt",
+      "seq": 2,
+      "mesh": "hex_bolt_1-2x4.6_af0.750_steel_black_oxide",
+      "tris": 280
+    },
+    {
+      "id": "eng.head_rh.casting.bolt.03",
+      "kind": "fastener",
+      "label": "Right cylinder head bolt 3",
+      "parent": "eng.head_rh.casting",
+      "group": "eng.head_rh.casting.bolt",
+      "seq": 3,
+      "mesh": "hex_bolt_1-2x4.6_af0.750_steel_black_oxide",
+      "tris": 280
+    },
+    {
+      "id": "eng.head_rh.casting.bolt.04",
+      "kind": "fastener",
+      "label": "Right cylinder head bolt 4",
+      "parent": "eng.head_rh.casting",
+      "group": "eng.head_rh.casting.bolt",
+      "seq": 4,
+      "mesh": "hex_bolt_1-2x4.6_af0.750_steel_black_oxide",
+      "tris": 280
+    },
+    {
+      "id": "eng.head_rh.casting.bolt.05",
+      "kind": "fastener",
+      "label": "Right cylinder head bolt 5",
+      "parent": "eng.head_rh.casting",
+      "group": "eng.head_rh.casting.bolt",
+      "seq": 5,
+      "mesh": "hex_bolt_1-2x4.6_af0.750_steel_black_oxide",
+      "tris": 280
+    },
+    {
+      "id": "eng.head_rh.casting.bolt.06",
+      "kind": "fastener",
+      "label": "Right cylinder head bolt 6",
+      "parent": "eng.head_rh.casting",
+      "group": "eng.head_rh.casting.bolt",
+      "seq": 6,
+      "mesh": "hex_bolt_1-2x3.1_af0.750_paint_ford_blue",
+      "tris": 280
+    },
+    {
+      "id": "eng.head_rh.casting.bolt.07",
+      "kind": "fastener",
+      "label": "Right cylinder head bolt 7",
+      "parent": "eng.head_rh.casting",
+      "group": "eng.head_rh.casting.bolt",
+      "seq": 7,
+      "mesh": "hex_bolt_1-2x3.1_af0.750_paint_ford_blue",
+      "tris": 280
+    },
+    {
+      "id": "eng.head_rh.casting.bolt.08",
+      "kind": "fastener",
+      "label": "Right cylinder head bolt 8",
+      "parent": "eng.head_rh.casting",
+      "group": "eng.head_rh.casting.bolt",
+      "seq": 8,
+      "mesh": "hex_bolt_1-2x3.1_af0.750_paint_ford_blue",
+      "tris": 280
+    },
+    {
+      "id": "eng.head_rh.casting.bolt.09",
+      "kind": "fastener",
+      "label": "Right cylinder head bolt 9",
+      "parent": "eng.head_rh.casting",
+      "group": "eng.head_rh.casting.bolt",
+      "seq": 9,
+      "mesh": "hex_bolt_1-2x3.1_af0.750_paint_ford_blue",
+      "tris": 280
+    },
+    {
+      "id": "eng.head_rh.casting.bolt.10",
+      "kind": "fastener",
+      "label": "Right cylinder head bolt 10",
+      "parent": "eng.head_rh.casting",
+      "group": "eng.head_rh.casting.bolt",
+      "seq": 10,
+      "mesh": "hex_bolt_1-2x3.1_af0.750_paint_ford_blue",
+      "tris": 280
+    },
+    {
+      "id": "eng.head_rh.gasket",
+      "kind": "gasket",
+      "label": "Right cylinder head gasket",
+      "parent": "eng.head_rh",
+      "mesh": "head_gasket",
+      "tris": 1830
+    },
+    {
+      "id": "eng.head_rh.retainer_1",
+      "kind": "part",
+      "label": "Valve spring retainer and keys, No. 1 intake",
+      "parent": "eng.head_rh",
+      "mesh": "spring_retainer",
+      "tris": 384
+    },
+    {
+      "id": "eng.head_rh.retainer_2",
+      "kind": "part",
+      "label": "Valve spring retainer and keys, No. 1 exhaust",
+      "parent": "eng.head_rh",
+      "mesh": "spring_retainer",
+      "tris": 384
+    },
+    {
+      "id": "eng.head_rh.retainer_3",
+      "kind": "part",
+      "label": "Valve spring retainer and keys, No. 2 intake",
+      "parent": "eng.head_rh",
+      "mesh": "spring_retainer",
+      "tris": 384
+    },
+    {
+      "id": "eng.head_rh.retainer_4",
+      "kind": "part",
+      "label": "Valve spring retainer and keys, No. 2 exhaust",
+      "parent": "eng.head_rh",
+      "mesh": "spring_retainer",
+      "tris": 384
+    },
+    {
+      "id": "eng.head_rh.retainer_5",
+      "kind": "part",
+      "label": "Valve spring retainer and keys, No. 3 intake",
+      "parent": "eng.head_rh",
+      "mesh": "spring_retainer",
+      "tris": 384
+    },
+    {
+      "id": "eng.head_rh.retainer_6",
+      "kind": "part",
+      "label": "Valve spring retainer and keys, No. 3 exhaust",
+      "parent": "eng.head_rh",
+      "mesh": "spring_retainer",
+      "tris": 384
+    },
+    {
+      "id": "eng.head_rh.retainer_7",
+      "kind": "part",
+      "label": "Valve spring retainer and keys, No. 4 intake",
+      "parent": "eng.head_rh",
+      "mesh": "spring_retainer",
+      "tris": 384
+    },
+    {
+      "id": "eng.head_rh.retainer_8",
+      "kind": "part",
+      "label": "Valve spring retainer and keys, No. 4 exhaust",
+      "parent": "eng.head_rh",
+      "mesh": "spring_retainer",
+      "tris": 384
+    },
+    {
+      "id": "eng.head_rh.rocker_stud.1",
+      "kind": "part",
+      "label": "Rocker stud, pressed in 1",
+      "parent": "eng.head_rh",
+      "mesh": "rocker_stud",
+      "tris": 68
+    },
+    {
+      "id": "eng.head_rh.rocker_stud.2",
+      "kind": "part",
+      "label": "Rocker stud, pressed in 2",
+      "parent": "eng.head_rh",
+      "mesh": "rocker_stud",
+      "tris": 68
+    },
+    {
+      "id": "eng.head_rh.rocker_stud.3",
+      "kind": "part",
+      "label": "Rocker stud, pressed in 3",
+      "parent": "eng.head_rh",
+      "mesh": "rocker_stud",
+      "tris": 68
+    },
+    {
+      "id": "eng.head_rh.rocker_stud.4",
+      "kind": "part",
+      "label": "Rocker stud, pressed in 4",
+      "parent": "eng.head_rh",
+      "mesh": "rocker_stud",
+      "tris": 68
+    },
+    {
+      "id": "eng.head_rh.rocker_stud.5",
+      "kind": "part",
+      "label": "Rocker stud, pressed in 5",
+      "parent": "eng.head_rh",
+      "mesh": "rocker_stud",
+      "tris": 68
+    },
+    {
+      "id": "eng.head_rh.rocker_stud.6",
+      "kind": "part",
+      "label": "Rocker stud, pressed in 6",
+      "parent": "eng.head_rh",
+      "mesh": "rocker_stud",
+      "tris": 68
+    },
+    {
+      "id": "eng.head_rh.rocker_stud.7",
+      "kind": "part",
+      "label": "Rocker stud, pressed in 7",
+      "parent": "eng.head_rh",
+      "mesh": "rocker_stud",
+      "tris": 68
+    },
+    {
+      "id": "eng.head_rh.rocker_stud.8",
+      "kind": "part",
+      "label": "Rocker stud, pressed in 8",
+      "parent": "eng.head_rh",
+      "mesh": "rocker_stud",
+      "tris": 68
+    },
+    {
+      "id": "eng.head_rh.stem_seal_1",
+      "kind": "part",
+      "label": "Valve stem seal, No. 1 intake",
+      "parent": "eng.head_rh",
+      "mesh": "stem_seal",
+      "tris": 280
+    },
+    {
+      "id": "eng.head_rh.stem_seal_2",
+      "kind": "part",
+      "label": "Valve stem seal, No. 1 exhaust",
+      "parent": "eng.head_rh",
+      "mesh": "stem_seal",
+      "tris": 280
+    },
+    {
+      "id": "eng.head_rh.stem_seal_3",
+      "kind": "part",
+      "label": "Valve stem seal, No. 2 intake",
+      "parent": "eng.head_rh",
+      "mesh": "stem_seal",
+      "tris": 280
+    },
+    {
+      "id": "eng.head_rh.stem_seal_4",
+      "kind": "part",
+      "label": "Valve stem seal, No. 2 exhaust",
+      "parent": "eng.head_rh",
+      "mesh": "stem_seal",
+      "tris": 280
+    },
+    {
+      "id": "eng.head_rh.stem_seal_5",
+      "kind": "part",
+      "label": "Valve stem seal, No. 3 intake",
+      "parent": "eng.head_rh",
+      "mesh": "stem_seal",
+      "tris": 280
+    },
+    {
+      "id": "eng.head_rh.stem_seal_6",
+      "kind": "part",
+      "label": "Valve stem seal, No. 3 exhaust",
+      "parent": "eng.head_rh",
+      "mesh": "stem_seal",
+      "tris": 280
+    },
+    {
+      "id": "eng.head_rh.stem_seal_7",
+      "kind": "part",
+      "label": "Valve stem seal, No. 4 intake",
+      "parent": "eng.head_rh",
+      "mesh": "stem_seal",
+      "tris": 280
+    },
+    {
+      "id": "eng.head_rh.stem_seal_8",
+      "kind": "part",
+      "label": "Valve stem seal, No. 4 exhaust",
+      "parent": "eng.head_rh",
+      "mesh": "stem_seal",
+      "tris": 280
+    },
+    {
+      "id": "eng.head_rh.valve_1",
+      "kind": "part",
+      "label": "Intake valve No. 1",
+      "parent": "eng.head_rh",
+      "mesh": "intake_valve",
+      "tris": 480
+    },
+    {
+      "id": "eng.head_rh.valve_2",
+      "kind": "part",
+      "label": "Exhaust valve No. 1",
+      "parent": "eng.head_rh",
+      "mesh": "exhaust_valve",
+      "tris": 480
+    },
+    {
+      "id": "eng.head_rh.valve_3",
+      "kind": "part",
+      "label": "Intake valve No. 2",
+      "parent": "eng.head_rh",
+      "mesh": "intake_valve",
+      "tris": 480
+    },
+    {
+      "id": "eng.head_rh.valve_4",
+      "kind": "part",
+      "label": "Exhaust valve No. 2",
+      "parent": "eng.head_rh",
+      "mesh": "exhaust_valve",
+      "tris": 480
+    },
+    {
+      "id": "eng.head_rh.valve_5",
+      "kind": "part",
+      "label": "Intake valve No. 3",
+      "parent": "eng.head_rh",
+      "mesh": "intake_valve",
+      "tris": 480
+    },
+    {
+      "id": "eng.head_rh.valve_6",
+      "kind": "part",
+      "label": "Exhaust valve No. 3",
+      "parent": "eng.head_rh",
+      "mesh": "exhaust_valve",
+      "tris": 480
+    },
+    {
+      "id": "eng.head_rh.valve_7",
+      "kind": "part",
+      "label": "Intake valve No. 4",
+      "parent": "eng.head_rh",
+      "mesh": "intake_valve",
+      "tris": 480
+    },
+    {
+      "id": "eng.head_rh.valve_8",
+      "kind": "part",
+      "label": "Exhaust valve No. 4",
+      "parent": "eng.head_rh",
+      "mesh": "exhaust_valve",
+      "tris": 480
+    },
+    {
+      "id": "eng.head_rh.valve_spring_1",
+      "kind": "part",
+      "label": "Valve spring, No. 1 intake",
+      "parent": "eng.head_rh",
+      "mesh": "valve_spring",
+      "tris": 800
+    },
+    {
+      "id": "eng.head_rh.valve_spring_2",
+      "kind": "part",
+      "label": "Valve spring, No. 1 exhaust",
+      "parent": "eng.head_rh",
+      "mesh": "valve_spring",
+      "tris": 800
+    },
+    {
+      "id": "eng.head_rh.valve_spring_3",
+      "kind": "part",
+      "label": "Valve spring, No. 2 intake",
+      "parent": "eng.head_rh",
+      "mesh": "valve_spring.001",
+      "tris": 800
+    },
+    {
+      "id": "eng.head_rh.valve_spring_4",
+      "kind": "part",
+      "label": "Valve spring, No. 2 exhaust",
+      "parent": "eng.head_rh",
+      "mesh": "valve_spring",
+      "tris": 800
+    },
+    {
+      "id": "eng.head_rh.valve_spring_5",
+      "kind": "part",
+      "label": "Valve spring, No. 3 intake",
+      "parent": "eng.head_rh",
+      "mesh": "valve_spring",
+      "tris": 800
+    },
+    {
+      "id": "eng.head_rh.valve_spring_6",
+      "kind": "part",
+      "label": "Valve spring, No. 3 exhaust",
+      "parent": "eng.head_rh",
+      "mesh": "valve_spring",
+      "tris": 800
+    },
+    {
+      "id": "eng.head_rh.valve_spring_7",
+      "kind": "part",
+      "label": "Valve spring, No. 4 intake",
+      "parent": "eng.head_rh",
+      "mesh": "valve_spring",
+      "tris": 800
+    },
+    {
+      "id": "eng.head_rh.valve_spring_8",
+      "kind": "part",
+      "label": "Valve spring, No. 4 exhaust",
+      "parent": "eng.head_rh",
+      "mesh": "valve_spring.002",
+      "tris": 800
+    },
+    {
+      "id": "eng.mount",
+      "kind": "assembly",
+      "label": "Engine mounts and lifting hooks",
+      "parent": "eng"
+    },
+    {
+      "id": "eng.mount.bracket_lh",
+      "kind": "part",
+      "label": "Left engine mount bracket on the body",
+      "parent": "eng.mount",
+      "mesh": "eng_mount_bracket_lh",
+      "tris": 622
+    },
+    {
+      "id": "eng.mount.bracket_lh.bolt.01",
+      "kind": "fastener",
+      "label": "Engine bracket bolt 1",
+      "parent": "eng.mount.bracket_lh",
+      "group": "eng.mount.bracket_lh.bolt",
+      "seq": 1,
+      "mesh": "bolt_washer_7-16x1_af0.625_steel_black_oxide",
+      "tris": 388
+    },
+    {
+      "id": "eng.mount.bracket_lh.bolt.02",
+      "kind": "fastener",
+      "label": "Engine bracket bolt 2",
+      "parent": "eng.mount.bracket_lh",
+      "group": "eng.mount.bracket_lh.bolt",
+      "seq": 2,
+      "mesh": "bolt_washer_7-16x1_af0.625_steel_black_oxide",
+      "tris": 388
+    },
+    {
+      "id": "eng.mount.bracket_rh",
+      "kind": "part",
+      "label": "Right engine mount bracket on the body",
+      "parent": "eng.mount",
+      "mesh": "eng_mount_bracket_rh",
+      "tris": 622
+    },
+    {
+      "id": "eng.mount.bracket_rh.bolt.01",
+      "kind": "fastener",
+      "label": "Engine bracket bolt 1",
+      "parent": "eng.mount.bracket_rh",
+      "group": "eng.mount.bracket_rh.bolt",
+      "seq": 1,
+      "mesh": "bolt_washer_7-16x1_af0.625_steel_black_oxide",
+      "tris": 388
+    },
+    {
+      "id": "eng.mount.bracket_rh.bolt.02",
+      "kind": "fastener",
+      "label": "Engine bracket bolt 2",
+      "parent": "eng.mount.bracket_rh",
+      "group": "eng.mount.bracket_rh.bolt",
+      "seq": 2,
+      "mesh": "bolt_washer_7-16x1_af0.625_steel_black_oxide",
+      "tris": 388
+    },
+    {
+      "id": "eng.mount.insulator_lh",
+      "kind": "part",
+      "label": "Left engine mount insulator",
+      "parent": "eng.mount",
+      "mesh": "eng_mount_insulator_lh",
+      "tris": 852
+    },
+    {
+      "id": "eng.mount.insulator_lh.bolt.01",
+      "kind": "fastener",
+      "label": "Engine mount bolt 1",
+      "parent": "eng.mount.insulator_lh",
+      "group": "eng.mount.insulator_lh.bolt",
+      "seq": 1,
+      "mesh": "bolt_lock_7-16x1.25_af0.625_steel_black_oxide",
+      "tris": 436
+    },
+    {
+      "id": "eng.mount.insulator_lh.bolt.02",
+      "kind": "fastener",
+      "label": "Engine mount bolt 2",
+      "parent": "eng.mount.insulator_lh",
+      "group": "eng.mount.insulator_lh.bolt",
+      "seq": 2,
+      "mesh": "bolt_lock_7-16x1.25_af0.625_steel_black_oxide",
+      "tris": 436
+    },
+    {
+      "id": "eng.mount.insulator_lh.through_bolt.01",
+      "kind": "fastener",
+      "label": "Engine mount through bolt 1",
+      "parent": "eng.mount.insulator_lh",
+      "group": "eng.mount.insulator_lh.through_bolt",
+      "seq": 1,
+      "mesh": "bolt_nut_1-2x4.5_g3.86_steel_black_oxide",
+      "tris": 604
+    },
+    {
+      "id": "eng.mount.insulator_rh",
+      "kind": "part",
+      "label": "Right engine mount insulator",
+      "parent": "eng.mount",
+      "mesh": "eng_mount_insulator_rh",
+      "tris": 852
+    },
+    {
+      "id": "eng.mount.insulator_rh.bolt.01",
+      "kind": "fastener",
+      "label": "Engine mount bolt 1",
+      "parent": "eng.mount.insulator_rh",
+      "group": "eng.mount.insulator_rh.bolt",
+      "seq": 1,
+      "mesh": "bolt_lock_7-16x1.25_af0.625_steel_black_oxide",
+      "tris": 436
+    },
+    {
+      "id": "eng.mount.insulator_rh.bolt.02",
+      "kind": "fastener",
+      "label": "Engine mount bolt 2",
+      "parent": "eng.mount.insulator_rh",
+      "group": "eng.mount.insulator_rh.bolt",
+      "seq": 2,
+      "mesh": "bolt_lock_7-16x1.25_af0.625_steel_black_oxide",
+      "tris": 436
+    },
+    {
+      "id": "eng.mount.insulator_rh.through_bolt.01",
+      "kind": "fastener",
+      "label": "Engine mount through bolt 1",
+      "parent": "eng.mount.insulator_rh",
+      "group": "eng.mount.insulator_rh.through_bolt",
+      "seq": 1,
+      "mesh": "bolt_nut_1-2x4.5_g3.86_steel_black_oxide",
+      "tris": 604
+    },
+    {
+      "id": "eng.mount.lift_hooks",
+      "kind": "part",
+      "label": "Engine lifting hooks",
+      "parent": "eng.mount",
+      "mesh": "eng_mount_lift_hooks",
+      "tris": 616
+    },
+    {
+      "id": "eng.mount.lift_hooks.bolt.01",
+      "kind": "fastener",
+      "label": "Lifting hook bolt 1",
+      "parent": "eng.mount.lift_hooks",
+      "group": "eng.mount.lift_hooks.bolt",
+      "seq": 1,
+      "mesh": "bolt_lock_3-8x1_af0.562_steel_black_oxide",
+      "tris": 368
+    },
+    {
+      "id": "eng.mount.lift_hooks.bolt.02",
+      "kind": "fastener",
+      "label": "Lifting hook bolt 2",
+      "parent": "eng.mount.lift_hooks",
+      "group": "eng.mount.lift_hooks.bolt",
+      "seq": 2,
+      "mesh": "bolt_lock_3-8x1_af0.562_steel_black_oxide",
+      "tris": 368
+    },
+    {
+      "id": "eng.mount.lift_hooks.bolt.03",
+      "kind": "fastener",
+      "label": "Lifting hook bolt 3",
+      "parent": "eng.mount.lift_hooks",
+      "group": "eng.mount.lift_hooks.bolt",
+      "seq": 3,
+      "mesh": "bolt_lock_3-8x1_af0.562_steel_black_oxide",
+      "tris": 368
+    },
+    {
+      "id": "eng.mount.lift_hooks.bolt.04",
+      "kind": "fastener",
+      "label": "Lifting hook bolt 4",
+      "parent": "eng.mount.lift_hooks",
+      "group": "eng.mount.lift_hooks.bolt",
+      "seq": 4,
+      "mesh": "bolt_lock_3-8x1_af0.562_steel_black_oxide",
+      "tris": 368
+    },
+    {
+      "id": "eng.oil",
+      "kind": "assembly",
+      "label": "Oil pan, pump and filter",
+      "parent": "eng"
+    },
+    {
+      "id": "eng.oil.dipstick",
+      "kind": "part",
+      "label": "Dipstick",
+      "parent": "eng.oil",
+      "mesh": "eng_oil_dipstick",
+      "tris": 924
+    },
+    {
+      "id": "eng.oil.dipstick_tube",
+      "kind": "part",
+      "label": "Dipstick tube",
+      "parent": "eng.oil",
+      "mesh": "eng_oil_dipstick_tube",
+      "tris": 884
+    },
+    {
+      "id": "eng.oil.drain_plug",
+      "kind": "part",
+      "label": "Oil drain plug and gasket",
+      "parent": "eng.oil",
+      "threaded": true,
+      "mesh": "eng_oil_drain_plug",
+      "tris": 348
+    },
+    {
+      "id": "eng.oil.filter",
+      "kind": "part",
+      "label": "Oil filter",
+      "parent": "eng.oil",
+      "threaded": true,
+      "mesh": "eng_oil_filter",
+      "tris": 718
+    },
+    {
+      "id": "eng.oil.filter_insert",
+      "kind": "part",
+      "label": "Oil filter mounting insert",
+      "parent": "eng.oil",
+      "threaded": true,
+      "mesh": "eng_oil_filter_insert",
+      "tris": 192
+    },
+    {
+      "id": "eng.oil.pan",
+      "kind": "part",
+      "label": "Oil pan",
+      "parent": "eng.oil",
+      "mesh": "eng_oil_pan",
+      "tris": 3394
+    },
+    {
+      "id": "eng.oil.pan.bolt.01",
+      "kind": "fastener",
+      "label": "Oil pan bolt 1",
+      "parent": "eng.oil.pan",
+      "group": "eng.oil.pan.bolt",
+      "seq": 1,
+      "mesh": "hex_bolt_1-4x0.625_af0.438_paint_ford_blue",
+      "tris": 216
+    },
+    {
+      "id": "eng.oil.pan.bolt.02",
+      "kind": "fastener",
+      "label": "Oil pan bolt 2",
+      "parent": "eng.oil.pan",
+      "group": "eng.oil.pan.bolt",
+      "seq": 2,
+      "mesh": "hex_bolt_1-4x0.625_af0.438_paint_ford_blue",
+      "tris": 216
+    },
+    {
+      "id": "eng.oil.pan.bolt.03",
+      "kind": "fastener",
+      "label": "Oil pan bolt 3",
+      "parent": "eng.oil.pan",
+      "group": "eng.oil.pan.bolt",
+      "seq": 3,
+      "mesh": "hex_bolt_1-4x0.625_af0.438_paint_ford_blue",
+      "tris": 216
+    },
+    {
+      "id": "eng.oil.pan.bolt.04",
+      "kind": "fastener",
+      "label": "Oil pan bolt 4",
+      "parent": "eng.oil.pan",
+      "group": "eng.oil.pan.bolt",
+      "seq": 4,
+      "mesh": "hex_bolt_1-4x0.625_af0.438_paint_ford_blue",
+      "tris": 216
+    },
+    {
+      "id": "eng.oil.pan.bolt.05",
+      "kind": "fastener",
+      "label": "Oil pan bolt 5",
+      "parent": "eng.oil.pan",
+      "group": "eng.oil.pan.bolt",
+      "seq": 5,
+      "mesh": "hex_bolt_1-4x0.625_af0.438_paint_ford_blue",
+      "tris": 216
+    },
+    {
+      "id": "eng.oil.pan.bolt.06",
+      "kind": "fastener",
+      "label": "Oil pan bolt 6",
+      "parent": "eng.oil.pan",
+      "group": "eng.oil.pan.bolt",
+      "seq": 6,
+      "mesh": "hex_bolt_1-4x0.625_af0.438_paint_ford_blue",
+      "tris": 216
+    },
+    {
+      "id": "eng.oil.pan.bolt.07",
+      "kind": "fastener",
+      "label": "Oil pan bolt 7",
+      "parent": "eng.oil.pan",
+      "group": "eng.oil.pan.bolt",
+      "seq": 7,
+      "mesh": "hex_bolt_1-4x0.625_af0.438_paint_ford_blue",
+      "tris": 216
+    },
+    {
+      "id": "eng.oil.pan.bolt.08",
+      "kind": "fastener",
+      "label": "Oil pan bolt 8",
+      "parent": "eng.oil.pan",
+      "group": "eng.oil.pan.bolt",
+      "seq": 8,
+      "mesh": "hex_bolt_1-4x0.625_af0.438_paint_ford_blue",
+      "tris": 216
+    },
+    {
+      "id": "eng.oil.pan.bolt.09",
+      "kind": "fastener",
+      "label": "Oil pan bolt 9",
+      "parent": "eng.oil.pan",
+      "group": "eng.oil.pan.bolt",
+      "seq": 9,
+      "mesh": "hex_bolt_1-4x0.625_af0.438_paint_ford_blue",
+      "tris": 216
+    },
+    {
+      "id": "eng.oil.pan.bolt.10",
+      "kind": "fastener",
+      "label": "Oil pan bolt 10",
+      "parent": "eng.oil.pan",
+      "group": "eng.oil.pan.bolt",
+      "seq": 10,
+      "mesh": "hex_bolt_1-4x0.625_af0.438_paint_ford_blue",
+      "tris": 216
+    },
+    {
+      "id": "eng.oil.pan.bolt.11",
+      "kind": "fastener",
+      "label": "Oil pan bolt 11",
+      "parent": "eng.oil.pan",
+      "group": "eng.oil.pan.bolt",
+      "seq": 11,
+      "mesh": "hex_bolt_1-4x0.625_af0.438_paint_ford_blue",
+      "tris": 216
+    },
+    {
+      "id": "eng.oil.pan.bolt.12",
+      "kind": "fastener",
+      "label": "Oil pan bolt 12",
+      "parent": "eng.oil.pan",
+      "group": "eng.oil.pan.bolt",
+      "seq": 12,
+      "mesh": "hex_bolt_1-4x0.625_af0.438_paint_ford_blue",
+      "tris": 216
+    },
+    {
+      "id": "eng.oil.pan.bolt.13",
+      "kind": "fastener",
+      "label": "Oil pan bolt 13",
+      "parent": "eng.oil.pan",
+      "group": "eng.oil.pan.bolt",
+      "seq": 13,
+      "mesh": "hex_bolt_1-4x0.625_af0.438_paint_ford_blue",
+      "tris": 216
+    },
+    {
+      "id": "eng.oil.pan.bolt.14",
+      "kind": "fastener",
+      "label": "Oil pan bolt 14",
+      "parent": "eng.oil.pan",
+      "group": "eng.oil.pan.bolt",
+      "seq": 14,
+      "mesh": "hex_bolt_1-4x0.625_af0.438_paint_ford_blue",
+      "tris": 216
+    },
+    {
+      "id": "eng.oil.pan.bolt.15",
+      "kind": "fastener",
+      "label": "Oil pan bolt 15",
+      "parent": "eng.oil.pan",
+      "group": "eng.oil.pan.bolt",
+      "seq": 15,
+      "mesh": "hex_bolt_1-4x0.625_af0.438_paint_ford_blue",
+      "tris": 216
+    },
+    {
+      "id": "eng.oil.pan.bolt.16",
+      "kind": "fastener",
+      "label": "Oil pan bolt 16",
+      "parent": "eng.oil.pan",
+      "group": "eng.oil.pan.bolt",
+      "seq": 16,
+      "mesh": "hex_bolt_1-4x0.625_af0.438_paint_ford_blue",
+      "tris": 216
+    },
+    {
+      "id": "eng.oil.pan.bolt.17",
+      "kind": "fastener",
+      "label": "Oil pan bolt 17",
+      "parent": "eng.oil.pan",
+      "group": "eng.oil.pan.bolt",
+      "seq": 17,
+      "mesh": "hex_bolt_1-4x0.625_af0.438_paint_ford_blue",
+      "tris": 216
+    },
+    {
+      "id": "eng.oil.pan.bolt.18",
+      "kind": "fastener",
+      "label": "Oil pan bolt 18",
+      "parent": "eng.oil.pan",
+      "group": "eng.oil.pan.bolt",
+      "seq": 18,
+      "mesh": "hex_bolt_1-4x0.625_af0.438_paint_ford_blue",
+      "tris": 216
+    },
+    {
+      "id": "eng.oil.pan.corner_bolt.01",
+      "kind": "fastener",
+      "label": "Oil pan end bolt 1",
+      "parent": "eng.oil.pan",
+      "group": "eng.oil.pan.corner_bolt",
+      "seq": 1,
+      "mesh": "hex_bolt_5-16x0.5_af0.500_paint_ford_blue",
+      "tris": 216
+    },
+    {
+      "id": "eng.oil.pan.corner_bolt.02",
+      "kind": "fastener",
+      "label": "Oil pan end bolt 2",
+      "parent": "eng.oil.pan",
+      "group": "eng.oil.pan.corner_bolt",
+      "seq": 2,
+      "mesh": "hex_bolt_5-16x0.5_af0.500_paint_ford_blue",
+      "tris": 216
+    },
+    {
+      "id": "eng.oil.pan.corner_bolt.03",
+      "kind": "fastener",
+      "label": "Oil pan end bolt 3",
+      "parent": "eng.oil.pan",
+      "group": "eng.oil.pan.corner_bolt",
+      "seq": 3,
+      "mesh": "hex_bolt_5-16x0.5_af0.500_paint_ford_blue",
+      "tris": 216
+    },
+    {
+      "id": "eng.oil.pan.corner_bolt.04",
+      "kind": "fastener",
+      "label": "Oil pan end bolt 4",
+      "parent": "eng.oil.pan",
+      "group": "eng.oil.pan.corner_bolt",
+      "seq": 4,
+      "mesh": "hex_bolt_5-16x0.5_af0.500_paint_ford_blue",
+      "tris": 216
+    },
+    {
+      "id": "eng.oil.pan_gasket_lh",
+      "kind": "gasket",
+      "label": "Left oil pan side gasket",
+      "parent": "eng.oil",
+      "mesh": "eng_oil_pan_gasket_lh",
+      "tris": 382
+    },
+    {
+      "id": "eng.oil.pan_gasket_rh",
+      "kind": "gasket",
+      "label": "Right oil pan side gasket",
+      "parent": "eng.oil",
+      "mesh": "eng_oil_pan_gasket_rh",
+      "tris": 382
+    },
+    {
+      "id": "eng.oil.pan_seal_front",
+      "kind": "gasket",
+      "label": "Oil pan front seal",
+      "parent": "eng.oil",
+      "mesh": "eng_oil_pan_seal_front",
+      "tris": 310
+    },
+    {
+      "id": "eng.oil.pan_seal_rear",
+      "kind": "gasket",
+      "label": "Oil pan rear seal",
+      "parent": "eng.oil",
+      "mesh": "eng_oil_pan_seal_rear",
+      "tris": 412
+    },
+    {
+      "id": "eng.oil.pickup",
+      "kind": "part",
+      "label": "Oil pickup tube and screen",
+      "parent": "eng.oil",
+      "mesh": "eng_oil_pickup",
+      "tris": 1182
+    },
+    {
+      "id": "eng.oil.pickup.screw.01",
+      "kind": "fastener",
+      "label": "Pickup tube bolt 1",
+      "parent": "eng.oil.pickup",
+      "group": "eng.oil.pickup.screw",
+      "seq": 1,
+      "mesh": "hex_bolt_5-16x0.75_af0.500_steel_black_oxide",
+      "tris": 216
+    },
+    {
+      "id": "eng.oil.pickup.screw.02",
+      "kind": "fastener",
+      "label": "Pickup tube bolt 2",
+      "parent": "eng.oil.pickup",
+      "group": "eng.oil.pickup.screw",
+      "seq": 2,
+      "mesh": "hex_bolt_5-16x0.75_af0.500_steel_black_oxide",
+      "tris": 216
+    },
+    {
+      "id": "eng.oil.pickup_gasket",
+      "kind": "gasket",
+      "label": "Pickup tube gasket",
+      "parent": "eng.oil",
+      "mesh": "eng_oil_pickup_gasket",
+      "tris": 288
+    },
+    {
+      "id": "eng.oil.pump",
+      "kind": "part",
+      "label": "Oil pump",
+      "parent": "eng.oil",
+      "mesh": "eng_oil_pump",
+      "tris": 1162
+    },
+    {
+      "id": "eng.oil.pump.bolt.01",
+      "kind": "fastener",
+      "label": "Oil pump bolt 1",
+      "parent": "eng.oil.pump",
+      "group": "eng.oil.pump.bolt",
+      "seq": 1,
+      "mesh": "hex_bolt_3-8x1.25_af0.562_steel_black_oxide",
+      "tris": 280
+    },
+    {
+      "id": "eng.oil.pump.bolt.02",
+      "kind": "fastener",
+      "label": "Oil pump bolt 2",
+      "parent": "eng.oil.pump",
+      "group": "eng.oil.pump.bolt",
+      "seq": 2,
+      "mesh": "hex_bolt_3-8x1.25_af0.562_steel_black_oxide",
+      "tris": 280
+    },
+    {
+      "id": "eng.oil.pump_gasket",
+      "kind": "gasket",
+      "label": "Oil pump gasket",
+      "parent": "eng.oil",
+      "mesh": "eng_oil_pump_gasket",
+      "tris": 278
+    },
+    {
+      "id": "eng.oil.pump_shaft",
+      "kind": "part",
+      "label": "Oil pump drive shaft",
+      "parent": "eng.oil",
+      "mesh": "eng_oil_pump_shaft",
+      "tris": 20
+    },
+    {
+      "id": "eng.rot",
+      "kind": "assembly",
+      "label": "Pistons, rods and crankshaft",
+      "parent": "eng"
+    },
+    {
+      "id": "eng.rot.crankshaft",
+      "kind": "part",
+      "label": "Crankshaft",
+      "parent": "eng.rot",
+      "mesh": "eng_rot_crankshaft",
+      "tris": 5000
+    },
+    {
+      "id": "eng.rot.cyl_1",
+      "kind": "assembly",
+      "label": "No. 1 piston and rod",
+      "parent": "eng.rot"
+    },
+    {
+      "id": "eng.rot.cyl_1.pin",
+      "kind": "part",
+      "label": "No. 1 piston pin",
+      "parent": "eng.rot.cyl_1",
+      "mesh": "piston_pin",
+      "tris": 288
+    },
+    {
+      "id": "eng.rot.cyl_1.piston",
+      "kind": "part",
+      "label": "No. 1 piston",
+      "parent": "eng.rot.cyl_1",
+      "mesh": "piston",
+      "tris": 2076
+    },
+    {
+      "id": "eng.rot.cyl_1.rings",
+      "kind": "part",
+      "label": "No. 1 piston rings",
+      "parent": "eng.rot.cyl_1",
+      "mesh": "piston_rings",
+      "tris": 876
+    },
+    {
+      "id": "eng.rot.cyl_1.rod",
+      "kind": "part",
+      "label": "No. 1 connecting rod",
+      "parent": "eng.rot.cyl_1",
+      "mesh": "connecting_rod",
+      "tris": 1110
+    },
+    {
+      "id": "eng.rot.cyl_1.rod_bearing",
+      "kind": "part",
+      "label": "No. 1 rod bearing shells",
+      "parent": "eng.rot.cyl_1",
+      "mesh": "rod_bearing",
+      "tris": 296
+    },
+    {
+      "id": "eng.rot.cyl_1.rod_cap",
+      "kind": "part",
+      "label": "No. 1 rod cap",
+      "parent": "eng.rot.cyl_1",
+      "mesh": "rod_cap",
+      "tris": 438
+    },
+    {
+      "id": "eng.rot.cyl_1.rod_cap.nut.01",
+      "kind": "fastener",
+      "label": "No. 1 rod nut 1",
+      "parent": "eng.rot.cyl_1.rod_cap",
+      "group": "eng.rot.cyl_1.rod_cap.nut",
+      "seq": 1,
+      "mesh": "hex_nut_3-8_af0.562_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "eng.rot.cyl_1.rod_cap.nut.02",
+      "kind": "fastener",
+      "label": "No. 1 rod nut 2",
+      "parent": "eng.rot.cyl_1.rod_cap",
+      "group": "eng.rot.cyl_1.rod_cap.nut",
+      "seq": 2,
+      "mesh": "hex_nut_3-8_af0.562_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "eng.rot.cyl_2",
+      "kind": "assembly",
+      "label": "No. 2 piston and rod",
+      "parent": "eng.rot"
+    },
+    {
+      "id": "eng.rot.cyl_2.pin",
+      "kind": "part",
+      "label": "No. 2 piston pin",
+      "parent": "eng.rot.cyl_2",
+      "mesh": "piston_pin",
+      "tris": 288
+    },
+    {
+      "id": "eng.rot.cyl_2.piston",
+      "kind": "part",
+      "label": "No. 2 piston",
+      "parent": "eng.rot.cyl_2",
+      "mesh": "piston",
+      "tris": 2076
+    },
+    {
+      "id": "eng.rot.cyl_2.rings",
+      "kind": "part",
+      "label": "No. 2 piston rings",
+      "parent": "eng.rot.cyl_2",
+      "mesh": "piston_rings",
+      "tris": 876
+    },
+    {
+      "id": "eng.rot.cyl_2.rod",
+      "kind": "part",
+      "label": "No. 2 connecting rod",
+      "parent": "eng.rot.cyl_2",
+      "mesh": "connecting_rod",
+      "tris": 1110
+    },
+    {
+      "id": "eng.rot.cyl_2.rod_bearing",
+      "kind": "part",
+      "label": "No. 2 rod bearing shells",
+      "parent": "eng.rot.cyl_2",
+      "mesh": "rod_bearing",
+      "tris": 296
+    },
+    {
+      "id": "eng.rot.cyl_2.rod_cap",
+      "kind": "part",
+      "label": "No. 2 rod cap",
+      "parent": "eng.rot.cyl_2",
+      "mesh": "rod_cap",
+      "tris": 438
+    },
+    {
+      "id": "eng.rot.cyl_2.rod_cap.nut.01",
+      "kind": "fastener",
+      "label": "No. 2 rod nut 1",
+      "parent": "eng.rot.cyl_2.rod_cap",
+      "group": "eng.rot.cyl_2.rod_cap.nut",
+      "seq": 1,
+      "mesh": "hex_nut_3-8_af0.562_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "eng.rot.cyl_2.rod_cap.nut.02",
+      "kind": "fastener",
+      "label": "No. 2 rod nut 2",
+      "parent": "eng.rot.cyl_2.rod_cap",
+      "group": "eng.rot.cyl_2.rod_cap.nut",
+      "seq": 2,
+      "mesh": "hex_nut_3-8_af0.562_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "eng.rot.cyl_3",
+      "kind": "assembly",
+      "label": "No. 3 piston and rod",
+      "parent": "eng.rot"
+    },
+    {
+      "id": "eng.rot.cyl_3.pin",
+      "kind": "part",
+      "label": "No. 3 piston pin",
+      "parent": "eng.rot.cyl_3",
+      "mesh": "piston_pin",
+      "tris": 288
+    },
+    {
+      "id": "eng.rot.cyl_3.piston",
+      "kind": "part",
+      "label": "No. 3 piston",
+      "parent": "eng.rot.cyl_3",
+      "mesh": "piston",
+      "tris": 2076
+    },
+    {
+      "id": "eng.rot.cyl_3.rings",
+      "kind": "part",
+      "label": "No. 3 piston rings",
+      "parent": "eng.rot.cyl_3",
+      "mesh": "piston_rings",
+      "tris": 876
+    },
+    {
+      "id": "eng.rot.cyl_3.rod",
+      "kind": "part",
+      "label": "No. 3 connecting rod",
+      "parent": "eng.rot.cyl_3",
+      "mesh": "connecting_rod",
+      "tris": 1110
+    },
+    {
+      "id": "eng.rot.cyl_3.rod_bearing",
+      "kind": "part",
+      "label": "No. 3 rod bearing shells",
+      "parent": "eng.rot.cyl_3",
+      "mesh": "rod_bearing",
+      "tris": 296
+    },
+    {
+      "id": "eng.rot.cyl_3.rod_cap",
+      "kind": "part",
+      "label": "No. 3 rod cap",
+      "parent": "eng.rot.cyl_3",
+      "mesh": "rod_cap",
+      "tris": 438
+    },
+    {
+      "id": "eng.rot.cyl_3.rod_cap.nut.01",
+      "kind": "fastener",
+      "label": "No. 3 rod nut 1",
+      "parent": "eng.rot.cyl_3.rod_cap",
+      "group": "eng.rot.cyl_3.rod_cap.nut",
+      "seq": 1,
+      "mesh": "hex_nut_3-8_af0.562_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "eng.rot.cyl_3.rod_cap.nut.02",
+      "kind": "fastener",
+      "label": "No. 3 rod nut 2",
+      "parent": "eng.rot.cyl_3.rod_cap",
+      "group": "eng.rot.cyl_3.rod_cap.nut",
+      "seq": 2,
+      "mesh": "hex_nut_3-8_af0.562_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "eng.rot.cyl_4",
+      "kind": "assembly",
+      "label": "No. 4 piston and rod",
+      "parent": "eng.rot"
+    },
+    {
+      "id": "eng.rot.cyl_4.pin",
+      "kind": "part",
+      "label": "No. 4 piston pin",
+      "parent": "eng.rot.cyl_4",
+      "mesh": "piston_pin",
+      "tris": 288
+    },
+    {
+      "id": "eng.rot.cyl_4.piston",
+      "kind": "part",
+      "label": "No. 4 piston",
+      "parent": "eng.rot.cyl_4",
+      "mesh": "piston",
+      "tris": 2076
+    },
+    {
+      "id": "eng.rot.cyl_4.rings",
+      "kind": "part",
+      "label": "No. 4 piston rings",
+      "parent": "eng.rot.cyl_4",
+      "mesh": "piston_rings",
+      "tris": 876
+    },
+    {
+      "id": "eng.rot.cyl_4.rod",
+      "kind": "part",
+      "label": "No. 4 connecting rod",
+      "parent": "eng.rot.cyl_4",
+      "mesh": "connecting_rod",
+      "tris": 1110
+    },
+    {
+      "id": "eng.rot.cyl_4.rod_bearing",
+      "kind": "part",
+      "label": "No. 4 rod bearing shells",
+      "parent": "eng.rot.cyl_4",
+      "mesh": "rod_bearing",
+      "tris": 296
+    },
+    {
+      "id": "eng.rot.cyl_4.rod_cap",
+      "kind": "part",
+      "label": "No. 4 rod cap",
+      "parent": "eng.rot.cyl_4",
+      "mesh": "rod_cap",
+      "tris": 438
+    },
+    {
+      "id": "eng.rot.cyl_4.rod_cap.nut.01",
+      "kind": "fastener",
+      "label": "No. 4 rod nut 1",
+      "parent": "eng.rot.cyl_4.rod_cap",
+      "group": "eng.rot.cyl_4.rod_cap.nut",
+      "seq": 1,
+      "mesh": "hex_nut_3-8_af0.562_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "eng.rot.cyl_4.rod_cap.nut.02",
+      "kind": "fastener",
+      "label": "No. 4 rod nut 2",
+      "parent": "eng.rot.cyl_4.rod_cap",
+      "group": "eng.rot.cyl_4.rod_cap.nut",
+      "seq": 2,
+      "mesh": "hex_nut_3-8_af0.562_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "eng.rot.cyl_5",
+      "kind": "assembly",
+      "label": "No. 5 piston and rod",
+      "parent": "eng.rot"
+    },
+    {
+      "id": "eng.rot.cyl_5.pin",
+      "kind": "part",
+      "label": "No. 5 piston pin",
+      "parent": "eng.rot.cyl_5",
+      "mesh": "piston_pin",
+      "tris": 288
+    },
+    {
+      "id": "eng.rot.cyl_5.piston",
+      "kind": "part",
+      "label": "No. 5 piston",
+      "parent": "eng.rot.cyl_5",
+      "mesh": "piston",
+      "tris": 2076
+    },
+    {
+      "id": "eng.rot.cyl_5.rings",
+      "kind": "part",
+      "label": "No. 5 piston rings",
+      "parent": "eng.rot.cyl_5",
+      "mesh": "piston_rings",
+      "tris": 876
+    },
+    {
+      "id": "eng.rot.cyl_5.rod",
+      "kind": "part",
+      "label": "No. 5 connecting rod",
+      "parent": "eng.rot.cyl_5",
+      "mesh": "connecting_rod",
+      "tris": 1110
+    },
+    {
+      "id": "eng.rot.cyl_5.rod_bearing",
+      "kind": "part",
+      "label": "No. 5 rod bearing shells",
+      "parent": "eng.rot.cyl_5",
+      "mesh": "rod_bearing",
+      "tris": 296
+    },
+    {
+      "id": "eng.rot.cyl_5.rod_cap",
+      "kind": "part",
+      "label": "No. 5 rod cap",
+      "parent": "eng.rot.cyl_5",
+      "mesh": "rod_cap",
+      "tris": 438
+    },
+    {
+      "id": "eng.rot.cyl_5.rod_cap.nut.01",
+      "kind": "fastener",
+      "label": "No. 5 rod nut 1",
+      "parent": "eng.rot.cyl_5.rod_cap",
+      "group": "eng.rot.cyl_5.rod_cap.nut",
+      "seq": 1,
+      "mesh": "hex_nut_3-8_af0.562_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "eng.rot.cyl_5.rod_cap.nut.02",
+      "kind": "fastener",
+      "label": "No. 5 rod nut 2",
+      "parent": "eng.rot.cyl_5.rod_cap",
+      "group": "eng.rot.cyl_5.rod_cap.nut",
+      "seq": 2,
+      "mesh": "hex_nut_3-8_af0.562_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "eng.rot.cyl_6",
+      "kind": "assembly",
+      "label": "No. 6 piston and rod",
+      "parent": "eng.rot"
+    },
+    {
+      "id": "eng.rot.cyl_6.pin",
+      "kind": "part",
+      "label": "No. 6 piston pin",
+      "parent": "eng.rot.cyl_6",
+      "mesh": "piston_pin",
+      "tris": 288
+    },
+    {
+      "id": "eng.rot.cyl_6.piston",
+      "kind": "part",
+      "label": "No. 6 piston",
+      "parent": "eng.rot.cyl_6",
+      "mesh": "piston",
+      "tris": 2076
+    },
+    {
+      "id": "eng.rot.cyl_6.rings",
+      "kind": "part",
+      "label": "No. 6 piston rings",
+      "parent": "eng.rot.cyl_6",
+      "mesh": "piston_rings",
+      "tris": 876
+    },
+    {
+      "id": "eng.rot.cyl_6.rod",
+      "kind": "part",
+      "label": "No. 6 connecting rod",
+      "parent": "eng.rot.cyl_6",
+      "mesh": "connecting_rod",
+      "tris": 1110
+    },
+    {
+      "id": "eng.rot.cyl_6.rod_bearing",
+      "kind": "part",
+      "label": "No. 6 rod bearing shells",
+      "parent": "eng.rot.cyl_6",
+      "mesh": "rod_bearing",
+      "tris": 296
+    },
+    {
+      "id": "eng.rot.cyl_6.rod_cap",
+      "kind": "part",
+      "label": "No. 6 rod cap",
+      "parent": "eng.rot.cyl_6",
+      "mesh": "rod_cap",
+      "tris": 438
+    },
+    {
+      "id": "eng.rot.cyl_6.rod_cap.nut.01",
+      "kind": "fastener",
+      "label": "No. 6 rod nut 1",
+      "parent": "eng.rot.cyl_6.rod_cap",
+      "group": "eng.rot.cyl_6.rod_cap.nut",
+      "seq": 1,
+      "mesh": "hex_nut_3-8_af0.562_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "eng.rot.cyl_6.rod_cap.nut.02",
+      "kind": "fastener",
+      "label": "No. 6 rod nut 2",
+      "parent": "eng.rot.cyl_6.rod_cap",
+      "group": "eng.rot.cyl_6.rod_cap.nut",
+      "seq": 2,
+      "mesh": "hex_nut_3-8_af0.562_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "eng.rot.cyl_7",
+      "kind": "assembly",
+      "label": "No. 7 piston and rod",
+      "parent": "eng.rot"
+    },
+    {
+      "id": "eng.rot.cyl_7.pin",
+      "kind": "part",
+      "label": "No. 7 piston pin",
+      "parent": "eng.rot.cyl_7",
+      "mesh": "piston_pin",
+      "tris": 288
+    },
+    {
+      "id": "eng.rot.cyl_7.piston",
+      "kind": "part",
+      "label": "No. 7 piston",
+      "parent": "eng.rot.cyl_7",
+      "mesh": "piston",
+      "tris": 2076
+    },
+    {
+      "id": "eng.rot.cyl_7.rings",
+      "kind": "part",
+      "label": "No. 7 piston rings",
+      "parent": "eng.rot.cyl_7",
+      "mesh": "piston_rings",
+      "tris": 876
+    },
+    {
+      "id": "eng.rot.cyl_7.rod",
+      "kind": "part",
+      "label": "No. 7 connecting rod",
+      "parent": "eng.rot.cyl_7",
+      "mesh": "connecting_rod",
+      "tris": 1110
+    },
+    {
+      "id": "eng.rot.cyl_7.rod_bearing",
+      "kind": "part",
+      "label": "No. 7 rod bearing shells",
+      "parent": "eng.rot.cyl_7",
+      "mesh": "rod_bearing",
+      "tris": 296
+    },
+    {
+      "id": "eng.rot.cyl_7.rod_cap",
+      "kind": "part",
+      "label": "No. 7 rod cap",
+      "parent": "eng.rot.cyl_7",
+      "mesh": "rod_cap",
+      "tris": 438
+    },
+    {
+      "id": "eng.rot.cyl_7.rod_cap.nut.01",
+      "kind": "fastener",
+      "label": "No. 7 rod nut 1",
+      "parent": "eng.rot.cyl_7.rod_cap",
+      "group": "eng.rot.cyl_7.rod_cap.nut",
+      "seq": 1,
+      "mesh": "hex_nut_3-8_af0.562_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "eng.rot.cyl_7.rod_cap.nut.02",
+      "kind": "fastener",
+      "label": "No. 7 rod nut 2",
+      "parent": "eng.rot.cyl_7.rod_cap",
+      "group": "eng.rot.cyl_7.rod_cap.nut",
+      "seq": 2,
+      "mesh": "hex_nut_3-8_af0.562_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "eng.rot.cyl_8",
+      "kind": "assembly",
+      "label": "No. 8 piston and rod",
+      "parent": "eng.rot"
+    },
+    {
+      "id": "eng.rot.cyl_8.pin",
+      "kind": "part",
+      "label": "No. 8 piston pin",
+      "parent": "eng.rot.cyl_8",
+      "mesh": "piston_pin",
+      "tris": 288
+    },
+    {
+      "id": "eng.rot.cyl_8.piston",
+      "kind": "part",
+      "label": "No. 8 piston",
+      "parent": "eng.rot.cyl_8",
+      "mesh": "piston",
+      "tris": 2076
+    },
+    {
+      "id": "eng.rot.cyl_8.rings",
+      "kind": "part",
+      "label": "No. 8 piston rings",
+      "parent": "eng.rot.cyl_8",
+      "mesh": "piston_rings",
+      "tris": 876
+    },
+    {
+      "id": "eng.rot.cyl_8.rod",
+      "kind": "part",
+      "label": "No. 8 connecting rod",
+      "parent": "eng.rot.cyl_8",
+      "mesh": "connecting_rod",
+      "tris": 1110
+    },
+    {
+      "id": "eng.rot.cyl_8.rod_bearing",
+      "kind": "part",
+      "label": "No. 8 rod bearing shells",
+      "parent": "eng.rot.cyl_8",
+      "mesh": "rod_bearing",
+      "tris": 296
+    },
+    {
+      "id": "eng.rot.cyl_8.rod_cap",
+      "kind": "part",
+      "label": "No. 8 rod cap",
+      "parent": "eng.rot.cyl_8",
+      "mesh": "rod_cap",
+      "tris": 438
+    },
+    {
+      "id": "eng.rot.cyl_8.rod_cap.nut.01",
+      "kind": "fastener",
+      "label": "No. 8 rod nut 1",
+      "parent": "eng.rot.cyl_8.rod_cap",
+      "group": "eng.rot.cyl_8.rod_cap.nut",
+      "seq": 1,
+      "mesh": "hex_nut_3-8_af0.562_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "eng.rot.cyl_8.rod_cap.nut.02",
+      "kind": "fastener",
+      "label": "No. 8 rod nut 2",
+      "parent": "eng.rot.cyl_8.rod_cap",
+      "group": "eng.rot.cyl_8.rod_cap.nut",
+      "seq": 2,
+      "mesh": "hex_nut_3-8_af0.562_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "eng.rot.flywheel",
+      "kind": "part",
+      "label": "Flywheel and ring gear",
+      "parent": "eng.rot",
+      "mesh": "eng_rot_flywheel",
+      "tris": 4968
+    },
+    {
+      "id": "eng.rot.flywheel.bolt.01",
+      "kind": "fastener",
+      "label": "Flywheel bolt 1",
+      "parent": "eng.rot.flywheel",
+      "group": "eng.rot.flywheel.bolt",
+      "seq": 1,
+      "mesh": "hex_bolt_7-16x0.9375_af0.625_steel_black_oxide",
+      "tris": 216
+    },
+    {
+      "id": "eng.rot.flywheel.bolt.02",
+      "kind": "fastener",
+      "label": "Flywheel bolt 2",
+      "parent": "eng.rot.flywheel",
+      "group": "eng.rot.flywheel.bolt",
+      "seq": 2,
+      "mesh": "hex_bolt_7-16x0.9375_af0.625_steel_black_oxide",
+      "tris": 216
+    },
+    {
+      "id": "eng.rot.flywheel.bolt.03",
+      "kind": "fastener",
+      "label": "Flywheel bolt 3",
+      "parent": "eng.rot.flywheel",
+      "group": "eng.rot.flywheel.bolt",
+      "seq": 3,
+      "mesh": "hex_bolt_7-16x0.9375_af0.625_steel_black_oxide",
+      "tris": 216
+    },
+    {
+      "id": "eng.rot.flywheel.bolt.04",
+      "kind": "fastener",
+      "label": "Flywheel bolt 4",
+      "parent": "eng.rot.flywheel",
+      "group": "eng.rot.flywheel.bolt",
+      "seq": 4,
+      "mesh": "hex_bolt_7-16x0.9375_af0.625_steel_black_oxide",
+      "tris": 216
+    },
+    {
+      "id": "eng.rot.flywheel.bolt.05",
+      "kind": "fastener",
+      "label": "Flywheel bolt 5",
+      "parent": "eng.rot.flywheel",
+      "group": "eng.rot.flywheel.bolt",
+      "seq": 5,
+      "mesh": "hex_bolt_7-16x0.9375_af0.625_steel_black_oxide",
+      "tris": 216
+    },
+    {
+      "id": "eng.rot.flywheel.bolt.06",
+      "kind": "fastener",
+      "label": "Flywheel bolt 6",
+      "parent": "eng.rot.flywheel",
+      "group": "eng.rot.flywheel.bolt",
+      "seq": 6,
+      "mesh": "hex_bolt_7-16x0.9375_af0.625_steel_black_oxide",
+      "tris": 216
+    },
+    {
+      "id": "eng.rot.main_bearing_1",
+      "kind": "part",
+      "label": "No. 1 main bearing shells",
+      "parent": "eng.rot",
+      "mesh": "main_bearing",
+      "tris": 296
+    },
+    {
+      "id": "eng.rot.main_bearing_2",
+      "kind": "part",
+      "label": "No. 2 main bearing shells",
+      "parent": "eng.rot",
+      "mesh": "main_bearing",
+      "tris": 296
+    },
+    {
+      "id": "eng.rot.main_bearing_3",
+      "kind": "part",
+      "label": "No. 3 main bearing shells",
+      "parent": "eng.rot",
+      "mesh": "main_bearing_thrust",
+      "tris": 904
+    },
+    {
+      "id": "eng.rot.main_bearing_4",
+      "kind": "part",
+      "label": "No. 4 main bearing shells",
+      "parent": "eng.rot",
+      "mesh": "main_bearing",
+      "tris": 296
+    },
+    {
+      "id": "eng.rot.main_bearing_5",
+      "kind": "part",
+      "label": "No. 5 main bearing shells",
+      "parent": "eng.rot",
+      "mesh": "main_bearing",
+      "tris": 296
+    },
+    {
+      "id": "eng.rot.main_cap_1",
+      "kind": "part",
+      "label": "No. 1 main bearing cap",
+      "parent": "eng.rot",
+      "mesh": "main_cap",
+      "tris": 376
+    },
+    {
+      "id": "eng.rot.main_cap_1.bolt.01",
+      "kind": "fastener",
+      "label": "No. 1 main cap bolt 1",
+      "parent": "eng.rot.main_cap_1",
+      "group": "eng.rot.main_cap_1.bolt",
+      "seq": 1,
+      "mesh": "hex_bolt_1-2x3_af0.750_steel_black_oxide",
+      "tris": 280
+    },
+    {
+      "id": "eng.rot.main_cap_1.bolt.02",
+      "kind": "fastener",
+      "label": "No. 1 main cap bolt 2",
+      "parent": "eng.rot.main_cap_1",
+      "group": "eng.rot.main_cap_1.bolt",
+      "seq": 2,
+      "mesh": "hex_bolt_1-2x3_af0.750_steel_black_oxide",
+      "tris": 280
+    },
+    {
+      "id": "eng.rot.main_cap_2",
+      "kind": "part",
+      "label": "No. 2 main bearing cap",
+      "parent": "eng.rot",
+      "mesh": "main_cap",
+      "tris": 376
+    },
+    {
+      "id": "eng.rot.main_cap_2.bolt.01",
+      "kind": "fastener",
+      "label": "No. 2 main cap bolt 1",
+      "parent": "eng.rot.main_cap_2",
+      "group": "eng.rot.main_cap_2.bolt",
+      "seq": 1,
+      "mesh": "hex_bolt_1-2x3_af0.750_steel_black_oxide",
+      "tris": 280
+    },
+    {
+      "id": "eng.rot.main_cap_2.bolt.02",
+      "kind": "fastener",
+      "label": "No. 2 main cap bolt 2",
+      "parent": "eng.rot.main_cap_2",
+      "group": "eng.rot.main_cap_2.bolt",
+      "seq": 2,
+      "mesh": "hex_bolt_1-2x3_af0.750_steel_black_oxide",
+      "tris": 280
+    },
+    {
+      "id": "eng.rot.main_cap_3",
+      "kind": "part",
+      "label": "No. 3 main bearing cap",
+      "parent": "eng.rot",
+      "mesh": "main_cap",
+      "tris": 376
+    },
+    {
+      "id": "eng.rot.main_cap_3.bolt.01",
+      "kind": "fastener",
+      "label": "No. 3 main cap bolt 1",
+      "parent": "eng.rot.main_cap_3",
+      "group": "eng.rot.main_cap_3.bolt",
+      "seq": 1,
+      "mesh": "hex_bolt_1-2x3_af0.750_steel_black_oxide",
+      "tris": 280
+    },
+    {
+      "id": "eng.rot.main_cap_3.bolt.02",
+      "kind": "fastener",
+      "label": "No. 3 main cap bolt 2",
+      "parent": "eng.rot.main_cap_3",
+      "group": "eng.rot.main_cap_3.bolt",
+      "seq": 2,
+      "mesh": "hex_bolt_1-2x3_af0.750_steel_black_oxide",
+      "tris": 280
+    },
+    {
+      "id": "eng.rot.main_cap_4",
+      "kind": "part",
+      "label": "No. 4 main bearing cap",
+      "parent": "eng.rot",
+      "mesh": "main_cap",
+      "tris": 376
+    },
+    {
+      "id": "eng.rot.main_cap_4.bolt.01",
+      "kind": "fastener",
+      "label": "No. 4 main cap bolt 1",
+      "parent": "eng.rot.main_cap_4",
+      "group": "eng.rot.main_cap_4.bolt",
+      "seq": 1,
+      "mesh": "hex_bolt_1-2x3_af0.750_steel_black_oxide",
+      "tris": 280
+    },
+    {
+      "id": "eng.rot.main_cap_4.bolt.02",
+      "kind": "fastener",
+      "label": "No. 4 main cap bolt 2",
+      "parent": "eng.rot.main_cap_4",
+      "group": "eng.rot.main_cap_4.bolt",
+      "seq": 2,
+      "mesh": "hex_bolt_1-2x3_af0.750_steel_black_oxide",
+      "tris": 280
+    },
+    {
+      "id": "eng.rot.main_cap_5",
+      "kind": "part",
+      "label": "No. 5 main bearing cap",
+      "parent": "eng.rot",
+      "mesh": "main_cap_rear",
+      "tris": 596
+    },
+    {
+      "id": "eng.rot.main_cap_5.bolt.01",
+      "kind": "fastener",
+      "label": "No. 5 main cap bolt 1",
+      "parent": "eng.rot.main_cap_5",
+      "group": "eng.rot.main_cap_5.bolt",
+      "seq": 1,
+      "mesh": "hex_bolt_1-2x3_af0.750_steel_black_oxide",
+      "tris": 280
+    },
+    {
+      "id": "eng.rot.main_cap_5.bolt.02",
+      "kind": "fastener",
+      "label": "No. 5 main cap bolt 2",
+      "parent": "eng.rot.main_cap_5",
+      "group": "eng.rot.main_cap_5.bolt",
+      "seq": 2,
+      "mesh": "hex_bolt_1-2x3_af0.750_steel_black_oxide",
+      "tris": 280
+    },
+    {
+      "id": "eng.rot.pilot_bearing",
+      "kind": "part",
+      "label": "Clutch pilot bearing",
+      "parent": "eng.rot",
+      "mesh": "eng_rot_pilot_bearing",
+      "tris": 288
+    },
+    {
+      "id": "eng.rot.rear_plate",
+      "kind": "part",
+      "label": "Engine rear plate",
+      "parent": "eng.rot",
+      "mesh": "eng_rot_rear_plate",
+      "tris": 992
+    },
+    {
+      "id": "eng.rot.rear_seal",
+      "kind": "part",
+      "label": "Rear main seal, two halves",
+      "parent": "eng.rot",
+      "mesh": "eng_rot_rear_seal",
+      "tris": 480
+    },
+    {
+      "id": "eng.top_lh",
+      "kind": "assembly",
+      "label": "Left valve cover and valve train",
+      "parent": "eng"
+    },
+    {
+      "id": "eng.top_lh.oil_cap",
+      "kind": "part",
+      "label": "Oil filler cap",
+      "parent": "eng.top_lh",
+      "mesh": "eng_top_lh_oil_cap",
+      "tris": 798
+    },
+    {
+      "id": "eng.top_lh.pushrod_1",
+      "kind": "part",
+      "label": "Pushrod, No. 5 exhaust",
+      "parent": "eng.top_lh",
+      "mesh": "pushrod",
+      "tris": 112
+    },
+    {
+      "id": "eng.top_lh.pushrod_2",
+      "kind": "part",
+      "label": "Pushrod, No. 5 intake",
+      "parent": "eng.top_lh",
+      "mesh": "pushrod",
+      "tris": 112
+    },
+    {
+      "id": "eng.top_lh.pushrod_3",
+      "kind": "part",
+      "label": "Pushrod, No. 6 exhaust",
+      "parent": "eng.top_lh",
+      "mesh": "pushrod",
+      "tris": 112
+    },
+    {
+      "id": "eng.top_lh.pushrod_4",
+      "kind": "part",
+      "label": "Pushrod, No. 6 intake",
+      "parent": "eng.top_lh",
+      "mesh": "pushrod",
+      "tris": 112
+    },
+    {
+      "id": "eng.top_lh.pushrod_5",
+      "kind": "part",
+      "label": "Pushrod, No. 7 exhaust",
+      "parent": "eng.top_lh",
+      "mesh": "pushrod",
+      "tris": 112
+    },
+    {
+      "id": "eng.top_lh.pushrod_6",
+      "kind": "part",
+      "label": "Pushrod, No. 7 intake",
+      "parent": "eng.top_lh",
+      "mesh": "pushrod",
+      "tris": 112
+    },
+    {
+      "id": "eng.top_lh.pushrod_7",
+      "kind": "part",
+      "label": "Pushrod, No. 8 exhaust",
+      "parent": "eng.top_lh",
+      "mesh": "pushrod",
+      "tris": 112
+    },
+    {
+      "id": "eng.top_lh.pushrod_8",
+      "kind": "part",
+      "label": "Pushrod, No. 8 intake",
+      "parent": "eng.top_lh",
+      "mesh": "pushrod",
+      "tris": 112
+    },
+    {
+      "id": "eng.top_lh.rocker_1",
+      "kind": "part",
+      "label": "Rocker arm and fulcrum, No. 5 exhaust",
+      "parent": "eng.top_lh",
+      "mesh": "rocker",
+      "tris": 538
+    },
+    {
+      "id": "eng.top_lh.rocker_1.nut.01",
+      "kind": "fastener",
+      "label": "Rocker nut, No. 5 exhaust 1",
+      "parent": "eng.top_lh.rocker_1",
+      "group": "eng.top_lh.rocker_1.nut",
+      "seq": 1,
+      "mesh": "hex_nut_3-8_af0.562_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "eng.top_lh.rocker_2",
+      "kind": "part",
+      "label": "Rocker arm and fulcrum, No. 5 intake",
+      "parent": "eng.top_lh",
+      "mesh": "rocker",
+      "tris": 538
+    },
+    {
+      "id": "eng.top_lh.rocker_2.nut.01",
+      "kind": "fastener",
+      "label": "Rocker nut, No. 5 intake 1",
+      "parent": "eng.top_lh.rocker_2",
+      "group": "eng.top_lh.rocker_2.nut",
+      "seq": 1,
+      "mesh": "hex_nut_3-8_af0.562_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "eng.top_lh.rocker_3",
+      "kind": "part",
+      "label": "Rocker arm and fulcrum, No. 6 exhaust",
+      "parent": "eng.top_lh",
+      "mesh": "rocker",
+      "tris": 538
+    },
+    {
+      "id": "eng.top_lh.rocker_3.nut.01",
+      "kind": "fastener",
+      "label": "Rocker nut, No. 6 exhaust 1",
+      "parent": "eng.top_lh.rocker_3",
+      "group": "eng.top_lh.rocker_3.nut",
+      "seq": 1,
+      "mesh": "hex_nut_3-8_af0.562_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "eng.top_lh.rocker_4",
+      "kind": "part",
+      "label": "Rocker arm and fulcrum, No. 6 intake",
+      "parent": "eng.top_lh",
+      "mesh": "rocker",
+      "tris": 538
+    },
+    {
+      "id": "eng.top_lh.rocker_4.nut.01",
+      "kind": "fastener",
+      "label": "Rocker nut, No. 6 intake 1",
+      "parent": "eng.top_lh.rocker_4",
+      "group": "eng.top_lh.rocker_4.nut",
+      "seq": 1,
+      "mesh": "hex_nut_3-8_af0.562_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "eng.top_lh.rocker_5",
+      "kind": "part",
+      "label": "Rocker arm and fulcrum, No. 7 exhaust",
+      "parent": "eng.top_lh",
+      "mesh": "rocker",
+      "tris": 538
+    },
+    {
+      "id": "eng.top_lh.rocker_5.nut.01",
+      "kind": "fastener",
+      "label": "Rocker nut, No. 7 exhaust 1",
+      "parent": "eng.top_lh.rocker_5",
+      "group": "eng.top_lh.rocker_5.nut",
+      "seq": 1,
+      "mesh": "hex_nut_3-8_af0.562_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "eng.top_lh.rocker_6",
+      "kind": "part",
+      "label": "Rocker arm and fulcrum, No. 7 intake",
+      "parent": "eng.top_lh",
+      "mesh": "rocker",
+      "tris": 538
+    },
+    {
+      "id": "eng.top_lh.rocker_6.nut.01",
+      "kind": "fastener",
+      "label": "Rocker nut, No. 7 intake 1",
+      "parent": "eng.top_lh.rocker_6",
+      "group": "eng.top_lh.rocker_6.nut",
+      "seq": 1,
+      "mesh": "hex_nut_3-8_af0.562_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "eng.top_lh.rocker_7",
+      "kind": "part",
+      "label": "Rocker arm and fulcrum, No. 8 exhaust",
+      "parent": "eng.top_lh",
+      "mesh": "rocker",
+      "tris": 538
+    },
+    {
+      "id": "eng.top_lh.rocker_7.nut.01",
+      "kind": "fastener",
+      "label": "Rocker nut, No. 8 exhaust 1",
+      "parent": "eng.top_lh.rocker_7",
+      "group": "eng.top_lh.rocker_7.nut",
+      "seq": 1,
+      "mesh": "hex_nut_3-8_af0.562_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "eng.top_lh.rocker_8",
+      "kind": "part",
+      "label": "Rocker arm and fulcrum, No. 8 intake",
+      "parent": "eng.top_lh",
+      "mesh": "rocker",
+      "tris": 538
+    },
+    {
+      "id": "eng.top_lh.rocker_8.nut.01",
+      "kind": "fastener",
+      "label": "Rocker nut, No. 8 intake 1",
+      "parent": "eng.top_lh.rocker_8",
+      "group": "eng.top_lh.rocker_8.nut",
+      "seq": 1,
+      "mesh": "hex_nut_3-8_af0.562_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "eng.top_lh.tappet_1",
+      "kind": "part",
+      "label": "Hydraulic tappet, No. 5 exhaust",
+      "parent": "eng.top_lh",
+      "mesh": "tappet",
+      "tris": 480
+    },
+    {
+      "id": "eng.top_lh.tappet_2",
+      "kind": "part",
+      "label": "Hydraulic tappet, No. 5 intake",
+      "parent": "eng.top_lh",
+      "mesh": "tappet",
+      "tris": 480
+    },
+    {
+      "id": "eng.top_lh.tappet_3",
+      "kind": "part",
+      "label": "Hydraulic tappet, No. 6 exhaust",
+      "parent": "eng.top_lh",
+      "mesh": "tappet",
+      "tris": 480
+    },
+    {
+      "id": "eng.top_lh.tappet_4",
+      "kind": "part",
+      "label": "Hydraulic tappet, No. 6 intake",
+      "parent": "eng.top_lh",
+      "mesh": "tappet",
+      "tris": 480
+    },
+    {
+      "id": "eng.top_lh.tappet_5",
+      "kind": "part",
+      "label": "Hydraulic tappet, No. 7 exhaust",
+      "parent": "eng.top_lh",
+      "mesh": "tappet",
+      "tris": 480
+    },
+    {
+      "id": "eng.top_lh.tappet_6",
+      "kind": "part",
+      "label": "Hydraulic tappet, No. 7 intake",
+      "parent": "eng.top_lh",
+      "mesh": "tappet",
+      "tris": 480
+    },
+    {
+      "id": "eng.top_lh.tappet_7",
+      "kind": "part",
+      "label": "Hydraulic tappet, No. 8 exhaust",
+      "parent": "eng.top_lh",
+      "mesh": "tappet",
+      "tris": 480
+    },
+    {
+      "id": "eng.top_lh.tappet_8",
+      "kind": "part",
+      "label": "Hydraulic tappet, No. 8 intake",
+      "parent": "eng.top_lh",
+      "mesh": "tappet",
+      "tris": 480
+    },
+    {
+      "id": "eng.top_lh.valve_cover",
+      "kind": "part",
+      "label": "Left valve rocker cover",
+      "parent": "eng.top_lh",
+      "mesh": "valve_cover",
+      "tris": 2824
+    },
+    {
+      "id": "eng.top_lh.valve_cover.bolt.01",
+      "kind": "fastener",
+      "label": "Valve cover bolt 1",
+      "parent": "eng.top_lh.valve_cover",
+      "group": "eng.top_lh.valve_cover.bolt",
+      "seq": 1,
+      "mesh": "bolt_washer_1-4x0.625_af0.438_paint_ford_blue",
+      "tris": 384
+    },
+    {
+      "id": "eng.top_lh.valve_cover.bolt.02",
+      "kind": "fastener",
+      "label": "Valve cover bolt 2",
+      "parent": "eng.top_lh.valve_cover",
+      "group": "eng.top_lh.valve_cover.bolt",
+      "seq": 2,
+      "mesh": "bolt_washer_1-4x0.625_af0.438_paint_ford_blue",
+      "tris": 384
+    },
+    {
+      "id": "eng.top_lh.valve_cover.bolt.03",
+      "kind": "fastener",
+      "label": "Valve cover bolt 3",
+      "parent": "eng.top_lh.valve_cover",
+      "group": "eng.top_lh.valve_cover.bolt",
+      "seq": 3,
+      "mesh": "bolt_washer_1-4x0.625_af0.438_paint_ford_blue",
+      "tris": 384
+    },
+    {
+      "id": "eng.top_lh.valve_cover.bolt.04",
+      "kind": "fastener",
+      "label": "Valve cover bolt 4",
+      "parent": "eng.top_lh.valve_cover",
+      "group": "eng.top_lh.valve_cover.bolt",
+      "seq": 4,
+      "mesh": "bolt_washer_1-4x0.625_af0.438_paint_ford_blue",
+      "tris": 384
+    },
+    {
+      "id": "eng.top_lh.valve_cover.bolt.05",
+      "kind": "fastener",
+      "label": "Valve cover bolt 5",
+      "parent": "eng.top_lh.valve_cover",
+      "group": "eng.top_lh.valve_cover.bolt",
+      "seq": 5,
+      "mesh": "bolt_washer_1-4x0.625_af0.438_paint_ford_blue",
+      "tris": 384
+    },
+    {
+      "id": "eng.top_lh.valve_cover.bolt.06",
+      "kind": "fastener",
+      "label": "Valve cover bolt 6",
+      "parent": "eng.top_lh.valve_cover",
+      "group": "eng.top_lh.valve_cover.bolt",
+      "seq": 6,
+      "mesh": "bolt_washer_1-4x0.625_af0.438_paint_ford_blue",
+      "tris": 384
+    },
+    {
+      "id": "eng.top_lh.valve_cover_gasket",
+      "kind": "gasket",
+      "label": "Left valve cover gasket",
+      "parent": "eng.top_lh",
+      "mesh": "valve_cover_gasket",
+      "tris": 500
+    },
+    {
+      "id": "eng.top_rh",
+      "kind": "assembly",
+      "label": "Right valve cover and valve train",
+      "parent": "eng"
+    },
+    {
+      "id": "eng.top_rh.pcv_valve",
+      "kind": "part",
+      "label": "PCV valve and grommet",
+      "parent": "eng.top_rh",
+      "mesh": "eng_top_rh_pcv_valve",
+      "tris": 542
+    },
+    {
+      "id": "eng.top_rh.pushrod_1",
+      "kind": "part",
+      "label": "Pushrod, No. 1 intake",
+      "parent": "eng.top_rh",
+      "mesh": "pushrod",
+      "tris": 112
+    },
+    {
+      "id": "eng.top_rh.pushrod_2",
+      "kind": "part",
+      "label": "Pushrod, No. 1 exhaust",
+      "parent": "eng.top_rh",
+      "mesh": "pushrod",
+      "tris": 112
+    },
+    {
+      "id": "eng.top_rh.pushrod_3",
+      "kind": "part",
+      "label": "Pushrod, No. 2 intake",
+      "parent": "eng.top_rh",
+      "mesh": "pushrod",
+      "tris": 112
+    },
+    {
+      "id": "eng.top_rh.pushrod_4",
+      "kind": "part",
+      "label": "Pushrod, No. 2 exhaust",
+      "parent": "eng.top_rh",
+      "mesh": "pushrod",
+      "tris": 112
+    },
+    {
+      "id": "eng.top_rh.pushrod_5",
+      "kind": "part",
+      "label": "Pushrod, No. 3 intake",
+      "parent": "eng.top_rh",
+      "mesh": "pushrod",
+      "tris": 112
+    },
+    {
+      "id": "eng.top_rh.pushrod_6",
+      "kind": "part",
+      "label": "Pushrod, No. 3 exhaust",
+      "parent": "eng.top_rh",
+      "mesh": "pushrod",
+      "tris": 112
+    },
+    {
+      "id": "eng.top_rh.pushrod_7",
+      "kind": "part",
+      "label": "Pushrod, No. 4 intake",
+      "parent": "eng.top_rh",
+      "mesh": "pushrod",
+      "tris": 112
+    },
+    {
+      "id": "eng.top_rh.pushrod_8",
+      "kind": "part",
+      "label": "Pushrod, No. 4 exhaust",
+      "parent": "eng.top_rh",
+      "mesh": "pushrod",
+      "tris": 112
+    },
+    {
+      "id": "eng.top_rh.rocker_1",
+      "kind": "part",
+      "label": "Rocker arm and fulcrum, No. 1 intake",
+      "parent": "eng.top_rh",
+      "mesh": "rocker",
+      "tris": 538
+    },
+    {
+      "id": "eng.top_rh.rocker_1.nut.01",
+      "kind": "fastener",
+      "label": "Rocker nut, No. 1 intake 1",
+      "parent": "eng.top_rh.rocker_1",
+      "group": "eng.top_rh.rocker_1.nut",
+      "seq": 1,
+      "mesh": "hex_nut_3-8_af0.562_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "eng.top_rh.rocker_2",
+      "kind": "part",
+      "label": "Rocker arm and fulcrum, No. 1 exhaust",
+      "parent": "eng.top_rh",
+      "mesh": "rocker",
+      "tris": 538
+    },
+    {
+      "id": "eng.top_rh.rocker_2.nut.01",
+      "kind": "fastener",
+      "label": "Rocker nut, No. 1 exhaust 1",
+      "parent": "eng.top_rh.rocker_2",
+      "group": "eng.top_rh.rocker_2.nut",
+      "seq": 1,
+      "mesh": "hex_nut_3-8_af0.562_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "eng.top_rh.rocker_3",
+      "kind": "part",
+      "label": "Rocker arm and fulcrum, No. 2 intake",
+      "parent": "eng.top_rh",
+      "mesh": "rocker",
+      "tris": 538
+    },
+    {
+      "id": "eng.top_rh.rocker_3.nut.01",
+      "kind": "fastener",
+      "label": "Rocker nut, No. 2 intake 1",
+      "parent": "eng.top_rh.rocker_3",
+      "group": "eng.top_rh.rocker_3.nut",
+      "seq": 1,
+      "mesh": "hex_nut_3-8_af0.562_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "eng.top_rh.rocker_4",
+      "kind": "part",
+      "label": "Rocker arm and fulcrum, No. 2 exhaust",
+      "parent": "eng.top_rh",
+      "mesh": "rocker",
+      "tris": 538
+    },
+    {
+      "id": "eng.top_rh.rocker_4.nut.01",
+      "kind": "fastener",
+      "label": "Rocker nut, No. 2 exhaust 1",
+      "parent": "eng.top_rh.rocker_4",
+      "group": "eng.top_rh.rocker_4.nut",
+      "seq": 1,
+      "mesh": "hex_nut_3-8_af0.562_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "eng.top_rh.rocker_5",
+      "kind": "part",
+      "label": "Rocker arm and fulcrum, No. 3 intake",
+      "parent": "eng.top_rh",
+      "mesh": "rocker",
+      "tris": 538
+    },
+    {
+      "id": "eng.top_rh.rocker_5.nut.01",
+      "kind": "fastener",
+      "label": "Rocker nut, No. 3 intake 1",
+      "parent": "eng.top_rh.rocker_5",
+      "group": "eng.top_rh.rocker_5.nut",
+      "seq": 1,
+      "mesh": "hex_nut_3-8_af0.562_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "eng.top_rh.rocker_6",
+      "kind": "part",
+      "label": "Rocker arm and fulcrum, No. 3 exhaust",
+      "parent": "eng.top_rh",
+      "mesh": "rocker",
+      "tris": 538
+    },
+    {
+      "id": "eng.top_rh.rocker_6.nut.01",
+      "kind": "fastener",
+      "label": "Rocker nut, No. 3 exhaust 1",
+      "parent": "eng.top_rh.rocker_6",
+      "group": "eng.top_rh.rocker_6.nut",
+      "seq": 1,
+      "mesh": "hex_nut_3-8_af0.562_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "eng.top_rh.rocker_7",
+      "kind": "part",
+      "label": "Rocker arm and fulcrum, No. 4 intake",
+      "parent": "eng.top_rh",
+      "mesh": "rocker",
+      "tris": 538
+    },
+    {
+      "id": "eng.top_rh.rocker_7.nut.01",
+      "kind": "fastener",
+      "label": "Rocker nut, No. 4 intake 1",
+      "parent": "eng.top_rh.rocker_7",
+      "group": "eng.top_rh.rocker_7.nut",
+      "seq": 1,
+      "mesh": "hex_nut_3-8_af0.562_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "eng.top_rh.rocker_8",
+      "kind": "part",
+      "label": "Rocker arm and fulcrum, No. 4 exhaust",
+      "parent": "eng.top_rh",
+      "mesh": "rocker",
+      "tris": 538
+    },
+    {
+      "id": "eng.top_rh.rocker_8.nut.01",
+      "kind": "fastener",
+      "label": "Rocker nut, No. 4 exhaust 1",
+      "parent": "eng.top_rh.rocker_8",
+      "group": "eng.top_rh.rocker_8.nut",
+      "seq": 1,
+      "mesh": "hex_nut_3-8_af0.562_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "eng.top_rh.tappet_1",
+      "kind": "part",
+      "label": "Hydraulic tappet, No. 1 intake",
+      "parent": "eng.top_rh",
+      "mesh": "tappet",
+      "tris": 480
+    },
+    {
+      "id": "eng.top_rh.tappet_2",
+      "kind": "part",
+      "label": "Hydraulic tappet, No. 1 exhaust",
+      "parent": "eng.top_rh",
+      "mesh": "tappet",
+      "tris": 480
+    },
+    {
+      "id": "eng.top_rh.tappet_3",
+      "kind": "part",
+      "label": "Hydraulic tappet, No. 2 intake",
+      "parent": "eng.top_rh",
+      "mesh": "tappet",
+      "tris": 480
+    },
+    {
+      "id": "eng.top_rh.tappet_4",
+      "kind": "part",
+      "label": "Hydraulic tappet, No. 2 exhaust",
+      "parent": "eng.top_rh",
+      "mesh": "tappet",
+      "tris": 480
+    },
+    {
+      "id": "eng.top_rh.tappet_5",
+      "kind": "part",
+      "label": "Hydraulic tappet, No. 3 intake",
+      "parent": "eng.top_rh",
+      "mesh": "tappet",
+      "tris": 480
+    },
+    {
+      "id": "eng.top_rh.tappet_6",
+      "kind": "part",
+      "label": "Hydraulic tappet, No. 3 exhaust",
+      "parent": "eng.top_rh",
+      "mesh": "tappet",
+      "tris": 480
+    },
+    {
+      "id": "eng.top_rh.tappet_7",
+      "kind": "part",
+      "label": "Hydraulic tappet, No. 4 intake",
+      "parent": "eng.top_rh",
+      "mesh": "tappet",
+      "tris": 480
+    },
+    {
+      "id": "eng.top_rh.tappet_8",
+      "kind": "part",
+      "label": "Hydraulic tappet, No. 4 exhaust",
+      "parent": "eng.top_rh",
+      "mesh": "tappet",
+      "tris": 480
+    },
+    {
+      "id": "eng.top_rh.valve_cover",
+      "kind": "part",
+      "label": "Right valve rocker cover",
+      "parent": "eng.top_rh",
+      "mesh": "valve_cover",
+      "tris": 2824
+    },
+    {
+      "id": "eng.top_rh.valve_cover.bolt.01",
+      "kind": "fastener",
+      "label": "Valve cover bolt 1",
+      "parent": "eng.top_rh.valve_cover",
+      "group": "eng.top_rh.valve_cover.bolt",
+      "seq": 1,
+      "mesh": "bolt_washer_1-4x0.625_af0.438_paint_ford_blue",
+      "tris": 384
+    },
+    {
+      "id": "eng.top_rh.valve_cover.bolt.02",
+      "kind": "fastener",
+      "label": "Valve cover bolt 2",
+      "parent": "eng.top_rh.valve_cover",
+      "group": "eng.top_rh.valve_cover.bolt",
+      "seq": 2,
+      "mesh": "bolt_washer_1-4x0.625_af0.438_paint_ford_blue",
+      "tris": 384
+    },
+    {
+      "id": "eng.top_rh.valve_cover.bolt.03",
+      "kind": "fastener",
+      "label": "Valve cover bolt 3",
+      "parent": "eng.top_rh.valve_cover",
+      "group": "eng.top_rh.valve_cover.bolt",
+      "seq": 3,
+      "mesh": "bolt_washer_1-4x0.625_af0.438_paint_ford_blue",
+      "tris": 384
+    },
+    {
+      "id": "eng.top_rh.valve_cover.bolt.04",
+      "kind": "fastener",
+      "label": "Valve cover bolt 4",
+      "parent": "eng.top_rh.valve_cover",
+      "group": "eng.top_rh.valve_cover.bolt",
+      "seq": 4,
+      "mesh": "bolt_washer_1-4x0.625_af0.438_paint_ford_blue",
+      "tris": 384
+    },
+    {
+      "id": "eng.top_rh.valve_cover.bolt.05",
+      "kind": "fastener",
+      "label": "Valve cover bolt 5",
+      "parent": "eng.top_rh.valve_cover",
+      "group": "eng.top_rh.valve_cover.bolt",
+      "seq": 5,
+      "mesh": "bolt_washer_1-4x0.625_af0.438_paint_ford_blue",
+      "tris": 384
+    },
+    {
+      "id": "eng.top_rh.valve_cover.bolt.06",
+      "kind": "fastener",
+      "label": "Valve cover bolt 6",
+      "parent": "eng.top_rh.valve_cover",
+      "group": "eng.top_rh.valve_cover.bolt",
+      "seq": 6,
+      "mesh": "bolt_washer_1-4x0.625_af0.438_paint_ford_blue",
+      "tris": 384
+    },
+    {
+      "id": "eng.top_rh.valve_cover_gasket",
+      "kind": "gasket",
+      "label": "Right valve cover gasket",
+      "parent": "eng.top_rh",
+      "mesh": "valve_cover_gasket",
+      "tris": 500
+    }
+  ]
+}

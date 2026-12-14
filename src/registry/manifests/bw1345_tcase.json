@@ -1,0 +1,994 @@
+{
+ "id": "bw1345_tcase",
+ "parts": [
+  {
+   "under": null,
+   "node": {
+    "id": "tcase",
+    "label": "BorgWarner 1345 transfer case",
+    "material": null,
+    "children": [
+     {
+      "id": "tcase.shift_lever",
+      "label": "Floor shift lever and knob",
+      "material": "steel_machined",
+      "children": []
+     },
+     {
+      "id": "tcase.shift_link",
+      "label": "Shift link",
+      "material": "steel_machined",
+      "children": []
+     },
+     {
+      "id": "tcase.skid_plate",
+      "label": "Transfer case skid plate (optional equipment)",
+      "material": "steel_stamped",
+      "children": []
+     },
+     {
+      "id": "tcase.rear_yoke",
+      "label": "Rear output yoke",
+      "material": "steel_machined",
+      "children": []
+     },
+     {
+      "id": "tcase.front_yoke",
+      "label": "Front output yoke",
+      "material": "steel_machined",
+      "children": []
+     },
+     {
+      "id": "tcase.drain_plug",
+      "label": "Drain plug",
+      "material": "zinc_plated",
+      "children": [],
+      "threaded": true
+     },
+     {
+      "id": "tcase.level_plug",
+      "label": "Fluid level plug",
+      "material": "zinc_plated",
+      "children": [],
+      "threaded": true
+     },
+     {
+      "id": "tcase.switch_4wd",
+      "label": "Four-wheel-drive indicator switch",
+      "material": "plastic_black",
+      "children": [],
+      "threaded": true
+     },
+     {
+      "id": "tcase.breather",
+      "label": "Breather barb",
+      "material": "brass",
+      "children": [],
+      "threaded": true
+     },
+     {
+      "id": "tcase.speedo_gear",
+      "label": "Speedometer gear",
+      "material": "plastic_natural",
+      "children": []
+     },
+     {
+      "id": "tcase.cover",
+      "label": "Case cover (rear half)",
+      "material": "aluminum_cast",
+      "children": []
+     },
+     {
+      "id": "tcase.magnet",
+      "label": "Chip magnet",
+      "material": "steel_machined",
+      "children": []
+     },
+     {
+      "id": "tcase.lockup_hub",
+      "label": "Lockup shift hub",
+      "material": "steel_machined",
+      "children": []
+     },
+     {
+      "id": "tcase.lockup_collar",
+      "label": "Lockup shift collar and spring",
+      "material": "steel_machined",
+      "children": []
+     },
+     {
+      "id": "tcase.lockup_fork",
+      "label": "Lockup fork",
+      "material": "aluminum_cast",
+      "children": []
+     },
+     {
+      "id": "tcase.chain",
+      "label": "Drive chain",
+      "material": "steel_machined",
+      "children": []
+     },
+     {
+      "id": "tcase.drive_sprocket",
+      "label": "Drive sprocket",
+      "material": "steel_machined",
+      "children": []
+     },
+     {
+      "id": "tcase.driven_sprocket",
+      "label": "Driven sprocket",
+      "material": "steel_machined",
+      "children": []
+     },
+     {
+      "id": "tcase.oil_pump",
+      "label": "Oil pump",
+      "material": "aluminum_cast",
+      "children": []
+     },
+     {
+      "id": "tcase.oil_filter",
+      "label": "Pump filter and hose",
+      "material": "plastic_black",
+      "children": []
+     },
+     {
+      "id": "tcase.retainer_plate",
+      "label": "Bearing retainer plate",
+      "material": "steel_stamped",
+      "children": []
+     },
+     {
+      "id": "tcase.upper_output",
+      "label": "Upper (rear) output shaft",
+      "material": "steel_machined",
+      "children": []
+     },
+     {
+      "id": "tcase.shift_cam",
+      "label": "Shift cam and lever shaft",
+      "material": "steel_machined",
+      "children": []
+     },
+     {
+      "id": "tcase.shift_rail",
+      "label": "Lockup rail",
+      "material": "steel_machined",
+      "children": []
+     },
+     {
+      "id": "tcase.reduction_fork",
+      "label": "Reduction shift fork",
+      "material": "aluminum_cast",
+      "children": []
+     },
+     {
+      "id": "tcase.input_shaft",
+      "label": "Input shaft",
+      "material": "steel_machined",
+      "children": []
+     },
+     {
+      "id": "tcase.planetary",
+      "label": "Planetary reduction set and ring gear",
+      "material": "steel_machined",
+      "children": []
+     },
+     {
+      "id": "tcase.lower_output",
+      "label": "Lower (front) output shaft",
+      "material": "steel_machined",
+      "children": []
+     },
+     {
+      "id": "tcase.adapter_gasket",
+      "label": "Transmission adapter gasket",
+      "material": "gasket_paper",
+      "children": [],
+      "kind": "gasket"
+     },
+     {
+      "id": "tcase.case",
+      "label": "Transfer case (front half)",
+      "material": "aluminum_cast",
+      "children": []
+     }
+    ],
+    "asset": "bw1345_tcase"
+   }
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "tcase.cover.bolt",
+   "label": "Case cover bolts",
+   "section": "Clutch, NP435 transmission, BorgWarner 1345 transfer case and driveshafts > Fasteners",
+   "qty": 12,
+   "size": "Not published",
+   "torque": "40–45 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "A",
+   "src": [
+    "S501"
+   ],
+   "torqueRange": {
+    "min": 40,
+    "max": 45,
+    "unit": "ft-lb"
+   },
+   "notes": "They also hold two wiring clips and the tag. Pry the halves apart only at the bosses."
+  },
+  {
+   "id": "tcase.rear_yoke.nut",
+   "label": "Rear output yoke nut and washer",
+   "section": "Clutch, NP435 transmission, BorgWarner 1345 transfer case and driveshafts > Fasteners",
+   "qty": 1,
+   "size": "Not published",
+   "torque": "150–180 ft-lb",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "A",
+   "src": [
+    "S501"
+   ],
+   "torqueRange": {
+    "min": 150,
+    "max": 180,
+    "unit": "ft-lb"
+   }
+  },
+  {
+   "id": "tcase.front_yoke.nut",
+   "label": "Front output yoke nut and washer",
+   "section": "Clutch, NP435 transmission, BorgWarner 1345 transfer case and driveshafts > Fasteners",
+   "qty": 1,
+   "size": "Not published",
+   "torque": "150–180 ft-lb",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "A",
+   "src": [
+    "S501"
+   ],
+   "torqueRange": {
+    "min": 150,
+    "max": 180,
+    "unit": "ft-lb"
+   }
+  },
+  {
+   "id": "tcase.oil_pump.screw",
+   "label": "Oil pump cap screws",
+   "section": "Clutch, NP435 transmission, BorgWarner 1345 transfer case and driveshafts > Fasteners",
+   "qty": 4,
+   "size": "Not published",
+   "torque": "36–49 in-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "A",
+   "src": [
+    "S501"
+   ],
+   "torqueRange": {
+    "min": 36,
+    "max": 49,
+    "unit": "in-lb"
+   },
+   "notes": "Thread-locking compound."
+  },
+  {
+   "id": "tcase.shift_cam.setscrew",
+   "label": "Shift lever setscrew",
+   "section": "Clutch, NP435 transmission, BorgWarner 1345 transfer case and driveshafts > Fasteners",
+   "qty": 1,
+   "size": "Not published",
+   "torque": "5–7 ft-lb",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "A",
+   "src": [
+    "S501"
+   ],
+   "torqueRange": {
+    "min": 5,
+    "max": 7,
+    "unit": "ft-lb"
+   },
+   "notes": "Thread-locking compound."
+  },
+  {
+   "id": "tcase.case.adapter_bolt",
+   "label": "Transfer case to transmission adapter bolts",
+   "section": "Clutch, NP435 transmission, BorgWarner 1345 transfer case and driveshafts > Fasteners",
+   "qty": 6,
+   "size": "3/8 in holes in a case made before 1987; pitch not printed",
+   "torque": "25–43 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "A",
+   "src": [
+    "S501",
+    "S502",
+    "S515"
+   ],
+   "torqueRange": {
+    "min": 25,
+    "max": 43,
+    "unit": "ft-lb"
+   },
+   "notes": "New gasket; grease the transmission output splines."
+  },
+  {
+   "id": "tcase.skid_plate.bolt",
+   "label": "Skid plate bolts and nuts",
+   "section": "Clutch, NP435 transmission, BorgWarner 1345 transfer case and driveshafts > Fasteners",
+   "qty": null,
+   "size": "Not published",
+   "torque": "Standard Grade 5/8 fastener torque by diameter",
+   "torqueStandard": true,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S515"
+   ]
+  }
+ ],
+ "torqueSpecs": {
+  "threadedParts": [
+   {
+    "id": "tcase.drain_plug",
+    "section": "Clutch, NP435 transmission, BorgWarner 1345 transfer case and driveshafts > Fasteners",
+    "size": "Pipe plug; size not published",
+    "torque": "14–20 ft-lb",
+    "torqueStandard": false,
+    "conf": "A",
+    "src": [
+     "S501"
+    ],
+    "torqueRange": {
+     "min": 14,
+     "max": 20,
+     "unit": "ft-lb"
+    },
+    "notes": "Disputed: the maker's manual prints 14–22 in one place and 10–20 in another. 14–20 satisfies both. No impact tools. Low in the rear cover.",
+    "disputed": true
+   },
+   {
+    "id": "tcase.level_plug",
+    "section": "Clutch, NP435 transmission, BorgWarner 1345 transfer case and driveshafts > Fasteners",
+    "size": "Pipe plug; size not published",
+    "torque": "14–20 ft-lb",
+    "torqueStandard": false,
+    "conf": "A",
+    "src": [
+     "S501"
+    ],
+    "torqueRange": {
+     "min": 14,
+     "max": 20,
+     "unit": "ft-lb"
+    },
+    "notes": "Disputed: as for the drain plug. Above the drain plug in the rear cover.",
+    "disputed": true
+   },
+   {
+    "id": "tcase.switch_4wd",
+    "section": "Clutch, NP435 transmission, BorgWarner 1345 transfer case and driveshafts > Fasteners",
+    "size": "Not published",
+    "torque": "8–12 ft-lb",
+    "torqueStandard": false,
+    "conf": "A",
+    "src": [
+     "S501"
+    ],
+    "torqueRange": {
+     "min": 8,
+     "max": 12,
+     "unit": "ft-lb"
+    },
+    "notes": "Disputed: the maker's manual prints 10.9–11.3 N·m beside it, which is about 8 ft-lb. In the rear cover.",
+    "disputed": true
+   },
+   {
+    "id": "tcase.breather",
+    "section": "Clutch, NP435 transmission, BorgWarner 1345 transfer case and driveshafts > Fasteners",
+    "size": "Not published",
+    "torque": "6–14 ft-lb",
+    "torqueStandard": false,
+    "conf": "A",
+    "src": [
+     "S501"
+    ],
+    "torqueRange": {
+     "min": 6,
+     "max": 14,
+     "unit": "ft-lb"
+    }
+   }
+  ],
+  "sequences": {}
+ },
+ "wiringCircuits": {
+  "wires": [],
+  "connectors": [],
+  "modulePinout": []
+ },
+ "vacuumLines": [],
+ "serviceJobs": [
+  {
+   "id": "transfer_case_fluid",
+   "title": "Transfer case fluid",
+   "search": [
+    "transfer case fluid",
+    "bw1345 fluid",
+    "atf",
+    "drain transfer case"
+   ],
+   "src": [
+    "S501",
+    "S512"
+   ],
+   "basis": "Clutch, NP435 transmission, BorgWarner 1345 transfer case and driveshafts > Specifications",
+   "section": "Service jobs > Jobs: tune-up",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "tcase.level_plug"
+     ],
+     "text": "level plug"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "tcase.drain_plug"
+     ],
+     "text": "drain plug",
+     "install": "Then fill with Dexron II to the level hole, about 6.5 US pt."
+    }
+   ],
+   "order": 7
+  },
+  {
+   "id": "transfer_case",
+   "title": "Remove the BW1345 transfer case",
+   "search": [
+    "transfer case",
+    "remove transfer case",
+    "bw1345",
+    "transfer case removal",
+    "borg warner 1345"
+   ],
+   "src": [
+    "S501",
+    "S502"
+   ],
+   "basis": "Clutch, NP435 transmission, BorgWarner 1345 transfer case and driveshafts > Procedures > Transfer case",
+   "section": "Service jobs > Jobs: clutch and drivetrain",
+   "steps": [
+    {
+     "action": "note",
+     "ids": [],
+     "text": "Shift to neutral and 4H. Drain the case.",
+     "install": "Refill with Dexron II."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "tcase.shift_link"
+     ],
+     "text": "shift link"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "driveline.front_shaft.u_bolt_nut",
+      "driveline.front_shaft"
+     ],
+     "text": "front driveshaft"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "driveline.rear_shaft.u_bolt_nut",
+      "driveline.rear_shaft"
+     ],
+     "text": "rear driveshaft"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "tcase.skid_plate.bolt",
+      "tcase.skid_plate"
+     ],
+     "text": "skid plate"
+    },
+    {
+     "action": "note",
+     "ids": [],
+     "text": "Support the transfer case on a jack.",
+     "install": "Remove the transfer case jack."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "trans.support.bracket.bolt"
+     ],
+     "text": "support bracket bolts"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "tcase.case.adapter_bolt",
+      "tcase"
+     ],
+     "text": "transfer case",
+     "install": "New gasket."
+    }
+   ],
+   "order": 49
+  },
+  {
+   "id": "bw1345_teardown",
+   "title": "BorgWarner 1345 teardown",
+   "search": [
+    "transfer case rebuild",
+    "bw1345 rebuild",
+    "transfer case chain",
+    "transfer case teardown",
+    "stretched chain"
+   ],
+   "src": [
+    "S501"
+   ],
+   "basis": "Clutch, NP435 transmission, BorgWarner 1345 transfer case and driveshafts > Procedures > BorgWarner 1345 teardown order",
+   "section": "Service jobs > Jobs: clutch and drivetrain",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "tcase.rear_yoke.nut",
+      "tcase.rear_yoke"
+     ],
+     "text": "rear yoke"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "tcase.switch_4wd",
+      "tcase.drain_plug",
+      "tcase.level_plug",
+      "tcase.speedo_gear"
+     ],
+     "text": "switch, plugs and speedometer gear"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "tcase.cover.bolt",
+      "tcase.cover"
+     ],
+     "text": "rear cover"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "tcase.lockup_hub",
+      "tcase.lockup_collar",
+      "tcase.lockup_fork"
+     ],
+     "text": "lockup hub, collar and fork"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "tcase.chain"
+     ],
+     "text": "chain and sprockets"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "tcase.oil_pump.screw",
+      "tcase.oil_pump"
+     ],
+     "text": "oil pump"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "tcase.retainer_plate",
+      "tcase.upper_output"
+     ],
+     "text": "retainer plate and upper output shaft"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "tcase.shift_cam.setscrew",
+      "tcase.shift_cam"
+     ],
+     "text": "shift cam, input shaft and planetary"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "tcase.front_yoke.nut",
+      "tcase.front_yoke",
+      "tcase.lower_output"
+     ],
+     "text": "front yoke and lower output shaft"
+    }
+   ],
+   "bench": "tcase",
+   "order": 54
+  },
+  {
+   "id": "transfer_case_yokes",
+   "title": "Transfer case yokes",
+   "search": [
+    "transfer case yoke",
+    "output seal",
+    "yoke seal",
+    "transfer case leak"
+   ],
+   "src": [
+    "S501",
+    "S508"
+   ],
+   "basis": "Clutch, NP435 transmission, BorgWarner 1345 transfer case and driveshafts > Procedures > BorgWarner 1345 teardown order",
+   "section": "Service jobs > Jobs: clutch and drivetrain",
+   "steps": [
+    {
+     "action": "after",
+     "ids": [
+      "rear_driveshaft"
+     ],
+     "text": "rear driveshaft"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "tcase.rear_yoke.nut",
+      "tcase.rear_yoke"
+     ],
+     "text": "rear yoke"
+    },
+    {
+     "action": "after",
+     "ids": [
+      "front_driveshaft"
+     ],
+     "text": "front driveshaft"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "tcase.front_yoke.nut",
+      "tcase.front_yoke"
+     ],
+     "text": "front yoke"
+    }
+   ],
+   "order": 57
+  }
+ ],
+ "blockers": {
+  "tcase.shift_lever": {
+   "first": [
+    "body.floor_mat"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Transmission, 4x4: the transfer case lever after the mat",
+   "conf": "B",
+   "src": [
+    "S502"
+   ]
+  },
+  "tcase": {
+   "first": [
+    "driveline.front_shaft",
+    "driveline.rear_shaft",
+    "tcase.shift_link",
+    "tcase.skid_plate",
+    "trans.support.bracket.bolt",
+    "tcase.case.adapter_bolt"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Transfer case: shift link and both driveshafts off, the support bracket bolts and the six adapter bolts out",
+   "conf": "B",
+   "src": [
+    "S501",
+    "S502"
+   ]
+  },
+  "tcase.cover": {
+   "first": [
+    "tcase.rear_yoke",
+    "tcase.speedo_gear"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "BW1345 teardown: rear yoke and speedometer gear, then the cover",
+   "conf": "B",
+   "src": [
+    "S501"
+   ]
+  },
+  "tcase.magnet": {
+   "first": [
+    "tcase.cover"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Inside the cover",
+   "conf": "B",
+   "src": [
+    "S501"
+   ]
+  },
+  "tcase.lockup_hub": {
+   "first": [
+    "tcase.cover"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "BW1345 teardown",
+   "conf": "B",
+   "src": [
+    "S501"
+   ]
+  },
+  "tcase.lockup_collar": {
+   "first": [
+    "tcase.cover"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "BW1345 teardown",
+   "conf": "B",
+   "src": [
+    "S501"
+   ]
+  },
+  "tcase.lockup_fork": {
+   "first": [
+    "tcase.cover"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "BW1345 teardown",
+   "conf": "B",
+   "src": [
+    "S501"
+   ]
+  },
+  "tcase.chain": {
+   "first": [
+    "tcase.lockup_hub",
+    "tcase.lockup_collar",
+    "tcase.lockup_fork"
+   ],
+   "truck": [],
+   "carries": [
+    "tcase.drive_sprocket",
+    "tcase.driven_sprocket"
+   ],
+   "why": "BW1345 teardown: the chain comes off with both sprockets together",
+   "conf": "B",
+   "src": [
+    "S501"
+   ]
+  },
+  "tcase.oil_pump": {
+   "first": [
+    "tcase.chain"
+   ],
+   "truck": [],
+   "carries": [
+    "tcase.oil_filter"
+   ],
+   "why": "BW1345 teardown",
+   "conf": "B",
+   "src": [
+    "S501"
+   ]
+  },
+  "tcase.retainer_plate": {
+   "first": [
+    "tcase.oil_pump"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "BW1345 teardown",
+   "conf": "B",
+   "src": [
+    "S501"
+   ]
+  },
+  "tcase.upper_output": {
+   "first": [
+    "tcase.retainer_plate",
+    "tcase.chain"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "BW1345 teardown",
+   "conf": "B",
+   "src": [
+    "S501"
+   ]
+  },
+  "tcase.shift_cam": {
+   "first": [
+    "tcase.upper_output"
+   ],
+   "truck": [],
+   "carries": [
+    "tcase.shift_rail",
+    "tcase.reduction_fork",
+    "tcase.input_shaft",
+    "tcase.planetary"
+   ],
+   "why": "BW1345 teardown: cam, rail, fork, input shaft and planetary carrier as one group",
+   "conf": "B",
+   "src": [
+    "S501"
+   ]
+  },
+  "tcase.lower_output": {
+   "first": [
+    "tcase.front_yoke",
+    "tcase.chain"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "BW1345 teardown: front yoke and lower output shaft last",
+   "conf": "B",
+   "src": [
+    "S501"
+   ]
+  }
+ },
+ "dimensions": [
+  {
+   "id": "tcase.input_splines",
+   "label": "Transfer case input splines",
+   "text": "31 teeth",
+   "conf": "B",
+   "src": [
+    "S526",
+    "S527",
+    "S528"
+   ],
+   "value": 31,
+   "unit": "teeth"
+  },
+  {
+   "id": "tcase.chain_width",
+   "label": "Drive chain width. BorgWarner prints 1-1/4 or 1-1/2 in; a seller's listing, seen only as a search summary, gives 1-1/4 in and 84 pitches for cases from 1983 on.",
+   "text": "1.25 in",
+   "conf": "C",
+   "src": [
+    "S501",
+    "S525"
+   ],
+   "value": 1.25,
+   "unit": "in"
+  },
+  {
+   "id": "tcase.speedometer_bore",
+   "label": "Speedometer gear hole in the rear cover",
+   "text": "0.875 in",
+   "conf": "C",
+   "src": [
+    "S528"
+   ],
+   "value": 0.875,
+   "unit": "in"
+  },
+  {
+   "id": "tcase.layout.shaft_offset",
+   "label": "Front output shaft to the left of the input shaft",
+   "text": "6.4 in",
+   "conf": "U",
+   "src": [],
+   "value": 6.4,
+   "unit": "in"
+  },
+  {
+   "id": "tcase.layout.shaft_drop",
+   "label": "Front output shaft below the input shaft",
+   "text": "6.33 in",
+   "conf": "U",
+   "src": [],
+   "value": 6.33,
+   "unit": "in"
+  },
+  {
+   "id": "tcase.layout.sprocket_teeth",
+   "label": "Teeth on each sprocket. The two are drawn equal because 4H is 1.00 to 1.00.",
+   "text": "36 teeth",
+   "conf": "U",
+   "src": [],
+   "value": 36,
+   "unit": "teeth"
+  },
+  {
+   "id": "tcase.layout.sun_teeth",
+   "label": "Planetary sun gear teeth, chosen with the ring gear to give the published 2.74 low range (1 + 61/35)",
+   "text": "35 teeth",
+   "conf": "U",
+   "src": [],
+   "value": 35,
+   "unit": "teeth"
+  },
+  {
+   "id": "tcase.layout.ring_teeth",
+   "label": "Planetary ring gear teeth",
+   "text": "61 teeth",
+   "conf": "U",
+   "src": [],
+   "value": 61,
+   "unit": "teeth"
+  },
+  {
+   "id": "tcase.layout.case_depth",
+   "label": "Front half of the case, adapter face to the joint with the cover",
+   "text": "6.6 in",
+   "conf": "U",
+   "src": [],
+   "value": 6.6,
+   "unit": "in"
+  },
+  {
+   "id": "tcase.layout.cover_depth",
+   "label": "Rear cover, joint face to its rear face at the rear output",
+   "text": "4.6 in",
+   "conf": "U",
+   "src": [],
+   "value": 4.6,
+   "unit": "in"
+  },
+  {
+   "id": "tcase.layout.adapter_bolt_circle",
+   "label": "Bolt circle of the six adapter bolts",
+   "text": "6.25 in",
+   "conf": "U",
+   "src": [],
+   "value": 6.25,
+   "unit": "in"
+  }
+ ],
+ "supplies": [
+  {
+   "id": "atf_bw1345",
+   "when": [
+    "tcase.drain_plug",
+    "tcase"
+   ],
+   "kind": "fluid",
+   "item": "Dexron II, 6.5 US pt",
+   "conf": "A",
+   "src": [
+    "S501",
+    "S512"
+   ]
+  },
+  {
+   "id": "seal_tcase",
+   "when": [
+    "tcase.cover"
+   ],
+   "kind": "sealant",
+   "item": "Silicone sealer, case halves",
+   "conf": "A",
+   "src": [
+    "S501"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,459 @@
+{
+  "asset": "ford_1986_stock_options",
+  "blender": "4.2.23 LTS",
+  "units": "metres",
+  "axes": "glTF: +Y up, +Z vehicle front, +X vehicle left (driver side)",
+  "totals": {
+    "nodes": 53,
+    "meshNodes": 50,
+    "uniqueMeshes": 43,
+    "trianglesDrawn": 24702,
+    "materials": 18
+  },
+  "nodes": [
+    {
+      "id": "eng.carb.feedback",
+      "kind": "assembly",
+      "label": "Feedback carburetor controls",
+      "parent": null
+    },
+    {
+      "id": "eng.carb.feedback.isc",
+      "kind": "unit",
+      "label": "Idle speed motor",
+      "parent": "eng.carb.feedback",
+      "mesh": "eng_carb_feedback_isc",
+      "tris": 284
+    },
+    {
+      "id": "eng.carb.feedback.solenoid",
+      "kind": "unit",
+      "label": "Feedback (mixture) solenoid",
+      "parent": "eng.carb.feedback",
+      "mesh": "eng_carb_feedback_solenoid",
+      "tris": 232
+    },
+    {
+      "id": "eng.carb.feedback.tps",
+      "kind": "unit",
+      "label": "Throttle position sensor",
+      "parent": "eng.carb.feedback",
+      "mesh": "eng_carb_feedback_tps",
+      "tris": 56
+    },
+    {
+      "id": "eng.carb.feedback.w351",
+      "kind": "wire",
+      "label": "Throttle sensor reference wire (circuit 351)",
+      "parent": "eng.carb.feedback",
+      "mesh": "eng_carb_feedback_w351",
+      "tris": 608
+    },
+    {
+      "id": "eng.carb.feedback.w355",
+      "kind": "wire",
+      "label": "Throttle sensor signal wire (circuit 355)",
+      "parent": "eng.carb.feedback",
+      "mesh": "eng_carb_feedback_w355",
+      "tris": 608
+    },
+    {
+      "id": "eng.carb.feedback.w359",
+      "kind": "wire",
+      "label": "Sensor return wire (circuit 359)",
+      "parent": "eng.carb.feedback",
+      "mesh": "eng_carb_feedback_w359",
+      "tris": 608
+    },
+    {
+      "id": "eng.carb.feedback.w361",
+      "kind": "wire",
+      "label": "Solenoid feed wire (circuit 361)",
+      "parent": "eng.carb.feedback",
+      "mesh": "eng_carb_feedback_w361",
+      "tris": 348
+    },
+    {
+      "id": "eng.carb.feedback.w95",
+      "kind": "wire",
+      "label": "Idle motor wire (circuit 95)",
+      "parent": "eng.carb.feedback",
+      "mesh": "eng_carb_feedback_w95",
+      "tris": 608
+    },
+    {
+      "id": "eng.carb.feedback.w96",
+      "kind": "wire",
+      "label": "Idle motor wire (circuit 96)",
+      "parent": "eng.carb.feedback",
+      "mesh": "eng_carb_feedback_w96",
+      "tris": 608
+    },
+    {
+      "id": "eng.carb.feedback.w97",
+      "kind": "wire",
+      "label": "Solenoid control wire (circuit 97)",
+      "parent": "eng.carb.feedback",
+      "mesh": "eng_carb_feedback_w97",
+      "tris": 608
+    },
+    {
+      "id": "eng.carb.feedback.w98",
+      "kind": "wire",
+      "label": "Idle motor wire (circuit 98)",
+      "parent": "eng.carb.feedback",
+      "mesh": "eng_carb_feedback_w98",
+      "tris": 608
+    },
+    {
+      "id": "eng.smog",
+      "kind": "assembly",
+      "label": "Thermactor air pump and plumbing",
+      "parent": null
+    },
+    {
+      "id": "eng.smog.arm",
+      "kind": "part",
+      "label": "Air pump adjusting arm",
+      "parent": "eng.smog",
+      "mesh": "eng_smog_arm",
+      "tris": 290
+    },
+    {
+      "id": "eng.smog.arm.bolt.01",
+      "kind": "fastener",
+      "label": "Air pump arm bolt 1",
+      "parent": "eng.smog.arm",
+      "group": "eng.smog.arm.bolt",
+      "seq": 1,
+      "mesh": "hex_bolt_5-16x1_af0.500_steel_black_oxide",
+      "tris": 280
+    },
+    {
+      "id": "eng.smog.arm.bolt.02",
+      "kind": "fastener",
+      "label": "Air pump arm bolt 2",
+      "parent": "eng.smog.arm",
+      "group": "eng.smog.arm.bolt",
+      "seq": 2,
+      "mesh": "hex_bolt_5-16x1_af0.500_steel_black_oxide",
+      "tris": 280
+    },
+    {
+      "id": "eng.smog.belt",
+      "kind": "part",
+      "label": "Air pump belt, 1/2 x 38-1/8 in",
+      "parent": "eng.smog",
+      "mesh": "eng_smog_belt",
+      "tris": 464
+    },
+    {
+      "id": "eng.smog.bracket",
+      "kind": "part",
+      "label": "Air pump bracket",
+      "parent": "eng.smog",
+      "mesh": "eng_smog_bracket",
+      "tris": 386
+    },
+    {
+      "id": "eng.smog.bracket.bolt.01",
+      "kind": "fastener",
+      "label": "Air pump bracket bolt 1",
+      "parent": "eng.smog.bracket",
+      "group": "eng.smog.bracket.bolt",
+      "seq": 1,
+      "mesh": "hex_bolt_3-8x1.75_af0.562_steel_black_oxide",
+      "tris": 280
+    },
+    {
+      "id": "eng.smog.bracket.bolt.02",
+      "kind": "fastener",
+      "label": "Air pump bracket bolt 2",
+      "parent": "eng.smog.bracket",
+      "group": "eng.smog.bracket.bolt",
+      "seq": 2,
+      "mesh": "hex_bolt_3-8x1.75_af0.562_steel_black_oxide",
+      "tris": 280
+    },
+    {
+      "id": "eng.smog.bracket.bolt.03",
+      "kind": "fastener",
+      "label": "Air pump bracket bolt 3",
+      "parent": "eng.smog.bracket",
+      "group": "eng.smog.bracket.bolt",
+      "seq": 3,
+      "mesh": "hex_bolt_3-8x1.75_af0.562_steel_black_oxide",
+      "tris": 280
+    },
+    {
+      "id": "eng.smog.check_lower",
+      "kind": "part",
+      "label": "Lower check valve and pipe",
+      "parent": "eng.smog",
+      "threaded": true,
+      "mesh": "eng_smog_check_lower",
+      "tris": 744
+    },
+    {
+      "id": "eng.smog.check_upper",
+      "kind": "part",
+      "label": "Upper check valve",
+      "parent": "eng.smog",
+      "threaded": true,
+      "mesh": "eng_smog_check_upper",
+      "tris": 600
+    },
+    {
+      "id": "eng.smog.hose_lower",
+      "kind": "hose",
+      "label": "Hose, air valve to lower check valve",
+      "parent": "eng.smog",
+      "mesh": "eng_smog_hose_lower",
+      "tris": 52
+    },
+    {
+      "id": "eng.smog.hose_pump",
+      "kind": "hose",
+      "label": "Hose, pump to air valve",
+      "parent": "eng.smog",
+      "mesh": "eng_smog_hose_pump",
+      "tris": 640
+    },
+    {
+      "id": "eng.smog.hose_upper",
+      "kind": "hose",
+      "label": "Hose, air valve to upper check valve",
+      "parent": "eng.smog",
+      "mesh": "eng_smog_hose_upper",
+      "tris": 836
+    },
+    {
+      "id": "eng.smog.pulley",
+      "kind": "part",
+      "label": "Air pump pulley",
+      "parent": "eng.smog",
+      "mesh": "eng_smog_pulley",
+      "tris": 880
+    },
+    {
+      "id": "eng.smog.pump",
+      "kind": "unit",
+      "label": "Thermactor air pump",
+      "parent": "eng.smog",
+      "mesh": "eng_smog_pump",
+      "tris": 918
+    },
+    {
+      "id": "eng.smog.pump.pivot_bolt.01",
+      "kind": "fastener",
+      "label": "Air pump pivot bolt 1",
+      "parent": "eng.smog.pump",
+      "group": "eng.smog.pump.pivot_bolt",
+      "seq": 1,
+      "mesh": "hex_bolt_3-8x2.9_af0.562_steel_black_oxide",
+      "tris": 280
+    },
+    {
+      "id": "eng.smog.valve",
+      "kind": "unit",
+      "label": "Air control valve",
+      "parent": "eng.smog",
+      "mesh": "eng_smog_valve",
+      "tris": 800
+    },
+    {
+      "id": "eng.smog.valve.bolt.01",
+      "kind": "fastener",
+      "label": "Air valve bolt 1",
+      "parent": "eng.smog.valve",
+      "group": "eng.smog.valve.bolt",
+      "seq": 1,
+      "mesh": "hex_bolt_1-4x0.6_af0.438_steel_black_oxide",
+      "tris": 216
+    },
+    {
+      "id": "eng.smog.valve.bolt.02",
+      "kind": "fastener",
+      "label": "Air valve bolt 2",
+      "parent": "eng.smog.valve",
+      "group": "eng.smog.valve.bolt",
+      "seq": 2,
+      "mesh": "hex_bolt_1-4x0.6_af0.438_steel_black_oxide",
+      "tris": 216
+    },
+    {
+      "id": "eng.smog.valve.bolt.03",
+      "kind": "fastener",
+      "label": "Air valve bolt 3",
+      "parent": "eng.smog.valve",
+      "group": "eng.smog.valve.bolt",
+      "seq": 3,
+      "mesh": "hex_bolt_1-4x0.6_af0.438_steel_black_oxide",
+      "tris": 216
+    },
+    {
+      "id": "eng.smog.valve_bracket",
+      "kind": "part",
+      "label": "Air valve bracket",
+      "parent": "eng.smog",
+      "mesh": "eng_smog_valve_bracket",
+      "tris": 44
+    },
+    {
+      "id": "eng.smog.valve_bracket.bolt.01",
+      "kind": "fastener",
+      "label": "Air valve bracket bolt 1",
+      "parent": "eng.smog.valve_bracket",
+      "group": "eng.smog.valve_bracket.bolt",
+      "seq": 1,
+      "mesh": "hex_bolt_3-8x1.75_af0.562_steel_black_oxide",
+      "tris": 280
+    },
+    {
+      "id": "eng.tfi",
+      "kind": "assembly",
+      "label": "Factory TFI-IV ignition",
+      "parent": null
+    },
+    {
+      "id": "eng.tfi.coil",
+      "kind": "unit",
+      "label": "Ignition coil, TFI",
+      "parent": "eng.tfi",
+      "mesh": "eng_tfi_coil",
+      "tris": 648
+    },
+    {
+      "id": "eng.tfi.coil_bracket",
+      "kind": "part",
+      "label": "Coil bracket",
+      "parent": "eng.tfi",
+      "mesh": "eng_tfi_coil_bracket",
+      "tris": 36
+    },
+    {
+      "id": "eng.tfi.coil_plug",
+      "kind": "connector",
+      "label": "Coil connector",
+      "parent": "eng.tfi",
+      "mesh": "eng_tfi_coil_plug",
+      "tris": 44
+    },
+    {
+      "id": "eng.tfi.distributor",
+      "kind": "part",
+      "label": "TFI distributor",
+      "parent": "eng.tfi",
+      "mesh": "eng_tfi_distributor",
+      "tris": 1580
+    },
+    {
+      "id": "eng.tfi.module",
+      "kind": "unit",
+      "label": "TFI-IV ignition module",
+      "parent": "eng.tfi",
+      "mesh": "eng_tfi_module",
+      "tris": 56
+    },
+    {
+      "id": "eng.tfi.module.screw.01",
+      "kind": "fastener",
+      "label": "TFI module screw 1",
+      "parent": "eng.tfi.module",
+      "group": "eng.tfi.module.screw",
+      "seq": 1,
+      "mesh": "screw_pan_10x0.75_zinc_plated",
+      "tris": 320
+    },
+    {
+      "id": "eng.tfi.module.screw.02",
+      "kind": "fastener",
+      "label": "TFI module screw 2",
+      "parent": "eng.tfi.module",
+      "group": "eng.tfi.module.screw",
+      "seq": 2,
+      "mesh": "screw_pan_10x0.75_zinc_plated",
+      "tris": 320
+    },
+    {
+      "id": "eng.tfi.module_plug",
+      "kind": "connector",
+      "label": "TFI module connector",
+      "parent": "eng.tfi",
+      "mesh": "eng_tfi_module_plug",
+      "tris": 44
+    },
+    {
+      "id": "eng.tfi.spout",
+      "kind": "connector",
+      "label": "SPOUT connector C170",
+      "parent": "eng.tfi",
+      "mesh": "eng_tfi_spout",
+      "tris": 44
+    },
+    {
+      "id": "eng.tfi.stator",
+      "kind": "part",
+      "label": "Stator (Hall-effect pickup)",
+      "parent": "eng.tfi",
+      "mesh": "eng_tfi_stator",
+      "tris": 324
+    },
+    {
+      "id": "eng.tfi.w11",
+      "kind": "wire",
+      "label": "Coil switching wire (circuit 11)",
+      "parent": "eng.tfi",
+      "mesh": "eng_tfi_w11",
+      "tris": 720
+    },
+    {
+      "id": "eng.tfi.w20",
+      "kind": "wire",
+      "label": "Module run power wire (circuit 20)",
+      "parent": "eng.tfi",
+      "mesh": "eng_tfi_w20",
+      "tris": 1224
+    },
+    {
+      "id": "eng.tfi.w20_coil",
+      "kind": "wire",
+      "label": "Coil feed wire (circuit 20)",
+      "parent": "eng.tfi",
+      "mesh": "eng_tfi_w20_coil",
+      "tris": 1056
+    },
+    {
+      "id": "eng.tfi.w32",
+      "kind": "wire",
+      "label": "Module start wire (circuit 32)",
+      "parent": "eng.tfi",
+      "mesh": "eng_tfi_w32",
+      "tris": 1224
+    },
+    {
+      "id": "eng.tfi.w324",
+      "kind": "wire",
+      "label": "SPOUT wire (circuit 324)",
+      "parent": "eng.tfi",
+      "mesh": "eng_tfi_w324",
+      "tris": 1224
+    },
+    {
+      "id": "eng.tfi.w349",
+      "kind": "wire",
+      "label": "PIP wire (circuit 349)",
+      "parent": "eng.tfi",
+      "mesh": "eng_tfi_w349",
+      "tris": 700
+    },
+    {
+      "id": "eng.tfi.w57",
+      "kind": "wire",
+      "label": "Ignition ground wire (circuit 57)",
+      "parent": "eng.tfi",
+      "mesh": "eng_tfi_w57",
+      "tris": 700
+    }
+  ]
+}

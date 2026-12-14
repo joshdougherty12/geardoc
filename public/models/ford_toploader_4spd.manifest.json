@@ -1,0 +1,2664 @@
+{
+  "asset": "ford_toploader_4spd",
+  "blender": "4.2.23 LTS",
+  "units": "metres",
+  "axes": "glTF: +Y up, +Z vehicle front, +X vehicle left (driver side)",
+  "totals": {
+    "nodes": 317,
+    "meshNodes": 310,
+    "uniqueMeshes": 155,
+    "trianglesDrawn": 127042,
+    "materials": 17
+  },
+  "nodes": [
+    {
+      "id": "driveline",
+      "kind": "assembly",
+      "label": "Driveshaft",
+      "parent": null
+    },
+    {
+      "id": "driveline.rear_joint_axle",
+      "kind": "part",
+      "label": "Rear universal joint",
+      "parent": "driveline",
+      "mesh": "driveline_rear_joint_axle",
+      "tris": 1232
+    },
+    {
+      "id": "driveline.rear_joint_axle_clips.1",
+      "kind": "part",
+      "label": "Rear joint cap clip 1",
+      "parent": "driveline",
+      "mesh": "joint_clip",
+      "tris": 148
+    },
+    {
+      "id": "driveline.rear_joint_axle_clips.2",
+      "kind": "part",
+      "label": "Rear joint cap clip 2",
+      "parent": "driveline",
+      "mesh": "joint_clip",
+      "tris": 148
+    },
+    {
+      "id": "driveline.rear_joint_case",
+      "kind": "part",
+      "label": "Front universal joint",
+      "parent": "driveline",
+      "mesh": "driveline_rear_joint_case",
+      "tris": 1232
+    },
+    {
+      "id": "driveline.rear_joint_case_clips.1",
+      "kind": "part",
+      "label": "Front joint cap clip 1",
+      "parent": "driveline",
+      "mesh": "joint_clip",
+      "tris": 148
+    },
+    {
+      "id": "driveline.rear_joint_case_clips.2",
+      "kind": "part",
+      "label": "Front joint cap clip 2",
+      "parent": "driveline",
+      "mesh": "joint_clip",
+      "tris": 148
+    },
+    {
+      "id": "driveline.rear_joint_case_clips.3",
+      "kind": "part",
+      "label": "Front joint cap clip 3",
+      "parent": "driveline",
+      "mesh": "joint_clip",
+      "tris": 148
+    },
+    {
+      "id": "driveline.rear_joint_case_clips.4",
+      "kind": "part",
+      "label": "Front joint cap clip 4",
+      "parent": "driveline",
+      "mesh": "joint_clip",
+      "tris": 148
+    },
+    {
+      "id": "driveline.rear_shaft",
+      "kind": "part",
+      "label": "Driveshaft",
+      "parent": "driveline",
+      "mesh": "driveline_rear_shaft",
+      "tris": 2192
+    },
+    {
+      "id": "driveline.slip_yoke",
+      "kind": "part",
+      "label": "Slip yoke",
+      "parent": "driveline",
+      "mesh": "driveline_slip_yoke",
+      "tris": 1310
+    },
+    {
+      "id": "driveline.u_bolt_1",
+      "kind": "part",
+      "label": "Rear joint U-bolt 1",
+      "parent": "driveline",
+      "mesh": "driveline_u_bolt_1",
+      "tris": 356
+    },
+    {
+      "id": "driveline.u_bolt_1.nut.01",
+      "kind": "fastener",
+      "label": "Rear joint U-bolt 1 nut 1",
+      "parent": "driveline.u_bolt_1",
+      "group": "driveline.u_bolt_1.nut",
+      "seq": 1,
+      "mesh": "toploader_nut_5-16_0_steel_black_oxide",
+      "tris": 112
+    },
+    {
+      "id": "driveline.u_bolt_1.nut.02",
+      "kind": "fastener",
+      "label": "Rear joint U-bolt 1 nut 2",
+      "parent": "driveline.u_bolt_1",
+      "group": "driveline.u_bolt_1.nut",
+      "seq": 2,
+      "mesh": "toploader_nut_5-16_0_steel_black_oxide",
+      "tris": 112
+    },
+    {
+      "id": "driveline.u_bolt_2",
+      "kind": "part",
+      "label": "Rear joint U-bolt 2",
+      "parent": "driveline",
+      "mesh": "driveline_u_bolt_2",
+      "tris": 356
+    },
+    {
+      "id": "driveline.u_bolt_2.nut.01",
+      "kind": "fastener",
+      "label": "Rear joint U-bolt 2 nut 1",
+      "parent": "driveline.u_bolt_2",
+      "group": "driveline.u_bolt_2.nut",
+      "seq": 1,
+      "mesh": "toploader_nut_5-16_0_steel_black_oxide",
+      "tris": 112
+    },
+    {
+      "id": "driveline.u_bolt_2.nut.02",
+      "kind": "fastener",
+      "label": "Rear joint U-bolt 2 nut 2",
+      "parent": "driveline.u_bolt_2",
+      "group": "driveline.u_bolt_2.nut",
+      "seq": 2,
+      "mesh": "toploader_nut_5-16_0_steel_black_oxide",
+      "tris": 112
+    },
+    {
+      "id": "trans",
+      "kind": "assembly",
+      "label": "Clutch, Toploader and shifter",
+      "parent": null
+    },
+    {
+      "id": "trans.case",
+      "kind": "assembly",
+      "label": "Toploader case and gears",
+      "parent": "trans"
+    },
+    {
+      "id": "trans.case.blocker_1",
+      "kind": "part",
+      "label": "First blocker ring",
+      "parent": "trans.case",
+      "mesh": "trans_case_blocker_1",
+      "tris": 1484
+    },
+    {
+      "id": "trans.case.blocker_2",
+      "kind": "part",
+      "label": "Second blocker ring",
+      "parent": "trans.case",
+      "mesh": "trans_case_blocker_2",
+      "tris": 1484
+    },
+    {
+      "id": "trans.case.blocker_3",
+      "kind": "part",
+      "label": "Third blocker ring",
+      "parent": "trans.case",
+      "mesh": "trans_case_blocker_3",
+      "tris": 1388
+    },
+    {
+      "id": "trans.case.blocker_4",
+      "kind": "part",
+      "label": "Fourth blocker ring",
+      "parent": "trans.case",
+      "mesh": "trans_case_blocker_4",
+      "tris": 1388
+    },
+    {
+      "id": "trans.case.cluster_gear",
+      "kind": "part",
+      "label": "Cluster gear",
+      "parent": "trans.case",
+      "mesh": "trans_case_cluster_gear",
+      "tris": 4256
+    },
+    {
+      "id": "trans.case.cluster_roller_washer.1",
+      "kind": "part",
+      "label": "Cluster gear roller washer 1",
+      "parent": "trans.case",
+      "mesh": "trans_case_cluster_roller_washer_1",
+      "tris": 256
+    },
+    {
+      "id": "trans.case.cluster_roller_washer.2",
+      "kind": "part",
+      "label": "Cluster gear roller washer 2",
+      "parent": "trans.case",
+      "mesh": "trans_case_cluster_roller_washer_2",
+      "tris": 256
+    },
+    {
+      "id": "trans.case.cluster_rollers.1",
+      "kind": "part",
+      "label": "Cluster gear roller 1",
+      "parent": "trans.case",
+      "mesh": "roller_cluster",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.cluster_rollers.10",
+      "kind": "part",
+      "label": "Cluster gear roller 10",
+      "parent": "trans.case",
+      "mesh": "roller_cluster",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.cluster_rollers.11",
+      "kind": "part",
+      "label": "Cluster gear roller 11",
+      "parent": "trans.case",
+      "mesh": "roller_cluster",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.cluster_rollers.12",
+      "kind": "part",
+      "label": "Cluster gear roller 12",
+      "parent": "trans.case",
+      "mesh": "roller_cluster",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.cluster_rollers.13",
+      "kind": "part",
+      "label": "Cluster gear roller 13",
+      "parent": "trans.case",
+      "mesh": "roller_cluster",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.cluster_rollers.14",
+      "kind": "part",
+      "label": "Cluster gear roller 14",
+      "parent": "trans.case",
+      "mesh": "roller_cluster",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.cluster_rollers.15",
+      "kind": "part",
+      "label": "Cluster gear roller 15",
+      "parent": "trans.case",
+      "mesh": "roller_cluster",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.cluster_rollers.16",
+      "kind": "part",
+      "label": "Cluster gear roller 16",
+      "parent": "trans.case",
+      "mesh": "roller_cluster",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.cluster_rollers.17",
+      "kind": "part",
+      "label": "Cluster gear roller 17",
+      "parent": "trans.case",
+      "mesh": "roller_cluster",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.cluster_rollers.18",
+      "kind": "part",
+      "label": "Cluster gear roller 18",
+      "parent": "trans.case",
+      "mesh": "roller_cluster",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.cluster_rollers.19",
+      "kind": "part",
+      "label": "Cluster gear roller 19",
+      "parent": "trans.case",
+      "mesh": "roller_cluster",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.cluster_rollers.2",
+      "kind": "part",
+      "label": "Cluster gear roller 2",
+      "parent": "trans.case",
+      "mesh": "roller_cluster",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.cluster_rollers.20",
+      "kind": "part",
+      "label": "Cluster gear roller 20",
+      "parent": "trans.case",
+      "mesh": "roller_cluster",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.cluster_rollers.21",
+      "kind": "part",
+      "label": "Cluster gear roller 21",
+      "parent": "trans.case",
+      "mesh": "roller_cluster",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.cluster_rollers.22",
+      "kind": "part",
+      "label": "Cluster gear roller 22",
+      "parent": "trans.case",
+      "mesh": "roller_cluster",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.cluster_rollers.23",
+      "kind": "part",
+      "label": "Cluster gear roller 23",
+      "parent": "trans.case",
+      "mesh": "roller_cluster",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.cluster_rollers.24",
+      "kind": "part",
+      "label": "Cluster gear roller 24",
+      "parent": "trans.case",
+      "mesh": "roller_cluster",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.cluster_rollers.25",
+      "kind": "part",
+      "label": "Cluster gear roller 25",
+      "parent": "trans.case",
+      "mesh": "roller_cluster",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.cluster_rollers.26",
+      "kind": "part",
+      "label": "Cluster gear roller 26",
+      "parent": "trans.case",
+      "mesh": "roller_cluster",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.cluster_rollers.27",
+      "kind": "part",
+      "label": "Cluster gear roller 27",
+      "parent": "trans.case",
+      "mesh": "roller_cluster",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.cluster_rollers.28",
+      "kind": "part",
+      "label": "Cluster gear roller 28",
+      "parent": "trans.case",
+      "mesh": "roller_cluster",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.cluster_rollers.29",
+      "kind": "part",
+      "label": "Cluster gear roller 29",
+      "parent": "trans.case",
+      "mesh": "roller_cluster",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.cluster_rollers.3",
+      "kind": "part",
+      "label": "Cluster gear roller 3",
+      "parent": "trans.case",
+      "mesh": "roller_cluster",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.cluster_rollers.30",
+      "kind": "part",
+      "label": "Cluster gear roller 30",
+      "parent": "trans.case",
+      "mesh": "roller_cluster",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.cluster_rollers.31",
+      "kind": "part",
+      "label": "Cluster gear roller 31",
+      "parent": "trans.case",
+      "mesh": "roller_cluster",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.cluster_rollers.32",
+      "kind": "part",
+      "label": "Cluster gear roller 32",
+      "parent": "trans.case",
+      "mesh": "roller_cluster",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.cluster_rollers.33",
+      "kind": "part",
+      "label": "Cluster gear roller 33",
+      "parent": "trans.case",
+      "mesh": "roller_cluster",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.cluster_rollers.34",
+      "kind": "part",
+      "label": "Cluster gear roller 34",
+      "parent": "trans.case",
+      "mesh": "roller_cluster",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.cluster_rollers.35",
+      "kind": "part",
+      "label": "Cluster gear roller 35",
+      "parent": "trans.case",
+      "mesh": "roller_cluster",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.cluster_rollers.36",
+      "kind": "part",
+      "label": "Cluster gear roller 36",
+      "parent": "trans.case",
+      "mesh": "roller_cluster",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.cluster_rollers.37",
+      "kind": "part",
+      "label": "Cluster gear roller 37",
+      "parent": "trans.case",
+      "mesh": "roller_cluster",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.cluster_rollers.38",
+      "kind": "part",
+      "label": "Cluster gear roller 38",
+      "parent": "trans.case",
+      "mesh": "roller_cluster",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.cluster_rollers.39",
+      "kind": "part",
+      "label": "Cluster gear roller 39",
+      "parent": "trans.case",
+      "mesh": "roller_cluster",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.cluster_rollers.4",
+      "kind": "part",
+      "label": "Cluster gear roller 4",
+      "parent": "trans.case",
+      "mesh": "roller_cluster",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.cluster_rollers.40",
+      "kind": "part",
+      "label": "Cluster gear roller 40",
+      "parent": "trans.case",
+      "mesh": "roller_cluster",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.cluster_rollers.41",
+      "kind": "part",
+      "label": "Cluster gear roller 41",
+      "parent": "trans.case",
+      "mesh": "roller_cluster",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.cluster_rollers.42",
+      "kind": "part",
+      "label": "Cluster gear roller 42",
+      "parent": "trans.case",
+      "mesh": "roller_cluster",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.cluster_rollers.5",
+      "kind": "part",
+      "label": "Cluster gear roller 5",
+      "parent": "trans.case",
+      "mesh": "roller_cluster",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.cluster_rollers.6",
+      "kind": "part",
+      "label": "Cluster gear roller 6",
+      "parent": "trans.case",
+      "mesh": "roller_cluster",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.cluster_rollers.7",
+      "kind": "part",
+      "label": "Cluster gear roller 7",
+      "parent": "trans.case",
+      "mesh": "roller_cluster",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.cluster_rollers.8",
+      "kind": "part",
+      "label": "Cluster gear roller 8",
+      "parent": "trans.case",
+      "mesh": "roller_cluster",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.cluster_rollers.9",
+      "kind": "part",
+      "label": "Cluster gear roller 9",
+      "parent": "trans.case",
+      "mesh": "roller_cluster",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.counter_thrust_washer_front",
+      "kind": "part",
+      "label": "Cluster gear front thrust washer",
+      "parent": "trans.case",
+      "mesh": "trans_case_counter_thrust_washer_front",
+      "tris": 268
+    },
+    {
+      "id": "trans.case.counter_thrust_washer_rear",
+      "kind": "part",
+      "label": "Cluster gear rear thrust washer",
+      "parent": "trans.case",
+      "mesh": "trans_case_counter_thrust_washer_rear",
+      "tris": 268
+    },
+    {
+      "id": "trans.case.countershaft",
+      "kind": "part",
+      "label": "Countershaft",
+      "parent": "trans.case",
+      "mesh": "trans_case_countershaft",
+      "tris": 220
+    },
+    {
+      "id": "trans.case.drain_plug",
+      "kind": "part",
+      "label": "Magnetic drain plug",
+      "parent": "trans.case",
+      "threaded": true,
+      "mesh": "trans_case_drain_plug",
+      "tris": 348
+    },
+    {
+      "id": "trans.case.fill_plug",
+      "kind": "part",
+      "label": "Filler plug",
+      "parent": "trans.case",
+      "threaded": true,
+      "mesh": "trans_case_fill_plug",
+      "tris": 348
+    },
+    {
+      "id": "trans.case.front_retainer",
+      "kind": "part",
+      "label": "Input bearing retainer",
+      "parent": "trans.case",
+      "mesh": "trans_case_front_retainer",
+      "tris": 348
+    },
+    {
+      "id": "trans.case.front_retainer.bolt.01",
+      "kind": "fastener",
+      "label": "Input bearing retainer bolt 1",
+      "parent": "trans.case.front_retainer",
+      "group": "trans.case.front_retainer.bolt",
+      "seq": 1,
+      "mesh": "toploader_bolt_5-16x1_flange",
+      "tris": 192
+    },
+    {
+      "id": "trans.case.front_retainer.bolt.02",
+      "kind": "fastener",
+      "label": "Input bearing retainer bolt 2",
+      "parent": "trans.case.front_retainer",
+      "group": "trans.case.front_retainer.bolt",
+      "seq": 2,
+      "mesh": "toploader_bolt_5-16x1_flange",
+      "tris": 192
+    },
+    {
+      "id": "trans.case.front_retainer.bolt.03",
+      "kind": "fastener",
+      "label": "Input bearing retainer bolt 3",
+      "parent": "trans.case.front_retainer",
+      "group": "trans.case.front_retainer.bolt",
+      "seq": 3,
+      "mesh": "toploader_bolt_5-16x1_flange",
+      "tris": 192
+    },
+    {
+      "id": "trans.case.front_retainer.bolt.04",
+      "kind": "fastener",
+      "label": "Input bearing retainer bolt 4",
+      "parent": "trans.case.front_retainer",
+      "group": "trans.case.front_retainer.bolt",
+      "seq": 4,
+      "mesh": "toploader_bolt_5-16x1_flange",
+      "tris": 192
+    },
+    {
+      "id": "trans.case.front_retainer_gasket",
+      "kind": "gasket",
+      "label": "Input bearing retainer gasket",
+      "parent": "trans.case",
+      "mesh": "trans_case_front_retainer_gasket",
+      "tris": 592
+    },
+    {
+      "id": "trans.case.front_seal",
+      "kind": "gasket",
+      "label": "Input shaft seal",
+      "parent": "trans.case",
+      "mesh": "trans_case_front_seal",
+      "tris": 512
+    },
+    {
+      "id": "trans.case.gear_1st",
+      "kind": "part",
+      "label": "First gear",
+      "parent": "trans.case",
+      "mesh": "trans_case_gear_1st",
+      "tris": 2760
+    },
+    {
+      "id": "trans.case.gear_1st_washer",
+      "kind": "part",
+      "label": "First gear thrust washer",
+      "parent": "trans.case",
+      "mesh": "trans_case_gear_1st_washer",
+      "tris": 288
+    },
+    {
+      "id": "trans.case.gear_2nd",
+      "kind": "part",
+      "label": "Second gear",
+      "parent": "trans.case",
+      "mesh": "trans_case_gear_2nd",
+      "tris": 2660
+    },
+    {
+      "id": "trans.case.gear_2nd_snap_ring",
+      "kind": "part",
+      "label": "Second gear snap ring",
+      "parent": "trans.case",
+      "mesh": "trans_case_gear_2nd_snap_ring",
+      "tris": 148
+    },
+    {
+      "id": "trans.case.gear_2nd_washer",
+      "kind": "part",
+      "label": "Second gear thrust washer",
+      "parent": "trans.case",
+      "mesh": "trans_case_gear_2nd_washer",
+      "tris": 288
+    },
+    {
+      "id": "trans.case.gear_3rd",
+      "kind": "part",
+      "label": "Third gear",
+      "parent": "trans.case",
+      "mesh": "trans_case_gear_3rd",
+      "tris": 2488
+    },
+    {
+      "id": "trans.case.housing",
+      "kind": "part",
+      "label": "Transmission case",
+      "parent": "trans.case",
+      "mesh": "trans_case_housing",
+      "tris": 6930
+    },
+    {
+      "id": "trans.case.housing.clutch_housing_bolt.01",
+      "kind": "fastener",
+      "label": "Transmission to bellhousing bolt 1",
+      "parent": "trans.case.housing",
+      "group": "trans.case.housing.clutch_housing_bolt",
+      "seq": 1,
+      "mesh": "toploader_bolt_1-2x1.5_lock",
+      "tris": 156
+    },
+    {
+      "id": "trans.case.housing.clutch_housing_bolt.02",
+      "kind": "fastener",
+      "label": "Transmission to bellhousing bolt 2",
+      "parent": "trans.case.housing",
+      "group": "trans.case.housing.clutch_housing_bolt",
+      "seq": 2,
+      "mesh": "toploader_bolt_1-2x1.5_lock",
+      "tris": 156
+    },
+    {
+      "id": "trans.case.housing.clutch_housing_bolt.03",
+      "kind": "fastener",
+      "label": "Transmission to bellhousing bolt 3",
+      "parent": "trans.case.housing",
+      "group": "trans.case.housing.clutch_housing_bolt",
+      "seq": 3,
+      "mesh": "toploader_bolt_1-2x1.5_lock",
+      "tris": 156
+    },
+    {
+      "id": "trans.case.housing.clutch_housing_bolt.04",
+      "kind": "fastener",
+      "label": "Transmission to bellhousing bolt 4",
+      "parent": "trans.case.housing",
+      "group": "trans.case.housing.clutch_housing_bolt",
+      "seq": 4,
+      "mesh": "toploader_bolt_1-2x1.5_lock",
+      "tris": 156
+    },
+    {
+      "id": "trans.case.idler_gear",
+      "kind": "part",
+      "label": "Reverse idler gear",
+      "parent": "trans.case",
+      "mesh": "trans_case_idler_gear",
+      "tris": 1434
+    },
+    {
+      "id": "trans.case.idler_roller_washer.1",
+      "kind": "part",
+      "label": "Reverse idler roller washer 1",
+      "parent": "trans.case",
+      "mesh": "trans_case_idler_roller_washer_1",
+      "tris": 256
+    },
+    {
+      "id": "trans.case.idler_roller_washer.2",
+      "kind": "part",
+      "label": "Reverse idler roller washer 2",
+      "parent": "trans.case",
+      "mesh": "trans_case_idler_roller_washer_2",
+      "tris": 256
+    },
+    {
+      "id": "trans.case.idler_rollers.1",
+      "kind": "part",
+      "label": "Reverse idler roller 1",
+      "parent": "trans.case",
+      "mesh": "roller_idler",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.idler_rollers.10",
+      "kind": "part",
+      "label": "Reverse idler roller 10",
+      "parent": "trans.case",
+      "mesh": "roller_idler",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.idler_rollers.11",
+      "kind": "part",
+      "label": "Reverse idler roller 11",
+      "parent": "trans.case",
+      "mesh": "roller_idler",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.idler_rollers.12",
+      "kind": "part",
+      "label": "Reverse idler roller 12",
+      "parent": "trans.case",
+      "mesh": "roller_idler",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.idler_rollers.13",
+      "kind": "part",
+      "label": "Reverse idler roller 13",
+      "parent": "trans.case",
+      "mesh": "roller_idler",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.idler_rollers.14",
+      "kind": "part",
+      "label": "Reverse idler roller 14",
+      "parent": "trans.case",
+      "mesh": "roller_idler",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.idler_rollers.15",
+      "kind": "part",
+      "label": "Reverse idler roller 15",
+      "parent": "trans.case",
+      "mesh": "roller_idler",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.idler_rollers.16",
+      "kind": "part",
+      "label": "Reverse idler roller 16",
+      "parent": "trans.case",
+      "mesh": "roller_idler",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.idler_rollers.17",
+      "kind": "part",
+      "label": "Reverse idler roller 17",
+      "parent": "trans.case",
+      "mesh": "roller_idler",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.idler_rollers.18",
+      "kind": "part",
+      "label": "Reverse idler roller 18",
+      "parent": "trans.case",
+      "mesh": "roller_idler",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.idler_rollers.19",
+      "kind": "part",
+      "label": "Reverse idler roller 19",
+      "parent": "trans.case",
+      "mesh": "roller_idler",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.idler_rollers.2",
+      "kind": "part",
+      "label": "Reverse idler roller 2",
+      "parent": "trans.case",
+      "mesh": "roller_idler",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.idler_rollers.20",
+      "kind": "part",
+      "label": "Reverse idler roller 20",
+      "parent": "trans.case",
+      "mesh": "roller_idler",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.idler_rollers.21",
+      "kind": "part",
+      "label": "Reverse idler roller 21",
+      "parent": "trans.case",
+      "mesh": "roller_idler",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.idler_rollers.22",
+      "kind": "part",
+      "label": "Reverse idler roller 22",
+      "parent": "trans.case",
+      "mesh": "roller_idler",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.idler_rollers.23",
+      "kind": "part",
+      "label": "Reverse idler roller 23",
+      "parent": "trans.case",
+      "mesh": "roller_idler",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.idler_rollers.24",
+      "kind": "part",
+      "label": "Reverse idler roller 24",
+      "parent": "trans.case",
+      "mesh": "roller_idler",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.idler_rollers.25",
+      "kind": "part",
+      "label": "Reverse idler roller 25",
+      "parent": "trans.case",
+      "mesh": "roller_idler",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.idler_rollers.26",
+      "kind": "part",
+      "label": "Reverse idler roller 26",
+      "parent": "trans.case",
+      "mesh": "roller_idler",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.idler_rollers.27",
+      "kind": "part",
+      "label": "Reverse idler roller 27",
+      "parent": "trans.case",
+      "mesh": "roller_idler",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.idler_rollers.28",
+      "kind": "part",
+      "label": "Reverse idler roller 28",
+      "parent": "trans.case",
+      "mesh": "roller_idler",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.idler_rollers.29",
+      "kind": "part",
+      "label": "Reverse idler roller 29",
+      "parent": "trans.case",
+      "mesh": "roller_idler",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.idler_rollers.3",
+      "kind": "part",
+      "label": "Reverse idler roller 3",
+      "parent": "trans.case",
+      "mesh": "roller_idler",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.idler_rollers.30",
+      "kind": "part",
+      "label": "Reverse idler roller 30",
+      "parent": "trans.case",
+      "mesh": "roller_idler",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.idler_rollers.31",
+      "kind": "part",
+      "label": "Reverse idler roller 31",
+      "parent": "trans.case",
+      "mesh": "roller_idler",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.idler_rollers.32",
+      "kind": "part",
+      "label": "Reverse idler roller 32",
+      "parent": "trans.case",
+      "mesh": "roller_idler",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.idler_rollers.33",
+      "kind": "part",
+      "label": "Reverse idler roller 33",
+      "parent": "trans.case",
+      "mesh": "roller_idler",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.idler_rollers.34",
+      "kind": "part",
+      "label": "Reverse idler roller 34",
+      "parent": "trans.case",
+      "mesh": "roller_idler",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.idler_rollers.35",
+      "kind": "part",
+      "label": "Reverse idler roller 35",
+      "parent": "trans.case",
+      "mesh": "roller_idler",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.idler_rollers.36",
+      "kind": "part",
+      "label": "Reverse idler roller 36",
+      "parent": "trans.case",
+      "mesh": "roller_idler",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.idler_rollers.37",
+      "kind": "part",
+      "label": "Reverse idler roller 37",
+      "parent": "trans.case",
+      "mesh": "roller_idler",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.idler_rollers.38",
+      "kind": "part",
+      "label": "Reverse idler roller 38",
+      "parent": "trans.case",
+      "mesh": "roller_idler",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.idler_rollers.39",
+      "kind": "part",
+      "label": "Reverse idler roller 39",
+      "parent": "trans.case",
+      "mesh": "roller_idler",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.idler_rollers.4",
+      "kind": "part",
+      "label": "Reverse idler roller 4",
+      "parent": "trans.case",
+      "mesh": "roller_idler",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.idler_rollers.40",
+      "kind": "part",
+      "label": "Reverse idler roller 40",
+      "parent": "trans.case",
+      "mesh": "roller_idler",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.idler_rollers.41",
+      "kind": "part",
+      "label": "Reverse idler roller 41",
+      "parent": "trans.case",
+      "mesh": "roller_idler",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.idler_rollers.42",
+      "kind": "part",
+      "label": "Reverse idler roller 42",
+      "parent": "trans.case",
+      "mesh": "roller_idler",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.idler_rollers.43",
+      "kind": "part",
+      "label": "Reverse idler roller 43",
+      "parent": "trans.case",
+      "mesh": "roller_idler",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.idler_rollers.44",
+      "kind": "part",
+      "label": "Reverse idler roller 44",
+      "parent": "trans.case",
+      "mesh": "roller_idler",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.idler_rollers.5",
+      "kind": "part",
+      "label": "Reverse idler roller 5",
+      "parent": "trans.case",
+      "mesh": "roller_idler",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.idler_rollers.6",
+      "kind": "part",
+      "label": "Reverse idler roller 6",
+      "parent": "trans.case",
+      "mesh": "roller_idler",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.idler_rollers.7",
+      "kind": "part",
+      "label": "Reverse idler roller 7",
+      "parent": "trans.case",
+      "mesh": "roller_idler",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.idler_rollers.8",
+      "kind": "part",
+      "label": "Reverse idler roller 8",
+      "parent": "trans.case",
+      "mesh": "roller_idler",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.idler_rollers.9",
+      "kind": "part",
+      "label": "Reverse idler roller 9",
+      "parent": "trans.case",
+      "mesh": "roller_idler",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.idler_shaft",
+      "kind": "part",
+      "label": "Reverse idler shaft",
+      "parent": "trans.case",
+      "mesh": "trans_case_idler_shaft",
+      "tris": 220
+    },
+    {
+      "id": "trans.case.idler_thrust_washer_front",
+      "kind": "part",
+      "label": "Reverse idler front thrust washer",
+      "parent": "trans.case",
+      "mesh": "trans_case_idler_thrust_washer_front",
+      "tris": 268
+    },
+    {
+      "id": "trans.case.idler_thrust_washer_rear",
+      "kind": "part",
+      "label": "Reverse idler rear thrust washer",
+      "parent": "trans.case",
+      "mesh": "trans_case_idler_thrust_washer_rear",
+      "tris": 268
+    },
+    {
+      "id": "trans.case.input_bearing",
+      "kind": "part",
+      "label": "Input shaft bearing",
+      "parent": "trans.case",
+      "mesh": "trans_case_input_bearing",
+      "tris": 1924
+    },
+    {
+      "id": "trans.case.input_rim_ring",
+      "kind": "part",
+      "label": "Input bearing rim snap ring",
+      "parent": "trans.case",
+      "mesh": "trans_case_input_rim_ring",
+      "tris": 148
+    },
+    {
+      "id": "trans.case.input_shaft",
+      "kind": "part",
+      "label": "Input shaft and gear",
+      "parent": "trans.case",
+      "mesh": "trans_case_input_shaft",
+      "tris": 3060
+    },
+    {
+      "id": "trans.case.input_snap_ring",
+      "kind": "part",
+      "label": "Input shaft snap ring",
+      "parent": "trans.case",
+      "mesh": "trans_case_input_snap_ring",
+      "tris": 148
+    },
+    {
+      "id": "trans.case.output_seal",
+      "kind": "gasket",
+      "label": "Output shaft spline seal",
+      "parent": "trans.case",
+      "mesh": "trans_case_output_seal",
+      "tris": 188
+    },
+    {
+      "id": "trans.case.output_shaft",
+      "kind": "part",
+      "label": "Output shaft",
+      "parent": "trans.case",
+      "mesh": "trans_case_output_shaft",
+      "tris": 2614
+    },
+    {
+      "id": "trans.case.pilot_rollers.1",
+      "kind": "part",
+      "label": "Output shaft pilot roller 1",
+      "parent": "trans.case",
+      "mesh": "roller_pilot",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.pilot_rollers.10",
+      "kind": "part",
+      "label": "Output shaft pilot roller 10",
+      "parent": "trans.case",
+      "mesh": "roller_pilot",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.pilot_rollers.11",
+      "kind": "part",
+      "label": "Output shaft pilot roller 11",
+      "parent": "trans.case",
+      "mesh": "roller_pilot",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.pilot_rollers.12",
+      "kind": "part",
+      "label": "Output shaft pilot roller 12",
+      "parent": "trans.case",
+      "mesh": "roller_pilot",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.pilot_rollers.13",
+      "kind": "part",
+      "label": "Output shaft pilot roller 13",
+      "parent": "trans.case",
+      "mesh": "roller_pilot",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.pilot_rollers.14",
+      "kind": "part",
+      "label": "Output shaft pilot roller 14",
+      "parent": "trans.case",
+      "mesh": "roller_pilot",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.pilot_rollers.15",
+      "kind": "part",
+      "label": "Output shaft pilot roller 15",
+      "parent": "trans.case",
+      "mesh": "roller_pilot",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.pilot_rollers.2",
+      "kind": "part",
+      "label": "Output shaft pilot roller 2",
+      "parent": "trans.case",
+      "mesh": "roller_pilot",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.pilot_rollers.3",
+      "kind": "part",
+      "label": "Output shaft pilot roller 3",
+      "parent": "trans.case",
+      "mesh": "roller_pilot",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.pilot_rollers.4",
+      "kind": "part",
+      "label": "Output shaft pilot roller 4",
+      "parent": "trans.case",
+      "mesh": "roller_pilot",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.pilot_rollers.5",
+      "kind": "part",
+      "label": "Output shaft pilot roller 5",
+      "parent": "trans.case",
+      "mesh": "roller_pilot",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.pilot_rollers.6",
+      "kind": "part",
+      "label": "Output shaft pilot roller 6",
+      "parent": "trans.case",
+      "mesh": "roller_pilot",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.pilot_rollers.7",
+      "kind": "part",
+      "label": "Output shaft pilot roller 7",
+      "parent": "trans.case",
+      "mesh": "roller_pilot",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.pilot_rollers.8",
+      "kind": "part",
+      "label": "Output shaft pilot roller 8",
+      "parent": "trans.case",
+      "mesh": "roller_pilot",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.pilot_rollers.9",
+      "kind": "part",
+      "label": "Output shaft pilot roller 9",
+      "parent": "trans.case",
+      "mesh": "roller_pilot",
+      "tris": 24
+    },
+    {
+      "id": "trans.case.rear_bearing",
+      "kind": "part",
+      "label": "Output shaft bearing",
+      "parent": "trans.case",
+      "mesh": "trans_case_rear_bearing",
+      "tris": 1924
+    },
+    {
+      "id": "trans.case.rear_bearing_rim_ring",
+      "kind": "part",
+      "label": "Rear bearing rim snap ring",
+      "parent": "trans.case",
+      "mesh": "trans_case_rear_bearing_rim_ring",
+      "tris": 148
+    },
+    {
+      "id": "trans.case.rear_bearing_snap_ring",
+      "kind": "part",
+      "label": "Rear bearing shaft snap ring",
+      "parent": "trans.case",
+      "mesh": "trans_case_rear_bearing_snap_ring",
+      "tris": 148
+    },
+    {
+      "id": "trans.case.rear_seal",
+      "kind": "gasket",
+      "label": "Tailhousing oil seal",
+      "parent": "trans.case",
+      "mesh": "trans_case_rear_seal",
+      "tris": 1080
+    },
+    {
+      "id": "trans.case.reverse_slider",
+      "kind": "part",
+      "label": "Reverse sliding gear",
+      "parent": "trans.case",
+      "mesh": "trans_case_reverse_slider",
+      "tris": 1642
+    },
+    {
+      "id": "trans.case.speedo_ball",
+      "kind": "part",
+      "label": "Speedometer gear ball",
+      "parent": "trans.case",
+      "mesh": "trans_case_speedo_ball",
+      "tris": 168
+    },
+    {
+      "id": "trans.case.speedo_drive",
+      "kind": "part",
+      "label": "Speedometer drive gear",
+      "parent": "trans.case",
+      "mesh": "trans_case_speedo_drive",
+      "tris": 1136
+    },
+    {
+      "id": "trans.case.speedo_driven",
+      "kind": "part",
+      "label": "Speedometer driven gear and O-ring",
+      "parent": "trans.case",
+      "mesh": "trans_case_speedo_driven",
+      "tris": 848
+    },
+    {
+      "id": "trans.case.speedo_retainer",
+      "kind": "part",
+      "label": "Speedometer cable retainer",
+      "parent": "trans.case",
+      "mesh": "trans_case_speedo_retainer",
+      "tris": 168
+    },
+    {
+      "id": "trans.case.speedo_snap_ring",
+      "kind": "part",
+      "label": "Speedometer gear snap ring",
+      "parent": "trans.case",
+      "mesh": "trans_case_speedo_snap_ring",
+      "tris": 148
+    },
+    {
+      "id": "trans.case.sync_12_hub",
+      "kind": "part",
+      "label": "1-2 synchronizer hub",
+      "parent": "trans.case",
+      "mesh": "trans_case_sync_12_hub",
+      "tris": 1424
+    },
+    {
+      "id": "trans.case.sync_12_insert.1",
+      "kind": "part",
+      "label": "1-2 synchronizer insert 1",
+      "parent": "trans.case",
+      "mesh": "sync_insert_12",
+      "tris": 88
+    },
+    {
+      "id": "trans.case.sync_12_insert.2",
+      "kind": "part",
+      "label": "1-2 synchronizer insert 2",
+      "parent": "trans.case",
+      "mesh": "sync_insert_12",
+      "tris": 88
+    },
+    {
+      "id": "trans.case.sync_12_insert.3",
+      "kind": "part",
+      "label": "1-2 synchronizer insert 3",
+      "parent": "trans.case",
+      "mesh": "sync_insert_12",
+      "tris": 88
+    },
+    {
+      "id": "trans.case.sync_12_sleeve",
+      "kind": "part",
+      "label": "1-2 synchronizer sleeve with reverse teeth",
+      "parent": "trans.case",
+      "mesh": "trans_case_sync_12_sleeve",
+      "tris": 2960
+    },
+    {
+      "id": "trans.case.sync_12_snap_ring",
+      "kind": "part",
+      "label": "1-2 synchronizer snap ring",
+      "parent": "trans.case",
+      "mesh": "trans_case_sync_12_snap_ring",
+      "tris": 148
+    },
+    {
+      "id": "trans.case.sync_12_spring.1",
+      "kind": "part",
+      "label": "1-2 insert spring 1",
+      "parent": "trans.case",
+      "mesh": "trans_case_sync_12_spring_1",
+      "tris": 148
+    },
+    {
+      "id": "trans.case.sync_12_spring.2",
+      "kind": "part",
+      "label": "1-2 insert spring 2",
+      "parent": "trans.case",
+      "mesh": "trans_case_sync_12_spring_2",
+      "tris": 148
+    },
+    {
+      "id": "trans.case.sync_34_hub",
+      "kind": "part",
+      "label": "3-4 synchronizer hub",
+      "parent": "trans.case",
+      "mesh": "trans_case_sync_34_hub",
+      "tris": 1628
+    },
+    {
+      "id": "trans.case.sync_34_insert.1",
+      "kind": "part",
+      "label": "3-4 synchronizer insert 1",
+      "parent": "trans.case",
+      "mesh": "sync_insert_34",
+      "tris": 88
+    },
+    {
+      "id": "trans.case.sync_34_insert.2",
+      "kind": "part",
+      "label": "3-4 synchronizer insert 2",
+      "parent": "trans.case",
+      "mesh": "sync_insert_34",
+      "tris": 88
+    },
+    {
+      "id": "trans.case.sync_34_insert.3",
+      "kind": "part",
+      "label": "3-4 synchronizer insert 3",
+      "parent": "trans.case",
+      "mesh": "sync_insert_34",
+      "tris": 88
+    },
+    {
+      "id": "trans.case.sync_34_sleeve",
+      "kind": "part",
+      "label": "3-4 synchronizer sleeve",
+      "parent": "trans.case",
+      "mesh": "trans_case_sync_34_sleeve",
+      "tris": 2032
+    },
+    {
+      "id": "trans.case.sync_34_snap_ring",
+      "kind": "part",
+      "label": "3-4 synchronizer snap ring",
+      "parent": "trans.case",
+      "mesh": "trans_case_sync_34_snap_ring",
+      "tris": 148
+    },
+    {
+      "id": "trans.case.sync_34_spring.1",
+      "kind": "part",
+      "label": "3-4 insert spring 1",
+      "parent": "trans.case",
+      "mesh": "trans_case_sync_34_spring_1",
+      "tris": 148
+    },
+    {
+      "id": "trans.case.sync_34_spring.2",
+      "kind": "part",
+      "label": "3-4 insert spring 2",
+      "parent": "trans.case",
+      "mesh": "trans_case_sync_34_spring_2",
+      "tris": 148
+    },
+    {
+      "id": "trans.case.tag",
+      "kind": "part",
+      "label": "Transmission tag",
+      "parent": "trans.case",
+      "mesh": "trans_case_tag",
+      "tris": 168
+    },
+    {
+      "id": "trans.case.tail_bushing",
+      "kind": "part",
+      "label": "Tailhousing bushing",
+      "parent": "trans.case",
+      "mesh": "trans_case_tail_bushing",
+      "tris": 384
+    },
+    {
+      "id": "trans.case.tailhousing",
+      "kind": "part",
+      "label": "Tailhousing",
+      "parent": "trans.case",
+      "mesh": "trans_case_tailhousing",
+      "tris": 4632
+    },
+    {
+      "id": "trans.case.tailhousing.bolt.01",
+      "kind": "fastener",
+      "label": "Tailhousing bolt 1",
+      "parent": "trans.case.tailhousing",
+      "group": "trans.case.tailhousing.bolt",
+      "seq": 1,
+      "mesh": "toploader_bolt_7-16x1.25_lock",
+      "tris": 160
+    },
+    {
+      "id": "trans.case.tailhousing.bolt.02",
+      "kind": "fastener",
+      "label": "Tailhousing bolt 2",
+      "parent": "trans.case.tailhousing",
+      "group": "trans.case.tailhousing.bolt",
+      "seq": 2,
+      "mesh": "toploader_bolt_7-16x1.25_lock",
+      "tris": 160
+    },
+    {
+      "id": "trans.case.tailhousing.bolt.03",
+      "kind": "fastener",
+      "label": "Tailhousing bolt 3",
+      "parent": "trans.case.tailhousing",
+      "group": "trans.case.tailhousing.bolt",
+      "seq": 3,
+      "mesh": "toploader_bolt_7-16x1.25_lock",
+      "tris": 160
+    },
+    {
+      "id": "trans.case.tailhousing.bolt.04",
+      "kind": "fastener",
+      "label": "Tailhousing bolt 4",
+      "parent": "trans.case.tailhousing",
+      "group": "trans.case.tailhousing.bolt",
+      "seq": 4,
+      "mesh": "toploader_bolt_7-16x1.25_lock",
+      "tris": 160
+    },
+    {
+      "id": "trans.case.tailhousing.bolt.05",
+      "kind": "fastener",
+      "label": "Tailhousing bolt 5",
+      "parent": "trans.case.tailhousing",
+      "group": "trans.case.tailhousing.bolt",
+      "seq": 5,
+      "mesh": "toploader_bolt_7-16x1.25_lock",
+      "tris": 160
+    },
+    {
+      "id": "trans.case.tailhousing_gasket",
+      "kind": "gasket",
+      "label": "Tailhousing gasket",
+      "parent": "trans.case",
+      "mesh": "trans_case_tailhousing_gasket",
+      "tris": 630
+    },
+    {
+      "id": "trans.clutch",
+      "kind": "assembly",
+      "label": "Clutch and bellhousing",
+      "parent": "trans"
+    },
+    {
+      "id": "trans.clutch.disc",
+      "kind": "part",
+      "label": "Clutch disc",
+      "parent": "trans.clutch",
+      "mesh": "trans_clutch_disc",
+      "tris": 2604
+    },
+    {
+      "id": "trans.clutch.dust_shield",
+      "kind": "part",
+      "label": "Clutch fork boot",
+      "parent": "trans.clutch",
+      "mesh": "trans_clutch_dust_shield",
+      "tris": 436
+    },
+    {
+      "id": "trans.clutch.fork_spring",
+      "kind": "part",
+      "label": "Clutch fork retaining spring",
+      "parent": "trans.clutch",
+      "mesh": "trans_clutch_fork_spring",
+      "tris": 76
+    },
+    {
+      "id": "trans.clutch.fulcrum",
+      "kind": "part",
+      "label": "Clutch fork fulcrum bracket",
+      "parent": "trans.clutch",
+      "mesh": "trans_clutch_fulcrum",
+      "tris": 208
+    },
+    {
+      "id": "trans.clutch.housing",
+      "kind": "part",
+      "label": "Bellhousing",
+      "parent": "trans.clutch",
+      "mesh": "trans_clutch_housing",
+      "tris": 5791
+    },
+    {
+      "id": "trans.clutch.housing.engine_bolt.01",
+      "kind": "fastener",
+      "label": "Bellhousing to engine bolt 1",
+      "parent": "trans.clutch.housing",
+      "group": "trans.clutch.housing.engine_bolt",
+      "seq": 1,
+      "mesh": "toploader_bolt_7-16x2.25_lock",
+      "tris": 160
+    },
+    {
+      "id": "trans.clutch.housing.engine_bolt.02",
+      "kind": "fastener",
+      "label": "Bellhousing to engine bolt 2",
+      "parent": "trans.clutch.housing",
+      "group": "trans.clutch.housing.engine_bolt",
+      "seq": 2,
+      "mesh": "toploader_bolt_7-16x2.25_lock",
+      "tris": 160
+    },
+    {
+      "id": "trans.clutch.housing.engine_bolt.03",
+      "kind": "fastener",
+      "label": "Bellhousing to engine bolt 3",
+      "parent": "trans.clutch.housing",
+      "group": "trans.clutch.housing.engine_bolt",
+      "seq": 3,
+      "mesh": "toploader_bolt_7-16x2.25_lock",
+      "tris": 160
+    },
+    {
+      "id": "trans.clutch.housing.engine_bolt.04",
+      "kind": "fastener",
+      "label": "Bellhousing to engine bolt 4",
+      "parent": "trans.clutch.housing",
+      "group": "trans.clutch.housing.engine_bolt",
+      "seq": 4,
+      "mesh": "toploader_bolt_7-16x2.25_lock",
+      "tris": 160
+    },
+    {
+      "id": "trans.clutch.housing.engine_bolt.05",
+      "kind": "fastener",
+      "label": "Bellhousing to engine bolt 5",
+      "parent": "trans.clutch.housing",
+      "group": "trans.clutch.housing.engine_bolt",
+      "seq": 5,
+      "mesh": "toploader_bolt_7-16x1.5_lock",
+      "tris": 160
+    },
+    {
+      "id": "trans.clutch.housing.engine_bolt.06",
+      "kind": "fastener",
+      "label": "Bellhousing to engine bolt 6",
+      "parent": "trans.clutch.housing",
+      "group": "trans.clutch.housing.engine_bolt",
+      "seq": 6,
+      "mesh": "toploader_bolt_7-16x1.5_lock",
+      "tris": 160
+    },
+    {
+      "id": "trans.clutch.pressure_plate",
+      "kind": "part",
+      "label": "Clutch cover and springs",
+      "parent": "trans.clutch",
+      "mesh": "trans_clutch_pressure_plate",
+      "tris": 4064
+    },
+    {
+      "id": "trans.clutch.pressure_plate.bolt.01",
+      "kind": "fastener",
+      "label": "Clutch cover bolt 1",
+      "parent": "trans.clutch.pressure_plate",
+      "group": "trans.clutch.pressure_plate.bolt",
+      "seq": 1,
+      "mesh": "toploader_bolt_5-16x0.8125_lock",
+      "tris": 156
+    },
+    {
+      "id": "trans.clutch.pressure_plate.bolt.02",
+      "kind": "fastener",
+      "label": "Clutch cover bolt 2",
+      "parent": "trans.clutch.pressure_plate",
+      "group": "trans.clutch.pressure_plate.bolt",
+      "seq": 2,
+      "mesh": "toploader_bolt_5-16x0.8125_lock",
+      "tris": 156
+    },
+    {
+      "id": "trans.clutch.pressure_plate.bolt.03",
+      "kind": "fastener",
+      "label": "Clutch cover bolt 3",
+      "parent": "trans.clutch.pressure_plate",
+      "group": "trans.clutch.pressure_plate.bolt",
+      "seq": 3,
+      "mesh": "toploader_bolt_5-16x0.8125_lock",
+      "tris": 156
+    },
+    {
+      "id": "trans.clutch.pressure_plate.bolt.04",
+      "kind": "fastener",
+      "label": "Clutch cover bolt 4",
+      "parent": "trans.clutch.pressure_plate",
+      "group": "trans.clutch.pressure_plate.bolt",
+      "seq": 4,
+      "mesh": "toploader_bolt_5-16x0.8125_lock",
+      "tris": 156
+    },
+    {
+      "id": "trans.clutch.pressure_plate.bolt.05",
+      "kind": "fastener",
+      "label": "Clutch cover bolt 5",
+      "parent": "trans.clutch.pressure_plate",
+      "group": "trans.clutch.pressure_plate.bolt",
+      "seq": 5,
+      "mesh": "toploader_bolt_5-16x0.8125_lock",
+      "tris": 156
+    },
+    {
+      "id": "trans.clutch.pressure_plate.bolt.06",
+      "kind": "fastener",
+      "label": "Clutch cover bolt 6",
+      "parent": "trans.clutch.pressure_plate",
+      "group": "trans.clutch.pressure_plate.bolt",
+      "seq": 6,
+      "mesh": "toploader_bolt_5-16x0.8125_lock",
+      "tris": 156
+    },
+    {
+      "id": "trans.clutch.pressure_ring",
+      "kind": "part",
+      "label": "Pressure plate",
+      "parent": "trans.clutch",
+      "mesh": "trans_clutch_pressure_ring",
+      "tris": 1812
+    },
+    {
+      "id": "trans.clutch.release_bearing",
+      "kind": "part",
+      "label": "Release bearing and hub",
+      "parent": "trans.clutch",
+      "mesh": "trans_clutch_release_bearing",
+      "tris": 1672
+    },
+    {
+      "id": "trans.clutch.release_finger_1",
+      "kind": "part",
+      "label": "Clutch release lever 1",
+      "parent": "trans.clutch",
+      "mesh": "release_finger",
+      "tris": 86
+    },
+    {
+      "id": "trans.clutch.release_finger_2",
+      "kind": "part",
+      "label": "Clutch release lever 2",
+      "parent": "trans.clutch",
+      "mesh": "release_finger",
+      "tris": 86
+    },
+    {
+      "id": "trans.clutch.release_finger_3",
+      "kind": "part",
+      "label": "Clutch release lever 3",
+      "parent": "trans.clutch",
+      "mesh": "release_finger",
+      "tris": 86
+    },
+    {
+      "id": "trans.clutch.release_lever",
+      "kind": "part",
+      "label": "Clutch fork",
+      "parent": "trans.clutch",
+      "mesh": "trans_clutch_release_lever",
+      "tris": 650
+    },
+    {
+      "id": "trans.shifter",
+      "kind": "assembly",
+      "label": "Floor shifter and rods",
+      "parent": "trans"
+    },
+    {
+      "id": "trans.shifter.backup_bracket",
+      "kind": "part",
+      "label": "Back-up lamp switch bracket",
+      "parent": "trans.shifter",
+      "mesh": "trans_shifter_backup_bracket",
+      "tris": 172
+    },
+    {
+      "id": "trans.shifter.brace",
+      "kind": "part",
+      "label": "Shifter brace rod",
+      "parent": "trans.shifter",
+      "mesh": "trans_shifter_brace",
+      "tris": 292
+    },
+    {
+      "id": "trans.shifter.bracket",
+      "kind": "part",
+      "label": "Shifter bracket",
+      "parent": "trans.shifter",
+      "mesh": "trans_shifter_bracket",
+      "tris": 1237
+    },
+    {
+      "id": "trans.shifter.bracket.bolt.01",
+      "kind": "fastener",
+      "label": "Shifter bracket bolt 1",
+      "parent": "trans.shifter.bracket",
+      "group": "trans.shifter.bracket.bolt",
+      "seq": 1,
+      "mesh": "toploader_bolt_3-8x0.9_flange",
+      "tris": 192
+    },
+    {
+      "id": "trans.shifter.bracket.bolt.02",
+      "kind": "fastener",
+      "label": "Shifter bracket bolt 2",
+      "parent": "trans.shifter.bracket",
+      "group": "trans.shifter.bracket.bolt",
+      "seq": 2,
+      "mesh": "toploader_bolt_3-8x0.9_flange",
+      "tris": 192
+    },
+    {
+      "id": "trans.shifter.bracket.bolt.03",
+      "kind": "fastener",
+      "label": "Shifter bracket bolt 3",
+      "parent": "trans.shifter.bracket",
+      "group": "trans.shifter.bracket.bolt",
+      "seq": 3,
+      "mesh": "toploader_bolt_3-8x0.9_flange",
+      "tris": 192
+    },
+    {
+      "id": "trans.shifter.knob",
+      "kind": "part",
+      "label": "Shift knob",
+      "parent": "trans.shifter",
+      "mesh": "trans_shifter_knob",
+      "tris": 604
+    },
+    {
+      "id": "trans.shifter.knob.nut.01",
+      "kind": "fastener",
+      "label": "Shift knob lock nut 1",
+      "parent": "trans.shifter.knob",
+      "group": "trans.shifter.knob.nut",
+      "seq": 1,
+      "mesh": "hex_nut_1-2_af0.750_chrome",
+      "tris": 68
+    },
+    {
+      "id": "trans.shifter.lever",
+      "kind": "part",
+      "label": "Shift lever",
+      "parent": "trans.shifter",
+      "mesh": "trans_shifter_lever",
+      "tris": 754
+    },
+    {
+      "id": "trans.shifter.lever.bolt.01",
+      "kind": "fastener",
+      "label": "Shift lever bolt 1",
+      "parent": "trans.shifter.lever",
+      "group": "trans.shifter.lever.bolt",
+      "seq": 1,
+      "mesh": "toploader_handle_bolt",
+      "tris": 312
+    },
+    {
+      "id": "trans.shifter.lever.bolt.02",
+      "kind": "fastener",
+      "label": "Shift lever bolt 2",
+      "parent": "trans.shifter.lever",
+      "group": "trans.shifter.lever.bolt",
+      "seq": 2,
+      "mesh": "toploader_handle_bolt",
+      "tris": 312
+    },
+    {
+      "id": "trans.shifter.lockout_plunger",
+      "kind": "part",
+      "label": "Reverse lockout plunger and spring",
+      "parent": "trans.shifter",
+      "mesh": "trans_shifter_lockout_plunger",
+      "tris": 550
+    },
+    {
+      "id": "trans.shifter.lockout_rod",
+      "kind": "part",
+      "label": "Reverse lockout rod",
+      "parent": "trans.shifter",
+      "mesh": "trans_shifter_lockout_rod",
+      "tris": 316
+    },
+    {
+      "id": "trans.shifter.neutral_plate",
+      "kind": "part",
+      "label": "Neutral index plate",
+      "parent": "trans.shifter",
+      "mesh": "trans_shifter_neutral_plate",
+      "tris": 292
+    },
+    {
+      "id": "trans.shifter.pivot_pin_long",
+      "kind": "part",
+      "label": "Trunnion pivot pin",
+      "parent": "trans.shifter",
+      "mesh": "trans_shifter_pivot_pin_long",
+      "tris": 108
+    },
+    {
+      "id": "trans.shifter.pivot_pin_short",
+      "kind": "part",
+      "label": "Selector shaft pin",
+      "parent": "trans.shifter",
+      "mesh": "trans_shifter_pivot_pin_short",
+      "tris": 36
+    },
+    {
+      "id": "trans.shifter.rod_12",
+      "kind": "part",
+      "label": "First and second shift rod",
+      "parent": "trans.shifter",
+      "mesh": "trans_shifter_rod_12",
+      "tris": 456
+    },
+    {
+      "id": "trans.shifter.rod_12.nut.01",
+      "kind": "fastener",
+      "label": "First and second shift rod nut 1",
+      "parent": "trans.shifter.rod_12",
+      "group": "trans.shifter.rod_12.nut",
+      "seq": 1,
+      "mesh": "toploader_nut_5-16_0.66_steel_black_oxide",
+      "tris": 88
+    },
+    {
+      "id": "trans.shifter.rod_34",
+      "kind": "part",
+      "label": "Third and fourth shift rod",
+      "parent": "trans.shifter",
+      "mesh": "trans_shifter_rod_34",
+      "tris": 1176
+    },
+    {
+      "id": "trans.shifter.rod_34.nut.01",
+      "kind": "fastener",
+      "label": "Third and fourth shift rod nut 1",
+      "parent": "trans.shifter.rod_34",
+      "group": "trans.shifter.rod_34.nut",
+      "seq": 1,
+      "mesh": "toploader_nut_5-16_0.66_steel_black_oxide",
+      "tris": 88
+    },
+    {
+      "id": "trans.shifter.rod_clip_12",
+      "kind": "part",
+      "label": "First and second rod clip and washers",
+      "parent": "trans.shifter",
+      "mesh": "trans_shifter_rod_clip_12",
+      "tris": 356
+    },
+    {
+      "id": "trans.shifter.rod_clip_34",
+      "kind": "part",
+      "label": "Third and fourth rod clip and washers",
+      "parent": "trans.shifter",
+      "mesh": "trans_shifter_rod_clip_34",
+      "tris": 356
+    },
+    {
+      "id": "trans.shifter.rod_clip_rev",
+      "kind": "part",
+      "label": "Reverse rod clip and washers",
+      "parent": "trans.shifter",
+      "mesh": "trans_shifter_rod_clip_rev",
+      "tris": 356
+    },
+    {
+      "id": "trans.shifter.rod_rev",
+      "kind": "part",
+      "label": "Reverse shift rod",
+      "parent": "trans.shifter",
+      "mesh": "trans_shifter_rod_rev",
+      "tris": 888
+    },
+    {
+      "id": "trans.shifter.rod_rev.nut.01",
+      "kind": "fastener",
+      "label": "Reverse shift rod nut 1",
+      "parent": "trans.shifter.rod_rev",
+      "group": "trans.shifter.rod_rev.nut",
+      "seq": 1,
+      "mesh": "toploader_nut_5-16_0.66_steel_black_oxide",
+      "tris": 88
+    },
+    {
+      "id": "trans.shifter.rod_stud_12",
+      "kind": "part",
+      "label": "First and second rod adjusting stud",
+      "parent": "trans.shifter",
+      "mesh": "trans_shifter_rod_stud_12",
+      "tris": 168
+    },
+    {
+      "id": "trans.shifter.rod_stud_34",
+      "kind": "part",
+      "label": "Third and fourth rod adjusting stud",
+      "parent": "trans.shifter",
+      "mesh": "trans_shifter_rod_stud_34",
+      "tris": 168
+    },
+    {
+      "id": "trans.shifter.rod_stud_rev",
+      "kind": "part",
+      "label": "Reverse rod adjusting stud",
+      "parent": "trans.shifter",
+      "mesh": "trans_shifter_rod_stud_rev",
+      "tris": 168
+    },
+    {
+      "id": "trans.shifter.selector_12",
+      "kind": "part",
+      "label": "First and second selector lever",
+      "parent": "trans.shifter",
+      "mesh": "trans_shifter_selector_12",
+      "tris": 534
+    },
+    {
+      "id": "trans.shifter.selector_34",
+      "kind": "part",
+      "label": "Third and fourth selector lever",
+      "parent": "trans.shifter",
+      "mesh": "trans_shifter_selector_34",
+      "tris": 528
+    },
+    {
+      "id": "trans.shifter.selector_retainer",
+      "kind": "part",
+      "label": "Selector lever retainer",
+      "parent": "trans.shifter",
+      "mesh": "trans_shifter_selector_retainer",
+      "tris": 428
+    },
+    {
+      "id": "trans.shifter.selector_retainer.bolt.01",
+      "kind": "fastener",
+      "label": "Selector lever retainer bolt 1",
+      "parent": "trans.shifter.selector_retainer",
+      "group": "trans.shifter.selector_retainer.bolt",
+      "seq": 1,
+      "mesh": "toploader_bolt_1-4x0.9_lock",
+      "tris": 156
+    },
+    {
+      "id": "trans.shifter.selector_retainer.bolt.02",
+      "kind": "fastener",
+      "label": "Selector lever retainer bolt 2",
+      "parent": "trans.shifter.selector_retainer",
+      "group": "trans.shifter.selector_retainer.bolt",
+      "seq": 2,
+      "mesh": "toploader_bolt_1-4x0.9_lock",
+      "tris": 156
+    },
+    {
+      "id": "trans.shifter.selector_rev",
+      "kind": "part",
+      "label": "Reverse selector lever",
+      "parent": "trans.shifter",
+      "mesh": "trans_shifter_selector_rev",
+      "tris": 528
+    },
+    {
+      "id": "trans.shifter.selector_shaft",
+      "kind": "part",
+      "label": "Selector shaft",
+      "parent": "trans.shifter",
+      "mesh": "trans_shifter_selector_shaft",
+      "tris": 380
+    },
+    {
+      "id": "trans.shifter.selector_snap_ring",
+      "kind": "part",
+      "label": "Selector shaft snap ring",
+      "parent": "trans.shifter",
+      "mesh": "trans_shifter_selector_snap_ring",
+      "tris": 244
+    },
+    {
+      "id": "trans.shifter.selector_spring",
+      "kind": "part",
+      "label": "Selector shaft spring",
+      "parent": "trans.shifter",
+      "mesh": "trans_shifter_selector_spring",
+      "tris": 486
+    },
+    {
+      "id": "trans.shifter.selector_washer",
+      "kind": "part",
+      "label": "Selector shaft washer",
+      "parent": "trans.shifter",
+      "mesh": "trans_shifter_selector_washer",
+      "tris": 192
+    },
+    {
+      "id": "trans.shifter.t_handle",
+      "kind": "part",
+      "label": "Reverse lockout T-handle",
+      "parent": "trans.shifter",
+      "mesh": "trans_shifter_t_handle",
+      "tris": 824
+    },
+    {
+      "id": "trans.shifter.trunnion",
+      "kind": "part",
+      "label": "Shift lever trunnion",
+      "parent": "trans.shifter",
+      "mesh": "trans_shifter_trunnion",
+      "tris": 220
+    },
+    {
+      "id": "trans.support",
+      "kind": "assembly",
+      "label": "Rear mount and crossmember",
+      "parent": "trans"
+    },
+    {
+      "id": "trans.support.crossmember",
+      "kind": "part",
+      "label": "Transmission crossmember",
+      "parent": "trans.support",
+      "mesh": "trans_support_crossmember",
+      "tris": 1124
+    },
+    {
+      "id": "trans.support.crossmember.bolt.01",
+      "kind": "fastener",
+      "label": "Crossmember bolt 1",
+      "parent": "trans.support.crossmember",
+      "group": "trans.support.crossmember.bolt",
+      "seq": 1,
+      "mesh": "toploader_through_7-16_0",
+      "tris": 268
+    },
+    {
+      "id": "trans.support.crossmember.bolt.02",
+      "kind": "fastener",
+      "label": "Crossmember bolt 2",
+      "parent": "trans.support.crossmember",
+      "group": "trans.support.crossmember.bolt",
+      "seq": 2,
+      "mesh": "toploader_through_7-16_1.12",
+      "tris": 344
+    },
+    {
+      "id": "trans.support.insulator",
+      "kind": "part",
+      "label": "Transmission mount",
+      "parent": "trans.support",
+      "mesh": "trans_support_insulator",
+      "tris": 428
+    },
+    {
+      "id": "trans.support.insulator.bolt.01",
+      "kind": "fastener",
+      "label": "Mount to tailhousing bolt 1",
+      "parent": "trans.support.insulator",
+      "group": "trans.support.insulator.bolt",
+      "seq": 1,
+      "mesh": "toploader_bolt_3-8x0.9_lock",
+      "tris": 156
+    },
+    {
+      "id": "trans.support.insulator.bolt.02",
+      "kind": "fastener",
+      "label": "Mount to tailhousing bolt 2",
+      "parent": "trans.support.insulator",
+      "group": "trans.support.insulator.bolt",
+      "seq": 2,
+      "mesh": "toploader_bolt_3-8x0.9_lock",
+      "tris": 156
+    },
+    {
+      "id": "trans.support.insulator.nut.01",
+      "kind": "fastener",
+      "label": "Mount to crossmember nut 1",
+      "parent": "trans.support.insulator",
+      "group": "trans.support.insulator.nut",
+      "seq": 1,
+      "mesh": "toploader_nut_3-8_1_steel_black_oxide",
+      "tris": 88
+    },
+    {
+      "id": "trans.support.insulator.nut.02",
+      "kind": "fastener",
+      "label": "Mount to crossmember nut 2",
+      "parent": "trans.support.insulator",
+      "group": "trans.support.insulator.nut",
+      "seq": 2,
+      "mesh": "toploader_nut_3-8_1_steel_black_oxide",
+      "tris": 88
+    },
+    {
+      "id": "trans.top",
+      "kind": "assembly",
+      "label": "Top cover, forks and rails",
+      "parent": "trans"
+    },
+    {
+      "id": "trans.top.cam_12",
+      "kind": "part",
+      "label": "First and second shift shaft and inside arm",
+      "parent": "trans.top",
+      "mesh": "trans_top_cam_12",
+      "tris": 536
+    },
+    {
+      "id": "trans.top.cam_34",
+      "kind": "part",
+      "label": "Third and fourth shift shaft and inside arm",
+      "parent": "trans.top",
+      "mesh": "trans_top_cam_34",
+      "tris": 536
+    },
+    {
+      "id": "trans.top.cam_rev",
+      "kind": "part",
+      "label": "Reverse shift shaft and inside arm",
+      "parent": "trans.top",
+      "mesh": "trans_top_cam_rev",
+      "tris": 536
+    },
+    {
+      "id": "trans.top.cam_seal_12",
+      "kind": "gasket",
+      "label": "First and second shift shaft O-ring",
+      "parent": "trans.top",
+      "mesh": "trans_top_cam_seal_12",
+      "tris": 288
+    },
+    {
+      "id": "trans.top.cam_seal_34",
+      "kind": "gasket",
+      "label": "Third and fourth shift shaft O-ring",
+      "parent": "trans.top",
+      "mesh": "trans_top_cam_seal_34",
+      "tris": 288
+    },
+    {
+      "id": "trans.top.cam_seal_rev",
+      "kind": "gasket",
+      "label": "Reverse shift shaft O-ring",
+      "parent": "trans.top",
+      "mesh": "trans_top_cam_seal_rev",
+      "tris": 288
+    },
+    {
+      "id": "trans.top.cover",
+      "kind": "part",
+      "label": "Case top cover",
+      "parent": "trans.top",
+      "mesh": "trans_top_cover",
+      "tris": 906
+    },
+    {
+      "id": "trans.top.cover.bolt.01",
+      "kind": "fastener",
+      "label": "Top cover bolt 1",
+      "parent": "trans.top.cover",
+      "group": "trans.top.cover.bolt",
+      "seq": 1,
+      "mesh": "toploader_bolt_5-16x0.75_flange",
+      "tris": 192
+    },
+    {
+      "id": "trans.top.cover.bolt.02",
+      "kind": "fastener",
+      "label": "Top cover bolt 2",
+      "parent": "trans.top.cover",
+      "group": "trans.top.cover.bolt",
+      "seq": 2,
+      "mesh": "toploader_bolt_5-16x0.75_flange",
+      "tris": 192
+    },
+    {
+      "id": "trans.top.cover.bolt.03",
+      "kind": "fastener",
+      "label": "Top cover bolt 3",
+      "parent": "trans.top.cover",
+      "group": "trans.top.cover.bolt",
+      "seq": 3,
+      "mesh": "toploader_bolt_5-16x0.75_flange",
+      "tris": 192
+    },
+    {
+      "id": "trans.top.cover.bolt.04",
+      "kind": "fastener",
+      "label": "Top cover bolt 4",
+      "parent": "trans.top.cover",
+      "group": "trans.top.cover.bolt",
+      "seq": 4,
+      "mesh": "toploader_bolt_5-16x0.75_flange",
+      "tris": 192
+    },
+    {
+      "id": "trans.top.cover.bolt.05",
+      "kind": "fastener",
+      "label": "Top cover bolt 5",
+      "parent": "trans.top.cover",
+      "group": "trans.top.cover.bolt",
+      "seq": 5,
+      "mesh": "toploader_bolt_5-16x0.75_flange",
+      "tris": 192
+    },
+    {
+      "id": "trans.top.cover.bolt.06",
+      "kind": "fastener",
+      "label": "Top cover bolt 6",
+      "parent": "trans.top.cover",
+      "group": "trans.top.cover.bolt",
+      "seq": 6,
+      "mesh": "toploader_bolt_5-16x0.75_flange",
+      "tris": 192
+    },
+    {
+      "id": "trans.top.cover.bolt.07",
+      "kind": "fastener",
+      "label": "Top cover bolt 7",
+      "parent": "trans.top.cover",
+      "group": "trans.top.cover.bolt",
+      "seq": 7,
+      "mesh": "toploader_bolt_5-16x1.25_flange",
+      "tris": 192
+    },
+    {
+      "id": "trans.top.cover.bolt.08",
+      "kind": "fastener",
+      "label": "Top cover bolt 8",
+      "parent": "trans.top.cover",
+      "group": "trans.top.cover.bolt",
+      "seq": 8,
+      "mesh": "toploader_bolt_5-16x1.25_flange",
+      "tris": 192
+    },
+    {
+      "id": "trans.top.cover.bolt.09",
+      "kind": "fastener",
+      "label": "Top cover bolt 9",
+      "parent": "trans.top.cover",
+      "group": "trans.top.cover.bolt",
+      "seq": 9,
+      "mesh": "toploader_bolt_5-16x0.75_flange",
+      "tris": 192
+    },
+    {
+      "id": "trans.top.cover.bolt.10",
+      "kind": "fastener",
+      "label": "Top cover bolt 10",
+      "parent": "trans.top.cover",
+      "group": "trans.top.cover.bolt",
+      "seq": 10,
+      "mesh": "toploader_bolt_5-16x0.75_flange",
+      "tris": 192
+    },
+    {
+      "id": "trans.top.detent_bolt",
+      "kind": "part",
+      "label": "3-4 rail detent bolt",
+      "parent": "trans.top",
+      "threaded": true,
+      "mesh": "trans_top_detent_bolt",
+      "tris": 72
+    },
+    {
+      "id": "trans.top.detent_plug_bottom",
+      "kind": "part",
+      "label": "Bottom detent plug",
+      "parent": "trans.top",
+      "mesh": "detent_plug",
+      "tris": 128
+    },
+    {
+      "id": "trans.top.detent_plug_side",
+      "kind": "part",
+      "label": "Side detent plug",
+      "parent": "trans.top",
+      "mesh": "detent_plug",
+      "tris": 128
+    },
+    {
+      "id": "trans.top.detent_plug_top",
+      "kind": "part",
+      "label": "Top detent plug",
+      "parent": "trans.top",
+      "mesh": "detent_plug",
+      "tris": 128
+    },
+    {
+      "id": "trans.top.detent_spring_bottom",
+      "kind": "part",
+      "label": "Bottom detent spring",
+      "parent": "trans.top",
+      "mesh": "trans_top_detent_spring_bottom",
+      "tris": 452
+    },
+    {
+      "id": "trans.top.detent_spring_side",
+      "kind": "part",
+      "label": "Side detent spring",
+      "parent": "trans.top",
+      "mesh": "trans_top_detent_spring_side",
+      "tris": 228
+    },
+    {
+      "id": "trans.top.detent_spring_top",
+      "kind": "part",
+      "label": "Top detent spring",
+      "parent": "trans.top",
+      "mesh": "trans_top_detent_spring_top",
+      "tris": 508
+    },
+    {
+      "id": "trans.top.fork_12",
+      "kind": "part",
+      "label": "First and second shift fork",
+      "parent": "trans.top",
+      "mesh": "trans_top_fork_12",
+      "tris": 1008
+    },
+    {
+      "id": "trans.top.fork_12.set_screw.01",
+      "kind": "fastener",
+      "label": "First and second fork set screw 1",
+      "parent": "trans.top.fork_12",
+      "group": "trans.top.fork_12.set_screw",
+      "seq": 1,
+      "mesh": "toploader_set_screw",
+      "tris": 96
+    },
+    {
+      "id": "trans.top.fork_34",
+      "kind": "part",
+      "label": "Third and fourth shift fork",
+      "parent": "trans.top",
+      "mesh": "trans_top_fork_34",
+      "tris": 1106
+    },
+    {
+      "id": "trans.top.fork_34.set_screw.01",
+      "kind": "fastener",
+      "label": "Third and fourth fork set screw 1",
+      "parent": "trans.top.fork_34",
+      "group": "trans.top.fork_34.set_screw",
+      "seq": 1,
+      "mesh": "toploader_set_screw",
+      "tris": 96
+    },
+    {
+      "id": "trans.top.fork_rev",
+      "kind": "part",
+      "label": "Reverse shift fork",
+      "parent": "trans.top",
+      "mesh": "trans_top_fork_rev",
+      "tris": 1090
+    },
+    {
+      "id": "trans.top.fork_rev.set_screw.01",
+      "kind": "fastener",
+      "label": "Reverse fork set screw 1",
+      "parent": "trans.top.fork_rev",
+      "group": "trans.top.fork_rev.set_screw",
+      "seq": 1,
+      "mesh": "toploader_set_screw",
+      "tris": 96
+    },
+    {
+      "id": "trans.top.gasket",
+      "kind": "gasket",
+      "label": "Top cover gasket",
+      "parent": "trans.top",
+      "mesh": "trans_top_gasket",
+      "tris": 876
+    },
+    {
+      "id": "trans.top.interlock_pin",
+      "kind": "part",
+      "label": "Interlock pin",
+      "parent": "trans.top",
+      "mesh": "trans_top_interlock_pin",
+      "tris": 108
+    },
+    {
+      "id": "trans.top.interlock_plug_lower",
+      "kind": "part",
+      "label": "Lower interlock plug",
+      "parent": "trans.top",
+      "mesh": "detent_plug",
+      "tris": 128
+    },
+    {
+      "id": "trans.top.interlock_plug_upper",
+      "kind": "part",
+      "label": "Upper interlock plug",
+      "parent": "trans.top",
+      "mesh": "detent_plug",
+      "tris": 128
+    },
+    {
+      "id": "trans.top.lever_12",
+      "kind": "part",
+      "label": "First and second outside shift lever",
+      "parent": "trans.top",
+      "mesh": "trans_top_lever_12",
+      "tris": 678
+    },
+    {
+      "id": "trans.top.lever_12.nut.01",
+      "kind": "fastener",
+      "label": "First and second outside lever nut 1",
+      "parent": "trans.top.lever_12",
+      "group": "trans.top.lever_12.nut",
+      "seq": 1,
+      "mesh": "toploader_nut_3-8_0.85_steel_black_oxide",
+      "tris": 88
+    },
+    {
+      "id": "trans.top.lever_34",
+      "kind": "part",
+      "label": "Third and fourth outside shift lever",
+      "parent": "trans.top",
+      "mesh": "trans_top_lever_34",
+      "tris": 678
+    },
+    {
+      "id": "trans.top.lever_34.nut.01",
+      "kind": "fastener",
+      "label": "Third and fourth outside lever nut 1",
+      "parent": "trans.top.lever_34",
+      "group": "trans.top.lever_34.nut",
+      "seq": 1,
+      "mesh": "toploader_nut_3-8_0.85_steel_black_oxide",
+      "tris": 88
+    },
+    {
+      "id": "trans.top.lever_rev",
+      "kind": "part",
+      "label": "Reverse outside shift lever",
+      "parent": "trans.top",
+      "mesh": "trans_top_lever_rev",
+      "tris": 680
+    },
+    {
+      "id": "trans.top.lever_rev.nut.01",
+      "kind": "fastener",
+      "label": "Reverse outside lever nut 1",
+      "parent": "trans.top.lever_rev",
+      "group": "trans.top.lever_rev.nut",
+      "seq": 1,
+      "mesh": "toploader_nut_3-8_0.85_steel_black_oxide",
+      "tris": 88
+    },
+    {
+      "id": "trans.top.rail_12",
+      "kind": "part",
+      "label": "First and second shift rail",
+      "parent": "trans.top",
+      "mesh": "trans_top_rail_12",
+      "tris": 324
+    },
+    {
+      "id": "trans.top.rail_34",
+      "kind": "part",
+      "label": "Third and fourth shift rail",
+      "parent": "trans.top",
+      "mesh": "trans_top_rail_34",
+      "tris": 358
+    },
+    {
+      "id": "trans.top.rail_plug",
+      "kind": "part",
+      "label": "Expansion plug, 3-4 rail",
+      "parent": "trans.top",
+      "mesh": "trans_top_rail_plug",
+      "tris": 240
+    },
+    {
+      "id": "trans.top.rail_rev",
+      "kind": "part",
+      "label": "Reverse shift rail",
+      "parent": "trans.top",
+      "mesh": "trans_top_rail_rev",
+      "tris": 290
+    }
+  ]
+}

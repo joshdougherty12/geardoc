@@ -1,0 +1,1981 @@
+{
+  "asset": "mustang_body",
+  "blender": "4.2.23 LTS",
+  "units": "metres",
+  "axes": "glTF: +Y up, +Z vehicle front, +X vehicle left (driver side)",
+  "totals": {
+    "nodes": 232,
+    "meshNodes": 219,
+    "uniqueMeshes": 162,
+    "trianglesDrawn": 170556,
+    "materials": 19
+  },
+  "nodes": [
+    {
+      "id": "body",
+      "kind": "assembly",
+      "label": "Body, SportsRoof",
+      "parent": null
+    },
+    {
+      "id": "body.arch_moulding_rear_lh",
+      "kind": "part",
+      "label": "Left rear wheel opening moulding",
+      "parent": "body",
+      "mesh": "body_arch_moulding_rear_lh",
+      "tris": 1470
+    },
+    {
+      "id": "body.arch_moulding_rear_rh",
+      "kind": "part",
+      "label": "Right rear wheel opening moulding",
+      "parent": "body",
+      "mesh": "body_arch_moulding_rear_rh",
+      "tris": 1470
+    },
+    {
+      "id": "body.backup_lamp_lh",
+      "kind": "part",
+      "label": "Left back-up lamp",
+      "parent": "body",
+      "mesh": "body_backup_lamp_lh",
+      "tris": 570
+    },
+    {
+      "id": "body.backup_lamp_rh",
+      "kind": "part",
+      "label": "Right back-up lamp",
+      "parent": "body",
+      "mesh": "body_backup_lamp_rh",
+      "tris": 570
+    },
+    {
+      "id": "body.bumper_front",
+      "kind": "part",
+      "label": "Front bumper",
+      "parent": "body",
+      "mesh": "body_bumper_front",
+      "tris": 1586
+    },
+    {
+      "id": "body.bumper_front_bracket_lh",
+      "kind": "part",
+      "label": "Left front bumper bracket",
+      "parent": "body",
+      "mesh": "body_bumper_front_bracket_lh",
+      "tris": 28
+    },
+    {
+      "id": "body.bumper_front_bracket_rh",
+      "kind": "part",
+      "label": "Right front bumper bracket",
+      "parent": "body",
+      "mesh": "body_bumper_front_bracket_rh",
+      "tris": 28
+    },
+    {
+      "id": "body.bumper_rear",
+      "kind": "part",
+      "label": "Rear bumper",
+      "parent": "body",
+      "mesh": "body_bumper_rear",
+      "tris": 1586
+    },
+    {
+      "id": "body.bumper_rear_bracket_lh",
+      "kind": "part",
+      "label": "Left rear bumper bracket",
+      "parent": "body",
+      "mesh": "body_bumper_rear_bracket_lh",
+      "tris": 20
+    },
+    {
+      "id": "body.bumper_rear_bracket_rh",
+      "kind": "part",
+      "label": "Right rear bumper bracket",
+      "parent": "body",
+      "mesh": "body_bumper_rear_bracket_rh",
+      "tris": 20
+    },
+    {
+      "id": "body.cowl_panel",
+      "kind": "part",
+      "label": "Cowl vent panel",
+      "parent": "body",
+      "mesh": "body_cowl_panel",
+      "tris": 2276
+    },
+    {
+      "id": "body.deck_lid",
+      "kind": "assembly",
+      "label": "Deck lid",
+      "parent": "body"
+    },
+    {
+      "id": "body.deck_lid.hinge_bolt.01",
+      "kind": "fastener",
+      "label": "Deck lid bolt 1",
+      "parent": "body.deck_lid",
+      "group": "body.deck_lid.hinge_bolt",
+      "seq": 1,
+      "mesh": "bolt_washer_5-16x0.8_af0.500_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "body.deck_lid.hinge_bolt.02",
+      "kind": "fastener",
+      "label": "Deck lid bolt 2",
+      "parent": "body.deck_lid",
+      "group": "body.deck_lid.hinge_bolt",
+      "seq": 2,
+      "mesh": "bolt_washer_5-16x0.8_af0.500_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "body.deck_lid.hinge_bolt.03",
+      "kind": "fastener",
+      "label": "Deck lid bolt 3",
+      "parent": "body.deck_lid",
+      "group": "body.deck_lid.hinge_bolt",
+      "seq": 3,
+      "mesh": "bolt_washer_5-16x0.8_af0.500_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "body.deck_lid.hinge_bolt.04",
+      "kind": "fastener",
+      "label": "Deck lid bolt 4",
+      "parent": "body.deck_lid",
+      "group": "body.deck_lid.hinge_bolt",
+      "seq": 4,
+      "mesh": "bolt_washer_5-16x0.8_af0.500_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "body.deck_lid.latch",
+      "kind": "part",
+      "label": "Deck lid latch",
+      "parent": "body.deck_lid",
+      "mesh": "body_deck_lid_latch",
+      "tris": 88
+    },
+    {
+      "id": "body.deck_lid.letters",
+      "kind": "part",
+      "label": "MUSTANG letters",
+      "parent": "body.deck_lid",
+      "mesh": "body_deck_lid_letters",
+      "tris": 444
+    },
+    {
+      "id": "body.deck_lid.panel",
+      "kind": "part",
+      "label": "Deck lid panel",
+      "parent": "body.deck_lid",
+      "mesh": "body_deck_lid_panel",
+      "tris": 3750
+    },
+    {
+      "id": "body.deck_lid_hinge_lh",
+      "kind": "part",
+      "label": "Left deck lid hinge",
+      "parent": "body",
+      "mesh": "body_deck_lid_hinge_lh",
+      "tris": 248
+    },
+    {
+      "id": "body.deck_lid_hinge_rh",
+      "kind": "part",
+      "label": "Right deck lid hinge",
+      "parent": "body",
+      "mesh": "body_deck_lid_hinge_rh",
+      "tris": 248
+    },
+    {
+      "id": "body.deck_lid_seal",
+      "kind": "part",
+      "label": "Deck lid weatherstrip",
+      "parent": "body",
+      "mesh": "body_deck_lid_seal",
+      "tris": 372
+    },
+    {
+      "id": "body.deck_lid_striker",
+      "kind": "part",
+      "label": "Deck lid striker",
+      "parent": "body",
+      "mesh": "body_deck_lid_striker",
+      "tris": 248
+    },
+    {
+      "id": "body.deck_lid_torsion_bar_lh",
+      "kind": "part",
+      "label": "Left deck lid torsion bar",
+      "parent": "body",
+      "mesh": "body_deck_lid_torsion_bar_lh",
+      "tris": 348
+    },
+    {
+      "id": "body.deck_lid_torsion_bar_rh",
+      "kind": "part",
+      "label": "Right deck lid torsion bar",
+      "parent": "body",
+      "mesh": "body_deck_lid_torsion_bar_rh",
+      "tris": 348
+    },
+    {
+      "id": "body.door_hinge_lh_lower",
+      "kind": "part",
+      "label": "Left lower door hinge, with the check strap",
+      "parent": "body",
+      "mesh": "body_door_hinge_lh_lower",
+      "tris": 244
+    },
+    {
+      "id": "body.door_hinge_lh_upper",
+      "kind": "part",
+      "label": "Left upper door hinge",
+      "parent": "body",
+      "mesh": "body_door_hinge_lh_upper",
+      "tris": 232
+    },
+    {
+      "id": "body.door_hinge_rh_lower",
+      "kind": "part",
+      "label": "Right lower door hinge, with the check strap",
+      "parent": "body",
+      "mesh": "body_door_hinge_rh_lower",
+      "tris": 244
+    },
+    {
+      "id": "body.door_hinge_rh_upper",
+      "kind": "part",
+      "label": "Right upper door hinge",
+      "parent": "body",
+      "mesh": "body_door_hinge_rh_upper",
+      "tris": 232
+    },
+    {
+      "id": "body.door_lh",
+      "kind": "assembly",
+      "label": "Left door",
+      "parent": "body"
+    },
+    {
+      "id": "body.door_lh.belt_seal",
+      "kind": "part",
+      "label": "Belt weatherstrip",
+      "parent": "body.door_lh",
+      "mesh": "body_door_lh_belt_seal",
+      "tris": 124
+    },
+    {
+      "id": "body.door_lh.glass",
+      "kind": "part",
+      "label": "Door glass",
+      "parent": "body.door_lh",
+      "mesh": "body_door_lh_glass",
+      "tris": 213
+    },
+    {
+      "id": "body.door_lh.handle",
+      "kind": "part",
+      "label": "Outside door handle",
+      "parent": "body.door_lh",
+      "mesh": "body_door_lh_handle",
+      "tris": 438
+    },
+    {
+      "id": "body.door_lh.latch",
+      "kind": "part",
+      "label": "Door latch",
+      "parent": "body.door_lh",
+      "mesh": "body_door_lh_latch",
+      "tris": 136
+    },
+    {
+      "id": "body.door_lh.lock",
+      "kind": "part",
+      "label": "Door lock cylinder",
+      "parent": "body.door_lh",
+      "mesh": "body_door_lh_lock",
+      "tris": 202
+    },
+    {
+      "id": "body.door_lh.shell",
+      "kind": "part",
+      "label": "Door shell",
+      "parent": "body.door_lh",
+      "mesh": "body_door_lh_shell",
+      "tris": 2712
+    },
+    {
+      "id": "body.door_lh.stripe_rocker",
+      "kind": "part",
+      "label": "Left rocker stripe, door",
+      "parent": "body.door_lh",
+      "mesh": "body_door_lh_stripe_rocker",
+      "tris": 507
+    },
+    {
+      "id": "body.door_rh",
+      "kind": "assembly",
+      "label": "Right door",
+      "parent": "body"
+    },
+    {
+      "id": "body.door_rh.belt_seal",
+      "kind": "part",
+      "label": "Belt weatherstrip",
+      "parent": "body.door_rh",
+      "mesh": "body_door_rh_belt_seal",
+      "tris": 124
+    },
+    {
+      "id": "body.door_rh.glass",
+      "kind": "part",
+      "label": "Door glass",
+      "parent": "body.door_rh",
+      "mesh": "body_door_rh_glass",
+      "tris": 213
+    },
+    {
+      "id": "body.door_rh.handle",
+      "kind": "part",
+      "label": "Outside door handle",
+      "parent": "body.door_rh",
+      "mesh": "body_door_rh_handle",
+      "tris": 438
+    },
+    {
+      "id": "body.door_rh.latch",
+      "kind": "part",
+      "label": "Door latch",
+      "parent": "body.door_rh",
+      "mesh": "body_door_rh_latch",
+      "tris": 136
+    },
+    {
+      "id": "body.door_rh.lock",
+      "kind": "part",
+      "label": "Door lock cylinder",
+      "parent": "body.door_rh",
+      "mesh": "body_door_rh_lock",
+      "tris": 202
+    },
+    {
+      "id": "body.door_rh.shell",
+      "kind": "part",
+      "label": "Door shell",
+      "parent": "body.door_rh",
+      "mesh": "body_door_rh_shell",
+      "tris": 2712
+    },
+    {
+      "id": "body.door_rh.stripe_rocker",
+      "kind": "part",
+      "label": "Right rocker stripe, door",
+      "parent": "body.door_rh",
+      "mesh": "body_door_rh_stripe_rocker",
+      "tris": 507
+    },
+    {
+      "id": "body.door_seal_lh",
+      "kind": "part",
+      "label": "Left door opening weatherstrip",
+      "parent": "body",
+      "mesh": "body_door_seal_lh",
+      "tris": 1392
+    },
+    {
+      "id": "body.door_seal_rh",
+      "kind": "part",
+      "label": "Right door opening weatherstrip",
+      "parent": "body",
+      "mesh": "body_door_seal_rh",
+      "tris": 1392
+    },
+    {
+      "id": "body.door_striker_lh",
+      "kind": "part",
+      "label": "Left door striker",
+      "parent": "body",
+      "mesh": "body_door_striker_lh",
+      "tris": 112
+    },
+    {
+      "id": "body.door_striker_rh",
+      "kind": "part",
+      "label": "Right door striker",
+      "parent": "body",
+      "mesh": "body_door_striker_rh",
+      "tris": 112
+    },
+    {
+      "id": "body.emblem_lh",
+      "kind": "part",
+      "label": "Left pony emblem on the roof side",
+      "parent": "body",
+      "mesh": "body_emblem_lh",
+      "tris": 676
+    },
+    {
+      "id": "body.emblem_rh",
+      "kind": "part",
+      "label": "Right pony emblem on the roof side",
+      "parent": "body",
+      "mesh": "body_emblem_rh",
+      "tris": 676
+    },
+    {
+      "id": "body.export_brace",
+      "kind": "part",
+      "label": "Export brace",
+      "parent": "body",
+      "mesh": "body_export_brace",
+      "tris": 1560
+    },
+    {
+      "id": "body.fender_extension_lh",
+      "kind": "part",
+      "label": "Left fender extension, round the outer headlamp",
+      "parent": "body",
+      "mesh": "body_fender_extension_lh",
+      "tris": 1014
+    },
+    {
+      "id": "body.fender_extension_rh",
+      "kind": "part",
+      "label": "Right fender extension, round the outer headlamp",
+      "parent": "body",
+      "mesh": "body_fender_extension_rh",
+      "tris": 1014
+    },
+    {
+      "id": "body.fender_lh",
+      "kind": "part",
+      "label": "Left front fender",
+      "parent": "body",
+      "mesh": "body_fender_lh",
+      "tris": 4125
+    },
+    {
+      "id": "body.fender_lh.apron_bolt.01",
+      "kind": "fastener",
+      "label": "Fender bolt 1",
+      "parent": "body.fender_lh",
+      "group": "body.fender_lh.apron_bolt",
+      "seq": 1,
+      "mesh": "bolt_washer_5-16x0.9_af0.500_steel_black_oxide",
+      "tris": 448
+    },
+    {
+      "id": "body.fender_lh.apron_bolt.02",
+      "kind": "fastener",
+      "label": "Fender bolt 2",
+      "parent": "body.fender_lh",
+      "group": "body.fender_lh.apron_bolt",
+      "seq": 2,
+      "mesh": "bolt_washer_5-16x0.9_af0.500_steel_black_oxide",
+      "tris": 448
+    },
+    {
+      "id": "body.fender_lh.apron_bolt.03",
+      "kind": "fastener",
+      "label": "Fender bolt 3",
+      "parent": "body.fender_lh",
+      "group": "body.fender_lh.apron_bolt",
+      "seq": 3,
+      "mesh": "bolt_washer_5-16x0.9_af0.500_steel_black_oxide",
+      "tris": 448
+    },
+    {
+      "id": "body.fender_lh.apron_bolt.04",
+      "kind": "fastener",
+      "label": "Fender bolt 4",
+      "parent": "body.fender_lh",
+      "group": "body.fender_lh.apron_bolt",
+      "seq": 4,
+      "mesh": "bolt_washer_5-16x0.9_af0.500_steel_black_oxide",
+      "tris": 448
+    },
+    {
+      "id": "body.fender_lh.apron_bolt.05",
+      "kind": "fastener",
+      "label": "Fender bolt 5",
+      "parent": "body.fender_lh",
+      "group": "body.fender_lh.apron_bolt",
+      "seq": 5,
+      "mesh": "bolt_washer_5-16x0.9_af0.500_steel_black_oxide",
+      "tris": 448
+    },
+    {
+      "id": "body.fender_lh.apron_bolt.06",
+      "kind": "fastener",
+      "label": "Fender bolt 6",
+      "parent": "body.fender_lh",
+      "group": "body.fender_lh.apron_bolt",
+      "seq": 6,
+      "mesh": "bolt_washer_5-16x0.9_af0.500_steel_black_oxide",
+      "tris": 448
+    },
+    {
+      "id": "body.fender_lh.arch_moulding",
+      "kind": "part",
+      "label": "Left front wheel opening moulding",
+      "parent": "body.fender_lh",
+      "mesh": "body_fender_lh_arch_moulding",
+      "tris": 1420
+    },
+    {
+      "id": "body.fender_lh.script",
+      "kind": "part",
+      "label": "Left Mustang script",
+      "parent": "body.fender_lh",
+      "mesh": "body_fender_lh_script",
+      "tris": 5896
+    },
+    {
+      "id": "body.fender_lh.stripe_rocker",
+      "kind": "part",
+      "label": "Left rocker stripe, fender",
+      "parent": "body.fender_lh",
+      "mesh": "body_fender_lh_stripe_rocker",
+      "tris": 224
+    },
+    {
+      "id": "body.fender_rh",
+      "kind": "part",
+      "label": "Right front fender",
+      "parent": "body",
+      "mesh": "body_fender_rh",
+      "tris": 4125
+    },
+    {
+      "id": "body.fender_rh.apron_bolt.01",
+      "kind": "fastener",
+      "label": "Fender bolt 1",
+      "parent": "body.fender_rh",
+      "group": "body.fender_rh.apron_bolt",
+      "seq": 1,
+      "mesh": "bolt_washer_5-16x0.9_af0.500_steel_black_oxide",
+      "tris": 448
+    },
+    {
+      "id": "body.fender_rh.apron_bolt.02",
+      "kind": "fastener",
+      "label": "Fender bolt 2",
+      "parent": "body.fender_rh",
+      "group": "body.fender_rh.apron_bolt",
+      "seq": 2,
+      "mesh": "bolt_washer_5-16x0.9_af0.500_steel_black_oxide",
+      "tris": 448
+    },
+    {
+      "id": "body.fender_rh.apron_bolt.03",
+      "kind": "fastener",
+      "label": "Fender bolt 3",
+      "parent": "body.fender_rh",
+      "group": "body.fender_rh.apron_bolt",
+      "seq": 3,
+      "mesh": "bolt_washer_5-16x0.9_af0.500_steel_black_oxide",
+      "tris": 448
+    },
+    {
+      "id": "body.fender_rh.apron_bolt.04",
+      "kind": "fastener",
+      "label": "Fender bolt 4",
+      "parent": "body.fender_rh",
+      "group": "body.fender_rh.apron_bolt",
+      "seq": 4,
+      "mesh": "bolt_washer_5-16x0.9_af0.500_steel_black_oxide",
+      "tris": 448
+    },
+    {
+      "id": "body.fender_rh.apron_bolt.05",
+      "kind": "fastener",
+      "label": "Fender bolt 5",
+      "parent": "body.fender_rh",
+      "group": "body.fender_rh.apron_bolt",
+      "seq": 5,
+      "mesh": "bolt_washer_5-16x0.9_af0.500_steel_black_oxide",
+      "tris": 448
+    },
+    {
+      "id": "body.fender_rh.apron_bolt.06",
+      "kind": "fastener",
+      "label": "Fender bolt 6",
+      "parent": "body.fender_rh",
+      "group": "body.fender_rh.apron_bolt",
+      "seq": 6,
+      "mesh": "bolt_washer_5-16x0.9_af0.500_steel_black_oxide",
+      "tris": 448
+    },
+    {
+      "id": "body.fender_rh.arch_moulding",
+      "kind": "part",
+      "label": "Right front wheel opening moulding",
+      "parent": "body.fender_rh",
+      "mesh": "body_fender_rh_arch_moulding",
+      "tris": 1420
+    },
+    {
+      "id": "body.fender_rh.script",
+      "kind": "part",
+      "label": "Right Mustang script",
+      "parent": "body.fender_rh",
+      "mesh": "body_fender_rh_script",
+      "tris": 5896
+    },
+    {
+      "id": "body.fender_rh.stripe_rocker",
+      "kind": "part",
+      "label": "Right rocker stripe, fender",
+      "parent": "body.fender_rh",
+      "mesh": "body_fender_rh_stripe_rocker",
+      "tris": 224
+    },
+    {
+      "id": "body.gas_cap",
+      "kind": "part",
+      "label": "Pop-open gas cap",
+      "parent": "body",
+      "mesh": "body_gas_cap",
+      "tris": 1262
+    },
+    {
+      "id": "body.grille",
+      "kind": "assembly",
+      "label": "Grille",
+      "parent": "body"
+    },
+    {
+      "id": "body.grille.emblem",
+      "kind": "part",
+      "label": "Tri-bar pony emblem",
+      "parent": "body.grille",
+      "mesh": "body_grille_emblem",
+      "tris": 320
+    },
+    {
+      "id": "body.grille.mesh",
+      "kind": "part",
+      "label": "Grille insert",
+      "parent": "body.grille",
+      "mesh": "body_grille_mesh",
+      "tris": 2888
+    },
+    {
+      "id": "body.grille.surround",
+      "kind": "part",
+      "label": "Grille surround moulding",
+      "parent": "body.grille",
+      "mesh": "body_grille_surround",
+      "tris": 1152
+    },
+    {
+      "id": "body.headlamp_lh",
+      "kind": "assembly",
+      "label": "Left headlamps",
+      "parent": "body"
+    },
+    {
+      "id": "body.headlamp_lh.door",
+      "kind": "part",
+      "label": "Outer headlamp door",
+      "parent": "body.headlamp_lh",
+      "mesh": "body_headlamp_lh_door",
+      "tris": 2016
+    },
+    {
+      "id": "body.headlamp_lh.lamp_inner",
+      "kind": "unit",
+      "label": "Inner sealed beam, high only",
+      "parent": "body.headlamp_lh",
+      "mesh": "body_headlamp_lh_lamp_inner",
+      "tris": 1738
+    },
+    {
+      "id": "body.headlamp_lh.lamp_outer",
+      "kind": "unit",
+      "label": "Outer sealed beam, high and low",
+      "parent": "body.headlamp_lh",
+      "mesh": "body_headlamp_lh_lamp_outer",
+      "tris": 1738
+    },
+    {
+      "id": "body.headlamp_lh.ring_inner",
+      "kind": "part",
+      "label": "Inner lamp retaining ring",
+      "parent": "body.headlamp_lh",
+      "mesh": "body_headlamp_lh_ring_inner",
+      "tris": 480
+    },
+    {
+      "id": "body.headlamp_lh.ring_outer",
+      "kind": "part",
+      "label": "Outer lamp retaining ring",
+      "parent": "body.headlamp_lh",
+      "mesh": "body_headlamp_lh_ring_outer",
+      "tris": 480
+    },
+    {
+      "id": "body.headlamp_rh",
+      "kind": "assembly",
+      "label": "Right headlamps",
+      "parent": "body"
+    },
+    {
+      "id": "body.headlamp_rh.door",
+      "kind": "part",
+      "label": "Outer headlamp door",
+      "parent": "body.headlamp_rh",
+      "mesh": "body_headlamp_rh_door",
+      "tris": 2016
+    },
+    {
+      "id": "body.headlamp_rh.lamp_inner",
+      "kind": "unit",
+      "label": "Inner sealed beam, high only",
+      "parent": "body.headlamp_rh",
+      "mesh": "body_headlamp_rh_lamp_inner",
+      "tris": 1738
+    },
+    {
+      "id": "body.headlamp_rh.lamp_outer",
+      "kind": "unit",
+      "label": "Outer sealed beam, high and low",
+      "parent": "body.headlamp_rh",
+      "mesh": "body_headlamp_rh_lamp_outer",
+      "tris": 1738
+    },
+    {
+      "id": "body.headlamp_rh.ring_inner",
+      "kind": "part",
+      "label": "Inner lamp retaining ring",
+      "parent": "body.headlamp_rh",
+      "mesh": "body_headlamp_rh_ring_inner",
+      "tris": 480
+    },
+    {
+      "id": "body.headlamp_rh.ring_outer",
+      "kind": "part",
+      "label": "Outer lamp retaining ring",
+      "parent": "body.headlamp_rh",
+      "mesh": "body_headlamp_rh_ring_outer",
+      "tris": 480
+    },
+    {
+      "id": "body.hood",
+      "kind": "assembly",
+      "label": "Hood",
+      "parent": "body"
+    },
+    {
+      "id": "body.hood.hinge_bolt.01",
+      "kind": "fastener",
+      "label": "Hood bolt 1",
+      "parent": "body.hood",
+      "group": "body.hood.hinge_bolt",
+      "seq": 1,
+      "mesh": "bolt_washer_5-16x0.9_af0.500_steel_black_oxide",
+      "tris": 448
+    },
+    {
+      "id": "body.hood.hinge_bolt.02",
+      "kind": "fastener",
+      "label": "Hood bolt 2",
+      "parent": "body.hood",
+      "group": "body.hood.hinge_bolt",
+      "seq": 2,
+      "mesh": "bolt_washer_5-16x0.9_af0.500_steel_black_oxide",
+      "tris": 448
+    },
+    {
+      "id": "body.hood.hinge_bolt.03",
+      "kind": "fastener",
+      "label": "Hood bolt 3",
+      "parent": "body.hood",
+      "group": "body.hood.hinge_bolt",
+      "seq": 3,
+      "mesh": "bolt_washer_5-16x0.9_af0.500_steel_black_oxide",
+      "tris": 448
+    },
+    {
+      "id": "body.hood.hinge_bolt.04",
+      "kind": "fastener",
+      "label": "Hood bolt 4",
+      "parent": "body.hood",
+      "group": "body.hood.hinge_bolt",
+      "seq": 4,
+      "mesh": "bolt_washer_5-16x0.9_af0.500_steel_black_oxide",
+      "tris": 448
+    },
+    {
+      "id": "body.hood.panel",
+      "kind": "part",
+      "label": "Hood panel",
+      "parent": "body.hood",
+      "mesh": "body_hood_panel",
+      "tris": 7172
+    },
+    {
+      "id": "body.hood.pin_plate_lh",
+      "kind": "part",
+      "label": "Left hood pin scuff plate",
+      "parent": "body.hood",
+      "mesh": "body_hood_pin_plate_lh",
+      "tris": 384
+    },
+    {
+      "id": "body.hood.pin_plate_rh",
+      "kind": "part",
+      "label": "Right hood pin scuff plate",
+      "parent": "body.hood",
+      "mesh": "body_hood_pin_plate_rh",
+      "tris": 384
+    },
+    {
+      "id": "body.hood.scoop",
+      "kind": "part",
+      "label": "Hood scoop",
+      "parent": "body.hood",
+      "mesh": "body_hood_scoop",
+      "tris": 1194
+    },
+    {
+      "id": "body.hood.striker",
+      "kind": "part",
+      "label": "Hood striker",
+      "parent": "body.hood",
+      "mesh": "body_hood_striker",
+      "tris": 312
+    },
+    {
+      "id": "body.hood.turn_lamp_lh",
+      "kind": "part",
+      "label": "Left turn indicator lamp in the scoop",
+      "parent": "body.hood",
+      "mesh": "body_hood_turn_lamp_lh",
+      "tris": 312
+    },
+    {
+      "id": "body.hood.turn_lamp_rh",
+      "kind": "part",
+      "label": "Right turn indicator lamp in the scoop",
+      "parent": "body.hood",
+      "mesh": "body_hood_turn_lamp_rh",
+      "tris": 312
+    },
+    {
+      "id": "body.hood_clip_lh",
+      "kind": "part",
+      "label": "Left hood pin clip and lanyard",
+      "parent": "body",
+      "mesh": "body_hood_clip_lh",
+      "tris": 1236
+    },
+    {
+      "id": "body.hood_clip_rh",
+      "kind": "part",
+      "label": "Right hood pin clip and lanyard",
+      "parent": "body",
+      "mesh": "body_hood_clip_rh",
+      "tris": 1236
+    },
+    {
+      "id": "body.hood_hinge_lh",
+      "kind": "part",
+      "label": "Left hood hinge and spring",
+      "parent": "body",
+      "mesh": "body_hood_hinge_lh",
+      "tris": 1828
+    },
+    {
+      "id": "body.hood_hinge_lh.bolt.01",
+      "kind": "fastener",
+      "label": "Hood hinge bolt 1",
+      "parent": "body.hood_hinge_lh",
+      "group": "body.hood_hinge_lh.bolt",
+      "seq": 1,
+      "mesh": "hex_bolt_5-16x0.8_af0.500_steel_black_oxide",
+      "tris": 216
+    },
+    {
+      "id": "body.hood_hinge_lh.bolt.02",
+      "kind": "fastener",
+      "label": "Hood hinge bolt 2",
+      "parent": "body.hood_hinge_lh",
+      "group": "body.hood_hinge_lh.bolt",
+      "seq": 2,
+      "mesh": "hex_bolt_5-16x0.8_af0.500_steel_black_oxide",
+      "tris": 216
+    },
+    {
+      "id": "body.hood_hinge_lh.bolt.03",
+      "kind": "fastener",
+      "label": "Hood hinge bolt 3",
+      "parent": "body.hood_hinge_lh",
+      "group": "body.hood_hinge_lh.bolt",
+      "seq": 3,
+      "mesh": "hex_bolt_5-16x0.8_af0.500_steel_black_oxide",
+      "tris": 216
+    },
+    {
+      "id": "body.hood_hinge_rh",
+      "kind": "part",
+      "label": "Right hood hinge and spring",
+      "parent": "body",
+      "mesh": "body_hood_hinge_rh",
+      "tris": 1828
+    },
+    {
+      "id": "body.hood_hinge_rh.bolt.01",
+      "kind": "fastener",
+      "label": "Hood hinge bolt 1",
+      "parent": "body.hood_hinge_rh",
+      "group": "body.hood_hinge_rh.bolt",
+      "seq": 1,
+      "mesh": "hex_bolt_5-16x0.8_af0.500_steel_black_oxide",
+      "tris": 216
+    },
+    {
+      "id": "body.hood_hinge_rh.bolt.02",
+      "kind": "fastener",
+      "label": "Hood hinge bolt 2",
+      "parent": "body.hood_hinge_rh",
+      "group": "body.hood_hinge_rh.bolt",
+      "seq": 2,
+      "mesh": "hex_bolt_5-16x0.8_af0.500_steel_black_oxide",
+      "tris": 216
+    },
+    {
+      "id": "body.hood_hinge_rh.bolt.03",
+      "kind": "fastener",
+      "label": "Hood hinge bolt 3",
+      "parent": "body.hood_hinge_rh",
+      "group": "body.hood_hinge_rh.bolt",
+      "seq": 3,
+      "mesh": "hex_bolt_5-16x0.8_af0.500_steel_black_oxide",
+      "tris": 216
+    },
+    {
+      "id": "body.hood_latch",
+      "kind": "part",
+      "label": "Hood latch",
+      "parent": "body",
+      "mesh": "body_hood_latch",
+      "tris": 376
+    },
+    {
+      "id": "body.hood_latch_support",
+      "kind": "part",
+      "label": "Hood latch support",
+      "parent": "body",
+      "mesh": "body_hood_latch_support",
+      "tris": 60
+    },
+    {
+      "id": "body.hood_latch_support.bolt.01",
+      "kind": "fastener",
+      "label": "Latch support bolt 1",
+      "parent": "body.hood_latch_support",
+      "group": "body.hood_latch_support.bolt",
+      "seq": 1,
+      "mesh": "bolt_washer_5-16x0.8_af0.500_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "body.hood_latch_support.bolt.02",
+      "kind": "fastener",
+      "label": "Latch support bolt 2",
+      "parent": "body.hood_latch_support",
+      "group": "body.hood_latch_support.bolt",
+      "seq": 2,
+      "mesh": "bolt_washer_5-16x0.8_af0.500_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "body.hood_latch_support.bolt.03",
+      "kind": "fastener",
+      "label": "Latch support bolt 3",
+      "parent": "body.hood_latch_support",
+      "group": "body.hood_latch_support.bolt",
+      "seq": 3,
+      "mesh": "bolt_washer_5-16x0.8_af0.500_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "body.hood_pin_lh",
+      "kind": "part",
+      "label": "Left hood pin",
+      "parent": "body",
+      "threaded": true,
+      "mesh": "body_hood_pin_lh",
+      "tris": 148
+    },
+    {
+      "id": "body.hood_pin_rh",
+      "kind": "part",
+      "label": "Right hood pin",
+      "parent": "body",
+      "threaded": true,
+      "mesh": "body_hood_pin_rh",
+      "tris": 148
+    },
+    {
+      "id": "body.louver",
+      "kind": "assembly",
+      "label": "Rear window louvers",
+      "parent": "body"
+    },
+    {
+      "id": "body.louver.gasket",
+      "kind": "gasket",
+      "label": "Louver edge gasket",
+      "parent": "body.louver",
+      "mesh": "body_louver_gasket",
+      "tris": 400
+    },
+    {
+      "id": "body.louver.hinge_lh",
+      "kind": "part",
+      "label": "Left louver hinge",
+      "parent": "body.louver",
+      "mesh": "body_louver_hinge_lh",
+      "tris": 364
+    },
+    {
+      "id": "body.louver.hinge_lh.roof_screw.01",
+      "kind": "fastener",
+      "label": "Louver hinge screw 1",
+      "parent": "body.louver.hinge_lh",
+      "group": "body.louver.hinge_lh.roof_screw",
+      "seq": 1,
+      "mesh": "screw_pan_12x0.9_zinc_plated",
+      "tris": 320
+    },
+    {
+      "id": "body.louver.hinge_lh.roof_screw.02",
+      "kind": "fastener",
+      "label": "Louver hinge screw 2",
+      "parent": "body.louver.hinge_lh",
+      "group": "body.louver.hinge_lh.roof_screw",
+      "seq": 2,
+      "mesh": "screw_pan_12x0.9_zinc_plated",
+      "tris": 320
+    },
+    {
+      "id": "body.louver.hinge_rh",
+      "kind": "part",
+      "label": "Right louver hinge",
+      "parent": "body.louver",
+      "mesh": "body_louver_hinge_rh",
+      "tris": 364
+    },
+    {
+      "id": "body.louver.hinge_rh.roof_screw.01",
+      "kind": "fastener",
+      "label": "Louver hinge screw 1",
+      "parent": "body.louver.hinge_rh",
+      "group": "body.louver.hinge_rh.roof_screw",
+      "seq": 1,
+      "mesh": "screw_pan_12x0.9_zinc_plated",
+      "tris": 320
+    },
+    {
+      "id": "body.louver.hinge_rh.roof_screw.02",
+      "kind": "fastener",
+      "label": "Louver hinge screw 2",
+      "parent": "body.louver.hinge_rh",
+      "group": "body.louver.hinge_rh.roof_screw",
+      "seq": 2,
+      "mesh": "screw_pan_12x0.9_zinc_plated",
+      "tris": 320
+    },
+    {
+      "id": "body.louver.latch_lh",
+      "kind": "part",
+      "label": "Left louver latch",
+      "parent": "body.louver",
+      "mesh": "body_louver_latch_lh",
+      "tris": 468
+    },
+    {
+      "id": "body.louver.latch_lh.screw.01",
+      "kind": "fastener",
+      "label": "Louver latch screw 1",
+      "parent": "body.louver.latch_lh",
+      "group": "body.louver.latch_lh.screw",
+      "seq": 1,
+      "mesh": "screw_pan_8x0.6_steel_black_oxide",
+      "tris": 320
+    },
+    {
+      "id": "body.louver.latch_lh.screw.02",
+      "kind": "fastener",
+      "label": "Louver latch screw 2",
+      "parent": "body.louver.latch_lh",
+      "group": "body.louver.latch_lh.screw",
+      "seq": 2,
+      "mesh": "screw_pan_8x0.6_steel_black_oxide",
+      "tris": 320
+    },
+    {
+      "id": "body.louver.latch_rh",
+      "kind": "part",
+      "label": "Right louver latch",
+      "parent": "body.louver",
+      "mesh": "body_louver_latch_rh",
+      "tris": 468
+    },
+    {
+      "id": "body.louver.latch_rh.screw.01",
+      "kind": "fastener",
+      "label": "Louver latch screw 1",
+      "parent": "body.louver.latch_rh",
+      "group": "body.louver.latch_rh.screw",
+      "seq": 1,
+      "mesh": "screw_pan_8x0.6_steel_black_oxide",
+      "tris": 320
+    },
+    {
+      "id": "body.louver.latch_rh.screw.02",
+      "kind": "fastener",
+      "label": "Louver latch screw 2",
+      "parent": "body.louver.latch_rh",
+      "group": "body.louver.latch_rh.screw",
+      "seq": 2,
+      "mesh": "screw_pan_8x0.6_steel_black_oxide",
+      "tris": 320
+    },
+    {
+      "id": "body.louver.slats",
+      "kind": "part",
+      "label": "Louver frame and slats",
+      "parent": "body.louver",
+      "mesh": "body_louver_slats",
+      "tris": 2228
+    },
+    {
+      "id": "body.marker_front_lh",
+      "kind": "part",
+      "label": "Left front side marker",
+      "parent": "body",
+      "mesh": "body_marker_front_lh",
+      "tris": 312
+    },
+    {
+      "id": "body.marker_front_rh",
+      "kind": "part",
+      "label": "Right front side marker",
+      "parent": "body",
+      "mesh": "body_marker_front_rh",
+      "tris": 312
+    },
+    {
+      "id": "body.marker_rear_lh",
+      "kind": "part",
+      "label": "Left rear side marker",
+      "parent": "body",
+      "mesh": "body_marker_rear_lh",
+      "tris": 312
+    },
+    {
+      "id": "body.marker_rear_rh",
+      "kind": "part",
+      "label": "Right rear side marker",
+      "parent": "body",
+      "mesh": "body_marker_rear_rh",
+      "tris": 312
+    },
+    {
+      "id": "body.mirror",
+      "kind": "part",
+      "label": "Left outside mirror",
+      "parent": "body",
+      "mesh": "body_mirror",
+      "tris": 620
+    },
+    {
+      "id": "body.monte_carlo_bar",
+      "kind": "part",
+      "label": "Monte Carlo bar",
+      "parent": "body",
+      "mesh": "body_monte_carlo_bar",
+      "tris": 1336
+    },
+    {
+      "id": "body.monte_carlo_bar.bolt.01",
+      "kind": "fastener",
+      "label": "Monte Carlo bar bolt 1",
+      "parent": "body.monte_carlo_bar",
+      "group": "body.monte_carlo_bar.bolt",
+      "seq": 1,
+      "mesh": "hex_bolt_3-8x1.1_af0.562_steel_black_oxide",
+      "tris": 280
+    },
+    {
+      "id": "body.monte_carlo_bar.bolt.02",
+      "kind": "fastener",
+      "label": "Monte Carlo bar bolt 2",
+      "parent": "body.monte_carlo_bar",
+      "group": "body.monte_carlo_bar.bolt",
+      "seq": 2,
+      "mesh": "hex_bolt_3-8x1.1_af0.562_steel_black_oxide",
+      "tris": 280
+    },
+    {
+      "id": "body.monte_carlo_bar.bolt.03",
+      "kind": "fastener",
+      "label": "Monte Carlo bar bolt 3",
+      "parent": "body.monte_carlo_bar",
+      "group": "body.monte_carlo_bar.bolt",
+      "seq": 3,
+      "mesh": "hex_bolt_3-8x1.1_af0.562_steel_black_oxide",
+      "tris": 280
+    },
+    {
+      "id": "body.monte_carlo_bar.bolt.04",
+      "kind": "fastener",
+      "label": "Monte Carlo bar bolt 4",
+      "parent": "body.monte_carlo_bar",
+      "group": "body.monte_carlo_bar.bolt",
+      "seq": 4,
+      "mesh": "hex_bolt_3-8x1.1_af0.562_steel_black_oxide",
+      "tris": 280
+    },
+    {
+      "id": "body.parking_lamp_lh",
+      "kind": "part",
+      "label": "Left front turn and parking lamp",
+      "parent": "body",
+      "mesh": "body_parking_lamp_lh",
+      "tris": 312
+    },
+    {
+      "id": "body.parking_lamp_rh",
+      "kind": "part",
+      "label": "Right front turn and parking lamp",
+      "parent": "body",
+      "mesh": "body_parking_lamp_rh",
+      "tris": 312
+    },
+    {
+      "id": "body.quarter_extension_lh",
+      "kind": "part",
+      "label": "Left quarter panel extension, at the ducktail's end",
+      "parent": "body",
+      "mesh": "body_quarter_extension_lh",
+      "tris": 1275
+    },
+    {
+      "id": "body.quarter_extension_rh",
+      "kind": "part",
+      "label": "Right quarter panel extension, at the ducktail's end",
+      "parent": "body",
+      "mesh": "body_quarter_extension_rh",
+      "tris": 1275
+    },
+    {
+      "id": "body.quarter_window_lh",
+      "kind": "part",
+      "label": "Left swing-out quarter window",
+      "parent": "body",
+      "mesh": "body_quarter_window_lh",
+      "tris": 391
+    },
+    {
+      "id": "body.quarter_window_rh",
+      "kind": "part",
+      "label": "Right swing-out quarter window",
+      "parent": "body",
+      "mesh": "body_quarter_window_rh",
+      "tris": 391
+    },
+    {
+      "id": "body.quarter_window_seal_lh",
+      "kind": "part",
+      "label": "Left quarter window weatherstrip",
+      "parent": "body",
+      "mesh": "body_quarter_window_seal_lh",
+      "tris": 324
+    },
+    {
+      "id": "body.quarter_window_seal_rh",
+      "kind": "part",
+      "label": "Right quarter window weatherstrip",
+      "parent": "body",
+      "mesh": "body_quarter_window_seal_rh",
+      "tris": 324
+    },
+    {
+      "id": "body.rear_window",
+      "kind": "part",
+      "label": "Rear window",
+      "parent": "body",
+      "mesh": "body_rear_window",
+      "tris": 706
+    },
+    {
+      "id": "body.rear_window_moulding",
+      "kind": "part",
+      "label": "Rear window moulding",
+      "parent": "body",
+      "mesh": "body_rear_window_moulding",
+      "tris": 1656
+    },
+    {
+      "id": "body.splash_shield_front_lh",
+      "kind": "part",
+      "label": "Left front splash shield",
+      "parent": "body",
+      "mesh": "body_splash_shield_front_lh",
+      "tris": 70
+    },
+    {
+      "id": "body.splash_shield_front_lh.bolt.01",
+      "kind": "fastener",
+      "label": "Splash shield bolt 1",
+      "parent": "body.splash_shield_front_lh",
+      "group": "body.splash_shield_front_lh.bolt",
+      "seq": 1,
+      "mesh": "bolt_washer_1-4x0.6_af0.438_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "body.splash_shield_front_lh.bolt.02",
+      "kind": "fastener",
+      "label": "Splash shield bolt 2",
+      "parent": "body.splash_shield_front_lh",
+      "group": "body.splash_shield_front_lh.bolt",
+      "seq": 2,
+      "mesh": "bolt_washer_1-4x0.6_af0.438_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "body.splash_shield_front_lh.bolt.03",
+      "kind": "fastener",
+      "label": "Splash shield bolt 3",
+      "parent": "body.splash_shield_front_lh",
+      "group": "body.splash_shield_front_lh.bolt",
+      "seq": 3,
+      "mesh": "bolt_washer_1-4x0.6_af0.438_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "body.splash_shield_front_lh.bolt.04",
+      "kind": "fastener",
+      "label": "Splash shield bolt 4",
+      "parent": "body.splash_shield_front_lh",
+      "group": "body.splash_shield_front_lh.bolt",
+      "seq": 4,
+      "mesh": "bolt_washer_1-4x0.6_af0.438_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "body.splash_shield_front_rh",
+      "kind": "part",
+      "label": "Right front splash shield",
+      "parent": "body",
+      "mesh": "body_splash_shield_front_rh",
+      "tris": 70
+    },
+    {
+      "id": "body.splash_shield_front_rh.bolt.01",
+      "kind": "fastener",
+      "label": "Splash shield bolt 1",
+      "parent": "body.splash_shield_front_rh",
+      "group": "body.splash_shield_front_rh.bolt",
+      "seq": 1,
+      "mesh": "bolt_washer_1-4x0.6_af0.438_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "body.splash_shield_front_rh.bolt.02",
+      "kind": "fastener",
+      "label": "Splash shield bolt 2",
+      "parent": "body.splash_shield_front_rh",
+      "group": "body.splash_shield_front_rh.bolt",
+      "seq": 2,
+      "mesh": "bolt_washer_1-4x0.6_af0.438_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "body.splash_shield_front_rh.bolt.03",
+      "kind": "fastener",
+      "label": "Splash shield bolt 3",
+      "parent": "body.splash_shield_front_rh",
+      "group": "body.splash_shield_front_rh.bolt",
+      "seq": 3,
+      "mesh": "bolt_washer_1-4x0.6_af0.438_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "body.splash_shield_front_rh.bolt.04",
+      "kind": "fastener",
+      "label": "Splash shield bolt 4",
+      "parent": "body.splash_shield_front_rh",
+      "group": "body.splash_shield_front_rh.bolt",
+      "seq": 4,
+      "mesh": "bolt_washer_1-4x0.6_af0.438_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "body.splash_shield_rear_lh",
+      "kind": "part",
+      "label": "Left rear splash shield, behind the wheel",
+      "parent": "body",
+      "mesh": "body_splash_shield_rear_lh",
+      "tris": 64
+    },
+    {
+      "id": "body.splash_shield_rear_rh",
+      "kind": "part",
+      "label": "Right rear splash shield, behind the wheel",
+      "parent": "body",
+      "mesh": "body_splash_shield_rear_rh",
+      "tris": 64
+    },
+    {
+      "id": "body.spoiler",
+      "kind": "assembly",
+      "label": "Rear spoiler",
+      "parent": "body"
+    },
+    {
+      "id": "body.spoiler.gasket_lh",
+      "kind": "gasket",
+      "label": "Left pedestal gasket",
+      "parent": "body.spoiler",
+      "mesh": "body_spoiler_gasket_lh",
+      "tris": 92
+    },
+    {
+      "id": "body.spoiler.gasket_rh",
+      "kind": "gasket",
+      "label": "Right pedestal gasket",
+      "parent": "body.spoiler",
+      "mesh": "body_spoiler_gasket_rh",
+      "tris": 92
+    },
+    {
+      "id": "body.spoiler.pedestal_lh",
+      "kind": "part",
+      "label": "Left pedestal",
+      "parent": "body.spoiler",
+      "mesh": "body_spoiler_pedestal_lh",
+      "tris": 744
+    },
+    {
+      "id": "body.spoiler.pedestal_lh.nut.01",
+      "kind": "fastener",
+      "label": "Pedestal nut 1",
+      "parent": "body.spoiler.pedestal_lh",
+      "group": "body.spoiler.pedestal_lh.nut",
+      "seq": 1,
+      "mesh": "nut_washer_1-4_af0.438_zinc_plated",
+      "tris": 366
+    },
+    {
+      "id": "body.spoiler.pedestal_lh.nut.02",
+      "kind": "fastener",
+      "label": "Pedestal nut 2",
+      "parent": "body.spoiler.pedestal_lh",
+      "group": "body.spoiler.pedestal_lh.nut",
+      "seq": 2,
+      "mesh": "nut_washer_1-4_af0.438_zinc_plated",
+      "tris": 366
+    },
+    {
+      "id": "body.spoiler.pedestal_lh.pivot_bolt.01",
+      "kind": "fastener",
+      "label": "Wing angle bolt 1",
+      "parent": "body.spoiler.pedestal_lh",
+      "group": "body.spoiler.pedestal_lh.pivot_bolt",
+      "seq": 1,
+      "mesh": "allen_1-4x0.75",
+      "tris": 272
+    },
+    {
+      "id": "body.spoiler.pedestal_rh",
+      "kind": "part",
+      "label": "Right pedestal",
+      "parent": "body.spoiler",
+      "mesh": "body_spoiler_pedestal_rh",
+      "tris": 744
+    },
+    {
+      "id": "body.spoiler.pedestal_rh.nut.01",
+      "kind": "fastener",
+      "label": "Pedestal nut 1",
+      "parent": "body.spoiler.pedestal_rh",
+      "group": "body.spoiler.pedestal_rh.nut",
+      "seq": 1,
+      "mesh": "nut_washer_1-4_af0.438_zinc_plated",
+      "tris": 366
+    },
+    {
+      "id": "body.spoiler.pedestal_rh.nut.02",
+      "kind": "fastener",
+      "label": "Pedestal nut 2",
+      "parent": "body.spoiler.pedestal_rh",
+      "group": "body.spoiler.pedestal_rh.nut",
+      "seq": 2,
+      "mesh": "nut_washer_1-4_af0.438_zinc_plated",
+      "tris": 366
+    },
+    {
+      "id": "body.spoiler.pedestal_rh.pivot_bolt.01",
+      "kind": "fastener",
+      "label": "Wing angle bolt 1",
+      "parent": "body.spoiler.pedestal_rh",
+      "group": "body.spoiler.pedestal_rh.pivot_bolt",
+      "seq": 1,
+      "mesh": "allen_1-4x0.75",
+      "tris": 272
+    },
+    {
+      "id": "body.spoiler.pivot_plate_lh",
+      "kind": "part",
+      "label": "Left pivot plate, inside",
+      "parent": "body.spoiler",
+      "mesh": "body_spoiler_pivot_plate_lh",
+      "tris": 60
+    },
+    {
+      "id": "body.spoiler.pivot_plate_lh.screw.01",
+      "kind": "fastener",
+      "label": "Spoiler plate screw 1",
+      "parent": "body.spoiler.pivot_plate_lh",
+      "group": "body.spoiler.pivot_plate_lh.screw",
+      "seq": 1,
+      "mesh": "screw_pan_8x0.4_zinc_plated",
+      "tris": 256
+    },
+    {
+      "id": "body.spoiler.pivot_plate_lh.screw.02",
+      "kind": "fastener",
+      "label": "Spoiler plate screw 2",
+      "parent": "body.spoiler.pivot_plate_lh",
+      "group": "body.spoiler.pivot_plate_lh.screw",
+      "seq": 2,
+      "mesh": "screw_pan_8x0.4_zinc_plated",
+      "tris": 256
+    },
+    {
+      "id": "body.spoiler.pivot_plate_lh.screw.03",
+      "kind": "fastener",
+      "label": "Spoiler plate screw 3",
+      "parent": "body.spoiler.pivot_plate_lh",
+      "group": "body.spoiler.pivot_plate_lh.screw",
+      "seq": 3,
+      "mesh": "screw_pan_8x0.4_zinc_plated",
+      "tris": 256
+    },
+    {
+      "id": "body.spoiler.pivot_plate_rh",
+      "kind": "part",
+      "label": "Right pivot plate, inside",
+      "parent": "body.spoiler",
+      "mesh": "body_spoiler_pivot_plate_rh",
+      "tris": 60
+    },
+    {
+      "id": "body.spoiler.pivot_plate_rh.screw.01",
+      "kind": "fastener",
+      "label": "Spoiler plate screw 1",
+      "parent": "body.spoiler.pivot_plate_rh",
+      "group": "body.spoiler.pivot_plate_rh.screw",
+      "seq": 1,
+      "mesh": "screw_pan_8x0.4_zinc_plated",
+      "tris": 256
+    },
+    {
+      "id": "body.spoiler.pivot_plate_rh.screw.02",
+      "kind": "fastener",
+      "label": "Spoiler plate screw 2",
+      "parent": "body.spoiler.pivot_plate_rh",
+      "group": "body.spoiler.pivot_plate_rh.screw",
+      "seq": 2,
+      "mesh": "screw_pan_8x0.4_zinc_plated",
+      "tris": 256
+    },
+    {
+      "id": "body.spoiler.pivot_plate_rh.screw.03",
+      "kind": "fastener",
+      "label": "Spoiler plate screw 3",
+      "parent": "body.spoiler.pivot_plate_rh",
+      "group": "body.spoiler.pivot_plate_rh.screw",
+      "seq": 3,
+      "mesh": "screw_pan_8x0.4_zinc_plated",
+      "tris": 256
+    },
+    {
+      "id": "body.spoiler.retainer_lh",
+      "kind": "part",
+      "label": "Left retainer plate, outside",
+      "parent": "body.spoiler",
+      "mesh": "body_spoiler_retainer_lh",
+      "tris": 60
+    },
+    {
+      "id": "body.spoiler.retainer_lh.screw.01",
+      "kind": "fastener",
+      "label": "Spoiler plate screw 1",
+      "parent": "body.spoiler.retainer_lh",
+      "group": "body.spoiler.retainer_lh.screw",
+      "seq": 1,
+      "mesh": "screw_pan_8x0.4_zinc_plated",
+      "tris": 256
+    },
+    {
+      "id": "body.spoiler.retainer_lh.screw.02",
+      "kind": "fastener",
+      "label": "Spoiler plate screw 2",
+      "parent": "body.spoiler.retainer_lh",
+      "group": "body.spoiler.retainer_lh.screw",
+      "seq": 2,
+      "mesh": "screw_pan_8x0.4_zinc_plated",
+      "tris": 256
+    },
+    {
+      "id": "body.spoiler.retainer_lh.screw.03",
+      "kind": "fastener",
+      "label": "Spoiler plate screw 3",
+      "parent": "body.spoiler.retainer_lh",
+      "group": "body.spoiler.retainer_lh.screw",
+      "seq": 3,
+      "mesh": "screw_pan_8x0.4_zinc_plated",
+      "tris": 256
+    },
+    {
+      "id": "body.spoiler.retainer_rh",
+      "kind": "part",
+      "label": "Right retainer plate, outside",
+      "parent": "body.spoiler",
+      "mesh": "body_spoiler_retainer_rh",
+      "tris": 60
+    },
+    {
+      "id": "body.spoiler.retainer_rh.screw.01",
+      "kind": "fastener",
+      "label": "Spoiler plate screw 1",
+      "parent": "body.spoiler.retainer_rh",
+      "group": "body.spoiler.retainer_rh.screw",
+      "seq": 1,
+      "mesh": "screw_pan_8x0.4_zinc_plated",
+      "tris": 256
+    },
+    {
+      "id": "body.spoiler.retainer_rh.screw.02",
+      "kind": "fastener",
+      "label": "Spoiler plate screw 2",
+      "parent": "body.spoiler.retainer_rh",
+      "group": "body.spoiler.retainer_rh.screw",
+      "seq": 2,
+      "mesh": "screw_pan_8x0.4_zinc_plated",
+      "tris": 256
+    },
+    {
+      "id": "body.spoiler.retainer_rh.screw.03",
+      "kind": "fastener",
+      "label": "Spoiler plate screw 3",
+      "parent": "body.spoiler.retainer_rh",
+      "group": "body.spoiler.retainer_rh.screw",
+      "seq": 3,
+      "mesh": "screw_pan_8x0.4_zinc_plated",
+      "tris": 256
+    },
+    {
+      "id": "body.spoiler.wing",
+      "kind": "part",
+      "label": "Spoiler wing",
+      "parent": "body.spoiler",
+      "mesh": "body_spoiler_wing",
+      "tris": 348
+    },
+    {
+      "id": "body.stripe_rocker_lh",
+      "kind": "part",
+      "label": "Left rocker stripe, quarter panel",
+      "parent": "body",
+      "mesh": "body_stripe_rocker_lh",
+      "tris": 112
+    },
+    {
+      "id": "body.stripe_rocker_rh",
+      "kind": "part",
+      "label": "Right rocker stripe, quarter panel",
+      "parent": "body",
+      "mesh": "body_stripe_rocker_rh",
+      "tris": 112
+    },
+    {
+      "id": "body.tail_lamp_lh",
+      "kind": "assembly",
+      "label": "Left tail lamp",
+      "parent": "body"
+    },
+    {
+      "id": "body.tail_lamp_lh.bezel_inner",
+      "kind": "part",
+      "label": "Inner bezel",
+      "parent": "body.tail_lamp_lh",
+      "mesh": "body_tail_lamp_lh_bezel_inner",
+      "tris": 236
+    },
+    {
+      "id": "body.tail_lamp_lh.bezel_middle",
+      "kind": "part",
+      "label": "Middle bezel",
+      "parent": "body.tail_lamp_lh",
+      "mesh": "body_tail_lamp_lh_bezel_middle",
+      "tris": 236
+    },
+    {
+      "id": "body.tail_lamp_lh.bezel_outer",
+      "kind": "part",
+      "label": "Outer bezel",
+      "parent": "body.tail_lamp_lh",
+      "mesh": "body_tail_lamp_lh_bezel_outer",
+      "tris": 236
+    },
+    {
+      "id": "body.tail_lamp_lh.housing",
+      "kind": "part",
+      "label": "Tail lamp housing",
+      "parent": "body.tail_lamp_lh",
+      "mesh": "body_tail_lamp_lh_housing",
+      "tris": 784
+    },
+    {
+      "id": "body.tail_lamp_lh.lens_inner",
+      "kind": "part",
+      "label": "Inner lens",
+      "parent": "body.tail_lamp_lh",
+      "mesh": "body_tail_lamp_lh_lens_inner",
+      "tris": 216
+    },
+    {
+      "id": "body.tail_lamp_lh.lens_middle",
+      "kind": "part",
+      "label": "Middle lens",
+      "parent": "body.tail_lamp_lh",
+      "mesh": "body_tail_lamp_lh_lens_middle",
+      "tris": 216
+    },
+    {
+      "id": "body.tail_lamp_lh.lens_outer",
+      "kind": "part",
+      "label": "Outer lens",
+      "parent": "body.tail_lamp_lh",
+      "mesh": "body_tail_lamp_lh_lens_outer",
+      "tris": 216
+    },
+    {
+      "id": "body.tail_lamp_rh",
+      "kind": "assembly",
+      "label": "Right tail lamp",
+      "parent": "body"
+    },
+    {
+      "id": "body.tail_lamp_rh.bezel_inner",
+      "kind": "part",
+      "label": "Inner bezel",
+      "parent": "body.tail_lamp_rh",
+      "mesh": "body_tail_lamp_rh_bezel_inner",
+      "tris": 236
+    },
+    {
+      "id": "body.tail_lamp_rh.bezel_middle",
+      "kind": "part",
+      "label": "Middle bezel",
+      "parent": "body.tail_lamp_rh",
+      "mesh": "body_tail_lamp_rh_bezel_middle",
+      "tris": 236
+    },
+    {
+      "id": "body.tail_lamp_rh.bezel_outer",
+      "kind": "part",
+      "label": "Outer bezel",
+      "parent": "body.tail_lamp_rh",
+      "mesh": "body_tail_lamp_rh_bezel_outer",
+      "tris": 236
+    },
+    {
+      "id": "body.tail_lamp_rh.housing",
+      "kind": "part",
+      "label": "Tail lamp housing",
+      "parent": "body.tail_lamp_rh",
+      "mesh": "body_tail_lamp_rh_housing",
+      "tris": 784
+    },
+    {
+      "id": "body.tail_lamp_rh.lens_inner",
+      "kind": "part",
+      "label": "Inner lens",
+      "parent": "body.tail_lamp_rh",
+      "mesh": "body_tail_lamp_rh_lens_inner",
+      "tris": 216
+    },
+    {
+      "id": "body.tail_lamp_rh.lens_middle",
+      "kind": "part",
+      "label": "Middle lens",
+      "parent": "body.tail_lamp_rh",
+      "mesh": "body_tail_lamp_rh_lens_middle",
+      "tris": 216
+    },
+    {
+      "id": "body.tail_lamp_rh.lens_outer",
+      "kind": "part",
+      "label": "Outer lens",
+      "parent": "body.tail_lamp_rh",
+      "mesh": "body_tail_lamp_rh_lens_outer",
+      "tris": 216
+    },
+    {
+      "id": "body.unibody",
+      "kind": "assembly",
+      "label": "Unibody (welded)",
+      "parent": "body"
+    },
+    {
+      "id": "body.unibody.apron_lh",
+      "kind": "part",
+      "label": "Left front apron and shock tower",
+      "parent": "body.unibody",
+      "mesh": "body_unibody_apron_lh",
+      "tris": 822
+    },
+    {
+      "id": "body.unibody.apron_rh",
+      "kind": "part",
+      "label": "Right front apron and shock tower",
+      "parent": "body.unibody",
+      "mesh": "body_unibody_apron_rh",
+      "tris": 822
+    },
+    {
+      "id": "body.unibody.firewall",
+      "kind": "part",
+      "label": "Firewall and cowl box",
+      "parent": "body.unibody",
+      "mesh": "body_unibody_firewall",
+      "tris": 930
+    },
+    {
+      "id": "body.unibody.floor",
+      "kind": "part",
+      "label": "Floor pan, tunnel and trunk floor",
+      "parent": "body.unibody",
+      "mesh": "body_unibody_floor",
+      "tris": 3002
+    },
+    {
+      "id": "body.unibody.radiator_support",
+      "kind": "part",
+      "label": "Radiator support",
+      "parent": "body.unibody",
+      "mesh": "body_unibody_radiator_support",
+      "tris": 476
+    },
+    {
+      "id": "body.unibody.rails",
+      "kind": "part",
+      "label": "Front and rear rails and crossmembers",
+      "parent": "body.unibody",
+      "mesh": "body_unibody_rails",
+      "tris": 2384
+    },
+    {
+      "id": "body.unibody.rocker_lh",
+      "kind": "part",
+      "label": "Left rocker",
+      "parent": "body.unibody",
+      "mesh": "body_unibody_rocker_lh",
+      "tris": 1403
+    },
+    {
+      "id": "body.unibody.rocker_rh",
+      "kind": "part",
+      "label": "Right rocker",
+      "parent": "body.unibody",
+      "mesh": "body_unibody_rocker_rh",
+      "tris": 1403
+    },
+    {
+      "id": "body.unibody.scoop_lh",
+      "kind": "part",
+      "label": "Left quarter panel scoop",
+      "parent": "body.unibody",
+      "mesh": "body_unibody_scoop_lh",
+      "tris": 364
+    },
+    {
+      "id": "body.unibody.scoop_rh",
+      "kind": "part",
+      "label": "Right quarter panel scoop",
+      "parent": "body.unibody",
+      "mesh": "body_unibody_scoop_rh",
+      "tris": 364
+    },
+    {
+      "id": "body.unibody.shell",
+      "kind": "part",
+      "label": "Roof, pillars, quarter panels and tail panel",
+      "parent": "body.unibody",
+      "mesh": "body_unibody_shell",
+      "tris": 17636
+    },
+    {
+      "id": "body.valance_front",
+      "kind": "part",
+      "label": "Front valance",
+      "parent": "body",
+      "mesh": "body_valance_front",
+      "tris": 876
+    },
+    {
+      "id": "body.valance_rear",
+      "kind": "part",
+      "label": "Rear valance",
+      "parent": "body",
+      "mesh": "body_valance_rear",
+      "tris": 1476
+    },
+    {
+      "id": "body.windshield",
+      "kind": "part",
+      "label": "Windshield",
+      "parent": "body",
+      "mesh": "body_windshield",
+      "tris": 576
+    },
+    {
+      "id": "body.windshield_moulding",
+      "kind": "part",
+      "label": "Windshield moulding",
+      "parent": "body",
+      "mesh": "body_windshield_moulding",
+      "tris": 1056
+    },
+    {
+      "id": "body.wiper_lh",
+      "kind": "part",
+      "label": "Left wiper arm and blade",
+      "parent": "body",
+      "mesh": "body_wiper_lh",
+      "tris": 210
+    },
+    {
+      "id": "body.wiper_rh",
+      "kind": "part",
+      "label": "Right wiper arm and blade",
+      "parent": "body",
+      "mesh": "body_wiper_rh",
+      "tris": 210
+    }
+  ]
+}

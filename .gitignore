@@ -1,0 +1,23 @@
+# dependencies / local toolchain
+node_modules/
+.tools/
+
+# build output
+dist/
+*.tsbuildinfo
+
+# Blender scratch
+blender/out/
+*.blend1
+__pycache__/
+*.pyc
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# local env
+.env
+.env.*
+!.env.example

@@ -1,0 +1,2707 @@
+{
+  "asset": "chassis_body",
+  "blender": "4.2.23 LTS",
+  "units": "metres",
+  "axes": "glTF: +Y up, +Z vehicle front, +X vehicle left (driver side)",
+  "totals": {
+    "nodes": 311,
+    "meshNodes": 300,
+    "uniqueMeshes": 225,
+    "trianglesDrawn": 221009,
+    "materials": 30
+  },
+  "nodes": [
+    {
+      "id": "body",
+      "kind": "assembly",
+      "label": "Cab, front sheet metal and box",
+      "parent": null
+    },
+    {
+      "id": "body.apron_lh",
+      "kind": "part",
+      "label": "Left inner fender apron",
+      "parent": "body",
+      "mesh": "body_apron_lh",
+      "tris": 280
+    },
+    {
+      "id": "body.apron_rh",
+      "kind": "part",
+      "label": "Right inner fender apron",
+      "parent": "body",
+      "mesh": "body_apron_rh",
+      "tris": 280
+    },
+    {
+      "id": "body.box",
+      "kind": "part",
+      "label": "Pickup box, Styleside",
+      "parent": "body",
+      "mesh": "body_box",
+      "tris": 7984
+    },
+    {
+      "id": "body.box.bolt.01",
+      "kind": "fastener",
+      "label": "Box to frame step bolt and lock nut 1",
+      "parent": "body.box",
+      "group": "body.box.bolt",
+      "seq": 1,
+      "mesh": "box_step_bolt_g3.15",
+      "tris": 580
+    },
+    {
+      "id": "body.box.bolt.02",
+      "kind": "fastener",
+      "label": "Box to frame step bolt and lock nut 2",
+      "parent": "body.box",
+      "group": "body.box.bolt",
+      "seq": 2,
+      "mesh": "box_step_bolt_g2.45",
+      "tris": 580
+    },
+    {
+      "id": "body.box.bolt.03",
+      "kind": "fastener",
+      "label": "Box to frame step bolt and lock nut 3",
+      "parent": "body.box",
+      "group": "body.box.bolt",
+      "seq": 3,
+      "mesh": "box_step_bolt_g2.45",
+      "tris": 580
+    },
+    {
+      "id": "body.box.bolt.04",
+      "kind": "fastener",
+      "label": "Box to frame step bolt and lock nut 4",
+      "parent": "body.box",
+      "group": "body.box.bolt",
+      "seq": 4,
+      "mesh": "box_step_bolt_g3.15",
+      "tris": 580
+    },
+    {
+      "id": "body.box.bolt.05",
+      "kind": "fastener",
+      "label": "Box to frame step bolt and lock nut 5",
+      "parent": "body.box",
+      "group": "body.box.bolt",
+      "seq": 5,
+      "mesh": "box_step_bolt_g2.45",
+      "tris": 580
+    },
+    {
+      "id": "body.box.bolt.06",
+      "kind": "fastener",
+      "label": "Box to frame step bolt and lock nut 6",
+      "parent": "body.box",
+      "group": "body.box.bolt",
+      "seq": 6,
+      "mesh": "box_step_bolt_g2.45",
+      "tris": 580
+    },
+    {
+      "id": "body.bumper_front",
+      "kind": "part",
+      "label": "Front bumper",
+      "parent": "body",
+      "mesh": "body_bumper_front",
+      "tris": 444
+    },
+    {
+      "id": "body.bumper_front.bolt.01",
+      "kind": "fastener",
+      "label": "Front bumper bolt 1",
+      "parent": "body.bumper_front",
+      "group": "body.bumper_front.bolt",
+      "seq": 1,
+      "mesh": "bumper_bolt",
+      "tris": 384
+    },
+    {
+      "id": "body.bumper_front.bolt.02",
+      "kind": "fastener",
+      "label": "Front bumper bolt 2",
+      "parent": "body.bumper_front",
+      "group": "body.bumper_front.bolt",
+      "seq": 2,
+      "mesh": "bumper_bolt",
+      "tris": 384
+    },
+    {
+      "id": "body.bumper_front.bolt.03",
+      "kind": "fastener",
+      "label": "Front bumper bolt 3",
+      "parent": "body.bumper_front",
+      "group": "body.bumper_front.bolt",
+      "seq": 3,
+      "mesh": "bumper_bolt",
+      "tris": 384
+    },
+    {
+      "id": "body.bumper_front.bolt.04",
+      "kind": "fastener",
+      "label": "Front bumper bolt 4",
+      "parent": "body.bumper_front",
+      "group": "body.bumper_front.bolt",
+      "seq": 4,
+      "mesh": "bumper_bolt",
+      "tris": 384
+    },
+    {
+      "id": "body.cab",
+      "kind": "part",
+      "label": "Cab shell",
+      "parent": "body",
+      "mesh": "body_cab",
+      "tris": 10328
+    },
+    {
+      "id": "body.cab.mount_bolt.01",
+      "kind": "fastener",
+      "label": "Cab mount bolt and nut 1",
+      "parent": "body.cab",
+      "group": "body.cab.mount_bolt",
+      "seq": 1,
+      "mesh": "bolt_nut_7-16x4.125_g1.77_steel_black_oxide",
+      "tris": 448
+    },
+    {
+      "id": "body.cab.mount_bolt.02",
+      "kind": "fastener",
+      "label": "Cab mount bolt and nut 2",
+      "parent": "body.cab",
+      "group": "body.cab.mount_bolt",
+      "seq": 2,
+      "mesh": "bolt_nut_7-16x6.5_g1.666_steel_black_oxide",
+      "tris": 448
+    },
+    {
+      "id": "body.cab.mount_bolt.03",
+      "kind": "fastener",
+      "label": "Cab mount bolt and nut 3",
+      "parent": "body.cab",
+      "group": "body.cab.mount_bolt",
+      "seq": 3,
+      "mesh": "bolt_nut_7-16x4.125_g1.77_steel_black_oxide",
+      "tris": 448
+    },
+    {
+      "id": "body.cab.mount_bolt.04",
+      "kind": "fastener",
+      "label": "Cab mount bolt and nut 4",
+      "parent": "body.cab",
+      "group": "body.cab.mount_bolt",
+      "seq": 4,
+      "mesh": "bolt_nut_7-16x6.5_g1.666_steel_black_oxide",
+      "tris": 448
+    },
+    {
+      "id": "body.dash",
+      "kind": "part",
+      "label": "Instrument panel",
+      "parent": "body",
+      "mesh": "body_dash",
+      "tris": 1880
+    },
+    {
+      "id": "body.door_lh",
+      "kind": "part",
+      "label": "Left door",
+      "parent": "body",
+      "mesh": "body_door_lh",
+      "tris": 996
+    },
+    {
+      "id": "body.door_lh.hinge_screw.01",
+      "kind": "fastener",
+      "label": "Left door hinge to pillar screw 1",
+      "parent": "body.door_lh",
+      "group": "body.door_lh.hinge_screw",
+      "seq": 1,
+      "mesh": "bolt_washer_5-16x0.75_af0.500_zinc_plated",
+      "tris": 384
+    },
+    {
+      "id": "body.door_lh.hinge_screw.02",
+      "kind": "fastener",
+      "label": "Left door hinge to pillar screw 2",
+      "parent": "body.door_lh",
+      "group": "body.door_lh.hinge_screw",
+      "seq": 2,
+      "mesh": "bolt_washer_5-16x0.75_af0.500_zinc_plated",
+      "tris": 384
+    },
+    {
+      "id": "body.door_lh.hinge_screw.03",
+      "kind": "fastener",
+      "label": "Left door hinge to pillar screw 3",
+      "parent": "body.door_lh",
+      "group": "body.door_lh.hinge_screw",
+      "seq": 3,
+      "mesh": "bolt_washer_5-16x0.75_af0.500_zinc_plated",
+      "tris": 384
+    },
+    {
+      "id": "body.door_lh.hinge_screw.04",
+      "kind": "fastener",
+      "label": "Left door hinge to pillar screw 4",
+      "parent": "body.door_lh",
+      "group": "body.door_lh.hinge_screw",
+      "seq": 4,
+      "mesh": "bolt_washer_5-16x0.75_af0.500_zinc_plated",
+      "tris": 384
+    },
+    {
+      "id": "body.door_lh.hinge_screw.05",
+      "kind": "fastener",
+      "label": "Left door hinge to pillar screw 5",
+      "parent": "body.door_lh",
+      "group": "body.door_lh.hinge_screw",
+      "seq": 5,
+      "mesh": "bolt_washer_5-16x0.75_af0.500_zinc_plated",
+      "tris": 384
+    },
+    {
+      "id": "body.door_lh.hinge_screw.06",
+      "kind": "fastener",
+      "label": "Left door hinge to pillar screw 6",
+      "parent": "body.door_lh",
+      "group": "body.door_lh.hinge_screw",
+      "seq": 6,
+      "mesh": "bolt_washer_5-16x0.75_af0.500_zinc_plated",
+      "tris": 384
+    },
+    {
+      "id": "body.door_rh",
+      "kind": "part",
+      "label": "Right door",
+      "parent": "body",
+      "mesh": "body_door_rh",
+      "tris": 996
+    },
+    {
+      "id": "body.door_rh.hinge_screw.01",
+      "kind": "fastener",
+      "label": "Right door hinge to pillar screw 1",
+      "parent": "body.door_rh",
+      "group": "body.door_rh.hinge_screw",
+      "seq": 1,
+      "mesh": "bolt_washer_5-16x0.75_af0.500_zinc_plated",
+      "tris": 384
+    },
+    {
+      "id": "body.door_rh.hinge_screw.02",
+      "kind": "fastener",
+      "label": "Right door hinge to pillar screw 2",
+      "parent": "body.door_rh",
+      "group": "body.door_rh.hinge_screw",
+      "seq": 2,
+      "mesh": "bolt_washer_5-16x0.75_af0.500_zinc_plated",
+      "tris": 384
+    },
+    {
+      "id": "body.door_rh.hinge_screw.03",
+      "kind": "fastener",
+      "label": "Right door hinge to pillar screw 3",
+      "parent": "body.door_rh",
+      "group": "body.door_rh.hinge_screw",
+      "seq": 3,
+      "mesh": "bolt_washer_5-16x0.75_af0.500_zinc_plated",
+      "tris": 384
+    },
+    {
+      "id": "body.door_rh.hinge_screw.04",
+      "kind": "fastener",
+      "label": "Right door hinge to pillar screw 4",
+      "parent": "body.door_rh",
+      "group": "body.door_rh.hinge_screw",
+      "seq": 4,
+      "mesh": "bolt_washer_5-16x0.75_af0.500_zinc_plated",
+      "tris": 384
+    },
+    {
+      "id": "body.door_rh.hinge_screw.05",
+      "kind": "fastener",
+      "label": "Right door hinge to pillar screw 5",
+      "parent": "body.door_rh",
+      "group": "body.door_rh.hinge_screw",
+      "seq": 5,
+      "mesh": "bolt_washer_5-16x0.75_af0.500_zinc_plated",
+      "tris": 384
+    },
+    {
+      "id": "body.door_rh.hinge_screw.06",
+      "kind": "fastener",
+      "label": "Right door hinge to pillar screw 6",
+      "parent": "body.door_rh",
+      "group": "body.door_rh.hinge_screw",
+      "seq": 6,
+      "mesh": "bolt_washer_5-16x0.75_af0.500_zinc_plated",
+      "tris": 384
+    },
+    {
+      "id": "body.fender_lh",
+      "kind": "part",
+      "label": "Left front fender",
+      "parent": "body",
+      "mesh": "body_fender_lh",
+      "tris": 1846
+    },
+    {
+      "id": "body.fender_lh.cab_bolt.01",
+      "kind": "fastener",
+      "label": "Left fender rear lower bolt 1",
+      "parent": "body.fender_lh",
+      "group": "body.fender_lh.cab_bolt",
+      "seq": 1,
+      "mesh": "bolt_washer_3-8x0.9_af0.562_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "body.fender_lh.cowl_screw.01",
+      "kind": "fastener",
+      "label": "Left fender screw from inside the cab 1",
+      "parent": "body.fender_lh",
+      "group": "body.fender_lh.cowl_screw",
+      "seq": 1,
+      "mesh": "bolt_washer_5-16x0.9_af0.500_steel_black_oxide",
+      "tris": 448
+    },
+    {
+      "id": "body.fender_rh",
+      "kind": "part",
+      "label": "Right front fender",
+      "parent": "body",
+      "mesh": "body_fender_rh",
+      "tris": 1846
+    },
+    {
+      "id": "body.fender_rh.cab_bolt.01",
+      "kind": "fastener",
+      "label": "Right fender rear lower bolt 1",
+      "parent": "body.fender_rh",
+      "group": "body.fender_rh.cab_bolt",
+      "seq": 1,
+      "mesh": "bolt_washer_3-8x0.9_af0.562_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "body.fender_rh.cowl_screw.01",
+      "kind": "fastener",
+      "label": "Right fender screw from inside the cab 1",
+      "parent": "body.fender_rh",
+      "group": "body.fender_rh.cowl_screw",
+      "seq": 1,
+      "mesh": "bolt_washer_5-16x0.9_af0.500_steel_black_oxide",
+      "tris": 448
+    },
+    {
+      "id": "body.floor_mat",
+      "kind": "part",
+      "label": "Floor mat",
+      "parent": "body",
+      "mesh": "body_floor_mat",
+      "tris": 3586
+    },
+    {
+      "id": "body.grille",
+      "kind": "part",
+      "label": "Grille insert",
+      "parent": "body",
+      "mesh": "body_grille",
+      "tris": 268
+    },
+    {
+      "id": "body.grille.screw.01",
+      "kind": "fastener",
+      "label": "Grille screw 1",
+      "parent": "body.grille",
+      "group": "body.grille.screw",
+      "seq": 1,
+      "mesh": "bolt_washer_1-4x0.6_af0.438_zinc_plated",
+      "tris": 384
+    },
+    {
+      "id": "body.grille.screw.02",
+      "kind": "fastener",
+      "label": "Grille screw 2",
+      "parent": "body.grille",
+      "group": "body.grille.screw",
+      "seq": 2,
+      "mesh": "bolt_washer_1-4x0.6_af0.438_zinc_plated",
+      "tris": 384
+    },
+    {
+      "id": "body.grille.screw.03",
+      "kind": "fastener",
+      "label": "Grille screw 3",
+      "parent": "body.grille",
+      "group": "body.grille.screw",
+      "seq": 3,
+      "mesh": "bolt_washer_1-4x0.6_af0.438_zinc_plated",
+      "tris": 384
+    },
+    {
+      "id": "body.grille.screw.04",
+      "kind": "fastener",
+      "label": "Grille screw 4",
+      "parent": "body.grille",
+      "group": "body.grille.screw",
+      "seq": 4,
+      "mesh": "bolt_washer_1-4x0.6_af0.438_zinc_plated",
+      "tris": 384
+    },
+    {
+      "id": "body.grille.screw.05",
+      "kind": "fastener",
+      "label": "Grille screw 5",
+      "parent": "body.grille",
+      "group": "body.grille.screw",
+      "seq": 5,
+      "mesh": "bolt_washer_1-4x0.6_af0.438_zinc_plated",
+      "tris": 384
+    },
+    {
+      "id": "body.grille.screw.06",
+      "kind": "fastener",
+      "label": "Grille screw 6",
+      "parent": "body.grille",
+      "group": "body.grille.screw",
+      "seq": 6,
+      "mesh": "bolt_washer_1-4x0.6_af0.438_zinc_plated",
+      "tris": 384
+    },
+    {
+      "id": "body.grille.screw.07",
+      "kind": "fastener",
+      "label": "Grille screw 7",
+      "parent": "body.grille",
+      "group": "body.grille.screw",
+      "seq": 7,
+      "mesh": "bolt_washer_1-4x0.6_af0.438_zinc_plated",
+      "tris": 384
+    },
+    {
+      "id": "body.grille.screw.08",
+      "kind": "fastener",
+      "label": "Grille screw 8",
+      "parent": "body.grille",
+      "group": "body.grille.screw",
+      "seq": 8,
+      "mesh": "bolt_washer_1-4x0.6_af0.438_zinc_plated",
+      "tris": 384
+    },
+    {
+      "id": "body.grille_moulding_lower",
+      "kind": "part",
+      "label": "Lower grille moulding",
+      "parent": "body",
+      "mesh": "body_grille_moulding_lower",
+      "tris": 12
+    },
+    {
+      "id": "body.grille_moulding_upper",
+      "kind": "part",
+      "label": "Upper grille moulding",
+      "parent": "body",
+      "mesh": "body_grille_moulding_upper",
+      "tris": 24
+    },
+    {
+      "id": "body.grille_moulding_upper.screw.01",
+      "kind": "fastener",
+      "label": "Upper grille moulding screw 1",
+      "parent": "body.grille_moulding_upper",
+      "group": "body.grille_moulding_upper.screw",
+      "seq": 1,
+      "mesh": "bolt_washer_1-4x0.5_af0.438_zinc_plated",
+      "tris": 384
+    },
+    {
+      "id": "body.grille_moulding_upper.screw.02",
+      "kind": "fastener",
+      "label": "Upper grille moulding screw 2",
+      "parent": "body.grille_moulding_upper",
+      "group": "body.grille_moulding_upper.screw",
+      "seq": 2,
+      "mesh": "bolt_washer_1-4x0.5_af0.438_zinc_plated",
+      "tris": 384
+    },
+    {
+      "id": "body.grille_moulding_upper.screw.03",
+      "kind": "fastener",
+      "label": "Upper grille moulding screw 3",
+      "parent": "body.grille_moulding_upper",
+      "group": "body.grille_moulding_upper.screw",
+      "seq": 3,
+      "mesh": "bolt_washer_1-4x0.5_af0.438_zinc_plated",
+      "tris": 384
+    },
+    {
+      "id": "body.headlamp_door_lh",
+      "kind": "part",
+      "label": "Left headlamp door",
+      "parent": "body",
+      "mesh": "body_headlamp_door_lh",
+      "tris": 356
+    },
+    {
+      "id": "body.headlamp_door_rh",
+      "kind": "part",
+      "label": "Right headlamp door",
+      "parent": "body",
+      "mesh": "body_headlamp_door_rh",
+      "tris": 356
+    },
+    {
+      "id": "body.headlamp_lh",
+      "kind": "part",
+      "label": "Left headlamp (one door per side is drawn; one lamp or two is not stated)",
+      "parent": "body",
+      "mesh": "body_headlamp_lh",
+      "tris": 238
+    },
+    {
+      "id": "body.headlamp_rh",
+      "kind": "part",
+      "label": "Right headlamp (one door per side is drawn; one lamp or two is not stated)",
+      "parent": "body",
+      "mesh": "body_headlamp_rh",
+      "tris": 238
+    },
+    {
+      "id": "body.hood",
+      "kind": "part",
+      "label": "Hood",
+      "parent": "body",
+      "mesh": "body_hood",
+      "tris": 996
+    },
+    {
+      "id": "body.hood.link_bolt.01",
+      "kind": "fastener",
+      "label": "Hood link to hood bolt 1",
+      "parent": "body.hood",
+      "group": "body.hood.link_bolt",
+      "seq": 1,
+      "mesh": "bolt_washer_5-16x0.6_af0.500_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "body.hood.link_bolt.02",
+      "kind": "fastener",
+      "label": "Hood link to hood bolt 2",
+      "parent": "body.hood",
+      "group": "body.hood.link_bolt",
+      "seq": 2,
+      "mesh": "bolt_washer_5-16x0.6_af0.500_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "body.hood_hinge_lh",
+      "kind": "part",
+      "label": "Left hood hinge",
+      "parent": "body",
+      "mesh": "body_hood_hinge_lh",
+      "tris": 92
+    },
+    {
+      "id": "body.hood_hinge_rh",
+      "kind": "part",
+      "label": "Right hood hinge",
+      "parent": "body",
+      "mesh": "body_hood_hinge_rh",
+      "tris": 92
+    },
+    {
+      "id": "body.hood_latch",
+      "kind": "part",
+      "label": "Hood latch",
+      "parent": "body",
+      "mesh": "body_hood_latch",
+      "tris": 1010
+    },
+    {
+      "id": "body.hood_latch.screw.01",
+      "kind": "fastener",
+      "label": "Hood latch screw 1",
+      "parent": "body.hood_latch",
+      "group": "body.hood_latch.screw",
+      "seq": 1,
+      "mesh": "bolt_washer_1-4x0.5_af0.438_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "body.hood_latch.screw.02",
+      "kind": "fastener",
+      "label": "Hood latch screw 2",
+      "parent": "body.hood_latch",
+      "group": "body.hood_latch.screw",
+      "seq": 2,
+      "mesh": "bolt_washer_1-4x0.5_af0.438_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "body.hood_latch_brace",
+      "kind": "part",
+      "label": "Hood latch support and brace",
+      "parent": "body",
+      "mesh": "body_hood_latch_brace",
+      "tris": 72
+    },
+    {
+      "id": "body.hood_link_lh",
+      "kind": "part",
+      "label": "Left hood link and spring",
+      "parent": "body",
+      "mesh": "body_hood_link_lh",
+      "tris": 1184
+    },
+    {
+      "id": "body.hood_link_rh",
+      "kind": "part",
+      "label": "Right hood link and spring",
+      "parent": "body",
+      "mesh": "body_hood_link_rh",
+      "tris": 1184
+    },
+    {
+      "id": "body.radiator_support",
+      "kind": "part",
+      "label": "Radiator support",
+      "parent": "body",
+      "mesh": "body_radiator_support",
+      "tris": 2510
+    },
+    {
+      "id": "body.radiator_support.mount_bolt.01",
+      "kind": "fastener",
+      "label": "Radiator support mount bolt and nut 1",
+      "parent": "body.radiator_support",
+      "group": "body.radiator_support.mount_bolt",
+      "seq": 1,
+      "mesh": "bolt_nut_1-2x3.94_g1.67_steel_black_oxide",
+      "tris": 444
+    },
+    {
+      "id": "body.radiator_support.mount_bolt.02",
+      "kind": "fastener",
+      "label": "Radiator support mount bolt and nut 2",
+      "parent": "body.radiator_support",
+      "group": "body.radiator_support.mount_bolt",
+      "seq": 2,
+      "mesh": "bolt_nut_1-2x3.94_g1.67_steel_black_oxide",
+      "tris": 444
+    },
+    {
+      "id": "body.rear_window",
+      "kind": "part",
+      "label": "Rear window",
+      "parent": "body",
+      "mesh": "body_rear_window",
+      "tris": 284
+    },
+    {
+      "id": "body.seat",
+      "kind": "part",
+      "label": "Bench seat",
+      "parent": "body",
+      "mesh": "body_seat",
+      "tris": 1236
+    },
+    {
+      "id": "body.seat.track_bolt.01",
+      "kind": "fastener",
+      "label": "Seat track to floor bolt 1",
+      "parent": "body.seat",
+      "group": "body.seat.track_bolt",
+      "seq": 1,
+      "mesh": "bolt_washer_3-8x1_af0.562_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "body.seat.track_bolt.02",
+      "kind": "fastener",
+      "label": "Seat track to floor bolt 2",
+      "parent": "body.seat",
+      "group": "body.seat.track_bolt",
+      "seq": 2,
+      "mesh": "bolt_washer_3-8x1_af0.562_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "body.seat.track_bolt.03",
+      "kind": "fastener",
+      "label": "Seat track to floor bolt 3",
+      "parent": "body.seat",
+      "group": "body.seat.track_bolt",
+      "seq": 3,
+      "mesh": "bolt_washer_3-8x1_af0.562_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "body.seat.track_bolt.04",
+      "kind": "fastener",
+      "label": "Seat track to floor bolt 4",
+      "parent": "body.seat",
+      "group": "body.seat.track_bolt",
+      "seq": 4,
+      "mesh": "bolt_washer_3-8x1_af0.562_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "body.tailgate",
+      "kind": "part",
+      "label": "Tailgate",
+      "parent": "body",
+      "mesh": "body_tailgate",
+      "tris": 860
+    },
+    {
+      "id": "body.tailgate_handle",
+      "kind": "part",
+      "label": "Tailgate handle",
+      "parent": "body",
+      "mesh": "body_tailgate_handle",
+      "tris": 184
+    },
+    {
+      "id": "body.tailgate_handle.screw.01",
+      "kind": "fastener",
+      "label": "Tailgate handle screw 1",
+      "parent": "body.tailgate_handle",
+      "group": "body.tailgate_handle.screw",
+      "seq": 1,
+      "mesh": "screw_pan_10x0.5_zinc_plated",
+      "tris": 256
+    },
+    {
+      "id": "body.tailgate_handle.screw.02",
+      "kind": "fastener",
+      "label": "Tailgate handle screw 2",
+      "parent": "body.tailgate_handle",
+      "group": "body.tailgate_handle.screw",
+      "seq": 2,
+      "mesh": "screw_pan_10x0.5_zinc_plated",
+      "tris": 256
+    },
+    {
+      "id": "body.tailgate_handle.screw.03",
+      "kind": "fastener",
+      "label": "Tailgate handle screw 3",
+      "parent": "body.tailgate_handle",
+      "group": "body.tailgate_handle.screw",
+      "seq": 3,
+      "mesh": "screw_pan_10x0.5_zinc_plated",
+      "tris": 256
+    },
+    {
+      "id": "body.tailgate_latch_bracket",
+      "kind": "part",
+      "label": "Latch bracket assembly inside the tailgate",
+      "parent": "body",
+      "mesh": "body_tailgate_latch_bracket",
+      "tris": 192
+    },
+    {
+      "id": "body.tailgate_latch_bracket.screw.01",
+      "kind": "fastener",
+      "label": "Tailgate latch bracket screw 1",
+      "parent": "body.tailgate_latch_bracket",
+      "group": "body.tailgate_latch_bracket.screw",
+      "seq": 1,
+      "mesh": "bolt_washer_1-4x0.5_af0.438_zinc_plated",
+      "tris": 384
+    },
+    {
+      "id": "body.tailgate_latch_bracket.screw.02",
+      "kind": "fastener",
+      "label": "Tailgate latch bracket screw 2",
+      "parent": "body.tailgate_latch_bracket",
+      "group": "body.tailgate_latch_bracket.screw",
+      "seq": 2,
+      "mesh": "bolt_washer_1-4x0.5_af0.438_zinc_plated",
+      "tris": 384
+    },
+    {
+      "id": "body.tailgate_latch_lh",
+      "kind": "part",
+      "label": "Left tailgate latch on the box pillar",
+      "parent": "body",
+      "mesh": "body_tailgate_latch_lh",
+      "tris": 88
+    },
+    {
+      "id": "body.tailgate_latch_lh.screw.01",
+      "kind": "fastener",
+      "label": "Left tailgate latch screw 1",
+      "parent": "body.tailgate_latch_lh",
+      "group": "body.tailgate_latch_lh.screw",
+      "seq": 1,
+      "mesh": "screw_pan_1-4x0.6_zinc_plated",
+      "tris": 256
+    },
+    {
+      "id": "body.tailgate_latch_lh.screw.02",
+      "kind": "fastener",
+      "label": "Left tailgate latch screw 2",
+      "parent": "body.tailgate_latch_lh",
+      "group": "body.tailgate_latch_lh.screw",
+      "seq": 2,
+      "mesh": "screw_pan_1-4x0.6_zinc_plated",
+      "tris": 256
+    },
+    {
+      "id": "body.tailgate_latch_rh",
+      "kind": "part",
+      "label": "Right tailgate latch on the box pillar",
+      "parent": "body",
+      "mesh": "body_tailgate_latch_rh",
+      "tris": 88
+    },
+    {
+      "id": "body.tailgate_latch_rh.screw.01",
+      "kind": "fastener",
+      "label": "Right tailgate latch screw 1",
+      "parent": "body.tailgate_latch_rh",
+      "group": "body.tailgate_latch_rh.screw",
+      "seq": 1,
+      "mesh": "screw_pan_1-4x0.6_zinc_plated",
+      "tris": 256
+    },
+    {
+      "id": "body.tailgate_latch_rh.screw.02",
+      "kind": "fastener",
+      "label": "Right tailgate latch screw 2",
+      "parent": "body.tailgate_latch_rh",
+      "group": "body.tailgate_latch_rh.screw",
+      "seq": 2,
+      "mesh": "screw_pan_1-4x0.6_zinc_plated",
+      "tris": 256
+    },
+    {
+      "id": "body.windshield",
+      "kind": "part",
+      "label": "Windshield",
+      "parent": "body",
+      "mesh": "body_windshield",
+      "tris": 284
+    },
+    {
+      "id": "brakes",
+      "kind": "assembly",
+      "label": "Brake hydraulics and pedals",
+      "parent": null
+    },
+    {
+      "id": "brakes.accelerator_pedal",
+      "kind": "part",
+      "label": "Accelerator pedal",
+      "parent": "brakes",
+      "mesh": "brakes_accelerator_pedal",
+      "tris": 812
+    },
+    {
+      "id": "brakes.booster",
+      "kind": "unit",
+      "label": "Vacuum brake booster",
+      "parent": "brakes",
+      "mesh": "brakes_booster",
+      "tris": 1440
+    },
+    {
+      "id": "brakes.check_valve",
+      "kind": "part",
+      "label": "Booster check valve",
+      "parent": "brakes",
+      "mesh": "brakes_check_valve",
+      "tris": 256
+    },
+    {
+      "id": "brakes.clutch_pedal",
+      "kind": "part",
+      "label": "Clutch pedal",
+      "parent": "brakes",
+      "mesh": "brakes_clutch_pedal",
+      "tris": 406
+    },
+    {
+      "id": "brakes.combination_valve",
+      "kind": "unit",
+      "label": "Combination (proportioning) valve",
+      "parent": "brakes",
+      "mesh": "brakes_combination_valve",
+      "tris": 412
+    },
+    {
+      "id": "brakes.combination_valve.tube_nut.01",
+      "kind": "fastener",
+      "label": "Brake tube nut at the valve 1",
+      "parent": "brakes.combination_valve",
+      "group": "brakes.combination_valve.tube_nut",
+      "seq": 1,
+      "mesh": "tube_nut_0.1875",
+      "tris": 152
+    },
+    {
+      "id": "brakes.combination_valve.tube_nut.02",
+      "kind": "fastener",
+      "label": "Brake tube nut at the valve 2",
+      "parent": "brakes.combination_valve",
+      "group": "brakes.combination_valve.tube_nut",
+      "seq": 2,
+      "mesh": "tube_nut_0.1875",
+      "tris": 152
+    },
+    {
+      "id": "brakes.combination_valve.tube_nut.03",
+      "kind": "fastener",
+      "label": "Brake tube nut at the valve 3",
+      "parent": "brakes.combination_valve",
+      "group": "brakes.combination_valve.tube_nut",
+      "seq": 3,
+      "mesh": "tube_nut_0.1875",
+      "tris": 152
+    },
+    {
+      "id": "brakes.combination_valve.tube_nut.04",
+      "kind": "fastener",
+      "label": "Brake tube nut at the valve 4",
+      "parent": "brakes.combination_valve",
+      "group": "brakes.combination_valve.tube_nut",
+      "seq": 4,
+      "mesh": "tube_nut_0.1875",
+      "tris": 152
+    },
+    {
+      "id": "brakes.combination_valve.tube_nut.05",
+      "kind": "fastener",
+      "label": "Brake tube nut at the valve 5",
+      "parent": "brakes.combination_valve",
+      "group": "brakes.combination_valve.tube_nut",
+      "seq": 5,
+      "mesh": "tube_nut_0.1875",
+      "tris": 152
+    },
+    {
+      "id": "brakes.line_front_lh",
+      "kind": "part",
+      "label": "Valve to left front brake tube",
+      "parent": "brakes",
+      "mesh": "brakes_line_front_lh",
+      "tris": 428
+    },
+    {
+      "id": "brakes.line_front_rh",
+      "kind": "part",
+      "label": "Valve to right front brake tube",
+      "parent": "brakes",
+      "mesh": "brakes_line_front_rh",
+      "tris": 1228
+    },
+    {
+      "id": "brakes.line_mc_1",
+      "kind": "part",
+      "label": "Master cylinder to valve tube 1",
+      "parent": "brakes",
+      "mesh": "brakes_line_mc_1",
+      "tris": 368
+    },
+    {
+      "id": "brakes.line_mc_2",
+      "kind": "part",
+      "label": "Master cylinder to valve tube 2",
+      "parent": "brakes",
+      "mesh": "brakes_line_mc_2",
+      "tris": 368
+    },
+    {
+      "id": "brakes.line_rear",
+      "kind": "part",
+      "label": "Valve to rear brake tube",
+      "parent": "brakes",
+      "mesh": "brakes_line_rear",
+      "tris": 2512
+    },
+    {
+      "id": "brakes.master_cylinder",
+      "kind": "unit",
+      "label": "Master cylinder, dual reservoir",
+      "parent": "brakes",
+      "mesh": "brakes_master_cylinder",
+      "tris": 1162
+    },
+    {
+      "id": "brakes.master_cylinder.nut.01",
+      "kind": "fastener",
+      "label": "Master cylinder nut 1",
+      "parent": "brakes.master_cylinder",
+      "group": "brakes.master_cylinder.nut",
+      "seq": 1,
+      "mesh": "hex_nut_3-8_af0.562_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "brakes.master_cylinder.nut.02",
+      "kind": "fastener",
+      "label": "Master cylinder nut 2",
+      "parent": "brakes.master_cylinder",
+      "group": "brakes.master_cylinder.nut",
+      "seq": 2,
+      "mesh": "hex_nut_3-8_af0.562_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "brakes.pedal",
+      "kind": "part",
+      "label": "Brake pedal and stoplamp switch",
+      "parent": "brakes",
+      "mesh": "brakes_pedal",
+      "tris": 450
+    },
+    {
+      "id": "brakes.pedal.shaft_nut.01",
+      "kind": "fastener",
+      "label": "Pedal shaft nut 1",
+      "parent": "brakes.pedal",
+      "group": "brakes.pedal.shaft_nut",
+      "seq": 1,
+      "mesh": "hex_nut_1-2_af0.750_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "brakes.pedal_shaft",
+      "kind": "part",
+      "label": "Pedal shaft",
+      "parent": "brakes",
+      "mesh": "brakes_pedal_shaft",
+      "tris": 44
+    },
+    {
+      "id": "brakes.pedal_support",
+      "kind": "part",
+      "label": "Pedal support, carrying the pedals, the booster and the column support",
+      "parent": "brakes",
+      "mesh": "brakes_pedal_support",
+      "tris": 350
+    },
+    {
+      "id": "brakes.vacuum_hose",
+      "kind": "hose",
+      "label": "Booster vacuum hose",
+      "parent": "brakes",
+      "mesh": "brakes_vacuum_hose",
+      "tris": 860
+    },
+    {
+      "id": "brakes.valve_bracket",
+      "kind": "part",
+      "label": "Combination valve bracket",
+      "parent": "brakes",
+      "mesh": "brakes_valve_bracket",
+      "tris": 36
+    },
+    {
+      "id": "chassis",
+      "kind": "assembly",
+      "label": "Frame",
+      "parent": null
+    },
+    {
+      "id": "chassis.crossmember_1",
+      "kind": "part",
+      "label": "Crossmember 1, counted from the front",
+      "parent": "chassis",
+      "mesh": "chassis_crossmember_1",
+      "tris": 670
+    },
+    {
+      "id": "chassis.crossmember_2",
+      "kind": "part",
+      "label": "Crossmember 2, counted from the front",
+      "parent": "chassis",
+      "mesh": "chassis_crossmember_2",
+      "tris": 172
+    },
+    {
+      "id": "chassis.crossmember_3",
+      "kind": "part",
+      "label": "Crossmember 3, counted from the front",
+      "parent": "chassis",
+      "mesh": "chassis_crossmember_3",
+      "tris": 672
+    },
+    {
+      "id": "chassis.crossmember_4",
+      "kind": "part",
+      "label": "Crossmember 4, counted from the front",
+      "parent": "chassis",
+      "mesh": "chassis_crossmember_4",
+      "tris": 52
+    },
+    {
+      "id": "chassis.crossmember_5",
+      "kind": "part",
+      "label": "Crossmember 5, counted from the front",
+      "parent": "chassis",
+      "mesh": "chassis_crossmember_5",
+      "tris": 136
+    },
+    {
+      "id": "chassis.engine_bracket_lh",
+      "kind": "part",
+      "label": "Left engine support bracket",
+      "parent": "chassis",
+      "mesh": "chassis_engine_bracket_lh",
+      "tris": 144
+    },
+    {
+      "id": "chassis.engine_bracket_rh",
+      "kind": "part",
+      "label": "Right engine support bracket",
+      "parent": "chassis",
+      "mesh": "chassis_engine_bracket_rh",
+      "tris": 144
+    },
+    {
+      "id": "chassis.front_bar",
+      "kind": "part",
+      "label": "Front lower bar",
+      "parent": "chassis",
+      "mesh": "chassis_front_bar",
+      "tris": 44
+    },
+    {
+      "id": "chassis.rail_lh",
+      "kind": "part",
+      "label": "Left side rail",
+      "parent": "chassis",
+      "mesh": "chassis_rail_lh",
+      "tris": 1801
+    },
+    {
+      "id": "chassis.rail_rh",
+      "kind": "part",
+      "label": "Right side rail",
+      "parent": "chassis",
+      "mesh": "chassis_rail_rh",
+      "tris": 984
+    },
+    {
+      "id": "cooling",
+      "kind": "assembly",
+      "label": "Cooling system",
+      "parent": null
+    },
+    {
+      "id": "cooling.cap",
+      "kind": "part",
+      "label": "Radiator cap, 13 psi",
+      "parent": "cooling",
+      "mesh": "cooling_cap",
+      "tris": 392
+    },
+    {
+      "id": "cooling.fan_guard",
+      "kind": "part",
+      "label": "Fan guard 8A611 (no A/C)",
+      "parent": "cooling",
+      "mesh": "cooling_fan_guard",
+      "tris": 654
+    },
+    {
+      "id": "cooling.heater_hose_outlet",
+      "kind": "hose",
+      "label": "Heater hose at the water outlet housing",
+      "parent": "cooling",
+      "mesh": "cooling_heater_hose_outlet",
+      "tris": 1772
+    },
+    {
+      "id": "cooling.heater_hose_pump",
+      "kind": "hose",
+      "label": "Heater hose at the water pump",
+      "parent": "cooling",
+      "mesh": "cooling_heater_hose_pump",
+      "tris": 2132
+    },
+    {
+      "id": "cooling.insulator_lh",
+      "kind": "part",
+      "label": "Left radiator ear insulator and sleeve",
+      "parent": "cooling",
+      "mesh": "cooling_insulator_lh",
+      "tris": 608
+    },
+    {
+      "id": "cooling.insulator_rh",
+      "kind": "part",
+      "label": "Right radiator ear insulator and sleeve",
+      "parent": "cooling",
+      "mesh": "cooling_insulator_rh",
+      "tris": 608
+    },
+    {
+      "id": "cooling.lower_hose",
+      "kind": "hose",
+      "label": "Lower radiator hose",
+      "parent": "cooling",
+      "mesh": "cooling_lower_hose",
+      "tris": 960
+    },
+    {
+      "id": "cooling.lower_hose.clamp.01",
+      "kind": "fastener",
+      "label": "Lower hose clamp 1",
+      "parent": "cooling.lower_hose",
+      "group": "cooling.lower_hose.clamp",
+      "seq": 1,
+      "mesh": "hose_clamp_2.13",
+      "tris": 404
+    },
+    {
+      "id": "cooling.lower_hose.clamp.02",
+      "kind": "fastener",
+      "label": "Lower hose clamp 2",
+      "parent": "cooling.lower_hose",
+      "group": "cooling.lower_hose.clamp",
+      "seq": 2,
+      "mesh": "hose_clamp_2.13",
+      "tris": 404
+    },
+    {
+      "id": "cooling.lower_pad.1",
+      "kind": "part",
+      "label": "Lower radiator pad, in the support's cup 1",
+      "parent": "cooling",
+      "mesh": "cooling_lower_pad_1",
+      "tris": 48
+    },
+    {
+      "id": "cooling.lower_pad.2",
+      "kind": "part",
+      "label": "Lower radiator pad, in the support's cup 2",
+      "parent": "cooling",
+      "mesh": "cooling_lower_pad_2",
+      "tris": 48
+    },
+    {
+      "id": "cooling.overflow_hose",
+      "kind": "hose",
+      "label": "Overflow hose",
+      "parent": "cooling",
+      "mesh": "cooling_overflow_hose",
+      "tris": 484
+    },
+    {
+      "id": "cooling.radiator",
+      "kind": "unit",
+      "label": "Radiator, aluminium core and plastic tanks",
+      "parent": "cooling",
+      "mesh": "cooling_radiator",
+      "tris": 2756
+    },
+    {
+      "id": "cooling.radiator.bolt.01",
+      "kind": "fastener",
+      "label": "Radiator to support bolt 1",
+      "parent": "cooling.radiator",
+      "group": "cooling.radiator.bolt",
+      "seq": 1,
+      "mesh": "bolt_washer_5-16x1.5_af0.512_steel_black_oxide",
+      "tris": 450
+    },
+    {
+      "id": "cooling.radiator.bolt.02",
+      "kind": "fastener",
+      "label": "Radiator to support bolt 2",
+      "parent": "cooling.radiator",
+      "group": "cooling.radiator.bolt",
+      "seq": 2,
+      "mesh": "bolt_washer_5-16x1.5_af0.512_steel_black_oxide",
+      "tris": 450
+    },
+    {
+      "id": "cooling.recovery_bottle",
+      "kind": "unit",
+      "label": "Coolant recovery and washer reservoir",
+      "parent": "cooling",
+      "mesh": "cooling_recovery_bottle",
+      "tris": 692
+    },
+    {
+      "id": "cooling.recovery_bracket",
+      "kind": "part",
+      "label": "Reservoir bracket",
+      "parent": "cooling",
+      "mesh": "cooling_recovery_bracket",
+      "tris": 112
+    },
+    {
+      "id": "cooling.upper_hose",
+      "kind": "hose",
+      "label": "Upper radiator hose",
+      "parent": "cooling",
+      "mesh": "cooling_upper_hose",
+      "tris": 1156
+    },
+    {
+      "id": "cooling.upper_hose.clamp.01",
+      "kind": "fastener",
+      "label": "Upper hose clamp 1",
+      "parent": "cooling.upper_hose",
+      "group": "cooling.upper_hose.clamp",
+      "seq": 1,
+      "mesh": "hose_clamp_1.88",
+      "tris": 404
+    },
+    {
+      "id": "cooling.upper_hose.clamp.02",
+      "kind": "fastener",
+      "label": "Upper hose clamp 2",
+      "parent": "cooling.upper_hose",
+      "group": "cooling.upper_hose.clamp",
+      "seq": 2,
+      "mesh": "hose_clamp_1.88",
+      "tris": 404
+    },
+    {
+      "id": "elec",
+      "kind": "assembly",
+      "label": "Electrical",
+      "parent": null
+    },
+    {
+      "id": "elec.battery",
+      "kind": "unit",
+      "label": "Battery",
+      "parent": "elec",
+      "mesh": "elec_battery",
+      "tris": 900
+    },
+    {
+      "id": "elec.battery_clamp",
+      "kind": "part",
+      "label": "Battery hold-down clamp and hook bolts",
+      "parent": "elec",
+      "mesh": "elec_battery_clamp",
+      "tris": 192
+    },
+    {
+      "id": "elec.battery_tray",
+      "kind": "part",
+      "label": "Battery tray",
+      "parent": "elec",
+      "mesh": "elec_battery_tray",
+      "tris": 234
+    },
+    {
+      "id": "elec.c121",
+      "kind": "connector",
+      "label": "Connector C121, start circuit",
+      "parent": "elec",
+      "mesh": "elec_c121",
+      "tris": 636
+    },
+    {
+      "id": "elec.c127",
+      "kind": "connector",
+      "label": "Connector C127, fuel senders and valve",
+      "parent": "elec",
+      "mesh": "elec_c127",
+      "tris": 412
+    },
+    {
+      "id": "elec.c321",
+      "kind": "connector",
+      "label": "Connector C321, module two-wire",
+      "parent": "elec",
+      "mesh": "elec_c321",
+      "tris": 368
+    },
+    {
+      "id": "elec.c322",
+      "kind": "connector",
+      "label": "Connector C322, distributor",
+      "parent": "elec",
+      "mesh": "elec_c322",
+      "tris": 192
+    },
+    {
+      "id": "elec.c323",
+      "kind": "connector",
+      "label": "Connector C323, module four-wire",
+      "parent": "elec",
+      "mesh": "elec_c323",
+      "tris": 448
+    },
+    {
+      "id": "elec.c325",
+      "kind": "connector",
+      "label": "Connector C325, coil feed and senders",
+      "parent": "elec",
+      "mesh": "elec_c325",
+      "tris": 448
+    },
+    {
+      "id": "elec.c610",
+      "kind": "connector",
+      "label": "Connector C610, charge and ammeter",
+      "parent": "elec",
+      "mesh": "elec_c610",
+      "tris": 452
+    },
+    {
+      "id": "elec.clutch_switch",
+      "kind": "unit",
+      "label": "Clutch lockout switch (confirm on the truck)",
+      "parent": "elec",
+      "mesh": "elec_clutch_switch",
+      "tris": 104
+    },
+    {
+      "id": "elec.dash_grommet",
+      "kind": "part",
+      "label": "Dash panel harness grommet",
+      "parent": "elec",
+      "mesh": "elec_dash_grommet",
+      "tris": 480
+    },
+    {
+      "id": "elec.fuse_links",
+      "kind": "part",
+      "label": "Fuse link bundle at the starter relay",
+      "parent": "elec",
+      "mesh": "elec_fuse_links",
+      "tris": 600
+    },
+    {
+      "id": "elec.harness",
+      "kind": "assembly",
+      "label": "Harness: chassis wires and cables",
+      "parent": "elec"
+    },
+    {
+      "id": "elec.harness.chg_ext_w35",
+      "kind": "wire",
+      "label": "External regulator variant: field wire (circuit 35)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_chg_ext_w35",
+      "tris": 1056
+    },
+    {
+      "id": "elec.harness.chg_ext_w36",
+      "kind": "wire",
+      "label": "External regulator variant: battery sense wire (circuit 36)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_chg_ext_w36",
+      "tris": 608
+    },
+    {
+      "id": "elec.harness.chg_ext_w904",
+      "kind": "wire",
+      "label": "External regulator variant: turn-on wire (circuit 904)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_chg_ext_w904",
+      "tris": 608
+    },
+    {
+      "id": "elec.harness.chg_w36",
+      "kind": "wire",
+      "label": "Regulator battery sense wire (circuit 36)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_chg_w36",
+      "tris": 832
+    },
+    {
+      "id": "elec.harness.chg_w37",
+      "kind": "wire",
+      "label": "Feed to splice 101 (circuit 37)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_chg_w37",
+      "tris": 732
+    },
+    {
+      "id": "elec.harness.chg_w38_output",
+      "kind": "wire",
+      "label": "Alternator output wire (circuit 38)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_chg_w38_output",
+      "tris": 832
+    },
+    {
+      "id": "elec.harness.chg_w38_shunt",
+      "kind": "wire",
+      "label": "Ammeter shunt wire, splice 203 to splice 202 (circuit 38)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_chg_w38_shunt",
+      "tris": 48
+    },
+    {
+      "id": "elec.harness.chg_w4",
+      "kind": "wire",
+      "label": "Choke heater wire (circuit 4)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_chg_w4",
+      "tris": 608
+    },
+    {
+      "id": "elec.harness.chg_w654",
+      "kind": "wire",
+      "label": "Ammeter lead, splice 202 side (circuit 654)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_chg_w654",
+      "tris": 2624
+    },
+    {
+      "id": "elec.harness.chg_w655",
+      "kind": "wire",
+      "label": "Ammeter lead, splice 203 side (circuit 655)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_chg_w655",
+      "tris": 2624
+    },
+    {
+      "id": "elec.harness.chg_w904",
+      "kind": "wire",
+      "label": "Regulator turn-on wire (circuit 904)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_chg_w904",
+      "tris": 3632
+    },
+    {
+      "id": "elec.harness.fuel_w29",
+      "kind": "wire",
+      "label": "Fuel gauge signal wire (circuit 29)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_fuel_w29",
+      "tris": 608
+    },
+    {
+      "id": "elec.harness.fuel_w30",
+      "kind": "wire",
+      "label": "Gauge supply wire (circuit 30)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_fuel_w30",
+      "tris": 1056
+    },
+    {
+      "id": "elec.harness.fuel_w57",
+      "kind": "wire",
+      "label": "Selector ground, splice 155 to ground G701 (circuit 57)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_fuel_w57",
+      "tris": 1628
+    },
+    {
+      "id": "elec.harness.fuel_w57_aft",
+      "kind": "wire",
+      "label": "Rear tank sender ground wire (circuit 57)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_fuel_w57_aft",
+      "tris": 1116
+    },
+    {
+      "id": "elec.harness.fuel_w57_mid",
+      "kind": "wire",
+      "label": "Front tank sender ground wire (circuit 57)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_fuel_w57_mid",
+      "tris": 924
+    },
+    {
+      "id": "elec.harness.fuel_w57_valve",
+      "kind": "wire",
+      "label": "Selector valve ground wire (circuit 57)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_fuel_w57_valve",
+      "tris": 220
+    },
+    {
+      "id": "elec.harness.fuel_w673",
+      "kind": "wire",
+      "label": "Front tank sender wire (circuit 673)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_fuel_w673",
+      "tris": 4528
+    },
+    {
+      "id": "elec.harness.fuel_w674",
+      "kind": "wire",
+      "label": "Selector valve wire (circuit 674)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_fuel_w674",
+      "tris": 3296
+    },
+    {
+      "id": "elec.harness.fuel_w675",
+      "kind": "wire",
+      "label": "Rear tank sender wire (circuit 675)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_fuel_w675",
+      "tris": 4864
+    },
+    {
+      "id": "elec.harness.fuel_w973",
+      "kind": "wire",
+      "label": "Selector switch supply wire (circuit 973)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_fuel_w973",
+      "tris": 540
+    },
+    {
+      "id": "elec.harness.gnd_engine_body",
+      "kind": "wire",
+      "label": "Engine-to-body ground strap",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_gnd_engine_body",
+      "tris": 284
+    },
+    {
+      "id": "elec.harness.ign_module_black",
+      "kind": "wire",
+      "label": "Module pigtail, black (circuit 60)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_ign_module_black",
+      "tris": 272
+    },
+    {
+      "id": "elec.harness.ign_module_green",
+      "kind": "wire",
+      "label": "Module pigtail, green (circuit 11)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_ign_module_green",
+      "tris": 156
+    },
+    {
+      "id": "elec.harness.ign_module_orange",
+      "kind": "wire",
+      "label": "Module pigtail, orange (circuit 144)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_ign_module_orange",
+      "tris": 156
+    },
+    {
+      "id": "elec.harness.ign_module_purple",
+      "kind": "wire",
+      "label": "Module pigtail, purple (circuit 147)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_ign_module_purple",
+      "tris": 156
+    },
+    {
+      "id": "elec.harness.ign_module_red",
+      "kind": "wire",
+      "label": "Module pigtail, red (circuit 20)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_ign_module_red",
+      "tris": 156
+    },
+    {
+      "id": "elec.harness.ign_module_white",
+      "kind": "wire",
+      "label": "Module pigtail, white (circuit 32)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_ign_module_white",
+      "tris": 156
+    },
+    {
+      "id": "elec.harness.ign_w11",
+      "kind": "wire",
+      "label": "Coil switching wire, harness end (circuit 11)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_ign_w11",
+      "tris": 608
+    },
+    {
+      "id": "elec.harness.ign_w11_tach",
+      "kind": "wire",
+      "label": "Tachometer signal wire (circuit 11)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_ign_w11_tach",
+      "tris": 1728
+    },
+    {
+      "id": "elec.harness.ign_w144",
+      "kind": "wire",
+      "label": "Pickup signal wire, harness end (circuit 144)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_ign_w144",
+      "tris": 608
+    },
+    {
+      "id": "elec.harness.ign_w147",
+      "kind": "wire",
+      "label": "Pickup signal wire, harness end (circuit 147)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_ign_w147",
+      "tris": 608
+    },
+    {
+      "id": "elec.harness.ign_w16_coil",
+      "kind": "wire",
+      "label": "Coil feed wire, harness end (circuit 16)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_ign_w16_coil",
+      "tris": 720
+    },
+    {
+      "id": "elec.harness.ign_w16_resistor",
+      "kind": "wire",
+      "label": "Coil resistance wire (circuit 16)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_ign_w16_resistor",
+      "tris": 1952
+    },
+    {
+      "id": "elec.harness.ign_w20",
+      "kind": "wire",
+      "label": "Module run power wire (circuit 20)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_ign_w20",
+      "tris": 1952
+    },
+    {
+      "id": "elec.harness.ign_w262",
+      "kind": "wire",
+      "label": "Start bypass wire (circuit 262)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_ign_w262",
+      "tris": 1952
+    },
+    {
+      "id": "elec.harness.ign_w32",
+      "kind": "wire",
+      "label": "Module start signal wire (circuit 32)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_ign_w32",
+      "tris": 1728
+    },
+    {
+      "id": "elec.harness.ign_w60",
+      "kind": "wire",
+      "label": "Module ground wire, harness end (circuit 60)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_ign_w60",
+      "tris": 608
+    },
+    {
+      "id": "elec.harness.loom_alternator",
+      "kind": "part",
+      "label": "Harness covering, relay splices to the alternator",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_loom_alternator",
+      "tris": 1476
+    },
+    {
+      "id": "elec.harness.loom_apron_lh",
+      "kind": "part",
+      "label": "Harness covering, left apron to the ignition module connectors",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_loom_apron_lh",
+      "tris": 1164
+    },
+    {
+      "id": "elec.harness.loom_cab",
+      "kind": "part",
+      "label": "Harness covering, through the dash panel grommet into the cab",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_loom_cab",
+      "tris": 1580
+    },
+    {
+      "id": "elec.harness.loom_column",
+      "kind": "part",
+      "label": "Harness covering, down to the ignition switch on the column",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_loom_column",
+      "tris": 556
+    },
+    {
+      "id": "elec.harness.loom_cowl",
+      "kind": "part",
+      "label": "Harness covering, right apron and across the dash panel under the cowl",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_loom_cowl",
+      "tris": 892
+    },
+    {
+      "id": "elec.harness.loom_dash",
+      "kind": "part",
+      "label": "Harness covering, under the instrument panel",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_loom_dash",
+      "tris": 248
+    },
+    {
+      "id": "elec.harness.loom_engine_rh",
+      "kind": "part",
+      "label": "Harness covering, right apron from connector C610 to splice 101",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_loom_engine_rh",
+      "tris": 608
+    },
+    {
+      "id": "elec.harness.loom_frame",
+      "kind": "part",
+      "label": "Harness covering, down the dash panel and along the left frame rail",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_loom_frame",
+      "tris": 1420
+    },
+    {
+      "id": "elec.harness.pwr_w37_ign",
+      "kind": "wire",
+      "label": "Ignition switch feed (circuit 37)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_pwr_w37_ign",
+      "tris": 1052
+    },
+    {
+      "id": "elec.harness.pwr_w38_lights",
+      "kind": "wire",
+      "label": "Light switch and fuse panel feed (circuit 38)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_pwr_w38_lights",
+      "tris": 1392
+    },
+    {
+      "id": "elec.harness.start_cable_battery",
+      "kind": "wire",
+      "label": "Battery positive cable",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_start_cable_battery",
+      "tris": 348
+    },
+    {
+      "id": "elec.harness.start_cable_ground",
+      "kind": "wire",
+      "label": "Battery ground cable",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_start_cable_ground",
+      "tris": 604
+    },
+    {
+      "id": "elec.harness.start_cable_starter",
+      "kind": "wire",
+      "label": "Starter cable",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_start_cable_starter",
+      "tris": 604
+    },
+    {
+      "id": "elec.harness.start_w32_relay",
+      "kind": "wire",
+      "label": "Start wire, clutch switch to starter relay (circuit 32)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_start_w32_relay",
+      "tris": 2512
+    },
+    {
+      "id": "elec.harness.start_w32_switch",
+      "kind": "wire",
+      "label": "Start wire, ignition switch to clutch switch (circuit 32)",
+      "parent": "elec.harness",
+      "mesh": "elec_harness_start_w32_switch",
+      "tris": 720
+    },
+    {
+      "id": "elec.ign_module",
+      "kind": "unit",
+      "label": "Duraspark II ignition module, blue grommet",
+      "parent": "elec",
+      "mesh": "elec_ign_module",
+      "tris": 622
+    },
+    {
+      "id": "elec.regulator",
+      "kind": "unit",
+      "label": "Voltage regulator, external (only if the truck has one)",
+      "parent": "elec",
+      "mesh": "elec_regulator",
+      "tris": 68
+    },
+    {
+      "id": "elec.selector_switch",
+      "kind": "unit",
+      "label": "Fuel tank selector switch",
+      "parent": "elec",
+      "mesh": "elec_selector_switch",
+      "tris": 346
+    },
+    {
+      "id": "elec.selector_switch.nut.01",
+      "kind": "fastener",
+      "label": "Selector switch panel nut 1",
+      "parent": "elec.selector_switch",
+      "group": "elec.selector_switch.nut",
+      "seq": 1,
+      "mesh": "nut_jam_1-2_af0.750_steel_black_oxide",
+      "tris": 172
+    },
+    {
+      "id": "elec.selector_switch.screw.01",
+      "kind": "fastener",
+      "label": "Selector switch retainer screw 1",
+      "parent": "elec.selector_switch",
+      "group": "elec.selector_switch.screw",
+      "seq": 1,
+      "mesh": "screw_pan_8x0.75_zinc_plated",
+      "tris": 320
+    },
+    {
+      "id": "elec.starter_relay",
+      "kind": "unit",
+      "label": "Starter relay",
+      "parent": "elec",
+      "mesh": "elec_starter_relay",
+      "tris": 932
+    },
+    {
+      "id": "exhaust",
+      "kind": "assembly",
+      "label": "Exhaust system",
+      "parent": null
+    },
+    {
+      "id": "exhaust.clamp_muffler",
+      "kind": "part",
+      "label": "U-bolt clamp at the muffler",
+      "parent": "exhaust",
+      "mesh": "exhaust_clamp_muffler",
+      "tris": 480
+    },
+    {
+      "id": "exhaust.clamp_muffler.nut.01",
+      "kind": "fastener",
+      "label": "U-bolt clamp nut 1",
+      "parent": "exhaust.clamp_muffler",
+      "group": "exhaust.clamp_muffler.nut",
+      "seq": 1,
+      "mesh": "hex_nut_3-8_af0.562_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "exhaust.clamp_muffler.nut.02",
+      "kind": "fastener",
+      "label": "U-bolt clamp nut 2",
+      "parent": "exhaust.clamp_muffler",
+      "group": "exhaust.clamp_muffler.nut",
+      "seq": 2,
+      "mesh": "hex_nut_3-8_af0.562_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "exhaust.deflector",
+      "kind": "part",
+      "label": "Heat deflector",
+      "parent": "exhaust",
+      "mesh": "exhaust_deflector",
+      "tris": 76
+    },
+    {
+      "id": "exhaust.flange_gasket",
+      "kind": "gasket",
+      "label": "Inlet pipe gasket",
+      "parent": "exhaust",
+      "mesh": "exhaust_flange_gasket",
+      "tris": 416
+    },
+    {
+      "id": "exhaust.hanger_muffler",
+      "kind": "part",
+      "label": "Muffler hanger",
+      "parent": "exhaust",
+      "mesh": "exhaust_hanger_muffler",
+      "tris": 248
+    },
+    {
+      "id": "exhaust.hanger_muffler.screw.01",
+      "kind": "fastener",
+      "label": "Muffler hanger nut or screw 1",
+      "parent": "exhaust.hanger_muffler",
+      "group": "exhaust.hanger_muffler.screw",
+      "seq": 1,
+      "mesh": "hex_nut_5-16_af0.500_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "exhaust.hanger_muffler.screw.02",
+      "kind": "fastener",
+      "label": "Muffler hanger nut or screw 2",
+      "parent": "exhaust.hanger_muffler",
+      "group": "exhaust.hanger_muffler.screw",
+      "seq": 2,
+      "mesh": "hex_nut_5-16_af0.500_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "exhaust.hanger_muffler.screw.03",
+      "kind": "fastener",
+      "label": "Muffler hanger nut or screw 3",
+      "parent": "exhaust.hanger_muffler",
+      "group": "exhaust.hanger_muffler.screw",
+      "seq": 3,
+      "mesh": "hex_bolt_5-16x0.75_af0.500_steel_black_oxide",
+      "tris": 216
+    },
+    {
+      "id": "exhaust.hanger_muffler.screw.04",
+      "kind": "fastener",
+      "label": "Muffler hanger nut or screw 4",
+      "parent": "exhaust.hanger_muffler",
+      "group": "exhaust.hanger_muffler.screw",
+      "seq": 4,
+      "mesh": "hex_bolt_5-16x0.75_af0.500_steel_black_oxide",
+      "tris": 216
+    },
+    {
+      "id": "exhaust.hanger_rear",
+      "kind": "part",
+      "label": "Rear hanger",
+      "parent": "exhaust",
+      "mesh": "exhaust_hanger_rear",
+      "tris": 120
+    },
+    {
+      "id": "exhaust.inlet_pipe",
+      "kind": "part",
+      "label": "Inlet pipe",
+      "parent": "exhaust",
+      "mesh": "exhaust_inlet_pipe",
+      "tris": 3288
+    },
+    {
+      "id": "exhaust.inlet_pipe.flange_nut.01",
+      "kind": "fastener",
+      "label": "Inlet pipe to manifold nut 1",
+      "parent": "exhaust.inlet_pipe",
+      "group": "exhaust.inlet_pipe.flange_nut",
+      "seq": 1,
+      "mesh": "nut_lock_7-16_af0.688_steel_black_oxide",
+      "tris": 350
+    },
+    {
+      "id": "exhaust.inlet_pipe.flange_nut.02",
+      "kind": "fastener",
+      "label": "Inlet pipe to manifold nut 2",
+      "parent": "exhaust.inlet_pipe",
+      "group": "exhaust.inlet_pipe.flange_nut",
+      "seq": 2,
+      "mesh": "nut_lock_7-16_af0.688_steel_black_oxide",
+      "tris": 350
+    },
+    {
+      "id": "exhaust.muffler",
+      "kind": "unit",
+      "label": "Muffler and outlet pipe",
+      "parent": "exhaust",
+      "mesh": "exhaust_muffler",
+      "tris": 3736
+    },
+    {
+      "id": "fuel",
+      "kind": "assembly",
+      "label": "Fuel system",
+      "parent": null
+    },
+    {
+      "id": "fuel.aft_tank",
+      "kind": "assembly",
+      "label": "Aft-of-axle tank assembly",
+      "parent": "fuel"
+    },
+    {
+      "id": "fuel.aft_tank.filler",
+      "kind": "part",
+      "label": "Filler pipe, hose and cap",
+      "parent": "fuel.aft_tank",
+      "mesh": "fuel_aft_tank_filler",
+      "tris": 3112
+    },
+    {
+      "id": "fuel.aft_tank.filler.clamp.01",
+      "kind": "fastener",
+      "label": "Filler hose clamp 1",
+      "parent": "fuel.aft_tank.filler",
+      "group": "fuel.aft_tank.filler.clamp",
+      "seq": 1,
+      "mesh": "hose_clamp_2.3",
+      "tris": 404
+    },
+    {
+      "id": "fuel.aft_tank.filler.clamp.02",
+      "kind": "fastener",
+      "label": "Filler hose clamp 2",
+      "parent": "fuel.aft_tank.filler",
+      "group": "fuel.aft_tank.filler.clamp",
+      "seq": 2,
+      "mesh": "hose_clamp_2.3",
+      "tris": 404
+    },
+    {
+      "id": "fuel.aft_tank.filler.clamp.03",
+      "kind": "fastener",
+      "label": "Filler hose clamp 3",
+      "parent": "fuel.aft_tank.filler",
+      "group": "fuel.aft_tank.filler.clamp",
+      "seq": 3,
+      "mesh": "hose_clamp_2.3",
+      "tris": 404
+    },
+    {
+      "id": "fuel.aft_tank.filler.screw.01",
+      "kind": "fastener",
+      "label": "Filler pipe to body screw 1",
+      "parent": "fuel.aft_tank.filler",
+      "group": "fuel.aft_tank.filler.screw",
+      "seq": 1,
+      "mesh": "screw_pan_8x0.5_zinc_plated",
+      "tris": 256
+    },
+    {
+      "id": "fuel.aft_tank.filler.screw.02",
+      "kind": "fastener",
+      "label": "Filler pipe to body screw 2",
+      "parent": "fuel.aft_tank.filler",
+      "group": "fuel.aft_tank.filler.screw",
+      "seq": 2,
+      "mesh": "screw_pan_8x0.5_zinc_plated",
+      "tris": 256
+    },
+    {
+      "id": "fuel.aft_tank.filler.screw.03",
+      "kind": "fastener",
+      "label": "Filler pipe to body screw 3",
+      "parent": "fuel.aft_tank.filler",
+      "group": "fuel.aft_tank.filler.screw",
+      "seq": 3,
+      "mesh": "screw_pan_8x0.5_zinc_plated",
+      "tris": 256
+    },
+    {
+      "id": "fuel.aft_tank.filler_door",
+      "kind": "part",
+      "label": "Filler door and housing",
+      "parent": "fuel.aft_tank",
+      "mesh": "fuel_aft_tank_filler_door",
+      "tris": 634
+    },
+    {
+      "id": "fuel.aft_tank.lock_ring",
+      "kind": "part",
+      "label": "Sender lock ring",
+      "parent": "fuel.aft_tank",
+      "mesh": "fuel_aft_tank_lock_ring",
+      "tris": 648
+    },
+    {
+      "id": "fuel.aft_tank.sender",
+      "kind": "unit",
+      "label": "Fuel gauge sender and pickup",
+      "parent": "fuel.aft_tank",
+      "mesh": "fuel_aft_tank_sender",
+      "tris": 644
+    },
+    {
+      "id": "fuel.aft_tank.sender_gasket",
+      "kind": "gasket",
+      "label": "Sender gasket",
+      "parent": "fuel.aft_tank",
+      "mesh": "fuel_aft_tank_sender_gasket",
+      "tris": 288
+    },
+    {
+      "id": "fuel.aft_tank.skid_plate_lh",
+      "kind": "part",
+      "label": "Skid plate, left (the tank rests in these in the catalog drawing)",
+      "parent": "fuel.aft_tank",
+      "mesh": "fuel_aft_tank_skid_plate_lh",
+      "tris": 404
+    },
+    {
+      "id": "fuel.aft_tank.skid_plate_rh",
+      "kind": "part",
+      "label": "Skid plate, right (the tank rests in these in the catalog drawing)",
+      "parent": "fuel.aft_tank",
+      "mesh": "fuel_aft_tank_skid_plate_rh",
+      "tris": 404
+    },
+    {
+      "id": "fuel.aft_tank.strap_lh",
+      "kind": "part",
+      "label": "Tank strap, left (fore and aft over the tank's top)",
+      "parent": "fuel.aft_tank",
+      "mesh": "fuel_aft_tank_strap_lh",
+      "tris": 412
+    },
+    {
+      "id": "fuel.aft_tank.strap_rh",
+      "kind": "part",
+      "label": "Tank strap, right (fore and aft over the tank's top)",
+      "parent": "fuel.aft_tank",
+      "mesh": "fuel_aft_tank_strap_rh",
+      "tris": 412
+    },
+    {
+      "id": "fuel.aft_tank.tank",
+      "kind": "part",
+      "label": "Aft-of-axle tank, 19 gal",
+      "parent": "fuel.aft_tank",
+      "mesh": "fuel_aft_tank_tank",
+      "tris": 1920
+    },
+    {
+      "id": "fuel.aft_tank.vapor_valve",
+      "kind": "part",
+      "label": "Vapor valve and grommet",
+      "parent": "fuel.aft_tank",
+      "mesh": "fuel_aft_tank_vapor_valve",
+      "tris": 412
+    },
+    {
+      "id": "fuel.line_aft",
+      "kind": "part",
+      "label": "Supply tube, aft tank to valve",
+      "parent": "fuel",
+      "mesh": "fuel_line_aft",
+      "tris": 1388
+    },
+    {
+      "id": "fuel.line_engine",
+      "kind": "part",
+      "label": "Supply tube, valve to engine",
+      "parent": "fuel",
+      "mesh": "fuel_line_engine",
+      "tris": 1736
+    },
+    {
+      "id": "fuel.line_mid",
+      "kind": "part",
+      "label": "Supply tube, midship tank to valve",
+      "parent": "fuel",
+      "mesh": "fuel_line_mid",
+      "tris": 804
+    },
+    {
+      "id": "fuel.mid_tank",
+      "kind": "assembly",
+      "label": "Midship tank assembly",
+      "parent": "fuel"
+    },
+    {
+      "id": "fuel.mid_tank.filler",
+      "kind": "part",
+      "label": "Filler pipe, hose and cap",
+      "parent": "fuel.mid_tank",
+      "mesh": "fuel_mid_tank_filler",
+      "tris": 2832
+    },
+    {
+      "id": "fuel.mid_tank.filler.clamp.01",
+      "kind": "fastener",
+      "label": "Filler hose clamp 1",
+      "parent": "fuel.mid_tank.filler",
+      "group": "fuel.mid_tank.filler.clamp",
+      "seq": 1,
+      "mesh": "hose_clamp_2.3",
+      "tris": 404
+    },
+    {
+      "id": "fuel.mid_tank.filler.clamp.02",
+      "kind": "fastener",
+      "label": "Filler hose clamp 2",
+      "parent": "fuel.mid_tank.filler",
+      "group": "fuel.mid_tank.filler.clamp",
+      "seq": 2,
+      "mesh": "hose_clamp_2.3",
+      "tris": 404
+    },
+    {
+      "id": "fuel.mid_tank.filler.clamp.03",
+      "kind": "fastener",
+      "label": "Filler hose clamp 3",
+      "parent": "fuel.mid_tank.filler",
+      "group": "fuel.mid_tank.filler.clamp",
+      "seq": 3,
+      "mesh": "hose_clamp_2.3",
+      "tris": 404
+    },
+    {
+      "id": "fuel.mid_tank.filler.screw.01",
+      "kind": "fastener",
+      "label": "Filler pipe to body screw 1",
+      "parent": "fuel.mid_tank.filler",
+      "group": "fuel.mid_tank.filler.screw",
+      "seq": 1,
+      "mesh": "screw_pan_8x0.5_zinc_plated",
+      "tris": 256
+    },
+    {
+      "id": "fuel.mid_tank.filler.screw.02",
+      "kind": "fastener",
+      "label": "Filler pipe to body screw 2",
+      "parent": "fuel.mid_tank.filler",
+      "group": "fuel.mid_tank.filler.screw",
+      "seq": 2,
+      "mesh": "screw_pan_8x0.5_zinc_plated",
+      "tris": 256
+    },
+    {
+      "id": "fuel.mid_tank.filler.screw.03",
+      "kind": "fastener",
+      "label": "Filler pipe to body screw 3",
+      "parent": "fuel.mid_tank.filler",
+      "group": "fuel.mid_tank.filler.screw",
+      "seq": 3,
+      "mesh": "screw_pan_8x0.5_zinc_plated",
+      "tris": 256
+    },
+    {
+      "id": "fuel.mid_tank.filler_door",
+      "kind": "part",
+      "label": "Filler door and housing",
+      "parent": "fuel.mid_tank",
+      "mesh": "fuel_mid_tank_filler_door",
+      "tris": 634
+    },
+    {
+      "id": "fuel.mid_tank.lock_ring",
+      "kind": "part",
+      "label": "Sender lock ring",
+      "parent": "fuel.mid_tank",
+      "mesh": "fuel_mid_tank_lock_ring",
+      "tris": 648
+    },
+    {
+      "id": "fuel.mid_tank.sender",
+      "kind": "unit",
+      "label": "Fuel gauge sender and pickup",
+      "parent": "fuel.mid_tank",
+      "mesh": "fuel_mid_tank_sender",
+      "tris": 644
+    },
+    {
+      "id": "fuel.mid_tank.sender_gasket",
+      "kind": "gasket",
+      "label": "Sender gasket",
+      "parent": "fuel.mid_tank",
+      "mesh": "fuel_mid_tank_sender_gasket",
+      "tris": 288
+    },
+    {
+      "id": "fuel.mid_tank.shield",
+      "kind": "part",
+      "label": "Tank shield (optional equipment)",
+      "parent": "fuel.mid_tank",
+      "mesh": "fuel_mid_tank_shield",
+      "tris": 88
+    },
+    {
+      "id": "fuel.mid_tank.skid_plate",
+      "kind": "part",
+      "label": "Skid plate (optional equipment)",
+      "parent": "fuel.mid_tank",
+      "mesh": "fuel_mid_tank_skid_plate",
+      "tris": 164
+    },
+    {
+      "id": "fuel.mid_tank.strap_front",
+      "kind": "part",
+      "label": "Tank strap with insulator pad, front",
+      "parent": "fuel.mid_tank",
+      "mesh": "fuel_mid_tank_strap_front",
+      "tris": 704
+    },
+    {
+      "id": "fuel.mid_tank.strap_front.bolt.01",
+      "kind": "fastener",
+      "label": "Midship tank front strap bolt and nuts 1",
+      "parent": "fuel.mid_tank.strap_front",
+      "group": "fuel.mid_tank.strap_front.bolt",
+      "seq": 1,
+      "mesh": "bolt_nut_5-16x1_g0.24_steel_black_oxide",
+      "tris": 440
+    },
+    {
+      "id": "fuel.mid_tank.strap_front.bolt.02",
+      "kind": "fastener",
+      "label": "Midship tank front strap bolt and nuts 2",
+      "parent": "fuel.mid_tank.strap_front",
+      "group": "fuel.mid_tank.strap_front.bolt",
+      "seq": 2,
+      "mesh": "hex_nut_5-16_af0.500_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "fuel.mid_tank.strap_rear",
+      "kind": "part",
+      "label": "Tank strap with insulator pad, rear",
+      "parent": "fuel.mid_tank",
+      "mesh": "fuel_mid_tank_strap_rear",
+      "tris": 720
+    },
+    {
+      "id": "fuel.mid_tank.strap_rear.bolt.01",
+      "kind": "fastener",
+      "label": "Midship tank rear strap bolt and nuts 1",
+      "parent": "fuel.mid_tank.strap_rear",
+      "group": "fuel.mid_tank.strap_rear.bolt",
+      "seq": 1,
+      "mesh": "bolt_nut_5-16x1_g0.24_steel_black_oxide",
+      "tris": 440
+    },
+    {
+      "id": "fuel.mid_tank.strap_rear.bolt.02",
+      "kind": "fastener",
+      "label": "Midship tank rear strap bolt and nuts 2",
+      "parent": "fuel.mid_tank.strap_rear",
+      "group": "fuel.mid_tank.strap_rear.bolt",
+      "seq": 2,
+      "mesh": "hex_nut_5-16_af0.500_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "fuel.mid_tank.tank",
+      "kind": "part",
+      "label": "Midship tank, 16.5 gal",
+      "parent": "fuel.mid_tank",
+      "mesh": "fuel_mid_tank_tank",
+      "tris": 2156
+    },
+    {
+      "id": "fuel.mid_tank.vapor_valve",
+      "kind": "part",
+      "label": "Vapor valve and grommet",
+      "parent": "fuel.mid_tank",
+      "mesh": "fuel_mid_tank_vapor_valve",
+      "tris": 412
+    },
+    {
+      "id": "fuel.pump_hose",
+      "kind": "hose",
+      "label": "Flexible hose at the fuel pump",
+      "parent": "fuel",
+      "mesh": "fuel_pump_hose",
+      "tris": 576
+    },
+    {
+      "id": "fuel.selector_valve",
+      "kind": "unit",
+      "label": "Tank selector valve, 3-port",
+      "parent": "fuel",
+      "mesh": "fuel_selector_valve",
+      "tris": 400
+    },
+    {
+      "id": "steering",
+      "kind": "assembly",
+      "label": "Steering gear, column and hoses",
+      "parent": null
+    },
+    {
+      "id": "steering.column",
+      "kind": "part",
+      "label": "Steering column",
+      "parent": "steering",
+      "mesh": "steering_column",
+      "tris": 1572
+    },
+    {
+      "id": "steering.column.support_bolt.01",
+      "kind": "fastener",
+      "label": "Column support bracket bolt 1",
+      "parent": "steering.column",
+      "group": "steering.column.support_bolt",
+      "seq": 1,
+      "mesh": "bolt_flange_5-16x1_af0.500_steel_black_oxide",
+      "tris": 448
+    },
+    {
+      "id": "steering.column.support_bolt.02",
+      "kind": "fastener",
+      "label": "Column support bracket bolt 2",
+      "parent": "steering.column",
+      "group": "steering.column.support_bolt",
+      "seq": 2,
+      "mesh": "bolt_flange_5-16x1_af0.500_steel_black_oxide",
+      "tris": 448
+    },
+    {
+      "id": "steering.flex_coupling",
+      "kind": "part",
+      "label": "Flex coupling",
+      "parent": "steering",
+      "mesh": "steering_flex_coupling",
+      "tris": 1100
+    },
+    {
+      "id": "steering.flex_coupling.bolt.01",
+      "kind": "fastener",
+      "label": "Flex coupling clamp bolt 1",
+      "parent": "steering.flex_coupling",
+      "group": "steering.flex_coupling.bolt",
+      "seq": 1,
+      "mesh": "hex_bolt_3-8x1.75_af0.562_steel_black_oxide",
+      "tris": 280
+    },
+    {
+      "id": "steering.gear",
+      "kind": "unit",
+      "label": "Power steering gear",
+      "parent": "steering",
+      "mesh": "steering_gear",
+      "tris": 2246
+    },
+    {
+      "id": "steering.gear.bolt.01",
+      "kind": "fastener",
+      "label": "Steering gear bolt 1",
+      "parent": "steering.gear",
+      "group": "steering.gear.bolt",
+      "seq": 1,
+      "mesh": "hex_bolt_7-16x3.15_af0.625_steel_black_oxide",
+      "tris": 280
+    },
+    {
+      "id": "steering.gear.bolt.02",
+      "kind": "fastener",
+      "label": "Steering gear bolt 2",
+      "parent": "steering.gear",
+      "group": "steering.gear.bolt",
+      "seq": 2,
+      "mesh": "hex_bolt_7-16x3.15_af0.625_steel_black_oxide",
+      "tris": 280
+    },
+    {
+      "id": "steering.gear.bolt.03",
+      "kind": "fastener",
+      "label": "Steering gear bolt 3",
+      "parent": "steering.gear",
+      "group": "steering.gear.bolt",
+      "seq": 3,
+      "mesh": "hex_bolt_7-16x3.15_af0.625_steel_black_oxide",
+      "tris": 280
+    },
+    {
+      "id": "steering.horn_pad",
+      "kind": "part",
+      "label": "Horn pad",
+      "parent": "steering",
+      "mesh": "steering_horn_pad",
+      "tris": 252
+    },
+    {
+      "id": "steering.intermediate_shaft",
+      "kind": "part",
+      "label": "Intermediate shaft",
+      "parent": "steering",
+      "mesh": "steering_intermediate_shaft",
+      "tris": 1428
+    },
+    {
+      "id": "steering.intermediate_shaft.column_bolt.01",
+      "kind": "fastener",
+      "label": "Intermediate shaft to column bolt 1",
+      "parent": "steering.intermediate_shaft",
+      "group": "steering.intermediate_shaft.column_bolt",
+      "seq": 1,
+      "mesh": "hex_bolt_7-16x1.9_af0.625_steel_black_oxide",
+      "tris": 280
+    },
+    {
+      "id": "steering.pitman_arm",
+      "kind": "part",
+      "label": "Pitman arm",
+      "parent": "steering",
+      "mesh": "steering_pitman_arm",
+      "tris": 630
+    },
+    {
+      "id": "steering.pitman_arm.nut.01",
+      "kind": "fastener",
+      "label": "Pitman arm nut 1",
+      "parent": "steering.pitman_arm",
+      "group": "steering.pitman_arm.nut",
+      "seq": 1,
+      "mesh": "nut_lock_3-4_af1.125_steel_black_oxide",
+      "tris": 348
+    },
+    {
+      "id": "steering.pressure_hose",
+      "kind": "hose",
+      "label": "Power steering pressure hose",
+      "parent": "steering",
+      "mesh": "steering_pressure_hose",
+      "tris": 1180
+    },
+    {
+      "id": "steering.pressure_hose.gear_nut.01",
+      "kind": "fastener",
+      "label": "Pressure hose nut at the gear 1",
+      "parent": "steering.pressure_hose",
+      "group": "steering.pressure_hose.gear_nut",
+      "seq": 1,
+      "mesh": "tube_nut_0.375",
+      "tris": 152
+    },
+    {
+      "id": "steering.pressure_hose.pump_nut.01",
+      "kind": "fastener",
+      "label": "Pressure hose nut at the pump 1",
+      "parent": "steering.pressure_hose",
+      "group": "steering.pressure_hose.pump_nut",
+      "seq": 1,
+      "mesh": "tube_nut_0.375",
+      "tris": 152
+    },
+    {
+      "id": "steering.return_hose",
+      "kind": "hose",
+      "label": "Power steering return hose",
+      "parent": "steering",
+      "mesh": "steering_return_hose",
+      "tris": 1536
+    },
+    {
+      "id": "steering.return_hose.clamp.01",
+      "kind": "fastener",
+      "label": "Return hose clamp at the pump 1",
+      "parent": "steering.return_hose",
+      "group": "steering.return_hose.clamp",
+      "seq": 1,
+      "mesh": "hose_clamp_0.66",
+      "tris": 404
+    },
+    {
+      "id": "steering.return_hose.gear_nut.01",
+      "kind": "fastener",
+      "label": "Return hose nut at the gear 1",
+      "parent": "steering.return_hose",
+      "group": "steering.return_hose.gear_nut",
+      "seq": 1,
+      "mesh": "tube_nut_0.3125",
+      "tris": 152
+    },
+    {
+      "id": "steering.wheel",
+      "kind": "part",
+      "label": "Steering wheel",
+      "parent": "steering",
+      "mesh": "steering_wheel",
+      "tris": 1388
+    },
+    {
+      "id": "steering.wheel.nut.01",
+      "kind": "fastener",
+      "label": "Steering wheel nut 1",
+      "parent": "steering.wheel",
+      "group": "steering.wheel.nut",
+      "seq": 1,
+      "mesh": "hex_nut_1-2_af0.750_steel_black_oxide",
+      "tris": 68
+    }
+  ]
+}

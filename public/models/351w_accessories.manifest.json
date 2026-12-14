@@ -1,0 +1,900 @@
+{
+  "asset": "351w_accessories",
+  "blender": "4.2.23 LTS",
+  "units": "metres",
+  "axes": "glTF: +Y up, +Z vehicle front, +X vehicle left (driver side)",
+  "totals": {
+    "nodes": 97,
+    "meshNodes": 95,
+    "uniqueMeshes": 60,
+    "trianglesDrawn": 73903,
+    "materials": 13
+  },
+  "nodes": [
+    {
+      "id": "eng.acc",
+      "kind": "assembly",
+      "label": "Engine accessories",
+      "parent": null
+    },
+    {
+      "id": "eng.acc.alternator",
+      "kind": "unit",
+      "label": "Alternator",
+      "parent": "eng.acc",
+      "mesh": "eng_acc_alternator",
+      "tris": 4944
+    },
+    {
+      "id": "eng.acc.alternator.pivot_bolt.01",
+      "kind": "fastener",
+      "label": "Alternator pivot bolt 1",
+      "parent": "eng.acc.alternator",
+      "group": "eng.acc.alternator.pivot_bolt",
+      "seq": 1,
+      "mesh": "bolt_washer_3-8x2.25_af0.562_steel_black_oxide",
+      "tris": 448
+    },
+    {
+      "id": "eng.acc.alternator_arm",
+      "kind": "part",
+      "label": "Alternator adjusting arm",
+      "parent": "eng.acc",
+      "mesh": "eng_acc_alternator_arm",
+      "tris": 210
+    },
+    {
+      "id": "eng.acc.alternator_arm.alternator_bolt.01",
+      "kind": "fastener",
+      "label": "Adjusting arm bolt, at the alternator 1",
+      "parent": "eng.acc.alternator_arm",
+      "group": "eng.acc.alternator_arm.alternator_bolt",
+      "seq": 1,
+      "mesh": "bolt_washer_3-8x1_af0.562_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "eng.acc.alternator_arm.pump_bolt.01",
+      "kind": "fastener",
+      "label": "Adjusting arm bolt, at the pump 1",
+      "parent": "eng.acc.alternator_arm",
+      "group": "eng.acc.alternator_arm.pump_bolt",
+      "seq": 1,
+      "mesh": "bolt_washer_3-8x0.5_af0.562_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "eng.acc.alternator_bracket",
+      "kind": "part",
+      "label": "Alternator bracket, on the cylinder head",
+      "parent": "eng.acc",
+      "mesh": "eng_acc_alternator_bracket",
+      "tris": 688
+    },
+    {
+      "id": "eng.acc.alternator_fan",
+      "kind": "part",
+      "label": "Alternator fan",
+      "parent": "eng.acc",
+      "mesh": "eng_acc_alternator_fan",
+      "tris": 920
+    },
+    {
+      "id": "eng.acc.alternator_pulley",
+      "kind": "part",
+      "label": "Alternator pulley",
+      "parent": "eng.acc",
+      "mesh": "eng_acc_alternator_pulley",
+      "tris": 936
+    },
+    {
+      "id": "eng.acc.alternator_pulley.nut.01",
+      "kind": "fastener",
+      "label": "Alternator pulley nut 1",
+      "parent": "eng.acc.alternator_pulley",
+      "group": "eng.acc.alternator_pulley.nut",
+      "seq": 1,
+      "mesh": "nut_washer_1-2_af0.750_steel_black_oxide",
+      "tris": 368
+    },
+    {
+      "id": "eng.acc.belt_ac",
+      "kind": "part",
+      "label": "A/C compressor belt",
+      "parent": "eng.acc",
+      "mesh": "eng_acc_belt_ac",
+      "tris": 352
+    },
+    {
+      "id": "eng.acc.belt_alternator",
+      "kind": "part",
+      "label": "Alternator belt",
+      "parent": "eng.acc",
+      "mesh": "eng_acc_belt_alternator",
+      "tris": 344
+    },
+    {
+      "id": "eng.acc.belt_ps",
+      "kind": "part",
+      "label": "Power steering belt",
+      "parent": "eng.acc",
+      "mesh": "eng_acc_belt_ps",
+      "tris": 344
+    },
+    {
+      "id": "eng.acc.clutch_coil",
+      "kind": "part",
+      "label": "A/C clutch coil",
+      "parent": "eng.acc",
+      "mesh": "eng_acc_clutch_coil",
+      "tris": 1156
+    },
+    {
+      "id": "eng.acc.clutch_coil.screw.01",
+      "kind": "fastener",
+      "label": "Clutch coil screw 1",
+      "parent": "eng.acc.clutch_coil",
+      "group": "eng.acc.clutch_coil.screw",
+      "seq": 1,
+      "mesh": "bolt_flange_1-4x0.5_af0.438_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "eng.acc.clutch_coil.screw.02",
+      "kind": "fastener",
+      "label": "Clutch coil screw 2",
+      "parent": "eng.acc.clutch_coil",
+      "group": "eng.acc.clutch_coil.screw",
+      "seq": 2,
+      "mesh": "bolt_flange_1-4x0.5_af0.438_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "eng.acc.clutch_coil.screw.03",
+      "kind": "fastener",
+      "label": "Clutch coil screw 3",
+      "parent": "eng.acc.clutch_coil",
+      "group": "eng.acc.clutch_coil.screw",
+      "seq": 3,
+      "mesh": "bolt_flange_1-4x0.5_af0.438_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "eng.acc.clutch_coil.screw.04",
+      "kind": "fastener",
+      "label": "Clutch coil screw 4",
+      "parent": "eng.acc.clutch_coil",
+      "group": "eng.acc.clutch_coil.screw",
+      "seq": 4,
+      "mesh": "bolt_flange_1-4x0.5_af0.438_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "eng.acc.clutch_plate",
+      "kind": "part",
+      "label": "A/C clutch plate",
+      "parent": "eng.acc",
+      "mesh": "eng_acc_clutch_plate",
+      "tris": 1920
+    },
+    {
+      "id": "eng.acc.clutch_plate.bolt.01",
+      "kind": "fastener",
+      "label": "Clutch bolt 1",
+      "parent": "eng.acc.clutch_plate",
+      "group": "eng.acc.clutch_plate.bolt",
+      "seq": 1,
+      "mesh": "bolt_washer_5-16x1.25_af0.500_steel_black_oxide",
+      "tris": 448
+    },
+    {
+      "id": "eng.acc.clutch_pulley",
+      "kind": "part",
+      "label": "A/C clutch pulley",
+      "parent": "eng.acc",
+      "mesh": "eng_acc_clutch_pulley",
+      "tris": 2232
+    },
+    {
+      "id": "eng.acc.compressor",
+      "kind": "unit",
+      "label": "A/C compressor",
+      "parent": "eng.acc",
+      "mesh": "eng_acc_compressor",
+      "tris": 4190
+    },
+    {
+      "id": "eng.acc.compressor.bolt.01",
+      "kind": "fastener",
+      "label": "Compressor bolt 1",
+      "parent": "eng.acc.compressor",
+      "group": "eng.acc.compressor.bolt",
+      "seq": 1,
+      "mesh": "bolt_washer_3-8x1_af0.562_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "eng.acc.compressor.bolt.02",
+      "kind": "fastener",
+      "label": "Compressor bolt 2",
+      "parent": "eng.acc.compressor",
+      "group": "eng.acc.compressor.bolt",
+      "seq": 2,
+      "mesh": "bolt_washer_3-8x1_af0.562_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "eng.acc.compressor.bolt.03",
+      "kind": "fastener",
+      "label": "Compressor bolt 3",
+      "parent": "eng.acc.compressor",
+      "group": "eng.acc.compressor.bolt",
+      "seq": 3,
+      "mesh": "bolt_washer_3-8x1_af0.562_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "eng.acc.compressor.bolt.04",
+      "kind": "fastener",
+      "label": "Compressor bolt 4",
+      "parent": "eng.acc.compressor",
+      "group": "eng.acc.compressor.bolt",
+      "seq": 4,
+      "mesh": "bolt_washer_3-8x1_af0.562_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "eng.acc.compressor_brace",
+      "kind": "part",
+      "label": "Compressor side brace",
+      "parent": "eng.acc",
+      "mesh": "eng_acc_compressor_brace",
+      "tris": 626
+    },
+    {
+      "id": "eng.acc.compressor_brace.bolt.01",
+      "kind": "fastener",
+      "label": "Side brace bolt 1",
+      "parent": "eng.acc.compressor_brace",
+      "group": "eng.acc.compressor_brace.bolt",
+      "seq": 1,
+      "mesh": "bolt_washer_3-8x0.75_af0.562_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "eng.acc.compressor_brace.bolt.02",
+      "kind": "fastener",
+      "label": "Side brace bolt 2",
+      "parent": "eng.acc.compressor_brace",
+      "group": "eng.acc.compressor_brace.bolt",
+      "seq": 2,
+      "mesh": "bolt_washer_3-8x0.75_af0.562_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "eng.acc.compressor_brace.bolt.03",
+      "kind": "fastener",
+      "label": "Side brace bolt 3",
+      "parent": "eng.acc.compressor_brace",
+      "group": "eng.acc.compressor_brace.bolt",
+      "seq": 3,
+      "mesh": "bolt_washer_3-8x0.75_af0.562_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "eng.acc.compressor_bracket",
+      "kind": "part",
+      "label": "Compressor bracket",
+      "parent": "eng.acc",
+      "mesh": "eng_acc_compressor_bracket",
+      "tris": 1244
+    },
+    {
+      "id": "eng.acc.compressor_bracket.nut.01",
+      "kind": "fastener",
+      "label": "Compressor bracket nut 1",
+      "parent": "eng.acc.compressor_bracket",
+      "group": "eng.acc.compressor_bracket.nut",
+      "seq": 1,
+      "mesh": "nut_lock_3-8_af0.562_steel_black_oxide",
+      "tris": 348
+    },
+    {
+      "id": "eng.acc.compressor_bracket.nut.02",
+      "kind": "fastener",
+      "label": "Compressor bracket nut 2",
+      "parent": "eng.acc.compressor_bracket",
+      "group": "eng.acc.compressor_bracket.nut",
+      "seq": 2,
+      "mesh": "nut_lock_3-8_af0.562_steel_black_oxide",
+      "tris": 348
+    },
+    {
+      "id": "eng.acc.compressor_bracket.nut.03",
+      "kind": "fastener",
+      "label": "Compressor bracket nut 3",
+      "parent": "eng.acc.compressor_bracket",
+      "group": "eng.acc.compressor_bracket.nut",
+      "seq": 3,
+      "mesh": "nut_lock_3-8_af0.562_steel_black_oxide",
+      "tris": 348
+    },
+    {
+      "id": "eng.acc.compressor_crankshaft",
+      "kind": "part",
+      "label": "Compressor crankshaft",
+      "parent": "eng.acc",
+      "mesh": "eng_acc_compressor_crankshaft",
+      "tris": 892
+    },
+    {
+      "id": "eng.acc.compressor_oil_plug_lh",
+      "kind": "part",
+      "label": "Compressor oil plug, left",
+      "parent": "eng.acc",
+      "threaded": true,
+      "mesh": "eng_acc_compressor_oil_plug_lh",
+      "tris": 116
+    },
+    {
+      "id": "eng.acc.compressor_oil_plug_rh",
+      "kind": "part",
+      "label": "Compressor oil plug, right",
+      "parent": "eng.acc",
+      "threaded": true,
+      "mesh": "eng_acc_compressor_oil_plug_rh",
+      "tris": 116
+    },
+    {
+      "id": "eng.acc.compressor_piston_1",
+      "kind": "part",
+      "label": "Compressor piston, front",
+      "parent": "eng.acc",
+      "mesh": "eng_acc_compressor_piston_1",
+      "tris": 820
+    },
+    {
+      "id": "eng.acc.compressor_piston_2",
+      "kind": "part",
+      "label": "Compressor piston, rear",
+      "parent": "eng.acc",
+      "mesh": "eng_acc_compressor_piston_2",
+      "tris": 820
+    },
+    {
+      "id": "eng.acc.compressor_rod_1",
+      "kind": "part",
+      "label": "Compressor rod, front",
+      "parent": "eng.acc",
+      "mesh": "eng_acc_compressor_rod_1",
+      "tris": 400
+    },
+    {
+      "id": "eng.acc.compressor_rod_2",
+      "kind": "part",
+      "label": "Compressor rod, rear",
+      "parent": "eng.acc",
+      "mesh": "eng_acc_compressor_rod_2",
+      "tris": 400
+    },
+    {
+      "id": "eng.acc.compressor_valve_discharge",
+      "kind": "part",
+      "label": "Discharge service valve",
+      "parent": "eng.acc",
+      "threaded": true,
+      "mesh": "eng_acc_compressor_valve_discharge",
+      "tris": 452
+    },
+    {
+      "id": "eng.acc.compressor_valve_suction",
+      "kind": "part",
+      "label": "Suction service valve",
+      "parent": "eng.acc",
+      "threaded": true,
+      "mesh": "eng_acc_compressor_valve_suction",
+      "tris": 452
+    },
+    {
+      "id": "eng.acc.crank_pulley",
+      "kind": "part",
+      "label": "Crankshaft pulley, three grooves",
+      "parent": "eng.acc",
+      "mesh": "eng_acc_crank_pulley",
+      "tris": 2668
+    },
+    {
+      "id": "eng.acc.crank_pulley.bolt.01",
+      "kind": "fastener",
+      "label": "Crankshaft pulley bolt 1",
+      "parent": "eng.acc.crank_pulley",
+      "group": "eng.acc.crank_pulley.bolt",
+      "seq": 1,
+      "mesh": "bolt_lock_3-8x1_af0.562_steel_black_oxide",
+      "tris": 368
+    },
+    {
+      "id": "eng.acc.crank_pulley.bolt.02",
+      "kind": "fastener",
+      "label": "Crankshaft pulley bolt 2",
+      "parent": "eng.acc.crank_pulley",
+      "group": "eng.acc.crank_pulley.bolt",
+      "seq": 2,
+      "mesh": "bolt_lock_3-8x1_af0.562_steel_black_oxide",
+      "tris": 368
+    },
+    {
+      "id": "eng.acc.crank_pulley.bolt.03",
+      "kind": "fastener",
+      "label": "Crankshaft pulley bolt 3",
+      "parent": "eng.acc.crank_pulley",
+      "group": "eng.acc.crank_pulley.bolt",
+      "seq": 3,
+      "mesh": "bolt_lock_3-8x1_af0.562_steel_black_oxide",
+      "tris": 368
+    },
+    {
+      "id": "eng.acc.idler_bracket",
+      "kind": "part",
+      "label": "Idler bracket",
+      "parent": "eng.acc",
+      "mesh": "eng_acc_idler_bracket",
+      "tris": 748
+    },
+    {
+      "id": "eng.acc.idler_bracket.bolt.01",
+      "kind": "fastener",
+      "label": "Idler bracket bolt 1",
+      "parent": "eng.acc.idler_bracket",
+      "group": "eng.acc.idler_bracket.bolt",
+      "seq": 1,
+      "mesh": "bolt_flange_3-8x0.75_af0.562_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "eng.acc.idler_bracket.bolt.02",
+      "kind": "fastener",
+      "label": "Idler bracket bolt 2",
+      "parent": "eng.acc.idler_bracket",
+      "group": "eng.acc.idler_bracket.bolt",
+      "seq": 2,
+      "mesh": "bolt_flange_3-8x0.75_af0.562_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "eng.acc.idler_bracket.bolt.03",
+      "kind": "fastener",
+      "label": "Idler bracket bolt 3",
+      "parent": "eng.acc.idler_bracket",
+      "group": "eng.acc.idler_bracket.bolt",
+      "seq": 3,
+      "mesh": "bolt_flange_3-8x0.75_af0.562_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "eng.acc.idler_bracket.bolt.04",
+      "kind": "fastener",
+      "label": "Idler bracket bolt 4",
+      "parent": "eng.acc.idler_bracket",
+      "group": "eng.acc.idler_bracket.bolt",
+      "seq": 4,
+      "mesh": "bolt_flange_3-8x0.75_af0.562_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "eng.acc.idler_pulley",
+      "kind": "part",
+      "label": "Idler pulley",
+      "parent": "eng.acc",
+      "mesh": "eng_acc_idler_pulley",
+      "tris": 1280
+    },
+    {
+      "id": "eng.acc.ps_bracket",
+      "kind": "part",
+      "label": "Power steering pump bracket",
+      "parent": "eng.acc",
+      "mesh": "eng_acc_ps_bracket",
+      "tris": 596
+    },
+    {
+      "id": "eng.acc.ps_pulley",
+      "kind": "part",
+      "label": "Power steering pulley",
+      "parent": "eng.acc",
+      "mesh": "eng_acc_ps_pulley",
+      "tris": 1980
+    },
+    {
+      "id": "eng.acc.ps_pump",
+      "kind": "unit",
+      "label": "Power steering pump",
+      "parent": "eng.acc",
+      "mesh": "eng_acc_ps_pump",
+      "tris": 1802
+    },
+    {
+      "id": "eng.acc.ps_pump.bolt.01",
+      "kind": "fastener",
+      "label": "Power steering pump bolt 1",
+      "parent": "eng.acc.ps_pump",
+      "group": "eng.acc.ps_pump.bolt",
+      "seq": 1,
+      "mesh": "bolt_washer_3-8x0.75_af0.562_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "eng.acc.ps_pump.bolt.02",
+      "kind": "fastener",
+      "label": "Power steering pump bolt 2",
+      "parent": "eng.acc.ps_pump",
+      "group": "eng.acc.ps_pump.bolt",
+      "seq": 2,
+      "mesh": "bolt_washer_3-8x0.75_af0.562_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "eng.acc.ps_pump.bolt.03",
+      "kind": "fastener",
+      "label": "Power steering pump bolt 3",
+      "parent": "eng.acc.ps_pump",
+      "group": "eng.acc.ps_pump.bolt",
+      "seq": 3,
+      "mesh": "bolt_washer_3-8x0.75_af0.562_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "eng.acc.ps_pump.bolt.04",
+      "kind": "fastener",
+      "label": "Power steering pump bolt 4",
+      "parent": "eng.acc.ps_pump",
+      "group": "eng.acc.ps_pump.bolt",
+      "seq": 4,
+      "mesh": "bolt_washer_3-8x0.75_af0.562_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "eng.acc.ps_pump.bolt.05",
+      "kind": "fastener",
+      "label": "Power steering pump bolt 5",
+      "parent": "eng.acc.ps_pump",
+      "group": "eng.acc.ps_pump.bolt",
+      "seq": 5,
+      "mesh": "bolt_washer_3-8x0.75_af0.562_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "eng.acc.ps_pump.bolt.06",
+      "kind": "fastener",
+      "label": "Power steering pump bolt 6",
+      "parent": "eng.acc.ps_pump",
+      "group": "eng.acc.ps_pump.bolt",
+      "seq": 6,
+      "mesh": "bolt_washer_3-8x0.75_af0.562_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "eng.acc.ps_pump.bolt.07",
+      "kind": "fastener",
+      "label": "Power steering pump bolt 7",
+      "parent": "eng.acc.ps_pump",
+      "group": "eng.acc.ps_pump.bolt",
+      "seq": 7,
+      "mesh": "bolt_washer_3-8x0.75_af0.562_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "eng.acc.starter",
+      "kind": "unit",
+      "label": "Starter motor",
+      "parent": "eng.acc",
+      "mesh": "eng_acc_starter",
+      "tris": 2294
+    },
+    {
+      "id": "eng.acc.starter.bolt.01",
+      "kind": "fastener",
+      "label": "Starter bolt 1",
+      "parent": "eng.acc.starter",
+      "group": "eng.acc.starter.bolt",
+      "seq": 1,
+      "mesh": "bolt_lock_3-8x1.5_af0.562_steel_black_oxide",
+      "tris": 432
+    },
+    {
+      "id": "eng.acc.starter.bolt.02",
+      "kind": "fastener",
+      "label": "Starter bolt 2",
+      "parent": "eng.acc.starter",
+      "group": "eng.acc.starter.bolt",
+      "seq": 2,
+      "mesh": "bolt_lock_3-8x1.5_af0.562_steel_black_oxide",
+      "tris": 432
+    },
+    {
+      "id": "eng.cool",
+      "kind": "assembly",
+      "label": "Water pump, fan and thermostat",
+      "parent": null
+    },
+    {
+      "id": "eng.cool.bypass_hose",
+      "kind": "hose",
+      "label": "Bypass hose",
+      "parent": "eng.cool",
+      "mesh": "eng_cool_bypass_hose",
+      "tris": 448
+    },
+    {
+      "id": "eng.cool.bypass_hose.clamp.01",
+      "kind": "fastener",
+      "label": "Bypass hose clamp 1",
+      "parent": "eng.cool.bypass_hose",
+      "group": "eng.cool.bypass_hose.clamp",
+      "seq": 1,
+      "mesh": "worm_clamp_0.925",
+      "tris": 372
+    },
+    {
+      "id": "eng.cool.bypass_hose.clamp.02",
+      "kind": "fastener",
+      "label": "Bypass hose clamp 2",
+      "parent": "eng.cool.bypass_hose",
+      "group": "eng.cool.bypass_hose.clamp",
+      "seq": 2,
+      "mesh": "worm_clamp_0.925",
+      "tris": 372
+    },
+    {
+      "id": "eng.cool.fan",
+      "kind": "part",
+      "label": "Cooling fan",
+      "parent": "eng.cool",
+      "mesh": "eng_cool_fan",
+      "tris": 1696
+    },
+    {
+      "id": "eng.cool.fan.bolt.01",
+      "kind": "fastener",
+      "label": "Fan bolt 1",
+      "parent": "eng.cool.fan",
+      "group": "eng.cool.fan.bolt",
+      "seq": 1,
+      "mesh": "bolt_lock_5-16x0.75_af0.500_steel_black_oxide",
+      "tris": 368
+    },
+    {
+      "id": "eng.cool.fan.bolt.02",
+      "kind": "fastener",
+      "label": "Fan bolt 2",
+      "parent": "eng.cool.fan",
+      "group": "eng.cool.fan.bolt",
+      "seq": 2,
+      "mesh": "bolt_lock_5-16x0.75_af0.500_steel_black_oxide",
+      "tris": 368
+    },
+    {
+      "id": "eng.cool.fan.bolt.03",
+      "kind": "fastener",
+      "label": "Fan bolt 3",
+      "parent": "eng.cool.fan",
+      "group": "eng.cool.fan.bolt",
+      "seq": 3,
+      "mesh": "bolt_lock_5-16x0.75_af0.500_steel_black_oxide",
+      "tris": 368
+    },
+    {
+      "id": "eng.cool.fan.bolt.04",
+      "kind": "fastener",
+      "label": "Fan bolt 4",
+      "parent": "eng.cool.fan",
+      "group": "eng.cool.fan.bolt",
+      "seq": 4,
+      "mesh": "bolt_lock_5-16x0.75_af0.500_steel_black_oxide",
+      "tris": 368
+    },
+    {
+      "id": "eng.cool.fan_clutch",
+      "kind": "unit",
+      "label": "Fan clutch",
+      "parent": "eng.cool",
+      "mesh": "eng_cool_fan_clutch",
+      "tris": 2566
+    },
+    {
+      "id": "eng.cool.fan_clutch.bolt.01",
+      "kind": "fastener",
+      "label": "Fan clutch bolt 1",
+      "parent": "eng.cool.fan_clutch",
+      "group": "eng.cool.fan_clutch.bolt",
+      "seq": 1,
+      "mesh": "bolt_lock_1-4x0.75_af0.438_steel_black_oxide",
+      "tris": 360
+    },
+    {
+      "id": "eng.cool.fan_clutch.bolt.02",
+      "kind": "fastener",
+      "label": "Fan clutch bolt 2",
+      "parent": "eng.cool.fan_clutch",
+      "group": "eng.cool.fan_clutch.bolt",
+      "seq": 2,
+      "mesh": "bolt_lock_1-4x0.75_af0.438_steel_black_oxide",
+      "tris": 360
+    },
+    {
+      "id": "eng.cool.fan_clutch.bolt.03",
+      "kind": "fastener",
+      "label": "Fan clutch bolt 3",
+      "parent": "eng.cool.fan_clutch",
+      "group": "eng.cool.fan_clutch.bolt",
+      "seq": 3,
+      "mesh": "bolt_lock_1-4x0.75_af0.438_steel_black_oxide",
+      "tris": 360
+    },
+    {
+      "id": "eng.cool.fan_clutch.bolt.04",
+      "kind": "fastener",
+      "label": "Fan clutch bolt 4",
+      "parent": "eng.cool.fan_clutch",
+      "group": "eng.cool.fan_clutch.bolt",
+      "seq": 4,
+      "mesh": "bolt_lock_1-4x0.75_af0.438_steel_black_oxide",
+      "tris": 360
+    },
+    {
+      "id": "eng.cool.heater_fitting",
+      "kind": "part",
+      "label": "Heater fitting, intake manifold",
+      "parent": "eng.cool",
+      "threaded": true,
+      "mesh": "eng_cool_heater_fitting",
+      "tris": 380
+    },
+    {
+      "id": "eng.cool.pulley",
+      "kind": "part",
+      "label": "Water pump pulley",
+      "parent": "eng.cool",
+      "mesh": "eng_cool_pulley",
+      "tris": 2624
+    },
+    {
+      "id": "eng.cool.thermostat",
+      "kind": "part",
+      "label": "Thermostat",
+      "parent": "eng.cool",
+      "mesh": "eng_cool_thermostat",
+      "tris": 628
+    },
+    {
+      "id": "eng.cool.thermostat_gasket",
+      "kind": "gasket",
+      "label": "Thermostat housing gasket",
+      "parent": "eng.cool",
+      "mesh": "eng_cool_thermostat_gasket",
+      "tris": 332
+    },
+    {
+      "id": "eng.cool.thermostat_housing",
+      "kind": "part",
+      "label": "Thermostat housing",
+      "parent": "eng.cool",
+      "mesh": "eng_cool_thermostat_housing",
+      "tris": 2447
+    },
+    {
+      "id": "eng.cool.thermostat_housing.bolt.01",
+      "kind": "fastener",
+      "label": "Thermostat housing bolt 1",
+      "parent": "eng.cool.thermostat_housing",
+      "group": "eng.cool.thermostat_housing.bolt",
+      "seq": 1,
+      "mesh": "bolt_lock_5-16x1_af0.500_steel_black_oxide",
+      "tris": 432
+    },
+    {
+      "id": "eng.cool.thermostat_housing.bolt.02",
+      "kind": "fastener",
+      "label": "Thermostat housing bolt 2",
+      "parent": "eng.cool.thermostat_housing",
+      "group": "eng.cool.thermostat_housing.bolt",
+      "seq": 2,
+      "mesh": "bolt_lock_5-16x1_af0.500_steel_black_oxide",
+      "tris": 432
+    },
+    {
+      "id": "eng.cool.water_pump",
+      "kind": "unit",
+      "label": "Water pump",
+      "parent": "eng.cool",
+      "mesh": "eng_cool_water_pump",
+      "tris": 3830
+    },
+    {
+      "id": "eng.cool.water_pump.bolt.01",
+      "kind": "fastener",
+      "label": "Water pump bolt 1",
+      "parent": "eng.cool.water_pump",
+      "group": "eng.cool.water_pump.bolt",
+      "seq": 1,
+      "mesh": "bolt_washer_5-16x1.75_af0.500_steel_black_oxide",
+      "tris": 448
+    },
+    {
+      "id": "eng.cool.water_pump.bolt.02",
+      "kind": "fastener",
+      "label": "Water pump bolt 2",
+      "parent": "eng.cool.water_pump",
+      "group": "eng.cool.water_pump.bolt",
+      "seq": 2,
+      "mesh": "bolt_washer_5-16x1.75_af0.500_steel_black_oxide",
+      "tris": 448
+    },
+    {
+      "id": "eng.cool.water_pump.bolt.03",
+      "kind": "fastener",
+      "label": "Water pump bolt 3",
+      "parent": "eng.cool.water_pump",
+      "group": "eng.cool.water_pump.bolt",
+      "seq": 3,
+      "mesh": "bolt_washer_5-16x4_af0.500_steel_black_oxide",
+      "tris": 448
+    },
+    {
+      "id": "eng.cool.water_pump.bolt.04",
+      "kind": "fastener",
+      "label": "Water pump bolt 4",
+      "parent": "eng.cool.water_pump",
+      "group": "eng.cool.water_pump.bolt",
+      "seq": 4,
+      "mesh": "bolt_washer_5-16x5_af0.500_steel_black_oxide",
+      "tris": 448
+    },
+    {
+      "id": "eng.cool.water_pump.bolt.05",
+      "kind": "fastener",
+      "label": "Water pump bolt 5",
+      "parent": "eng.cool.water_pump",
+      "group": "eng.cool.water_pump.bolt",
+      "seq": 5,
+      "mesh": "bolt_washer_5-16x4_af0.500_steel_black_oxide",
+      "tris": 448
+    },
+    {
+      "id": "eng.cool.water_pump.bolt.06",
+      "kind": "fastener",
+      "label": "Water pump bolt 6",
+      "parent": "eng.cool.water_pump",
+      "group": "eng.cool.water_pump.bolt",
+      "seq": 6,
+      "mesh": "bolt_washer_5-16x4_af0.500_steel_black_oxide",
+      "tris": 448
+    },
+    {
+      "id": "eng.cool.water_pump.bolt.07",
+      "kind": "fastener",
+      "label": "Water pump bolt 7",
+      "parent": "eng.cool.water_pump",
+      "group": "eng.cool.water_pump.bolt",
+      "seq": 7,
+      "mesh": "bolt_washer_5-16x2.75_af0.500_steel_black_oxide",
+      "tris": 448
+    },
+    {
+      "id": "eng.cool.water_pump_gasket",
+      "kind": "gasket",
+      "label": "Water pump gasket",
+      "parent": "eng.cool",
+      "mesh": "eng_cool_water_pump_gasket",
+      "tris": 898
+    },
+    {
+      "id": "eng.cool.water_pump_hub",
+      "kind": "part",
+      "label": "Water pump hub and shaft",
+      "parent": "eng.cool",
+      "mesh": "eng_cool_water_pump_hub",
+      "tris": 964
+    }
+  ]
+}

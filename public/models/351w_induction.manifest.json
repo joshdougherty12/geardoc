@@ -1,0 +1,1212 @@
+{
+  "asset": "351w_induction",
+  "blender": "4.2.23 LTS",
+  "units": "metres",
+  "axes": "glTF: +Y up, +Z vehicle front, +X vehicle left (driver side)",
+  "totals": {
+    "nodes": 136,
+    "meshNodes": 130,
+    "uniqueMeshes": 79,
+    "trianglesDrawn": 78730,
+    "materials": 18
+  },
+  "nodes": [
+    {
+      "id": "eng.air",
+      "kind": "assembly",
+      "label": "Air cleaner",
+      "parent": null
+    },
+    {
+      "id": "eng.air.cover",
+      "kind": "part",
+      "label": "Air cleaner lid",
+      "parent": "eng.air",
+      "mesh": "eng_air_cover",
+      "tris": 1448
+    },
+    {
+      "id": "eng.air.cover.nut.01",
+      "kind": "fastener",
+      "label": "Air cleaner wing nut 1",
+      "parent": "eng.air.cover",
+      "group": "eng.air.cover.nut",
+      "seq": 1,
+      "mesh": "air_cleaner_wing_nut",
+      "tris": 136
+    },
+    {
+      "id": "eng.air.element",
+      "kind": "part",
+      "label": "Filter element",
+      "parent": "eng.air",
+      "mesh": "eng_air_element",
+      "tris": 1248
+    },
+    {
+      "id": "eng.air.hot_tube",
+      "kind": "part",
+      "label": "Hot-air tube, manifold to snorkel",
+      "parent": "eng.air",
+      "mesh": "eng_air_hot_tube",
+      "tris": 2300
+    },
+    {
+      "id": "eng.air.seal",
+      "kind": "gasket",
+      "label": "Air cleaner gasket",
+      "parent": "eng.air",
+      "mesh": "eng_air_seal",
+      "tris": 320
+    },
+    {
+      "id": "eng.air.snorkel",
+      "kind": "part",
+      "label": "Snorkel with its heat valve",
+      "parent": "eng.air",
+      "mesh": "eng_air_snorkel",
+      "tris": 620
+    },
+    {
+      "id": "eng.air.snorkel.screw.01",
+      "kind": "fastener",
+      "label": "Snorkel screw 1",
+      "parent": "eng.air.snorkel",
+      "group": "eng.air.snorkel.screw",
+      "seq": 1,
+      "mesh": "bolt_flange_1-4x0.6_af0.375_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "eng.air.snorkel.screw.02",
+      "kind": "fastener",
+      "label": "Snorkel screw 2",
+      "parent": "eng.air.snorkel",
+      "group": "eng.air.snorkel.screw",
+      "seq": 2,
+      "mesh": "bolt_flange_1-4x0.6_af0.375_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "eng.air.tray",
+      "kind": "part",
+      "label": "Air cleaner body",
+      "parent": "eng.air",
+      "mesh": "eng_air_tray",
+      "tris": 1932
+    },
+    {
+      "id": "eng.air.vacuum_motor",
+      "kind": "unit",
+      "label": "Snorkel vacuum motor",
+      "parent": "eng.air",
+      "mesh": "eng_air_vacuum_motor",
+      "tris": 484
+    },
+    {
+      "id": "eng.exh",
+      "kind": "assembly",
+      "label": "Exhaust manifolds",
+      "parent": null
+    },
+    {
+      "id": "eng.exh.manifold_lh",
+      "kind": "part",
+      "label": "Left exhaust manifold",
+      "parent": "eng.exh",
+      "mesh": "eng_exh_manifold_lh",
+      "tris": 3888
+    },
+    {
+      "id": "eng.exh.manifold_lh.bolt.01",
+      "kind": "fastener",
+      "label": "Left exhaust manifold bolt 1",
+      "parent": "eng.exh.manifold_lh",
+      "group": "eng.exh.manifold_lh.bolt",
+      "seq": 1,
+      "mesh": "ind_bolt_0.375x1.25_steel_machined",
+      "tris": 48
+    },
+    {
+      "id": "eng.exh.manifold_lh.bolt.02",
+      "kind": "fastener",
+      "label": "Left exhaust manifold bolt 2",
+      "parent": "eng.exh.manifold_lh",
+      "group": "eng.exh.manifold_lh.bolt",
+      "seq": 2,
+      "mesh": "ind_bolt_0.375x1.25_steel_machined",
+      "tris": 48
+    },
+    {
+      "id": "eng.exh.manifold_lh.bolt.03",
+      "kind": "fastener",
+      "label": "Left exhaust manifold bolt 3",
+      "parent": "eng.exh.manifold_lh",
+      "group": "eng.exh.manifold_lh.bolt",
+      "seq": 3,
+      "mesh": "ind_bolt_0.375x1.25_steel_machined",
+      "tris": 48
+    },
+    {
+      "id": "eng.exh.manifold_lh.bolt.04",
+      "kind": "fastener",
+      "label": "Left exhaust manifold bolt 4",
+      "parent": "eng.exh.manifold_lh",
+      "group": "eng.exh.manifold_lh.bolt",
+      "seq": 4,
+      "mesh": "ind_bolt_0.375x1.25_steel_machined",
+      "tris": 48
+    },
+    {
+      "id": "eng.exh.manifold_lh.bolt.05",
+      "kind": "fastener",
+      "label": "Left exhaust manifold bolt 5",
+      "parent": "eng.exh.manifold_lh",
+      "group": "eng.exh.manifold_lh.bolt",
+      "seq": 5,
+      "mesh": "ind_bolt_0.375x1.25_steel_machined",
+      "tris": 48
+    },
+    {
+      "id": "eng.exh.manifold_lh.bolt.06",
+      "kind": "fastener",
+      "label": "Left exhaust manifold bolt 6",
+      "parent": "eng.exh.manifold_lh",
+      "group": "eng.exh.manifold_lh.bolt",
+      "seq": 6,
+      "mesh": "ind_bolt_0.375x1.25_steel_machined",
+      "tris": 48
+    },
+    {
+      "id": "eng.exh.manifold_lh.bolt.07",
+      "kind": "fastener",
+      "label": "Left exhaust manifold bolt 7",
+      "parent": "eng.exh.manifold_lh",
+      "group": "eng.exh.manifold_lh.bolt",
+      "seq": 7,
+      "mesh": "ind_bolt_0.375x1.25_steel_machined",
+      "tris": 48
+    },
+    {
+      "id": "eng.exh.manifold_lh.bolt.08",
+      "kind": "fastener",
+      "label": "Left exhaust manifold bolt 8",
+      "parent": "eng.exh.manifold_lh",
+      "group": "eng.exh.manifold_lh.bolt",
+      "seq": 8,
+      "mesh": "ind_bolt_0.375x1.25_steel_machined",
+      "tris": 48
+    },
+    {
+      "id": "eng.exh.manifold_rh",
+      "kind": "part",
+      "label": "Right exhaust manifold",
+      "parent": "eng.exh",
+      "mesh": "eng_exh_manifold_rh",
+      "tris": 4134
+    },
+    {
+      "id": "eng.exh.manifold_rh.bolt.01",
+      "kind": "fastener",
+      "label": "Right exhaust manifold bolt 1",
+      "parent": "eng.exh.manifold_rh",
+      "group": "eng.exh.manifold_rh.bolt",
+      "seq": 1,
+      "mesh": "ind_bolt_0.375x1.25_steel_machined",
+      "tris": 48
+    },
+    {
+      "id": "eng.exh.manifold_rh.bolt.02",
+      "kind": "fastener",
+      "label": "Right exhaust manifold bolt 2",
+      "parent": "eng.exh.manifold_rh",
+      "group": "eng.exh.manifold_rh.bolt",
+      "seq": 2,
+      "mesh": "ind_bolt_0.375x1.25_steel_machined",
+      "tris": 48
+    },
+    {
+      "id": "eng.exh.manifold_rh.bolt.03",
+      "kind": "fastener",
+      "label": "Right exhaust manifold bolt 3",
+      "parent": "eng.exh.manifold_rh",
+      "group": "eng.exh.manifold_rh.bolt",
+      "seq": 3,
+      "mesh": "ind_bolt_0.375x1.25_steel_machined",
+      "tris": 48
+    },
+    {
+      "id": "eng.exh.manifold_rh.bolt.04",
+      "kind": "fastener",
+      "label": "Right exhaust manifold bolt 4",
+      "parent": "eng.exh.manifold_rh",
+      "group": "eng.exh.manifold_rh.bolt",
+      "seq": 4,
+      "mesh": "ind_bolt_0.375x1.25_steel_machined_stud",
+      "tris": 76
+    },
+    {
+      "id": "eng.exh.manifold_rh.bolt.05",
+      "kind": "fastener",
+      "label": "Right exhaust manifold bolt 5",
+      "parent": "eng.exh.manifold_rh",
+      "group": "eng.exh.manifold_rh.bolt",
+      "seq": 5,
+      "mesh": "ind_bolt_0.375x1.25_steel_machined_stud",
+      "tris": 76
+    },
+    {
+      "id": "eng.exh.manifold_rh.bolt.06",
+      "kind": "fastener",
+      "label": "Right exhaust manifold bolt 6",
+      "parent": "eng.exh.manifold_rh",
+      "group": "eng.exh.manifold_rh.bolt",
+      "seq": 6,
+      "mesh": "ind_bolt_0.375x1.25_steel_machined",
+      "tris": 48
+    },
+    {
+      "id": "eng.exh.manifold_rh.bolt.07",
+      "kind": "fastener",
+      "label": "Right exhaust manifold bolt 7",
+      "parent": "eng.exh.manifold_rh",
+      "group": "eng.exh.manifold_rh.bolt",
+      "seq": 7,
+      "mesh": "ind_bolt_0.375x1.25_steel_machined",
+      "tris": 48
+    },
+    {
+      "id": "eng.exh.manifold_rh.bolt.08",
+      "kind": "fastener",
+      "label": "Right exhaust manifold bolt 8",
+      "parent": "eng.exh.manifold_rh",
+      "group": "eng.exh.manifold_rh.bolt",
+      "seq": 8,
+      "mesh": "ind_bolt_0.375x1.25_steel_machined",
+      "tris": 48
+    },
+    {
+      "id": "eng.exh.pipe_stud_1",
+      "kind": "part",
+      "label": "Exhaust pipe stud, right front",
+      "parent": "eng.exh",
+      "threaded": true,
+      "mesh": "exhaust_pipe_stud",
+      "tris": 68
+    },
+    {
+      "id": "eng.exh.pipe_stud_2",
+      "kind": "part",
+      "label": "Exhaust pipe stud, right rear",
+      "parent": "eng.exh",
+      "threaded": true,
+      "mesh": "exhaust_pipe_stud",
+      "tris": 68
+    },
+    {
+      "id": "eng.exh.pipe_stud_3",
+      "kind": "part",
+      "label": "Exhaust pipe stud, left front",
+      "parent": "eng.exh",
+      "threaded": true,
+      "mesh": "exhaust_pipe_stud",
+      "tris": 68
+    },
+    {
+      "id": "eng.exh.pipe_stud_4",
+      "kind": "part",
+      "label": "Exhaust pipe stud, left rear",
+      "parent": "eng.exh",
+      "threaded": true,
+      "mesh": "exhaust_pipe_stud",
+      "tris": 68
+    },
+    {
+      "id": "eng.exh.shroud",
+      "kind": "part",
+      "label": "Hot-air shroud, right manifold",
+      "parent": "eng.exh",
+      "mesh": "eng_exh_shroud",
+      "tris": 720
+    },
+    {
+      "id": "eng.exh.shroud.nut.01",
+      "kind": "fastener",
+      "label": "Hot-air shroud nut 1",
+      "parent": "eng.exh.shroud",
+      "group": "eng.exh.shroud.nut",
+      "seq": 1,
+      "mesh": "ind_nut_0.25_zinc_plated",
+      "tris": 56
+    },
+    {
+      "id": "eng.exh.shroud.nut.02",
+      "kind": "fastener",
+      "label": "Hot-air shroud nut 2",
+      "parent": "eng.exh.shroud",
+      "group": "eng.exh.shroud.nut",
+      "seq": 2,
+      "mesh": "ind_nut_0.25_zinc_plated",
+      "tris": 56
+    },
+    {
+      "id": "eng.fuel_pump",
+      "kind": "assembly",
+      "label": "Fuel pump",
+      "parent": null
+    },
+    {
+      "id": "eng.fuel_pump.arm",
+      "kind": "part",
+      "label": "Fuel pump arm",
+      "parent": "eng.fuel_pump",
+      "mesh": "eng_fuel_pump_arm",
+      "tris": 160
+    },
+    {
+      "id": "eng.fuel_pump.filter_hose",
+      "kind": "hose",
+      "label": "Fuel hose, line to filter",
+      "parent": "eng.fuel_pump",
+      "mesh": "eng_fuel_pump_filter_hose",
+      "tris": 332
+    },
+    {
+      "id": "eng.fuel_pump.gasket",
+      "kind": "gasket",
+      "label": "Fuel pump gasket",
+      "parent": "eng.fuel_pump",
+      "mesh": "eng_fuel_pump_gasket",
+      "tris": 136
+    },
+    {
+      "id": "eng.fuel_pump.line",
+      "kind": "part",
+      "label": "Fuel line, pump to carburetor",
+      "parent": "eng.fuel_pump",
+      "mesh": "eng_fuel_pump_line",
+      "tris": 588
+    },
+    {
+      "id": "eng.fuel_pump.line.nut.01",
+      "kind": "fastener",
+      "label": "Fuel line nut 1",
+      "parent": "eng.fuel_pump.line",
+      "group": "eng.fuel_pump.line.nut",
+      "seq": 1,
+      "mesh": "hex_nut_5-16_af0.560_brass",
+      "tris": 68
+    },
+    {
+      "id": "eng.fuel_pump.pump",
+      "kind": "unit",
+      "label": "Fuel pump",
+      "parent": "eng.fuel_pump",
+      "mesh": "eng_fuel_pump_pump",
+      "tris": 1844
+    },
+    {
+      "id": "eng.fuel_pump.pump.bolt.01",
+      "kind": "fastener",
+      "label": "Fuel pump bolt 1",
+      "parent": "eng.fuel_pump.pump",
+      "group": "eng.fuel_pump.pump.bolt",
+      "seq": 1,
+      "mesh": "bolt_lock_3-8x1.5_af0.562_steel_black_oxide",
+      "tris": 432
+    },
+    {
+      "id": "eng.fuel_pump.pump.bolt.02",
+      "kind": "fastener",
+      "label": "Fuel pump bolt 2",
+      "parent": "eng.fuel_pump.pump",
+      "group": "eng.fuel_pump.pump.bolt",
+      "seq": 2,
+      "mesh": "bolt_lock_3-8x1.5_af0.562_steel_black_oxide",
+      "tris": 432
+    },
+    {
+      "id": "eng.ign",
+      "kind": "assembly",
+      "label": "Distributor, coil, leads and plugs",
+      "parent": null
+    },
+    {
+      "id": "eng.ign.advance_rod",
+      "kind": "part",
+      "label": "Vacuum advance rod",
+      "parent": "eng.ign",
+      "mesh": "eng_ign_advance_rod",
+      "tris": 380
+    },
+    {
+      "id": "eng.ign.breaker_arm",
+      "kind": "part",
+      "label": "Breaker arm and spring",
+      "parent": "eng.ign",
+      "mesh": "eng_ign_breaker_arm",
+      "tris": 336
+    },
+    {
+      "id": "eng.ign.breaker_plate",
+      "kind": "part",
+      "label": "Advance plate",
+      "parent": "eng.ign",
+      "mesh": "eng_ign_breaker_plate",
+      "tris": 316
+    },
+    {
+      "id": "eng.ign.cam",
+      "kind": "part",
+      "label": "Breaker cam and weight plate",
+      "parent": "eng.ign",
+      "mesh": "eng_ign_cam",
+      "tris": 224
+    },
+    {
+      "id": "eng.ign.cap",
+      "kind": "part",
+      "label": "Distributor cap",
+      "parent": "eng.ign",
+      "mesh": "eng_ign_cap",
+      "tris": 2956
+    },
+    {
+      "id": "eng.ign.coil",
+      "kind": "unit",
+      "label": "Ignition coil",
+      "parent": "eng.ign",
+      "mesh": "eng_ign_coil",
+      "tris": 688
+    },
+    {
+      "id": "eng.ign.coil.screw.01",
+      "kind": "fastener",
+      "label": "Coil strap screw and nut 1",
+      "parent": "eng.ign.coil",
+      "group": "eng.ign.coil.screw",
+      "seq": 1,
+      "mesh": "ind_bolt_0.19x0.6_zinc_plated",
+      "tris": 48
+    },
+    {
+      "id": "eng.ign.coil_bracket",
+      "kind": "part",
+      "label": "Coil bracket and strap",
+      "parent": "eng.ign",
+      "mesh": "eng_ign_coil_bracket",
+      "tris": 404
+    },
+    {
+      "id": "eng.ign.coil_bracket.bolt.01",
+      "kind": "fastener",
+      "label": "Coil bracket bolt 1",
+      "parent": "eng.ign.coil_bracket",
+      "group": "eng.ign.coil_bracket.bolt",
+      "seq": 1,
+      "mesh": "ind_bolt_0.3125x0.75_steel_machined",
+      "tris": 92
+    },
+    {
+      "id": "eng.ign.coil_wire",
+      "kind": "wire",
+      "label": "Coil high-tension lead",
+      "parent": "eng.ign",
+      "mesh": "eng_ign_coil_wire",
+      "tris": 488
+    },
+    {
+      "id": "eng.ign.condenser",
+      "kind": "part",
+      "label": "Condenser",
+      "parent": "eng.ign",
+      "mesh": "eng_ign_condenser",
+      "tris": 252
+    },
+    {
+      "id": "eng.ign.condenser.screw.01",
+      "kind": "fastener",
+      "label": "Condenser screw 1",
+      "parent": "eng.ign.condenser",
+      "group": "eng.ign.condenser.screw",
+      "seq": 1,
+      "mesh": "ind_screw_0.138x0.25_zinc_plated",
+      "tris": 136
+    },
+    {
+      "id": "eng.ign.dist_clamp",
+      "kind": "part",
+      "label": "Distributor hold-down clamp",
+      "parent": "eng.ign",
+      "mesh": "eng_ign_dist_clamp",
+      "tris": 278
+    },
+    {
+      "id": "eng.ign.dist_clamp.bolt.01",
+      "kind": "fastener",
+      "label": "Distributor hold-down bolt 1",
+      "parent": "eng.ign.dist_clamp",
+      "group": "eng.ign.dist_clamp.bolt",
+      "seq": 1,
+      "mesh": "ind_bolt_0.3125x1_steel_machined",
+      "tris": 92
+    },
+    {
+      "id": "eng.ign.dist_o_ring",
+      "kind": "gasket",
+      "label": "Distributor oil seal ring",
+      "parent": "eng.ign",
+      "mesh": "eng_ign_dist_o_ring",
+      "tris": 288
+    },
+    {
+      "id": "eng.ign.distributor",
+      "kind": "part",
+      "label": "Distributor housing",
+      "parent": "eng.ign",
+      "mesh": "eng_ign_distributor",
+      "tris": 2444
+    },
+    {
+      "id": "eng.ign.plug_1",
+      "kind": "part",
+      "label": "No. 1 spark plug",
+      "parent": "eng.ign",
+      "threaded": true,
+      "mesh": "spark_plug",
+      "tris": 544
+    },
+    {
+      "id": "eng.ign.plug_2",
+      "kind": "part",
+      "label": "No. 2 spark plug",
+      "parent": "eng.ign",
+      "threaded": true,
+      "mesh": "spark_plug",
+      "tris": 544
+    },
+    {
+      "id": "eng.ign.plug_3",
+      "kind": "part",
+      "label": "No. 3 spark plug",
+      "parent": "eng.ign",
+      "threaded": true,
+      "mesh": "spark_plug",
+      "tris": 544
+    },
+    {
+      "id": "eng.ign.plug_4",
+      "kind": "part",
+      "label": "No. 4 spark plug",
+      "parent": "eng.ign",
+      "threaded": true,
+      "mesh": "spark_plug",
+      "tris": 544
+    },
+    {
+      "id": "eng.ign.plug_5",
+      "kind": "part",
+      "label": "No. 5 spark plug",
+      "parent": "eng.ign",
+      "threaded": true,
+      "mesh": "spark_plug",
+      "tris": 544
+    },
+    {
+      "id": "eng.ign.plug_6",
+      "kind": "part",
+      "label": "No. 6 spark plug",
+      "parent": "eng.ign",
+      "threaded": true,
+      "mesh": "spark_plug",
+      "tris": 544
+    },
+    {
+      "id": "eng.ign.plug_7",
+      "kind": "part",
+      "label": "No. 7 spark plug",
+      "parent": "eng.ign",
+      "threaded": true,
+      "mesh": "spark_plug",
+      "tris": 544
+    },
+    {
+      "id": "eng.ign.plug_8",
+      "kind": "part",
+      "label": "No. 8 spark plug",
+      "parent": "eng.ign",
+      "threaded": true,
+      "mesh": "spark_plug",
+      "tris": 544
+    },
+    {
+      "id": "eng.ign.plug_wire_1",
+      "kind": "wire",
+      "label": "No. 1 spark plug lead",
+      "parent": "eng.ign",
+      "mesh": "eng_ign_plug_wire_1",
+      "tris": 912
+    },
+    {
+      "id": "eng.ign.plug_wire_2",
+      "kind": "wire",
+      "label": "No. 2 spark plug lead",
+      "parent": "eng.ign",
+      "mesh": "eng_ign_plug_wire_2",
+      "tris": 982
+    },
+    {
+      "id": "eng.ign.plug_wire_3",
+      "kind": "wire",
+      "label": "No. 3 spark plug lead",
+      "parent": "eng.ign",
+      "mesh": "eng_ign_plug_wire_3",
+      "tris": 912
+    },
+    {
+      "id": "eng.ign.plug_wire_4",
+      "kind": "wire",
+      "label": "No. 4 spark plug lead",
+      "parent": "eng.ign",
+      "mesh": "eng_ign_plug_wire_4",
+      "tris": 982
+    },
+    {
+      "id": "eng.ign.plug_wire_5",
+      "kind": "wire",
+      "label": "No. 5 spark plug lead",
+      "parent": "eng.ign",
+      "mesh": "eng_ign_plug_wire_5",
+      "tris": 912
+    },
+    {
+      "id": "eng.ign.plug_wire_6",
+      "kind": "wire",
+      "label": "No. 6 spark plug lead",
+      "parent": "eng.ign",
+      "mesh": "eng_ign_plug_wire_6",
+      "tris": 982
+    },
+    {
+      "id": "eng.ign.plug_wire_7",
+      "kind": "wire",
+      "label": "No. 7 spark plug lead",
+      "parent": "eng.ign",
+      "mesh": "eng_ign_plug_wire_7",
+      "tris": 982
+    },
+    {
+      "id": "eng.ign.plug_wire_8",
+      "kind": "wire",
+      "label": "No. 8 spark plug lead",
+      "parent": "eng.ign",
+      "mesh": "eng_ign_plug_wire_8",
+      "tris": 912
+    },
+    {
+      "id": "eng.ign.points",
+      "kind": "part",
+      "label": "Breaker point set, fixed half",
+      "parent": "eng.ign",
+      "mesh": "eng_ign_points",
+      "tris": 160
+    },
+    {
+      "id": "eng.ign.points.screw.01",
+      "kind": "fastener",
+      "label": "Point set screw 1",
+      "parent": "eng.ign.points",
+      "group": "eng.ign.points.screw",
+      "seq": 1,
+      "mesh": "ind_screw_0.138x0.25_zinc_plated",
+      "tris": 136
+    },
+    {
+      "id": "eng.ign.points.screw.02",
+      "kind": "fastener",
+      "label": "Point set screw 2",
+      "parent": "eng.ign.points",
+      "group": "eng.ign.points.screw",
+      "seq": 2,
+      "mesh": "ind_screw_0.138x0.25_zinc_plated",
+      "tris": 136
+    },
+    {
+      "id": "eng.ign.rotor",
+      "kind": "part",
+      "label": "Rotor",
+      "parent": "eng.ign",
+      "mesh": "eng_ign_rotor",
+      "tris": 336
+    },
+    {
+      "id": "eng.ign.shaft",
+      "kind": "part",
+      "label": "Distributor shaft and drive gear",
+      "parent": "eng.ign",
+      "mesh": "eng_ign_shaft",
+      "tris": 592
+    },
+    {
+      "id": "eng.ign.sub_plate",
+      "kind": "part",
+      "label": "Fixed plate",
+      "parent": "eng.ign",
+      "mesh": "eng_ign_sub_plate",
+      "tris": 360
+    },
+    {
+      "id": "eng.ign.sub_plate.screw.01",
+      "kind": "fastener",
+      "label": "Fixed plate screw 1",
+      "parent": "eng.ign.sub_plate",
+      "group": "eng.ign.sub_plate.screw",
+      "seq": 1,
+      "mesh": "ind_screw_0.138x0.25_zinc_plated",
+      "tris": 136
+    },
+    {
+      "id": "eng.ign.sub_plate.screw.02",
+      "kind": "fastener",
+      "label": "Fixed plate screw 2",
+      "parent": "eng.ign.sub_plate",
+      "group": "eng.ign.sub_plate.screw",
+      "seq": 2,
+      "mesh": "ind_screw_0.138x0.25_zinc_plated",
+      "tris": 136
+    },
+    {
+      "id": "eng.ign.vacuum_advance",
+      "kind": "part",
+      "label": "Vacuum advance diaphragm",
+      "parent": "eng.ign",
+      "mesh": "eng_ign_vacuum_advance",
+      "tris": 524
+    },
+    {
+      "id": "eng.ign.vacuum_advance.screw.01",
+      "kind": "fastener",
+      "label": "Vacuum advance screw 1",
+      "parent": "eng.ign.vacuum_advance",
+      "group": "eng.ign.vacuum_advance.screw",
+      "seq": 1,
+      "mesh": "ind_screw_0.138x0.25_zinc_plated",
+      "tris": 136
+    },
+    {
+      "id": "eng.ign.vacuum_advance.screw.02",
+      "kind": "fastener",
+      "label": "Vacuum advance screw 2",
+      "parent": "eng.ign.vacuum_advance",
+      "group": "eng.ign.vacuum_advance.screw",
+      "seq": 2,
+      "mesh": "ind_screw_0.138x0.25_zinc_plated",
+      "tris": 136
+    },
+    {
+      "id": "eng.ign.vacuum_hose",
+      "kind": "hose",
+      "label": "Distributor vacuum hose",
+      "parent": "eng.ign",
+      "mesh": "eng_ign_vacuum_hose",
+      "tris": 436
+    },
+    {
+      "id": "eng.ign.weight_1",
+      "kind": "part",
+      "label": "Centrifugal weight 1 and spring",
+      "parent": "eng.ign",
+      "mesh": "eng_ign_weight_1",
+      "tris": 140
+    },
+    {
+      "id": "eng.ign.weight_2",
+      "kind": "part",
+      "label": "Centrifugal weight 2 and spring",
+      "parent": "eng.ign",
+      "mesh": "eng_ign_weight_2",
+      "tris": 140
+    },
+    {
+      "id": "eng.ign.wire_bracket_lh",
+      "kind": "part",
+      "label": "Left lead bracket and separator",
+      "parent": "eng.ign",
+      "mesh": "eng_ign_wire_bracket_lh",
+      "tris": 148
+    },
+    {
+      "id": "eng.ign.wire_bracket_rh",
+      "kind": "part",
+      "label": "Right lead bracket and separator",
+      "parent": "eng.ign",
+      "mesh": "eng_ign_wire_bracket_rh",
+      "tris": 148
+    },
+    {
+      "id": "eng.intake",
+      "kind": "assembly",
+      "label": "Intake manifold",
+      "parent": null
+    },
+    {
+      "id": "eng.intake.carb_gasket",
+      "kind": "gasket",
+      "label": "Carburetor gasket, upper",
+      "parent": "eng.intake",
+      "mesh": "eng_intake_carb_gasket",
+      "tris": 954
+    },
+    {
+      "id": "eng.intake.carb_stud_1",
+      "kind": "part",
+      "label": "Carburetor stud left front",
+      "parent": "eng.intake",
+      "threaded": true,
+      "mesh": "carb_stud",
+      "tris": 68
+    },
+    {
+      "id": "eng.intake.carb_stud_2",
+      "kind": "part",
+      "label": "Carburetor stud right front",
+      "parent": "eng.intake",
+      "threaded": true,
+      "mesh": "carb_stud",
+      "tris": 68
+    },
+    {
+      "id": "eng.intake.carb_stud_3",
+      "kind": "part",
+      "label": "Carburetor stud left rear",
+      "parent": "eng.intake",
+      "threaded": true,
+      "mesh": "carb_stud",
+      "tris": 68
+    },
+    {
+      "id": "eng.intake.carb_stud_4",
+      "kind": "part",
+      "label": "Carburetor stud right rear",
+      "parent": "eng.intake",
+      "threaded": true,
+      "mesh": "carb_stud",
+      "tris": 68
+    },
+    {
+      "id": "eng.intake.gasket_lh",
+      "kind": "gasket",
+      "label": "Left intake manifold gasket",
+      "parent": "eng.intake",
+      "mesh": "eng_intake_gasket_lh",
+      "tris": 1942
+    },
+    {
+      "id": "eng.intake.gasket_rh",
+      "kind": "gasket",
+      "label": "Right intake manifold gasket",
+      "parent": "eng.intake",
+      "mesh": "eng_intake_gasket_rh",
+      "tris": 1944
+    },
+    {
+      "id": "eng.intake.manifold",
+      "kind": "part",
+      "label": "Intake manifold",
+      "parent": "eng.intake",
+      "mesh": "eng_intake_manifold",
+      "tris": 15814
+    },
+    {
+      "id": "eng.intake.manifold.bolt.01",
+      "kind": "fastener",
+      "label": "Intake manifold bolt 1",
+      "parent": "eng.intake.manifold",
+      "group": "eng.intake.manifold.bolt",
+      "seq": 1,
+      "mesh": "ind_bolt_0.3125x1.5_steel_black_oxide",
+      "tris": 92
+    },
+    {
+      "id": "eng.intake.manifold.bolt.02",
+      "kind": "fastener",
+      "label": "Intake manifold bolt 2",
+      "parent": "eng.intake.manifold",
+      "group": "eng.intake.manifold.bolt",
+      "seq": 2,
+      "mesh": "ind_bolt_0.3125x1.5_steel_black_oxide",
+      "tris": 92
+    },
+    {
+      "id": "eng.intake.manifold.bolt.03",
+      "kind": "fastener",
+      "label": "Intake manifold bolt 3",
+      "parent": "eng.intake.manifold",
+      "group": "eng.intake.manifold.bolt",
+      "seq": 3,
+      "mesh": "ind_bolt_0.3125x1.5_steel_black_oxide",
+      "tris": 92
+    },
+    {
+      "id": "eng.intake.manifold.bolt.04",
+      "kind": "fastener",
+      "label": "Intake manifold bolt 4",
+      "parent": "eng.intake.manifold",
+      "group": "eng.intake.manifold.bolt",
+      "seq": 4,
+      "mesh": "ind_bolt_0.3125x1.5_steel_black_oxide",
+      "tris": 92
+    },
+    {
+      "id": "eng.intake.manifold.bolt.05",
+      "kind": "fastener",
+      "label": "Intake manifold bolt 5",
+      "parent": "eng.intake.manifold",
+      "group": "eng.intake.manifold.bolt",
+      "seq": 5,
+      "mesh": "ind_bolt_0.3125x1.5_steel_black_oxide",
+      "tris": 92
+    },
+    {
+      "id": "eng.intake.manifold.bolt.06",
+      "kind": "fastener",
+      "label": "Intake manifold bolt 6",
+      "parent": "eng.intake.manifold",
+      "group": "eng.intake.manifold.bolt",
+      "seq": 6,
+      "mesh": "ind_bolt_0.3125x1.5_steel_black_oxide",
+      "tris": 92
+    },
+    {
+      "id": "eng.intake.manifold.bolt.07",
+      "kind": "fastener",
+      "label": "Intake manifold bolt 7",
+      "parent": "eng.intake.manifold",
+      "group": "eng.intake.manifold.bolt",
+      "seq": 7,
+      "mesh": "ind_bolt_0.3125x1.5_steel_black_oxide",
+      "tris": 92
+    },
+    {
+      "id": "eng.intake.manifold.bolt.08",
+      "kind": "fastener",
+      "label": "Intake manifold bolt 8",
+      "parent": "eng.intake.manifold",
+      "group": "eng.intake.manifold.bolt",
+      "seq": 8,
+      "mesh": "ind_bolt_0.3125x1.5_steel_black_oxide",
+      "tris": 92
+    },
+    {
+      "id": "eng.intake.manifold.bolt.09",
+      "kind": "fastener",
+      "label": "Intake manifold bolt 9",
+      "parent": "eng.intake.manifold",
+      "group": "eng.intake.manifold.bolt",
+      "seq": 9,
+      "mesh": "ind_bolt_0.3125x1.5_steel_black_oxide",
+      "tris": 92
+    },
+    {
+      "id": "eng.intake.manifold.bolt.10",
+      "kind": "fastener",
+      "label": "Intake manifold bolt 10",
+      "parent": "eng.intake.manifold",
+      "group": "eng.intake.manifold.bolt",
+      "seq": 10,
+      "mesh": "ind_bolt_0.3125x1.5_steel_black_oxide",
+      "tris": 92
+    },
+    {
+      "id": "eng.intake.manifold.bolt.11",
+      "kind": "fastener",
+      "label": "Intake manifold bolt 11",
+      "parent": "eng.intake.manifold",
+      "group": "eng.intake.manifold.bolt",
+      "seq": 11,
+      "mesh": "ind_bolt_0.3125x1.5_steel_black_oxide",
+      "tris": 92
+    },
+    {
+      "id": "eng.intake.manifold.bolt.12",
+      "kind": "fastener",
+      "label": "Intake manifold bolt 12",
+      "parent": "eng.intake.manifold",
+      "group": "eng.intake.manifold.bolt",
+      "seq": 12,
+      "mesh": "ind_bolt_0.3125x1.5_steel_black_oxide",
+      "tris": 92
+    },
+    {
+      "id": "eng.intake.manifold.bolt.13",
+      "kind": "fastener",
+      "label": "Intake manifold bolt 13",
+      "parent": "eng.intake.manifold",
+      "group": "eng.intake.manifold.bolt",
+      "seq": 13,
+      "mesh": "ind_bolt_0.3125x1.5_steel_black_oxide",
+      "tris": 92
+    },
+    {
+      "id": "eng.intake.manifold.bolt.14",
+      "kind": "fastener",
+      "label": "Intake manifold bolt 14",
+      "parent": "eng.intake.manifold",
+      "group": "eng.intake.manifold.bolt",
+      "seq": 14,
+      "mesh": "ind_bolt_0.3125x1.5_steel_black_oxide",
+      "tris": 92
+    },
+    {
+      "id": "eng.intake.manifold.bolt.15",
+      "kind": "fastener",
+      "label": "Intake manifold bolt 15",
+      "parent": "eng.intake.manifold",
+      "group": "eng.intake.manifold.bolt",
+      "seq": 15,
+      "mesh": "ind_bolt_0.3125x1.5_steel_black_oxide",
+      "tris": 92
+    },
+    {
+      "id": "eng.intake.manifold.bolt.16",
+      "kind": "fastener",
+      "label": "Intake manifold bolt 16",
+      "parent": "eng.intake.manifold",
+      "group": "eng.intake.manifold.bolt",
+      "seq": 16,
+      "mesh": "ind_bolt_0.3125x1.5_steel_black_oxide",
+      "tris": 92
+    },
+    {
+      "id": "eng.intake.seal_front",
+      "kind": "gasket",
+      "label": "Intake manifold front seal",
+      "parent": "eng.intake",
+      "mesh": "eng_intake_seal_front",
+      "tris": 24
+    },
+    {
+      "id": "eng.intake.seal_rear",
+      "kind": "gasket",
+      "label": "Intake manifold rear seal",
+      "parent": "eng.intake",
+      "mesh": "eng_intake_seal_rear",
+      "tris": 12
+    },
+    {
+      "id": "eng.intake.spacer",
+      "kind": "part",
+      "label": "Carburetor spacer, 1 in, with the PCV nipple",
+      "parent": "eng.intake",
+      "mesh": "eng_intake_spacer",
+      "tris": 1138
+    },
+    {
+      "id": "eng.intake.spacer_gasket",
+      "kind": "gasket",
+      "label": "Spacer gasket, lower",
+      "parent": "eng.intake",
+      "mesh": "eng_intake_spacer_gasket",
+      "tris": 954
+    },
+    {
+      "id": "eng.intake.temp_sender",
+      "kind": "part",
+      "label": "Coolant temperature sender",
+      "parent": "eng.intake",
+      "threaded": true,
+      "mesh": "eng_intake_temp_sender",
+      "tris": 268
+    },
+    {
+      "id": "eng.intake.vacuum_fitting",
+      "kind": "part",
+      "label": "Manifold vacuum fitting, four outlets",
+      "parent": "eng.intake",
+      "threaded": true,
+      "mesh": "eng_intake_vacuum_fitting",
+      "tris": 484
+    },
+    {
+      "id": "eng.vac",
+      "kind": "assembly",
+      "label": "Vacuum and crankcase hoses",
+      "parent": null
+    },
+    {
+      "id": "eng.vac.air_cleaner_hose",
+      "kind": "hose",
+      "label": "Vacuum hose, manifold to air cleaner",
+      "parent": "eng.vac",
+      "mesh": "eng_vac_air_cleaner_hose",
+      "tris": 836
+    },
+    {
+      "id": "eng.vac.breather_hose",
+      "kind": "hose",
+      "label": "Breather hose, air cleaner to oil filler cap",
+      "parent": "eng.vac",
+      "mesh": "eng_vac_breather_hose",
+      "tris": 588
+    },
+    {
+      "id": "eng.vac.carb_port_hose",
+      "kind": "hose",
+      "label": "Vacuum hose, carburetor to control valve",
+      "parent": "eng.vac",
+      "mesh": "eng_vac_carb_port_hose",
+      "tris": 436
+    },
+    {
+      "id": "eng.vac.choke_air_tube",
+      "kind": "hose",
+      "label": "Choke clean-air tube",
+      "parent": "eng.vac",
+      "mesh": "eng_vac_choke_air_tube",
+      "tris": 776
+    },
+    {
+      "id": "eng.vac.choke_heat_tube",
+      "kind": "hose",
+      "label": "Choke heat tube, insulated",
+      "parent": "eng.vac",
+      "mesh": "eng_vac_choke_heat_tube",
+      "tris": 736
+    },
+    {
+      "id": "eng.vac.choke_heat_tube.nut.01",
+      "kind": "fastener",
+      "label": "Choke heat tube nut 1",
+      "parent": "eng.vac.choke_heat_tube",
+      "group": "eng.vac.choke_heat_tube.nut",
+      "seq": 1,
+      "mesh": "ind_nut_0.25_brass",
+      "tris": 56
+    },
+    {
+      "id": "eng.vac.control_valve",
+      "kind": "part",
+      "label": "Distributor vacuum control valve",
+      "parent": "eng.vac",
+      "threaded": true,
+      "mesh": "eng_vac_control_valve",
+      "tris": 404
+    },
+    {
+      "id": "eng.vac.manifold_hose",
+      "kind": "hose",
+      "label": "Vacuum hose, manifold to control valve",
+      "parent": "eng.vac",
+      "mesh": "eng_vac_manifold_hose",
+      "tris": 736
+    },
+    {
+      "id": "eng.vac.pcv_hose",
+      "kind": "hose",
+      "label": "PCV hose",
+      "parent": "eng.vac",
+      "mesh": "eng_vac_pcv_hose",
+      "tris": 536
+    }
+  ]
+}

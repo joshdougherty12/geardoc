@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">GearDoc</string>
+    <string name="title_activity_main">GearDoc</string>
+    <string name="package_name">com.geardoc.simulator</string>
+    <string name="custom_url_scheme">com.geardoc.simulator</string>
+</resources>

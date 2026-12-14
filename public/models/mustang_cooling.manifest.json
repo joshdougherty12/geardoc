@@ -1,0 +1,870 @@
+{
+  "asset": "mustang_cooling",
+  "blender": "4.2.23 LTS",
+  "units": "metres",
+  "axes": "glTF: +Y up, +Z vehicle front, +X vehicle left (driver side)",
+  "totals": {
+    "nodes": 96,
+    "meshNodes": 93,
+    "uniqueMeshes": 59,
+    "trianglesDrawn": 62412,
+    "materials": 11
+  },
+  "nodes": [
+    {
+      "id": "ac",
+      "kind": "assembly",
+      "label": "Air conditioning",
+      "parent": null
+    },
+    {
+      "id": "ac.blower_motor",
+      "kind": "unit",
+      "label": "Blower motor",
+      "parent": "ac",
+      "mesh": "ac_blower_motor",
+      "tris": 1284
+    },
+    {
+      "id": "ac.blower_resistor",
+      "kind": "unit",
+      "label": "Blower resistor",
+      "parent": "ac",
+      "mesh": "ac_blower_resistor",
+      "tris": 1662
+    },
+    {
+      "id": "ac.blower_wheel",
+      "kind": "part",
+      "label": "Blower wheel",
+      "parent": "ac",
+      "mesh": "ac_blower_wheel",
+      "tris": 1136
+    },
+    {
+      "id": "ac.case",
+      "kind": "part",
+      "label": "Evaporator and heater case",
+      "parent": "ac",
+      "mesh": "ac_case",
+      "tris": 1878
+    },
+    {
+      "id": "ac.case.nut.01",
+      "kind": "fastener",
+      "label": "Evaporator case nut 1",
+      "parent": "ac.case",
+      "group": "ac.case.nut",
+      "seq": 1,
+      "mesh": "nut_washer_1-4_af0.438_steel_black_oxide",
+      "tris": 366
+    },
+    {
+      "id": "ac.case.nut.02",
+      "kind": "fastener",
+      "label": "Evaporator case nut 2",
+      "parent": "ac.case",
+      "group": "ac.case.nut",
+      "seq": 2,
+      "mesh": "nut_washer_1-4_af0.438_steel_black_oxide",
+      "tris": 366
+    },
+    {
+      "id": "ac.case.nut.03",
+      "kind": "fastener",
+      "label": "Evaporator case nut 3",
+      "parent": "ac.case",
+      "group": "ac.case.nut",
+      "seq": 3,
+      "mesh": "nut_washer_1-4_af0.438_steel_black_oxide",
+      "tris": 366
+    },
+    {
+      "id": "ac.case_lower",
+      "kind": "part",
+      "label": "Evaporator case, lower half",
+      "parent": "ac",
+      "mesh": "ac_case_lower",
+      "tris": 1016
+    },
+    {
+      "id": "ac.case_washer_1",
+      "kind": "part",
+      "label": "Case stud washer 1",
+      "parent": "ac",
+      "mesh": "ac_case_washer_1",
+      "tris": 256
+    },
+    {
+      "id": "ac.case_washer_2",
+      "kind": "part",
+      "label": "Case stud washer 2",
+      "parent": "ac",
+      "mesh": "ac_case_washer_2",
+      "tris": 256
+    },
+    {
+      "id": "ac.condenser",
+      "kind": "unit",
+      "label": "Condenser",
+      "parent": "ac",
+      "mesh": "ac_condenser",
+      "tris": 4260
+    },
+    {
+      "id": "ac.condenser.screw.01",
+      "kind": "fastener",
+      "label": "Condenser screw 1",
+      "parent": "ac.condenser",
+      "group": "ac.condenser.screw",
+      "seq": 1,
+      "mesh": "bolt_flange_1-4x0.5_af0.438_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "ac.condenser.screw.02",
+      "kind": "fastener",
+      "label": "Condenser screw 2",
+      "parent": "ac.condenser",
+      "group": "ac.condenser.screw",
+      "seq": 2,
+      "mesh": "bolt_flange_1-4x0.5_af0.438_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "ac.condenser.screw.03",
+      "kind": "fastener",
+      "label": "Condenser screw 3",
+      "parent": "ac.condenser",
+      "group": "ac.condenser.screw",
+      "seq": 3,
+      "mesh": "bolt_flange_1-4x0.5_af0.438_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "ac.condenser.screw.04",
+      "kind": "fastener",
+      "label": "Condenser screw 4",
+      "parent": "ac.condenser",
+      "group": "ac.condenser.screw",
+      "seq": 4,
+      "mesh": "bolt_flange_1-4x0.5_af0.438_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "ac.condenser_grommet",
+      "kind": "part",
+      "label": "Condenser tube grommet",
+      "parent": "ac",
+      "mesh": "ac_condenser_grommet",
+      "tris": 340
+    },
+    {
+      "id": "ac.condenser_tube",
+      "kind": "hose",
+      "label": "Tube, condenser to receiver-drier",
+      "parent": "ac",
+      "mesh": "ac_condenser_tube",
+      "tris": 536
+    },
+    {
+      "id": "ac.condenser_tube.nut.01",
+      "kind": "fastener",
+      "label": "Condenser tube nut 1",
+      "parent": "ac.condenser_tube",
+      "group": "ac.condenser_tube.nut",
+      "seq": 1,
+      "mesh": "tube_nut_0.5",
+      "tris": 212
+    },
+    {
+      "id": "ac.condenser_tube.nut.02",
+      "kind": "fastener",
+      "label": "Condenser tube nut 2",
+      "parent": "ac.condenser_tube",
+      "group": "ac.condenser_tube.nut",
+      "seq": 2,
+      "mesh": "tube_nut_0.5",
+      "tris": 212
+    },
+    {
+      "id": "ac.discharge_hose",
+      "kind": "hose",
+      "label": "Discharge hose",
+      "parent": "ac",
+      "mesh": "ac_discharge_hose",
+      "tris": 1496
+    },
+    {
+      "id": "ac.discharge_hose.nut.01",
+      "kind": "fastener",
+      "label": "Discharge hose nut 1",
+      "parent": "ac.discharge_hose",
+      "group": "ac.discharge_hose.nut",
+      "seq": 1,
+      "mesh": "tube_nut_0.52",
+      "tris": 212
+    },
+    {
+      "id": "ac.discharge_hose.nut.02",
+      "kind": "fastener",
+      "label": "Discharge hose nut 2",
+      "parent": "ac.discharge_hose",
+      "group": "ac.discharge_hose.nut",
+      "seq": 2,
+      "mesh": "tube_nut_0.52",
+      "tris": 212
+    },
+    {
+      "id": "ac.drain_hose",
+      "kind": "hose",
+      "label": "Evaporator drain hose",
+      "parent": "ac",
+      "mesh": "ac_drain_hose",
+      "tris": 452
+    },
+    {
+      "id": "ac.drier",
+      "kind": "unit",
+      "label": "Receiver-drier",
+      "parent": "ac",
+      "mesh": "ac_drier",
+      "tris": 1156
+    },
+    {
+      "id": "ac.drier.screw.01",
+      "kind": "fastener",
+      "label": "Receiver-drier screw 1",
+      "parent": "ac.drier",
+      "group": "ac.drier.screw",
+      "seq": 1,
+      "mesh": "bolt_flange_1-4x0.5_af0.438_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "ac.drier.screw.02",
+      "kind": "fastener",
+      "label": "Receiver-drier screw 2",
+      "parent": "ac.drier",
+      "group": "ac.drier.screw",
+      "seq": 2,
+      "mesh": "bolt_flange_1-4x0.5_af0.438_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "ac.drier.screw.03",
+      "kind": "fastener",
+      "label": "Receiver-drier screw 3",
+      "parent": "ac.drier",
+      "group": "ac.drier.screw",
+      "seq": 3,
+      "mesh": "bolt_flange_1-4x0.5_af0.438_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "ac.evaporator",
+      "kind": "unit",
+      "label": "Evaporator core",
+      "parent": "ac",
+      "mesh": "ac_evaporator",
+      "tris": 2564
+    },
+    {
+      "id": "ac.expansion_valve",
+      "kind": "unit",
+      "label": "Expansion valve",
+      "parent": "ac",
+      "mesh": "ac_expansion_valve",
+      "tris": 724
+    },
+    {
+      "id": "ac.hose_clamp",
+      "kind": "part",
+      "label": "A/C hose clamp, firewall",
+      "parent": "ac",
+      "mesh": "ac_hose_clamp",
+      "tris": 272
+    },
+    {
+      "id": "ac.hose_clamp.screw.01",
+      "kind": "fastener",
+      "label": "A/C hose clamp screw 1",
+      "parent": "ac.hose_clamp",
+      "group": "ac.hose_clamp.screw",
+      "seq": 1,
+      "mesh": "bolt_flange_1-4x0.5_af0.438_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "ac.hose_seal",
+      "kind": "part",
+      "label": "A/C hose seal, firewall",
+      "parent": "ac",
+      "mesh": "ac_hose_seal",
+      "tris": 220
+    },
+    {
+      "id": "ac.hose_seal_retainer",
+      "kind": "part",
+      "label": "A/C hose seal retainer",
+      "parent": "ac",
+      "mesh": "ac_hose_seal_retainer",
+      "tris": 520
+    },
+    {
+      "id": "ac.hose_seal_retainer.screw.01",
+      "kind": "fastener",
+      "label": "Hose seal retainer screw 1",
+      "parent": "ac.hose_seal_retainer",
+      "group": "ac.hose_seal_retainer.screw",
+      "seq": 1,
+      "mesh": "screw_pan_10x0.5_zinc_plated",
+      "tris": 256
+    },
+    {
+      "id": "ac.hose_seal_retainer.screw.02",
+      "kind": "fastener",
+      "label": "Hose seal retainer screw 2",
+      "parent": "ac.hose_seal_retainer",
+      "group": "ac.hose_seal_retainer.screw",
+      "seq": 2,
+      "mesh": "screw_pan_10x0.5_zinc_plated",
+      "tris": 256
+    },
+    {
+      "id": "ac.hose_seal_retainer.screw.03",
+      "kind": "fastener",
+      "label": "Hose seal retainer screw 3",
+      "parent": "ac.hose_seal_retainer",
+      "group": "ac.hose_seal_retainer.screw",
+      "seq": 3,
+      "mesh": "screw_pan_10x0.5_zinc_plated",
+      "tris": 256
+    },
+    {
+      "id": "ac.hose_seal_retainer.screw.04",
+      "kind": "fastener",
+      "label": "Hose seal retainer screw 4",
+      "parent": "ac.hose_seal_retainer",
+      "group": "ac.hose_seal_retainer.screw",
+      "seq": 4,
+      "mesh": "screw_pan_10x0.5_zinc_plated",
+      "tris": 256
+    },
+    {
+      "id": "ac.hose_seal_retainer.screw.05",
+      "kind": "fastener",
+      "label": "Hose seal retainer screw 5",
+      "parent": "ac.hose_seal_retainer",
+      "group": "ac.hose_seal_retainer.screw",
+      "seq": 5,
+      "mesh": "screw_pan_10x0.5_zinc_plated",
+      "tris": 256
+    },
+    {
+      "id": "ac.hose_seal_retainer.screw.06",
+      "kind": "fastener",
+      "label": "Hose seal retainer screw 6",
+      "parent": "ac.hose_seal_retainer",
+      "group": "ac.hose_seal_retainer.screw",
+      "seq": 6,
+      "mesh": "screw_pan_10x0.5_zinc_plated",
+      "tris": 256
+    },
+    {
+      "id": "ac.hose_strap_1",
+      "kind": "part",
+      "label": "A/C hose strap 1",
+      "parent": "ac",
+      "mesh": "ac_hose_strap_1",
+      "tris": 104
+    },
+    {
+      "id": "ac.hose_strap_2",
+      "kind": "part",
+      "label": "A/C hose strap 2",
+      "parent": "ac",
+      "mesh": "ac_hose_strap_2",
+      "tris": 100
+    },
+    {
+      "id": "ac.hose_strap_3",
+      "kind": "part",
+      "label": "A/C hose strap 3",
+      "parent": "ac",
+      "mesh": "ac_hose_strap_3",
+      "tris": 100
+    },
+    {
+      "id": "ac.hose_strap_4",
+      "kind": "part",
+      "label": "A/C hose strap 4",
+      "parent": "ac",
+      "mesh": "ac_hose_strap_4",
+      "tris": 108
+    },
+    {
+      "id": "ac.liquid_hose",
+      "kind": "hose",
+      "label": "Liquid hose",
+      "parent": "ac",
+      "mesh": "ac_liquid_hose",
+      "tris": 2004
+    },
+    {
+      "id": "ac.liquid_hose.nut.01",
+      "kind": "fastener",
+      "label": "Liquid hose nut 1",
+      "parent": "ac.liquid_hose",
+      "group": "ac.liquid_hose.nut",
+      "seq": 1,
+      "mesh": "tube_nut_0.4",
+      "tris": 212
+    },
+    {
+      "id": "ac.sight_glass",
+      "kind": "part",
+      "label": "Sight glass",
+      "parent": "ac",
+      "mesh": "ac_sight_glass",
+      "tris": 244
+    },
+    {
+      "id": "ac.suction_hose",
+      "kind": "hose",
+      "label": "Suction hose",
+      "parent": "ac",
+      "mesh": "ac_suction_hose",
+      "tris": 2448
+    },
+    {
+      "id": "ac.suction_hose.nut.01",
+      "kind": "fastener",
+      "label": "Suction hose nut 1",
+      "parent": "ac.suction_hose",
+      "group": "ac.suction_hose.nut",
+      "seq": 1,
+      "mesh": "tube_nut_0.62",
+      "tris": 212
+    },
+    {
+      "id": "ac.suction_hose.nut.02",
+      "kind": "fastener",
+      "label": "Suction hose nut 2",
+      "parent": "ac.suction_hose",
+      "group": "ac.suction_hose.nut",
+      "seq": 2,
+      "mesh": "tube_nut_0.62",
+      "tris": 212
+    },
+    {
+      "id": "ac.vacuum_hose_tank",
+      "kind": "hose",
+      "label": "Vacuum hose, intake manifold to reservoir",
+      "parent": "ac",
+      "mesh": "ac_vacuum_hose_tank",
+      "tris": 1296
+    },
+    {
+      "id": "ac.vacuum_hose_valve",
+      "kind": "hose",
+      "label": "Vacuum hose, A/C control to heater valve",
+      "parent": "ac",
+      "mesh": "ac_vacuum_hose_valve",
+      "tris": 736
+    },
+    {
+      "id": "ac.vacuum_tank",
+      "kind": "unit",
+      "label": "Vacuum reservoir",
+      "parent": "ac",
+      "mesh": "ac_vacuum_tank",
+      "tris": 970
+    },
+    {
+      "id": "ac.vacuum_tank.screw.01",
+      "kind": "fastener",
+      "label": "Vacuum reservoir screw 1",
+      "parent": "ac.vacuum_tank",
+      "group": "ac.vacuum_tank.screw",
+      "seq": 1,
+      "mesh": "bolt_flange_1-4x0.5_af0.438_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "ac.vacuum_tank.screw.02",
+      "kind": "fastener",
+      "label": "Vacuum reservoir screw 2",
+      "parent": "ac.vacuum_tank",
+      "group": "ac.vacuum_tank.screw",
+      "seq": 2,
+      "mesh": "bolt_flange_1-4x0.5_af0.438_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "cooling",
+      "kind": "assembly",
+      "label": "Cooling system",
+      "parent": null
+    },
+    {
+      "id": "cooling.cap",
+      "kind": "part",
+      "label": "Radiator cap",
+      "parent": "cooling",
+      "mesh": "cooling_cap",
+      "tris": 664
+    },
+    {
+      "id": "cooling.drain_cock",
+      "kind": "part",
+      "label": "Radiator drain cock",
+      "parent": "cooling",
+      "threaded": true,
+      "mesh": "cooling_drain_cock",
+      "tris": 188
+    },
+    {
+      "id": "cooling.heater_core",
+      "kind": "unit",
+      "label": "Heater core",
+      "parent": "cooling",
+      "mesh": "cooling_heater_core",
+      "tris": 1960
+    },
+    {
+      "id": "cooling.heater_hose_core",
+      "kind": "hose",
+      "label": "Heater hose, control valve to heater core",
+      "parent": "cooling",
+      "mesh": "cooling_heater_hose_core",
+      "tris": 188
+    },
+    {
+      "id": "cooling.heater_hose_core.clamp.01",
+      "kind": "fastener",
+      "label": "Heater hose clamp 1",
+      "parent": "cooling.heater_hose_core",
+      "group": "cooling.heater_hose_core.clamp",
+      "seq": 1,
+      "mesh": "tower_clamp_0.95",
+      "tris": 342
+    },
+    {
+      "id": "cooling.heater_hose_core.clamp.02",
+      "kind": "fastener",
+      "label": "Heater hose clamp 2",
+      "parent": "cooling.heater_hose_core",
+      "group": "cooling.heater_hose_core.clamp",
+      "seq": 2,
+      "mesh": "tower_clamp_0.95",
+      "tris": 342
+    },
+    {
+      "id": "cooling.heater_hose_intake",
+      "kind": "hose",
+      "label": "Heater hose, intake to control valve",
+      "parent": "cooling",
+      "mesh": "cooling_heater_hose_intake",
+      "tris": 1316
+    },
+    {
+      "id": "cooling.heater_hose_intake.clamp.01",
+      "kind": "fastener",
+      "label": "Heater hose clamp 1",
+      "parent": "cooling.heater_hose_intake",
+      "group": "cooling.heater_hose_intake.clamp",
+      "seq": 1,
+      "mesh": "tower_clamp_0.95",
+      "tris": 342
+    },
+    {
+      "id": "cooling.heater_hose_intake.clamp.02",
+      "kind": "fastener",
+      "label": "Heater hose clamp 2",
+      "parent": "cooling.heater_hose_intake",
+      "group": "cooling.heater_hose_intake.clamp",
+      "seq": 2,
+      "mesh": "tower_clamp_0.95",
+      "tris": 342
+    },
+    {
+      "id": "cooling.heater_hose_return",
+      "kind": "hose",
+      "label": "Heater hose, heater core to water pump",
+      "parent": "cooling",
+      "mesh": "cooling_heater_hose_return",
+      "tris": 1652
+    },
+    {
+      "id": "cooling.heater_hose_return.clamp.01",
+      "kind": "fastener",
+      "label": "Heater hose clamp 1",
+      "parent": "cooling.heater_hose_return",
+      "group": "cooling.heater_hose_return.clamp",
+      "seq": 1,
+      "mesh": "tower_clamp_0.95",
+      "tris": 342
+    },
+    {
+      "id": "cooling.heater_hose_return.clamp.02",
+      "kind": "fastener",
+      "label": "Heater hose clamp 2",
+      "parent": "cooling.heater_hose_return",
+      "group": "cooling.heater_hose_return.clamp",
+      "seq": 2,
+      "mesh": "tower_clamp_0.95",
+      "tris": 342
+    },
+    {
+      "id": "cooling.heater_valve",
+      "kind": "unit",
+      "label": "Heater control valve",
+      "parent": "cooling",
+      "mesh": "cooling_heater_valve",
+      "tris": 912
+    },
+    {
+      "id": "cooling.lower_hose",
+      "kind": "hose",
+      "label": "Lower radiator hose",
+      "parent": "cooling",
+      "mesh": "cooling_lower_hose",
+      "tris": 1844
+    },
+    {
+      "id": "cooling.lower_hose.clamp.01",
+      "kind": "fastener",
+      "label": "Lower radiator hose clamp 1",
+      "parent": "cooling.lower_hose",
+      "group": "cooling.lower_hose.clamp",
+      "seq": 1,
+      "mesh": "wire_clamp_2.2",
+      "tris": 892
+    },
+    {
+      "id": "cooling.lower_hose.clamp.02",
+      "kind": "fastener",
+      "label": "Lower radiator hose clamp 2",
+      "parent": "cooling.lower_hose",
+      "group": "cooling.lower_hose.clamp",
+      "seq": 2,
+      "mesh": "wire_clamp_2.2",
+      "tris": 892
+    },
+    {
+      "id": "cooling.mount",
+      "kind": "assembly",
+      "label": "Radiator mounting",
+      "parent": "cooling"
+    },
+    {
+      "id": "cooling.mount.bolt.01",
+      "kind": "fastener",
+      "label": "Radiator saddle bracket bolt 1",
+      "parent": "cooling.mount",
+      "group": "cooling.mount.bolt",
+      "seq": 1,
+      "mesh": "bolt_flange_5-16x0.75_af0.500_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "cooling.mount.bolt.02",
+      "kind": "fastener",
+      "label": "Radiator saddle bracket bolt 2",
+      "parent": "cooling.mount",
+      "group": "cooling.mount.bolt",
+      "seq": 2,
+      "mesh": "bolt_flange_5-16x0.75_af0.500_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "cooling.mount.bolt.03",
+      "kind": "fastener",
+      "label": "Radiator saddle bracket bolt 3",
+      "parent": "cooling.mount",
+      "group": "cooling.mount.bolt",
+      "seq": 3,
+      "mesh": "bolt_flange_5-16x0.75_af0.500_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "cooling.mount.bolt.04",
+      "kind": "fastener",
+      "label": "Radiator saddle bracket bolt 4",
+      "parent": "cooling.mount",
+      "group": "cooling.mount.bolt",
+      "seq": 4,
+      "mesh": "bolt_flange_5-16x0.75_af0.500_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "cooling.mount.bolt.05",
+      "kind": "fastener",
+      "label": "Radiator saddle bracket bolt 5",
+      "parent": "cooling.mount",
+      "group": "cooling.mount.bolt",
+      "seq": 5,
+      "mesh": "bolt_flange_5-16x0.75_af0.500_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "cooling.mount.bolt.06",
+      "kind": "fastener",
+      "label": "Radiator saddle bracket bolt 6",
+      "parent": "cooling.mount",
+      "group": "cooling.mount.bolt",
+      "seq": 6,
+      "mesh": "bolt_flange_5-16x0.75_af0.500_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "cooling.mount.lower_insulator_lh",
+      "kind": "part",
+      "label": "Radiator lower insulator, left",
+      "parent": "cooling.mount",
+      "mesh": "cooling_mount_lower_insulator_lh",
+      "tris": 36
+    },
+    {
+      "id": "cooling.mount.lower_insulator_rh",
+      "kind": "part",
+      "label": "Radiator lower insulator, right",
+      "parent": "cooling.mount",
+      "mesh": "cooling_mount_lower_insulator_rh",
+      "tris": 36
+    },
+    {
+      "id": "cooling.mount.lower_lh",
+      "kind": "part",
+      "label": "Radiator lower saddle bracket, left",
+      "parent": "cooling.mount",
+      "mesh": "cooling_mount_lower_lh",
+      "tris": 116
+    },
+    {
+      "id": "cooling.mount.lower_rh",
+      "kind": "part",
+      "label": "Radiator lower saddle bracket, right",
+      "parent": "cooling.mount",
+      "mesh": "cooling_mount_lower_rh",
+      "tris": 116
+    },
+    {
+      "id": "cooling.mount.upper",
+      "kind": "part",
+      "label": "Radiator upper saddle bracket",
+      "parent": "cooling.mount",
+      "mesh": "cooling_mount_upper",
+      "tris": 232
+    },
+    {
+      "id": "cooling.mount.upper_insulator_lh",
+      "kind": "part",
+      "label": "Radiator upper insulator, left",
+      "parent": "cooling.mount",
+      "mesh": "cooling_mount_upper_insulator_lh",
+      "tris": 28
+    },
+    {
+      "id": "cooling.mount.upper_insulator_rh",
+      "kind": "part",
+      "label": "Radiator upper insulator, right",
+      "parent": "cooling.mount",
+      "mesh": "cooling_mount_upper_insulator_rh",
+      "tris": 28
+    },
+    {
+      "id": "cooling.overflow_hose",
+      "kind": "hose",
+      "label": "Radiator overflow hose",
+      "parent": "cooling",
+      "mesh": "cooling_overflow_hose",
+      "tris": 508
+    },
+    {
+      "id": "cooling.radiator",
+      "kind": "unit",
+      "label": "Radiator",
+      "parent": "cooling",
+      "mesh": "cooling_radiator",
+      "tris": 3200
+    },
+    {
+      "id": "cooling.shroud",
+      "kind": "part",
+      "label": "Fan shroud",
+      "parent": "cooling",
+      "mesh": "cooling_shroud",
+      "tris": 1980
+    },
+    {
+      "id": "cooling.shroud.screw.01",
+      "kind": "fastener",
+      "label": "Fan shroud screw 1",
+      "parent": "cooling.shroud",
+      "group": "cooling.shroud.screw",
+      "seq": 1,
+      "mesh": "bolt_flange_1-4x0.6_af0.438_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "cooling.shroud.screw.02",
+      "kind": "fastener",
+      "label": "Fan shroud screw 2",
+      "parent": "cooling.shroud",
+      "group": "cooling.shroud.screw",
+      "seq": 2,
+      "mesh": "bolt_flange_1-4x0.6_af0.438_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "cooling.shroud.screw.03",
+      "kind": "fastener",
+      "label": "Fan shroud screw 3",
+      "parent": "cooling.shroud",
+      "group": "cooling.shroud.screw",
+      "seq": 3,
+      "mesh": "bolt_flange_1-4x0.6_af0.438_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "cooling.shroud.screw.04",
+      "kind": "fastener",
+      "label": "Fan shroud screw 4",
+      "parent": "cooling.shroud",
+      "group": "cooling.shroud.screw",
+      "seq": 4,
+      "mesh": "bolt_flange_1-4x0.6_af0.438_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "cooling.upper_hose",
+      "kind": "hose",
+      "label": "Upper radiator hose",
+      "parent": "cooling",
+      "mesh": "cooling_upper_hose",
+      "tris": 1852
+    },
+    {
+      "id": "cooling.upper_hose.clamp.01",
+      "kind": "fastener",
+      "label": "Upper radiator hose clamp 1",
+      "parent": "cooling.upper_hose",
+      "group": "cooling.upper_hose.clamp",
+      "seq": 1,
+      "mesh": "wire_clamp_1.9",
+      "tris": 892
+    },
+    {
+      "id": "cooling.upper_hose.clamp.02",
+      "kind": "fastener",
+      "label": "Upper radiator hose clamp 2",
+      "parent": "cooling.upper_hose",
+      "group": "cooling.upper_hose.clamp",
+      "seq": 2,
+      "mesh": "wire_clamp_1.9",
+      "tris": 892
+    }
+  ]
+}

@@ -1,0 +1,3249 @@
+{
+ "id": "ford_88_rear",
+ "parts": [
+  {
+   "under": null,
+   "node": {
+    "id": "raxle",
+    "label": "Rear axle, brakes and suspension",
+    "material": null,
+    "children": [
+     {
+      "id": "raxle.housing",
+      "label": "Axle housing",
+      "material": "paint_chassis_black",
+      "children": []
+     },
+     {
+      "id": "raxle.cover",
+      "label": "Rear cover, stamped",
+      "material": "steel_stamped",
+      "children": []
+     },
+     {
+      "id": "raxle.fill_plug",
+      "label": "Filler plug, magnetic",
+      "material": "zinc_plated",
+      "children": [],
+      "threaded": true
+     },
+     {
+      "id": "raxle.junction_block",
+      "label": "Brake junction block",
+      "material": "brass",
+      "children": []
+     },
+     {
+      "id": "raxle.brake_hose",
+      "label": "Rear brake hose",
+      "material": "rubber_black",
+      "children": [],
+      "kind": "hose"
+     },
+     {
+      "id": "raxle.diff",
+      "label": "Differential",
+      "material": null,
+      "children": [
+       {
+        "id": "raxle.diff.pinion_shaft",
+        "label": "Differential pinion shaft",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "raxle.diff.pinion_gear",
+        "label": "Differential pinion gear and thrust washer",
+        "material": "steel_machined",
+        "children": [],
+        "count": 2
+       },
+       {
+        "id": "raxle.diff.side_gear",
+        "label": "Side gear and thrust washer",
+        "material": "steel_machined",
+        "children": [],
+        "count": 2
+       },
+       {
+        "id": "raxle.diff.case",
+        "label": "Differential case",
+        "material": "cast_iron_machined",
+        "children": []
+       },
+       {
+        "id": "raxle.diff.ring_gear",
+        "label": "Ring gear",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "raxle.diff.bearing_cap_lh",
+        "label": "Left bearing cap",
+        "material": "cast_iron_machined",
+        "children": []
+       },
+       {
+        "id": "raxle.diff.bearing_cap_rh",
+        "label": "Right bearing cap",
+        "material": "cast_iron_machined",
+        "children": []
+       },
+       {
+        "id": "raxle.diff.bearing_lh",
+        "label": "Left side bearing and cup",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "raxle.diff.bearing_rh",
+        "label": "Right side bearing and cup",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "raxle.diff.shim_lh",
+        "label": "Left side bearing shim",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "raxle.diff.shim_rh",
+        "label": "Right side bearing shim",
+        "material": "steel_machined",
+        "children": []
+       }
+      ]
+     },
+     {
+      "id": "raxle.pinion",
+      "label": "Drive pinion",
+      "material": null,
+      "children": [
+       {
+        "id": "raxle.pinion.flange",
+        "label": "Pinion flange",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "raxle.pinion.seal",
+        "label": "Pinion seal",
+        "material": "rubber_black",
+        "children": []
+       },
+       {
+        "id": "raxle.pinion.slinger",
+        "label": "Oil slinger",
+        "material": "steel_stamped",
+        "children": []
+       },
+       {
+        "id": "raxle.pinion.front_bearing",
+        "label": "Front pinion bearing and cup",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "raxle.pinion.spacer",
+        "label": "Collapsible spacer",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "raxle.pinion.gear",
+        "label": "Drive pinion",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "raxle.pinion.rear_bearing",
+        "label": "Rear pinion bearing and cup",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "raxle.pinion.shim",
+        "label": "Pinion locating shim",
+        "material": "steel_machined",
+        "children": []
+       }
+      ]
+     },
+     {
+      "id": "raxle.lh",
+      "label": "Left rear wheel end",
+      "material": null,
+      "children": [
+       {
+        "id": "raxle.lh.wheel",
+        "label": "Wheel and tire",
+        "material": "paint_argent",
+        "children": []
+       },
+       {
+        "id": "raxle.lh.drum",
+        "label": "Brake drum",
+        "material": "cast_iron_machined",
+        "children": []
+       },
+       {
+        "id": "raxle.lh.axle_shaft",
+        "label": "Axle shaft",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "raxle.lh.c_lock",
+        "label": "Axle shaft C-lock and O-ring",
+        "material": "steel_black_oxide",
+        "children": []
+       },
+       {
+        "id": "raxle.lh.wheel_bearing",
+        "label": "Wheel bearing",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "raxle.lh.axle_seal",
+        "label": "Axle seal",
+        "material": "rubber_black",
+        "children": []
+       },
+       {
+        "id": "raxle.lh.shoe_primary",
+        "label": "Primary brake shoe",
+        "material": "friction_lining",
+        "children": []
+       },
+       {
+        "id": "raxle.lh.shoe_secondary",
+        "label": "Secondary brake shoe",
+        "material": "friction_lining",
+        "children": []
+       },
+       {
+        "id": "raxle.lh.spring_primary",
+        "label": "Primary retracting spring (red)",
+        "material": "steel_black_oxide",
+        "children": []
+       },
+       {
+        "id": "raxle.lh.spring_secondary",
+        "label": "Secondary retracting spring (black)",
+        "material": "steel_black_oxide",
+        "children": []
+       },
+       {
+        "id": "raxle.lh.anchor_plate",
+        "label": "Anchor pin plate",
+        "material": "steel_stamped",
+        "children": []
+       },
+       {
+        "id": "raxle.lh.hold_down",
+        "label": "Hold-down pin, spring and cups",
+        "material": "steel_black_oxide",
+        "children": [],
+        "count": 2
+       },
+       {
+        "id": "raxle.lh.cylinder_link",
+        "label": "Wheel cylinder link",
+        "material": "steel_machined",
+        "children": [],
+        "count": 2
+       },
+       {
+        "id": "raxle.lh.adjuster",
+        "label": "Adjusting screw assembly",
+        "material": "zinc_plated",
+        "children": []
+       },
+       {
+        "id": "raxle.lh.adjuster_spring",
+        "label": "Adjusting screw spring (blue)",
+        "material": "steel_black_oxide",
+        "children": []
+       },
+       {
+        "id": "raxle.lh.adjuster_lever",
+        "label": "Adjusting lever, cable and guide",
+        "material": "zinc_plated",
+        "children": []
+       },
+       {
+        "id": "raxle.lh.parking_lever",
+        "label": "Parking brake lever",
+        "material": "steel_stamped",
+        "children": []
+       },
+       {
+        "id": "raxle.lh.parking_lever_retainer",
+        "label": "Parking lever pin retainer and spring washer",
+        "material": "steel_black_oxide",
+        "children": []
+       },
+       {
+        "id": "raxle.lh.parking_spring_retainer",
+        "label": "Parking brake link spring retainer",
+        "material": "steel_stamped",
+        "children": []
+       },
+       {
+        "id": "raxle.lh.adjusting_hole_cover",
+        "label": "Adjusting hole cover",
+        "material": "rubber_black",
+        "children": []
+       },
+       {
+        "id": "raxle.lh.parking_strut",
+        "label": "Parking brake link and spring",
+        "material": "steel_stamped",
+        "children": []
+       },
+       {
+        "id": "raxle.lh.wheel_cylinder",
+        "label": "Wheel cylinder",
+        "material": "cast_iron",
+        "children": []
+       },
+       {
+        "id": "raxle.lh.brake_tube",
+        "label": "Brake tube, junction block to wheel cylinder",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "raxle.lh.backing_plate",
+        "label": "Backing plate",
+        "material": "paint_chassis_black",
+        "children": []
+       },
+       {
+        "id": "raxle.lh.spring_plate",
+        "label": "U-bolt plate",
+        "material": "steel_stamped",
+        "children": []
+       },
+       {
+        "id": "raxle.lh.u_bolt",
+        "label": "Spring U-bolt",
+        "material": "steel_black_oxide",
+        "children": [],
+        "count": 2
+       },
+       {
+        "id": "raxle.lh.aux_spring",
+        "label": "Overload (auxiliary) leaf and spacer",
+        "material": "paint_chassis_black",
+        "children": []
+       },
+       {
+        "id": "raxle.lh.leaf_spring",
+        "label": "Main leaf spring pack",
+        "material": "paint_chassis_black",
+        "children": []
+       },
+       {
+        "id": "raxle.lh.spacer_block",
+        "label": "Spring spacer block",
+        "material": "cast_iron",
+        "children": []
+       },
+       {
+        "id": "raxle.lh.shackle",
+        "label": "Rear shackle",
+        "material": "paint_chassis_black",
+        "children": []
+       },
+       {
+        "id": "raxle.lh.front_hanger",
+        "label": "Front spring hanger",
+        "material": "paint_chassis_black",
+        "children": []
+       },
+       {
+        "id": "raxle.lh.rear_bracket",
+        "label": "Rear shackle bracket",
+        "material": "paint_chassis_black",
+        "children": []
+       },
+       {
+        "id": "raxle.lh.aux_bracket",
+        "label": "Overload leaf frame brackets and pads (count per side not printed)",
+        "material": "paint_chassis_black",
+        "children": []
+       },
+       {
+        "id": "raxle.lh.shock_bracket",
+        "label": "Shock upper frame bracket",
+        "material": "paint_chassis_black",
+        "children": []
+       },
+       {
+        "id": "raxle.lh.axle_bumper",
+        "label": "Axle bumper",
+        "material": "rubber_black",
+        "children": []
+       },
+       {
+        "id": "raxle.lh.shock",
+        "label": "Shock absorber",
+        "material": "paint_chassis_black",
+        "children": [],
+        "kind": "unit"
+       }
+      ]
+     },
+     {
+      "id": "raxle.rh",
+      "label": "Right rear wheel end",
+      "material": null,
+      "children": [
+       {
+        "id": "raxle.rh.wheel",
+        "label": "Wheel and tire",
+        "material": "paint_argent",
+        "children": []
+       },
+       {
+        "id": "raxle.rh.drum",
+        "label": "Brake drum",
+        "material": "cast_iron_machined",
+        "children": []
+       },
+       {
+        "id": "raxle.rh.axle_shaft",
+        "label": "Axle shaft",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "raxle.rh.c_lock",
+        "label": "Axle shaft C-lock and O-ring",
+        "material": "steel_black_oxide",
+        "children": []
+       },
+       {
+        "id": "raxle.rh.wheel_bearing",
+        "label": "Wheel bearing",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "raxle.rh.axle_seal",
+        "label": "Axle seal",
+        "material": "rubber_black",
+        "children": []
+       },
+       {
+        "id": "raxle.rh.shoe_primary",
+        "label": "Primary brake shoe",
+        "material": "friction_lining",
+        "children": []
+       },
+       {
+        "id": "raxle.rh.shoe_secondary",
+        "label": "Secondary brake shoe",
+        "material": "friction_lining",
+        "children": []
+       },
+       {
+        "id": "raxle.rh.spring_primary",
+        "label": "Primary retracting spring (red)",
+        "material": "steel_black_oxide",
+        "children": []
+       },
+       {
+        "id": "raxle.rh.spring_secondary",
+        "label": "Secondary retracting spring (black)",
+        "material": "steel_black_oxide",
+        "children": []
+       },
+       {
+        "id": "raxle.rh.anchor_plate",
+        "label": "Anchor pin plate",
+        "material": "steel_stamped",
+        "children": []
+       },
+       {
+        "id": "raxle.rh.hold_down",
+        "label": "Hold-down pin, spring and cups",
+        "material": "steel_black_oxide",
+        "children": [],
+        "count": 2
+       },
+       {
+        "id": "raxle.rh.cylinder_link",
+        "label": "Wheel cylinder link",
+        "material": "steel_machined",
+        "children": [],
+        "count": 2
+       },
+       {
+        "id": "raxle.rh.adjuster",
+        "label": "Adjusting screw assembly",
+        "material": "zinc_plated",
+        "children": []
+       },
+       {
+        "id": "raxle.rh.adjuster_spring",
+        "label": "Adjusting screw spring (blue)",
+        "material": "steel_black_oxide",
+        "children": []
+       },
+       {
+        "id": "raxle.rh.adjuster_lever",
+        "label": "Adjusting lever, cable and guide",
+        "material": "zinc_plated",
+        "children": []
+       },
+       {
+        "id": "raxle.rh.parking_lever",
+        "label": "Parking brake lever",
+        "material": "steel_stamped",
+        "children": []
+       },
+       {
+        "id": "raxle.rh.parking_lever_retainer",
+        "label": "Parking lever pin retainer and spring washer",
+        "material": "steel_black_oxide",
+        "children": []
+       },
+       {
+        "id": "raxle.rh.parking_spring_retainer",
+        "label": "Parking brake link spring retainer",
+        "material": "steel_stamped",
+        "children": []
+       },
+       {
+        "id": "raxle.rh.adjusting_hole_cover",
+        "label": "Adjusting hole cover",
+        "material": "rubber_black",
+        "children": []
+       },
+       {
+        "id": "raxle.rh.parking_strut",
+        "label": "Parking brake link and spring",
+        "material": "steel_stamped",
+        "children": []
+       },
+       {
+        "id": "raxle.rh.wheel_cylinder",
+        "label": "Wheel cylinder",
+        "material": "cast_iron",
+        "children": []
+       },
+       {
+        "id": "raxle.rh.brake_tube",
+        "label": "Brake tube, junction block to wheel cylinder",
+        "material": "steel_machined",
+        "children": []
+       },
+       {
+        "id": "raxle.rh.backing_plate",
+        "label": "Backing plate",
+        "material": "paint_chassis_black",
+        "children": []
+       },
+       {
+        "id": "raxle.rh.spring_plate",
+        "label": "U-bolt plate",
+        "material": "steel_stamped",
+        "children": []
+       },
+       {
+        "id": "raxle.rh.u_bolt",
+        "label": "Spring U-bolt",
+        "material": "steel_black_oxide",
+        "children": [],
+        "count": 2
+       },
+       {
+        "id": "raxle.rh.aux_spring",
+        "label": "Overload (auxiliary) leaf and spacer",
+        "material": "paint_chassis_black",
+        "children": []
+       },
+       {
+        "id": "raxle.rh.leaf_spring",
+        "label": "Main leaf spring pack",
+        "material": "paint_chassis_black",
+        "children": []
+       },
+       {
+        "id": "raxle.rh.spacer_block",
+        "label": "Spring spacer block",
+        "material": "cast_iron",
+        "children": []
+       },
+       {
+        "id": "raxle.rh.shackle",
+        "label": "Rear shackle",
+        "material": "paint_chassis_black",
+        "children": []
+       },
+       {
+        "id": "raxle.rh.front_hanger",
+        "label": "Front spring hanger",
+        "material": "paint_chassis_black",
+        "children": []
+       },
+       {
+        "id": "raxle.rh.rear_bracket",
+        "label": "Rear shackle bracket",
+        "material": "paint_chassis_black",
+        "children": []
+       },
+       {
+        "id": "raxle.rh.aux_bracket",
+        "label": "Overload leaf frame brackets and pads (count per side not printed)",
+        "material": "paint_chassis_black",
+        "children": []
+       },
+       {
+        "id": "raxle.rh.shock_bracket",
+        "label": "Shock upper frame bracket",
+        "material": "paint_chassis_black",
+        "children": []
+       },
+       {
+        "id": "raxle.rh.axle_bumper",
+        "label": "Axle bumper",
+        "material": "rubber_black",
+        "children": []
+       },
+       {
+        "id": "raxle.rh.shock",
+        "label": "Shock absorber",
+        "material": "paint_chassis_black",
+        "children": [],
+        "kind": "unit"
+       }
+      ]
+     }
+    ],
+    "asset": "ford_88_rear"
+   }
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "raxle.cover.bolt",
+   "label": "Rear cover bolts",
+   "section": "Rear axle, drum brakes and leaf springs (Ford 8.8) > Fasteners",
+   "qty": 10,
+   "size": "5/16-18 × 5/8 in, self-locking",
+   "torque": "25–35 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "A",
+   "src": [
+    "S701",
+    "S703"
+   ],
+   "torqueRange": {
+    "min": 25,
+    "max": 35,
+    "unit": "ft-lb"
+   },
+   "notes": "Tighten cross-wise. One bolt holds the ratio tag."
+  },
+  {
+   "id": "raxle.diff.pinion_shaft.lock_bolt",
+   "label": "Differential pinion shaft lock bolt",
+   "section": "Rear axle, drum brakes and leaf springs (Ford 8.8) > Fasteners",
+   "qty": 1,
+   "size": "Thread not published",
+   "torque": "15–22 ft-lb",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "A",
+   "src": [
+    "S701",
+    "S702",
+    "S703",
+    "S206",
+    "S205",
+    "S603"
+   ],
+   "torqueRange": {
+    "min": 15,
+    "max": 22,
+    "unit": "ft-lb"
+   },
+   "notes": "Disputed: 15–30 in the 8.8 section, the limited-slip section, the 1986 service data and Haynes; 15–22 in Chilton. 15–22 satisfies both. Thread-locking compound on the threads.",
+   "disputed": true
+  },
+  {
+   "id": "raxle.diff.bearing_cap_lh.bolt",
+   "label": "Left differential bearing cap bolts",
+   "section": "Rear axle, drum brakes and leaf springs (Ford 8.8) > Fasteners",
+   "qty": 2,
+   "size": "1/2-13 × 2-1/8 in, self-locking (size cross-referenced from another axle list in the same catalog)",
+   "torque": "70–80 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S701",
+    "S702",
+    "S703",
+    "S206"
+   ],
+   "torqueRange": {
+    "min": 70,
+    "max": 80,
+    "unit": "ft-lb"
+   },
+   "notes": "Disputed: 70–85 in both Ford sections and the service data's table; the service data's overhaul text prints 70–80. 70–80 satisfies both. The torque is A; the count is read from the factory illustrations and the thread is cross-referenced, which makes the row B. Caps are not interchangeable; the cast triangle points outboard.",
+   "disputed": true
+  },
+  {
+   "id": "raxle.diff.bearing_cap_rh.bolt",
+   "label": "Right differential bearing cap bolts",
+   "section": "Rear axle, drum brakes and leaf springs (Ford 8.8) > Fasteners",
+   "qty": 2,
+   "size": "1/2-13 × 2-1/8 in, self-locking (size cross-referenced from another axle list in the same catalog)",
+   "torque": "70–80 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S701",
+    "S702",
+    "S703",
+    "S206"
+   ],
+   "torqueRange": {
+    "min": 70,
+    "max": 80,
+    "unit": "ft-lb"
+   },
+   "notes": "Disputed: 70–85 in both Ford sections and the service data's table; the service data's overhaul text prints 70–80. 70–80 satisfies both. The torque is A; the count is read from the factory illustrations and the thread is cross-referenced, which makes the row B. Caps are not interchangeable; the cast triangle points outboard.",
+   "disputed": true
+  },
+  {
+   "id": "raxle.diff.ring_gear.bolt",
+   "label": "Ring gear bolts",
+   "section": "Rear axle, drum brakes and leaf springs (Ford 8.8) > Fasteners",
+   "qty": 10,
+   "size": "7/16-20 × 3/4 in, self-locking",
+   "torque": "70–85 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "A",
+   "src": [
+    "S701",
+    "S702",
+    "S703"
+   ],
+   "torqueRange": {
+    "min": 70,
+    "max": 85,
+    "unit": "ft-lb"
+   },
+   "notes": "Thread-locking compound."
+  },
+  {
+   "id": "raxle.pinion.flange.nut",
+   "label": "Pinion nut",
+   "section": "Rear axle, drum brakes and leaf springs (Ford 8.8) > Fasteners",
+   "qty": 1,
+   "size": "3/4-20 locknut",
+   "torque": "160 ft-lb minimum, then on until the bearing preload is met",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "A",
+   "src": [
+    "S701",
+    "S703",
+    "S702",
+    "S206",
+    "S603"
+   ],
+   "torqueRange": {
+    "min": 160,
+    "max": 160,
+    "unit": "ft-lb"
+   },
+   "notes": "Disputed: 160 ft-lb minimum in the 8.8 section, the service data and Chilton; the limited-slip section's table, for older axle tags, prints 140. 160 satisfies both. Never back the nut off to reduce preload; fit a new collapsible spacer and nut instead.",
+   "disputed": true
+  },
+  {
+   "id": "raxle.junction_block.vent_fitting",
+   "label": "Axle vent fitting (holds the junction block)",
+   "section": "Rear axle, drum brakes and leaf springs (Ford 8.8) > Fasteners",
+   "qty": 1,
+   "size": "7/16-20 × 2-1/32 in in the catalog row, which does not name the 8.8",
+   "torque": "No published torque",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "B",
+   "src": [
+    "S701",
+    "S709"
+   ]
+  },
+  {
+   "id": "raxle.lh.wheel.lug_nut",
+   "label": "Left rear wheel lug nuts",
+   "section": "Rear axle, drum brakes and leaf springs (Ford 8.8) > Fasteners",
+   "qty": 5,
+   "size": "1/2-20, 60 degree cone seat. Ford's hex size not found: one replacement nut listed for the truck has a 13/16 in hex, others 3/4 and 7/8 in.",
+   "torque": "90–110 ft-lb",
+   "torqueStandard": false,
+   "order": "sequence",
+   "conf": "B",
+   "src": [
+    "S603",
+    "S206",
+    "S205",
+    "S717"
+   ],
+   "torqueRange": {
+    "min": 90,
+    "max": 110,
+    "unit": "ft-lb"
+   },
+   "notes": "Chilton's 1986 row. The repair database and Haynes say 100. Coned ends inward; clean, dry threads."
+  },
+  {
+   "id": "raxle.rh.wheel.lug_nut",
+   "label": "Right rear wheel lug nuts",
+   "section": "Rear axle, drum brakes and leaf springs (Ford 8.8) > Fasteners",
+   "qty": 5,
+   "size": "1/2-20, 60 degree cone seat. Ford's hex size not found: one replacement nut listed for the truck has a 13/16 in hex, others 3/4 and 7/8 in.",
+   "torque": "90–110 ft-lb",
+   "torqueStandard": false,
+   "order": "sequence",
+   "conf": "B",
+   "src": [
+    "S603",
+    "S206",
+    "S205",
+    "S717"
+   ],
+   "torqueRange": {
+    "min": 90,
+    "max": 110,
+    "unit": "ft-lb"
+   },
+   "notes": "Chilton's 1986 row. The repair database and Haynes say 100. Coned ends inward; clean, dry threads."
+  },
+  {
+   "id": "raxle.lh.drum.retainer",
+   "label": "Left drum push-on retainers",
+   "section": "Rear axle, drum brakes and leaf springs (Ford 8.8) > Fasteners",
+   "qty": 3,
+   "size": "Push-on spring retainer on a wheel stud",
+   "torque": "No torque: push-on retainer",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S701",
+    "S603",
+    "S721"
+   ],
+   "notes": "Three per drum in an earlier printing of Ford's drum brake section, which covers the F-150 4x4; the 1985–86 axle section gives no count. Which three studs carry them is not printed."
+  },
+  {
+   "id": "raxle.rh.drum.retainer",
+   "label": "Right drum push-on retainers",
+   "section": "Rear axle, drum brakes and leaf springs (Ford 8.8) > Fasteners",
+   "qty": 3,
+   "size": "Push-on spring retainer on a wheel stud",
+   "torque": "No torque: push-on retainer",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S701",
+    "S603",
+    "S721"
+   ],
+   "notes": "Three per drum in an earlier printing of Ford's drum brake section, which covers the F-150 4x4; the 1985–86 axle section gives no count. Which three studs carry them is not printed."
+  },
+  {
+   "id": "raxle.lh.wheel_cylinder.bolt",
+   "label": "Left wheel cylinder bolts and lockwashers",
+   "section": "Rear axle, drum brakes and leaf springs (Ford 8.8) > Fasteners",
+   "qty": 2,
+   "size": "5/16-18 × 1/2 in",
+   "torque": "10–20 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S706",
+    "S205",
+    "S603"
+   ],
+   "torqueRange": {
+    "min": 10,
+    "max": 20,
+    "unit": "ft-lb"
+   },
+   "notes": "Count and thread from the parts catalog (four per vehicle); torque from Haynes only. Chilton's text says \"attaching bolt\", singular."
+  },
+  {
+   "id": "raxle.rh.wheel_cylinder.bolt",
+   "label": "Right wheel cylinder bolts and lockwashers",
+   "section": "Rear axle, drum brakes and leaf springs (Ford 8.8) > Fasteners",
+   "qty": 2,
+   "size": "5/16-18 × 1/2 in",
+   "torque": "10–20 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S706",
+    "S205",
+    "S603"
+   ],
+   "torqueRange": {
+    "min": 10,
+    "max": 20,
+    "unit": "ft-lb"
+   },
+   "notes": "Count and thread from the parts catalog (four per vehicle); torque from Haynes only. Chilton's text says \"attaching bolt\", singular."
+  },
+  {
+   "id": "raxle.lh.backing_plate.nut",
+   "label": "Left backing plate nuts",
+   "section": "Rear axle, drum brakes and leaf springs (Ford 8.8) > Fasteners",
+   "qty": 4,
+   "size": "3/8-24 (one catalog list prints 3/8-20, superseded)",
+   "torque": "20–40 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "A",
+   "src": [
+    "S701",
+    "S702",
+    "S706"
+   ],
+   "torqueRange": {
+    "min": 20,
+    "max": 40,
+    "unit": "ft-lb"
+   },
+   "notes": "The backing plate comes off only after the axle shaft is out. No gasket."
+  },
+  {
+   "id": "raxle.rh.backing_plate.nut",
+   "label": "Right backing plate nuts",
+   "section": "Rear axle, drum brakes and leaf springs (Ford 8.8) > Fasteners",
+   "qty": 4,
+   "size": "3/8-24 (one catalog list prints 3/8-20, superseded)",
+   "torque": "20–40 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "A",
+   "src": [
+    "S701",
+    "S702",
+    "S706"
+   ],
+   "torqueRange": {
+    "min": 20,
+    "max": 40,
+    "unit": "ft-lb"
+   },
+   "notes": "The backing plate comes off only after the axle shaft is out. No gasket."
+  },
+  {
+   "id": "raxle.lh.spring_plate.nut",
+   "label": "Left spring U-bolt nuts",
+   "section": "Rear axle, drum brakes and leaf springs (Ford 8.8) > Fasteners",
+   "qty": 4,
+   "size": "9/16-18 on the replacement U-bolts listed for this truck (9/16 in rod, 3-1/4 in inside, round bend); Ford's own size not found",
+   "torque": "75–100 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S707",
+    "S603",
+    "S206",
+    "S205",
+    "S717"
+   ],
+   "torqueRange": {
+    "min": 75,
+    "max": 100,
+    "unit": "ft-lb"
+   },
+   "notes": "Disputed: 75–115 in Chilton's 1984–86 row and the 1986 service data; 75–100 in Haynes, whose one row covers 1980–95. 75–100 satisfies both. Final torque with the truck on the ground.",
+   "disputed": true
+  },
+  {
+   "id": "raxle.rh.spring_plate.nut",
+   "label": "Right spring U-bolt nuts",
+   "section": "Rear axle, drum brakes and leaf springs (Ford 8.8) > Fasteners",
+   "qty": 4,
+   "size": "9/16-18 on the replacement U-bolts listed for this truck (9/16 in rod, 3-1/4 in inside, round bend); Ford's own size not found",
+   "torque": "75–100 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S707",
+    "S603",
+    "S206",
+    "S205",
+    "S717"
+   ],
+   "torqueRange": {
+    "min": 75,
+    "max": 100,
+    "unit": "ft-lb"
+   },
+   "notes": "Disputed: 75–115 in Chilton's 1984–86 row and the 1986 service data; 75–100 in Haynes, whose one row covers 1980–95. 75–100 satisfies both. Final torque with the truck on the ground.",
+   "disputed": true
+  },
+  {
+   "id": "raxle.lh.leaf_spring.front_bolt",
+   "label": "Left spring front eye bolt and nut",
+   "section": "Rear axle, drum brakes and leaf springs (Ford 8.8) > Fasteners",
+   "qty": 1,
+   "size": "Not published",
+   "torque": "150–200 ft-lb",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "B",
+   "src": [
+    "S707",
+    "S603",
+    "S205"
+   ],
+   "torqueRange": {
+    "min": 150,
+    "max": 200,
+    "unit": "ft-lb"
+   },
+   "notes": "Disputed: 150–200 in Chilton's 1982–86 row, 150–210 in Haynes. 150–200 satisfies both.",
+   "disputed": true
+  },
+  {
+   "id": "raxle.rh.leaf_spring.front_bolt",
+   "label": "Right spring front eye bolt and nut",
+   "section": "Rear axle, drum brakes and leaf springs (Ford 8.8) > Fasteners",
+   "qty": 1,
+   "size": "Not published",
+   "torque": "150–200 ft-lb",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "B",
+   "src": [
+    "S707",
+    "S603",
+    "S205"
+   ],
+   "torqueRange": {
+    "min": 150,
+    "max": 200,
+    "unit": "ft-lb"
+   },
+   "notes": "Disputed: 150–200 in Chilton's 1982–86 row, 150–210 in Haynes. 150–200 satisfies both.",
+   "disputed": true
+  },
+  {
+   "id": "raxle.lh.shackle.spring_bolt",
+   "label": "Left shackle to spring eye bolt and nut",
+   "section": "Rear axle, drum brakes and leaf springs (Ford 8.8) > Fasteners",
+   "qty": 1,
+   "size": "9/16 × 5 in, 13/16 in hex, on the replacement bolt listed for this position; Ford's own size not found",
+   "torque": "75–115 ft-lb",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "B",
+   "src": [
+    "S707",
+    "S603",
+    "S205",
+    "S717"
+   ],
+   "torqueRange": {
+    "min": 75,
+    "max": 115,
+    "unit": "ft-lb"
+   },
+   "notes": "Bolt head facing outward."
+  },
+  {
+   "id": "raxle.rh.shackle.spring_bolt",
+   "label": "Right shackle to spring eye bolt and nut",
+   "section": "Rear axle, drum brakes and leaf springs (Ford 8.8) > Fasteners",
+   "qty": 1,
+   "size": "9/16 × 5 in, 13/16 in hex, on the replacement bolt listed for this position; Ford's own size not found",
+   "torque": "75–115 ft-lb",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "B",
+   "src": [
+    "S707",
+    "S603",
+    "S205",
+    "S717"
+   ],
+   "torqueRange": {
+    "min": 75,
+    "max": 115,
+    "unit": "ft-lb"
+   },
+   "notes": "Bolt head facing outward."
+  },
+  {
+   "id": "raxle.lh.shackle.frame_bolt",
+   "label": "Left shackle to frame bracket bolt and nut",
+   "section": "Rear axle, drum brakes and leaf springs (Ford 8.8) > Fasteners",
+   "qty": 1,
+   "size": "9/16 × 5 in, 13/16 in hex, on the replacement bolt listed for this position; Ford's own size not found",
+   "torque": "75–115 ft-lb",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "B",
+   "src": [
+    "S707",
+    "S603",
+    "S205",
+    "S717"
+   ],
+   "torqueRange": {
+    "min": 75,
+    "max": 115,
+    "unit": "ft-lb"
+   }
+  },
+  {
+   "id": "raxle.rh.shackle.frame_bolt",
+   "label": "Right shackle to frame bracket bolt and nut",
+   "section": "Rear axle, drum brakes and leaf springs (Ford 8.8) > Fasteners",
+   "qty": 1,
+   "size": "9/16 × 5 in, 13/16 in hex, on the replacement bolt listed for this position; Ford's own size not found",
+   "torque": "75–115 ft-lb",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "B",
+   "src": [
+    "S707",
+    "S603",
+    "S205",
+    "S717"
+   ],
+   "torqueRange": {
+    "min": 75,
+    "max": 115,
+    "unit": "ft-lb"
+   }
+  },
+  {
+   "id": "raxle.lh.shock.upper_nut",
+   "label": "Left rear shock upper stud nut",
+   "section": "Rear axle, drum brakes and leaf springs (Ford 8.8) > Fasteners",
+   "qty": 1,
+   "size": "Not published",
+   "torque": "40–60 ft-lb",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "B",
+   "src": [
+    "S707",
+    "S603",
+    "S205"
+   ],
+   "torqueRange": {
+    "min": 40,
+    "max": 60,
+    "unit": "ft-lb"
+   },
+   "notes": "Disputed: 40–65 in Chilton's 1981–86 row, 40–60 in Haynes. 40–60 satisfies both.",
+   "disputed": true
+  },
+  {
+   "id": "raxle.rh.shock.upper_nut",
+   "label": "Right rear shock upper stud nut",
+   "section": "Rear axle, drum brakes and leaf springs (Ford 8.8) > Fasteners",
+   "qty": 1,
+   "size": "Not published",
+   "torque": "40–60 ft-lb",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "B",
+   "src": [
+    "S707",
+    "S603",
+    "S205"
+   ],
+   "torqueRange": {
+    "min": 40,
+    "max": 60,
+    "unit": "ft-lb"
+   },
+   "notes": "Disputed: 40–65 in Chilton's 1981–86 row, 40–60 in Haynes. 40–60 satisfies both.",
+   "disputed": true
+  },
+  {
+   "id": "raxle.lh.shock.lower_bolt",
+   "label": "Left rear shock lower bolt and nut",
+   "section": "Rear axle, drum brakes and leaf springs (Ford 8.8) > Fasteners",
+   "qty": 1,
+   "size": "Not published",
+   "torque": "52–60 ft-lb",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "B",
+   "src": [
+    "S707",
+    "S603",
+    "S206",
+    "S205"
+   ],
+   "torqueRange": {
+    "min": 52,
+    "max": 60,
+    "unit": "ft-lb"
+   },
+   "notes": "Disputed: 40–60 in Chilton, 40–64 in the 1986 service data, 52–74 in Haynes. 52–60 satisfies all three.",
+   "disputed": true
+  },
+  {
+   "id": "raxle.rh.shock.lower_bolt",
+   "label": "Right rear shock lower bolt and nut",
+   "section": "Rear axle, drum brakes and leaf springs (Ford 8.8) > Fasteners",
+   "qty": 1,
+   "size": "Not published",
+   "torque": "52–60 ft-lb",
+   "torqueStandard": false,
+   "order": "single",
+   "conf": "B",
+   "src": [
+    "S707",
+    "S603",
+    "S206",
+    "S205"
+   ],
+   "torqueRange": {
+    "min": 52,
+    "max": 60,
+    "unit": "ft-lb"
+   },
+   "notes": "Disputed: 40–60 in Chilton, 40–64 in the 1986 service data, 52–74 in Haynes. 52–60 satisfies all three.",
+   "disputed": true
+  },
+  {
+   "id": "raxle.lh.aux_bracket.bolt",
+   "label": "Left overload leaf bracket bolts",
+   "section": "Rear axle, drum brakes and leaf springs (Ford 8.8) > Fasteners",
+   "qty": null,
+   "size": "Ford N801176-S; thread not published. The hosting site's own note says M10 × 1.5 flange head, which is not Ford print.",
+   "torque": "Standard Grade 5/8 fastener torque by diameter",
+   "torqueStandard": true,
+   "order": "any",
+   "conf": "C",
+   "src": [
+    "S707",
+    "S723"
+   ],
+   "notes": "The catalog gives part numbers only. The 1985 figure draws two fastener positions in each bracket and shows a rivet in one."
+  },
+  {
+   "id": "raxle.rh.aux_bracket.bolt",
+   "label": "Right overload leaf bracket bolts",
+   "section": "Rear axle, drum brakes and leaf springs (Ford 8.8) > Fasteners",
+   "qty": null,
+   "size": "Ford N801176-S; thread not published. The hosting site's own note says M10 × 1.5 flange head, which is not Ford print.",
+   "torque": "Standard Grade 5/8 fastener torque by diameter",
+   "torqueStandard": true,
+   "order": "any",
+   "conf": "C",
+   "src": [
+    "S707",
+    "S723"
+   ],
+   "notes": "The catalog gives part numbers only. The 1985 figure draws two fastener positions in each bracket and shows a rivet in one."
+  },
+  {
+   "id": "raxle.lh.axle_bumper.nut",
+   "label": "Left axle bumper to frame",
+   "section": "Rear axle, drum brakes and leaf springs (Ford 8.8) > Fasteners",
+   "qty": 1,
+   "size": "Not published",
+   "torque": "20–30 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S707",
+    "S603",
+    "S723"
+   ],
+   "torqueRange": {
+    "min": 20,
+    "max": 30,
+    "unit": "ft-lb"
+   },
+   "notes": "One nut on the bumper's own stud, above the frame rail's lower flange, in each bumper view of the 1985 rear suspension figure, which prints 19–30 ft-lb."
+  },
+  {
+   "id": "raxle.rh.axle_bumper.nut",
+   "label": "Right axle bumper to frame",
+   "section": "Rear axle, drum brakes and leaf springs (Ford 8.8) > Fasteners",
+   "qty": 1,
+   "size": "Not published",
+   "torque": "20–30 ft-lb",
+   "torqueStandard": false,
+   "order": "any",
+   "conf": "B",
+   "src": [
+    "S707",
+    "S603",
+    "S723"
+   ],
+   "torqueRange": {
+    "min": 20,
+    "max": 30,
+    "unit": "ft-lb"
+   },
+   "notes": "One nut on the bumper's own stud, above the frame rail's lower flange, in each bumper view of the 1985 rear suspension figure, which prints 19–30 ft-lb."
+  },
+  {
+   "id": "raxle.lh.front_hanger.bolt",
+   "label": "Left front hanger to frame",
+   "section": "Rear axle, drum brakes and leaf springs (Ford 8.8) > Fasteners",
+   "qty": null,
+   "size": "Not published",
+   "torque": "Standard Grade 5/8 fastener torque by diameter",
+   "torqueStandard": true,
+   "order": "any",
+   "conf": "U",
+   "src": [
+    "S707",
+    "S723"
+   ],
+   "notes": "The catalog gives part numbers only. The 1985 figure draws the hanger riveted to the frame, three heads visible; a replacement hanger is sold with four bolts. Riveted or bolted on this truck was not found."
+  },
+  {
+   "id": "raxle.rh.front_hanger.bolt",
+   "label": "Right front hanger to frame",
+   "section": "Rear axle, drum brakes and leaf springs (Ford 8.8) > Fasteners",
+   "qty": null,
+   "size": "Not published",
+   "torque": "Standard Grade 5/8 fastener torque by diameter",
+   "torqueStandard": true,
+   "order": "any",
+   "conf": "U",
+   "src": [
+    "S707",
+    "S723"
+   ],
+   "notes": "The catalog gives part numbers only. The 1985 figure draws the hanger riveted to the frame, three heads visible; a replacement hanger is sold with four bolts. Riveted or bolted on this truck was not found."
+  }
+ ],
+ "torqueSpecs": {
+  "threadedParts": [
+   {
+    "id": "raxle.fill_plug",
+    "section": "Rear axle, drum brakes and leaf springs (Ford 8.8) > Fasteners",
+    "size": "1/2-14; drive not published",
+    "torque": "25–30 ft-lb",
+    "torqueStandard": false,
+    "conf": "A",
+    "src": [
+     "S701",
+     "S702",
+     "S703"
+    ],
+    "torqueRange": {
+     "min": 25,
+     "max": 30,
+     "unit": "ft-lb"
+    },
+    "notes": "Disputed: the 8.8 section text prints 25–50 and Ford's specification table 15–30. 25–30 satisfies both.",
+    "disputed": true
+   }
+  ],
+  "sequences": {
+   "raxle.lh.wheel.lug_nut": {
+    "positions": "numbered clockwise from the top stud",
+    "tighten": [
+     1,
+     3,
+     5,
+     2,
+     4
+    ],
+    "steps": [
+     "Snug in this star order",
+     "Final torque in the same order with the wheel on the ground"
+    ]
+   },
+   "raxle.rh.wheel.lug_nut": {
+    "positions": "numbered clockwise from the top stud",
+    "tighten": [
+     1,
+     3,
+     5,
+     2,
+     4
+    ],
+    "steps": [
+     "Snug in this star order",
+     "Final torque in the same order with the wheel on the ground"
+    ]
+   }
+  }
+ },
+ "wiringCircuits": {
+  "wires": [],
+  "connectors": [],
+  "modulePinout": []
+ },
+ "vacuumLines": [],
+ "serviceJobs": [
+  {
+   "id": "rear_diff_service",
+   "title": "Rear 8.8 differential service (cover and fluid)",
+   "search": [
+    "rear diff service",
+    "differential fluid",
+    "diff cover",
+    "rear end fluid",
+    "gear oil change",
+    "8.8 diff service",
+    "rear differential",
+    "diff fluid change"
+   ],
+   "src": [
+    "S701"
+   ],
+   "basis": "Rear axle, drum brakes and leaf springs (Ford 8.8) > Procedures > Cover and fluid",
+   "section": "Service jobs > Jobs: rear axle and suspension",
+   "steps": [
+    {
+     "action": "note",
+     "ids": [],
+     "text": "-",
+     "install": "Fill to the bottom of the filler hole: 5.5 US pt."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "raxle.fill_plug"
+     ],
+     "text": "filler plug"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "raxle.cover.bolt",
+      "raxle.cover"
+     ],
+     "text": "rear cover",
+     "install": "Silicone bead inside the holes, fit within 15 minutes, tighten cross-wise."
+    }
+   ],
+   "order": 77
+  },
+  {
+   "id": "rear_axle_shaft_lh",
+   "title": "Rear axle shaft, left",
+   "search": [
+    "rear axle shaft",
+    "c-clip",
+    "c-lock",
+    "axle shaft"
+   ],
+   "src": [
+    "S701"
+   ],
+   "basis": "Rear axle, drum brakes and leaf springs (Ford 8.8) > Procedures > Axle shaft",
+   "section": "Service jobs > Jobs: rear axle and suspension",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "raxle.lh.wheel.lug_nut",
+      "raxle.lh.wheel"
+     ],
+     "text": "wheel"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "raxle.lh.drum.retainer",
+      "raxle.lh.drum"
+     ],
+     "text": "brake drum"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "raxle.cover.bolt",
+      "raxle.cover"
+     ],
+     "text": "rear cover, and drain",
+     "install": "Fresh silicone; tighten cross-wise. Fill with 5.5 US pt."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "raxle.diff.pinion_shaft.lock_bolt",
+      "raxle.diff.pinion_shaft"
+     ],
+     "text": "differential pinion shaft",
+     "install": "Thread-locker on the lock bolt."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "raxle.lh.c_lock"
+     ],
+     "text": "C-lock",
+     "install": "Pull the shaft out to seat it."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "raxle.lh.axle_shaft"
+     ],
+     "text": "axle shaft"
+    }
+   ],
+   "order": 78
+  },
+  {
+   "id": "rear_axle_shaft_rh",
+   "title": "Rear axle shaft, right",
+   "search": [
+    "rear axle shaft",
+    "c-clip",
+    "c-lock",
+    "axle shaft"
+   ],
+   "src": [
+    "S701"
+   ],
+   "basis": "Rear axle, drum brakes and leaf springs (Ford 8.8) > Procedures > Axle shaft",
+   "section": "Service jobs > Jobs: rear axle and suspension",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "raxle.rh.wheel.lug_nut",
+      "raxle.rh.wheel"
+     ],
+     "text": "wheel"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "raxle.rh.drum.retainer",
+      "raxle.rh.drum"
+     ],
+     "text": "brake drum"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "raxle.cover.bolt",
+      "raxle.cover"
+     ],
+     "text": "rear cover, and drain",
+     "install": "Fresh silicone; tighten cross-wise. Fill with 5.5 US pt."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "raxle.diff.pinion_shaft.lock_bolt",
+      "raxle.diff.pinion_shaft"
+     ],
+     "text": "differential pinion shaft",
+     "install": "Thread-locker on the lock bolt."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "raxle.rh.c_lock"
+     ],
+     "text": "C-lock",
+     "install": "Pull the shaft out to seat it."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "raxle.rh.axle_shaft"
+     ],
+     "text": "axle shaft"
+    }
+   ],
+   "order": 79
+  },
+  {
+   "id": "rear_wheel_bearing_lh",
+   "title": "Rear wheel bearing and seal, left",
+   "search": [
+    "rear axle seal",
+    "rear wheel bearing",
+    "axle bearing",
+    "axle seal leak"
+   ],
+   "src": [
+    "S701"
+   ],
+   "basis": "Rear axle, drum brakes and leaf springs (Ford 8.8) > Procedures > Axle shaft (no printed procedure for the bearing)",
+   "section": "Service jobs > Jobs: rear axle and suspension",
+   "steps": [
+    {
+     "action": "after",
+     "ids": [
+      "rear_axle_shaft_lh"
+     ],
+     "text": "axle shaft"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "raxle.lh.axle_seal"
+     ],
+     "text": "axle seal"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "raxle.lh.wheel_bearing"
+     ],
+     "text": "wheel bearing"
+    }
+   ],
+   "order": 80
+  },
+  {
+   "id": "rear_wheel_bearing_rh",
+   "title": "Rear wheel bearing and seal, right",
+   "search": [
+    "rear axle seal",
+    "rear wheel bearing",
+    "axle bearing",
+    "axle seal leak"
+   ],
+   "src": [
+    "S701"
+   ],
+   "basis": "Rear axle, drum brakes and leaf springs (Ford 8.8) > Procedures > Axle shaft (no printed procedure for the bearing)",
+   "section": "Service jobs > Jobs: rear axle and suspension",
+   "steps": [
+    {
+     "action": "after",
+     "ids": [
+      "rear_axle_shaft_rh"
+     ],
+     "text": "axle shaft"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "raxle.rh.axle_seal"
+     ],
+     "text": "axle seal"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "raxle.rh.wheel_bearing"
+     ],
+     "text": "wheel bearing"
+    }
+   ],
+   "order": 81
+  },
+  {
+   "id": "rear_differential",
+   "title": "Rear differential case",
+   "search": [
+    "rear differential rebuild",
+    "ring gear",
+    "locker",
+    "limited slip",
+    "carrier bearings",
+    "differential case"
+   ],
+   "src": [
+    "S701"
+   ],
+   "basis": "Rear axle, drum brakes and leaf springs (Ford 8.8) > Procedures > Differential case",
+   "section": "Service jobs > Jobs: rear axle and suspension",
+   "steps": [
+    {
+     "action": "after",
+     "ids": [
+      "rear_axle_shaft_lh"
+     ],
+     "text": "left axle shaft"
+    },
+    {
+     "action": "after",
+     "ids": [
+      "rear_axle_shaft_rh"
+     ],
+     "text": "right axle shaft"
+    },
+    {
+     "action": "note",
+     "ids": [],
+     "text": "Measure the backlash and mark one bearing cap."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "raxle.diff.bearing_cap_lh.bolt",
+      "raxle.diff.bearing_cap_rh.bolt",
+      "raxle.diff.bearing_cap_lh",
+      "raxle.diff.bearing_cap_rh"
+     ],
+     "text": "bearing caps"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "raxle.diff.case"
+     ],
+     "text": "differential case"
+    }
+   ],
+   "order": 82
+  },
+  {
+   "id": "rear_pinion_seal",
+   "title": "Rear pinion seal",
+   "search": [
+    "pinion seal",
+    "rear pinion leak",
+    "pinion nut",
+    "pinion flange"
+   ],
+   "src": [
+    "S701",
+    "S508"
+   ],
+   "basis": "Rear axle, drum brakes and leaf springs (Ford 8.8) > Fasteners (no printed procedure)",
+   "section": "Service jobs > Jobs: rear axle and suspension",
+   "steps": [
+    {
+     "action": "after",
+     "ids": [
+      "rear_driveshaft"
+     ],
+     "text": "rear driveshaft"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "raxle.pinion.flange.nut",
+      "raxle.pinion.flange"
+     ],
+     "text": "pinion nut and flange"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "raxle.pinion.seal"
+     ],
+     "text": "pinion seal"
+    }
+   ],
+   "order": 83
+  },
+  {
+   "id": "rear_leaf_spring_lh",
+   "title": "Rear leaf spring, left",
+   "search": [
+    "leaf spring",
+    "rear spring",
+    "overload spring",
+    "spring shackle",
+    "sagging rear",
+    "u-bolts"
+   ],
+   "src": [
+    "S603",
+    "S205"
+   ],
+   "basis": "Rear axle, drum brakes and leaf springs (Ford 8.8) > Procedures > Leaf spring",
+   "section": "Service jobs > Jobs: rear axle and suspension",
+   "steps": [
+    {
+     "action": "note",
+     "ids": [],
+     "text": "Raise the frame until the spring is unloaded, tire still touching.",
+     "install": "Lower the truck. Tighten U-bolts, then the front eye bolt, then shackles."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "raxle.lh.spring_plate.nut",
+      "raxle.lh.u_bolt",
+      "raxle.lh.spring_plate"
+     ],
+     "text": "U-bolts and plate",
+     "install": "Finger tight for now."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "raxle.lh.aux_spring",
+      "raxle.lh.spacer_block"
+     ],
+     "text": "overload leaf and spacer block"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "raxle.lh.leaf_spring.front_bolt",
+      "raxle.lh.shackle.spring_bolt",
+      "raxle.lh.shackle.frame_bolt",
+      "raxle.lh.leaf_spring"
+     ],
+     "text": "leaf spring",
+     "install": "Finger tight for now."
+    }
+   ],
+   "order": 84
+  },
+  {
+   "id": "rear_leaf_spring_rh",
+   "title": "Rear leaf spring, right",
+   "search": [
+    "leaf spring",
+    "rear spring",
+    "overload spring",
+    "spring shackle",
+    "sagging rear",
+    "u-bolts"
+   ],
+   "src": [
+    "S603",
+    "S205"
+   ],
+   "basis": "Rear axle, drum brakes and leaf springs (Ford 8.8) > Procedures > Leaf spring",
+   "section": "Service jobs > Jobs: rear axle and suspension",
+   "steps": [
+    {
+     "action": "note",
+     "ids": [],
+     "text": "Raise the frame until the spring is unloaded, tire still touching.",
+     "install": "Lower the truck. Tighten U-bolts, then the front eye bolt, then shackles."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "raxle.rh.spring_plate.nut",
+      "raxle.rh.u_bolt",
+      "raxle.rh.spring_plate"
+     ],
+     "text": "U-bolts and plate",
+     "install": "Finger tight for now."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "raxle.rh.aux_spring",
+      "raxle.rh.spacer_block"
+     ],
+     "text": "overload leaf and spacer block"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "raxle.rh.leaf_spring.front_bolt",
+      "raxle.rh.shackle.spring_bolt",
+      "raxle.rh.shackle.frame_bolt",
+      "raxle.rh.leaf_spring"
+     ],
+     "text": "leaf spring",
+     "install": "Finger tight for now."
+    }
+   ],
+   "order": 85
+  },
+  {
+   "id": "rear_shock_lh",
+   "title": "Rear shock, left",
+   "search": [
+    "rear shock",
+    "shocks",
+    "shock absorber",
+    "rear shocks"
+   ],
+   "src": [
+    "S603"
+   ],
+   "basis": "Rear axle, drum brakes and leaf springs (Ford 8.8) > Fasteners (no printed procedure)",
+   "section": "Service jobs > Jobs: rear axle and suspension",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "raxle.lh.shock.upper_nut",
+      "raxle.lh.shock.lower_bolt",
+      "raxle.lh.shock"
+     ],
+     "text": "shock absorber"
+    }
+   ],
+   "order": 86
+  },
+  {
+   "id": "rear_shock_rh",
+   "title": "Rear shock, right",
+   "search": [
+    "rear shock",
+    "shocks",
+    "shock absorber",
+    "rear shocks"
+   ],
+   "src": [
+    "S603"
+   ],
+   "basis": "Rear axle, drum brakes and leaf springs (Ford 8.8) > Fasteners (no printed procedure)",
+   "section": "Service jobs > Jobs: rear axle and suspension",
+   "steps": [
+    {
+     "action": "remove",
+     "ids": [
+      "raxle.rh.shock.upper_nut",
+      "raxle.rh.shock.lower_bolt",
+      "raxle.rh.shock"
+     ],
+     "text": "shock absorber"
+    }
+   ],
+   "order": 87
+  },
+  {
+   "id": "rear_brake_shoes_lh",
+   "title": "Rear brake shoes, left",
+   "search": [
+    "rear brakes",
+    "brake shoes",
+    "drum brakes",
+    "rear shoes",
+    "brake drum"
+   ],
+   "src": [
+    "S206"
+   ],
+   "basis": "Rear axle, drum brakes and leaf springs (Ford 8.8) > Procedures > Brake shoes",
+   "section": "Service jobs > Jobs: brakes",
+   "steps": [
+    {
+     "action": "note",
+     "ids": [],
+     "text": "-",
+     "install": "Adjust the brakes."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "raxle.lh.wheel.lug_nut",
+      "raxle.lh.wheel"
+     ],
+     "text": "wheel"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "raxle.lh.drum.retainer",
+      "raxle.lh.drum"
+     ],
+     "text": "brake drum"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "raxle.lh.adjuster_lever",
+      "raxle.lh.adjuster_spring"
+     ],
+     "text": "adjuster lever and spring"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "raxle.lh.spring_secondary",
+      "raxle.lh.spring_primary"
+     ],
+     "text": "return springs, secondary first"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "raxle.lh.anchor_plate"
+     ],
+     "text": "anchor pin plate"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "raxle.lh.hold_down"
+     ],
+     "text": "hold-down springs"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "raxle.lh.shoe_primary",
+      "raxle.lh.shoe_secondary"
+     ],
+     "text": "brake shoes and adjuster"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "raxle.lh.parking_strut"
+     ],
+     "text": "parking brake link"
+    }
+   ],
+   "order": 93
+  },
+  {
+   "id": "rear_brake_shoes_rh",
+   "title": "Rear brake shoes, right",
+   "search": [
+    "rear brakes",
+    "brake shoes",
+    "drum brakes",
+    "rear shoes",
+    "brake drum"
+   ],
+   "src": [
+    "S206"
+   ],
+   "basis": "Rear axle, drum brakes and leaf springs (Ford 8.8) > Procedures > Brake shoes",
+   "section": "Service jobs > Jobs: brakes",
+   "steps": [
+    {
+     "action": "note",
+     "ids": [],
+     "text": "-",
+     "install": "Adjust the brakes."
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "raxle.rh.wheel.lug_nut",
+      "raxle.rh.wheel"
+     ],
+     "text": "wheel"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "raxle.rh.drum.retainer",
+      "raxle.rh.drum"
+     ],
+     "text": "brake drum"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "raxle.rh.adjuster_lever",
+      "raxle.rh.adjuster_spring"
+     ],
+     "text": "adjuster lever and spring"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "raxle.rh.spring_secondary",
+      "raxle.rh.spring_primary"
+     ],
+     "text": "return springs, secondary first"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "raxle.rh.anchor_plate"
+     ],
+     "text": "anchor pin plate"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "raxle.rh.hold_down"
+     ],
+     "text": "hold-down springs"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "raxle.rh.shoe_primary",
+      "raxle.rh.shoe_secondary"
+     ],
+     "text": "brake shoes and adjuster"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "raxle.rh.parking_strut"
+     ],
+     "text": "parking brake link"
+    }
+   ],
+   "order": 94
+  },
+  {
+   "id": "wheel_cylinder_lh",
+   "title": "Rear wheel cylinder, left",
+   "search": [
+    "wheel cylinder",
+    "leaking wheel cylinder",
+    "rear brake leak"
+   ],
+   "src": [
+    "S206"
+   ],
+   "basis": "Rear axle, drum brakes and leaf springs (Ford 8.8) > Procedures > Brake shoes (no printed procedure for the cylinder)",
+   "section": "Service jobs > Jobs: brakes",
+   "steps": [
+    {
+     "action": "note",
+     "ids": [],
+     "text": "-",
+     "install": "Bleed the brakes."
+    },
+    {
+     "action": "after",
+     "ids": [
+      "rear_brake_shoes_lh"
+     ],
+     "text": "brake shoes"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "raxle.lh.brake_tube",
+      "raxle.lh.cylinder_link"
+     ],
+     "text": "brake tube and links"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "raxle.lh.wheel_cylinder.bolt",
+      "raxle.lh.wheel_cylinder"
+     ],
+     "text": "wheel cylinder"
+    }
+   ],
+   "order": 95
+  },
+  {
+   "id": "wheel_cylinder_rh",
+   "title": "Rear wheel cylinder, right",
+   "search": [
+    "wheel cylinder",
+    "leaking wheel cylinder",
+    "rear brake leak"
+   ],
+   "src": [
+    "S206"
+   ],
+   "basis": "Rear axle, drum brakes and leaf springs (Ford 8.8) > Procedures > Brake shoes (no printed procedure for the cylinder)",
+   "section": "Service jobs > Jobs: brakes",
+   "steps": [
+    {
+     "action": "note",
+     "ids": [],
+     "text": "-",
+     "install": "Bleed the brakes."
+    },
+    {
+     "action": "after",
+     "ids": [
+      "rear_brake_shoes_rh"
+     ],
+     "text": "brake shoes"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "raxle.rh.brake_tube",
+      "raxle.rh.cylinder_link"
+     ],
+     "text": "brake tube and links"
+    },
+    {
+     "action": "remove",
+     "ids": [
+      "raxle.rh.wheel_cylinder.bolt",
+      "raxle.rh.wheel_cylinder"
+     ],
+     "text": "wheel cylinder"
+    }
+   ],
+   "order": 96
+  }
+ ],
+ "blockers": {
+  "raxle.lh.drum": {
+   "first": [
+    "raxle.lh.wheel"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Axle shaft: wheel off, then the drum",
+   "conf": "B",
+   "src": [
+    "S701"
+   ]
+  },
+  "raxle.rh.drum": {
+   "first": [
+    "raxle.rh.wheel"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Axle shaft: wheel off, then the drum",
+   "conf": "B",
+   "src": [
+    "S701"
+   ]
+  },
+  "raxle.diff.pinion_shaft": {
+   "first": [
+    "raxle.cover"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Axle shaft: the cover off to drain",
+   "conf": "B",
+   "src": [
+    "S701"
+   ]
+  },
+  "raxle.diff.pinion_shaft.lock_bolt": {
+   "first": [
+    "raxle.cover"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Inside the cover",
+   "conf": "B",
+   "src": [
+    "S701"
+   ]
+  },
+  "raxle.lh.c_lock": {
+   "first": [
+    "raxle.diff.pinion_shaft"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Axle shaft: the pinion shaft out, then the shaft pushed in and the C-lock lifted off",
+   "conf": "B",
+   "src": [
+    "S701"
+   ]
+  },
+  "raxle.rh.c_lock": {
+   "first": [
+    "raxle.diff.pinion_shaft"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Axle shaft: the pinion shaft out, then the shaft pushed in and the C-lock lifted off",
+   "conf": "B",
+   "src": [
+    "S701"
+   ]
+  },
+  "raxle.lh.axle_shaft": {
+   "first": [
+    "raxle.lh.c_lock",
+    "raxle.lh.drum"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Axle shaft",
+   "conf": "B",
+   "src": [
+    "S701"
+   ]
+  },
+  "raxle.rh.axle_shaft": {
+   "first": [
+    "raxle.rh.c_lock",
+    "raxle.rh.drum"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Axle shaft",
+   "conf": "B",
+   "src": [
+    "S701"
+   ]
+  },
+  "raxle.diff.bearing_cap_lh": {
+   "first": [
+    "raxle.cover"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Differential case",
+   "conf": "B",
+   "src": [
+    "S701"
+   ]
+  },
+  "raxle.diff.bearing_cap_rh": {
+   "first": [
+    "raxle.cover"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Differential case",
+   "conf": "B",
+   "src": [
+    "S701"
+   ]
+  },
+  "raxle.diff.bearing_cap_lh.bolt": {
+   "first": [
+    "raxle.cover"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Inside the cover",
+   "conf": "B",
+   "src": [
+    "S701"
+   ]
+  },
+  "raxle.diff.bearing_cap_rh.bolt": {
+   "first": [
+    "raxle.cover"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Inside the cover",
+   "conf": "B",
+   "src": [
+    "S701"
+   ]
+  },
+  "raxle.diff.case": {
+   "first": [
+    "raxle.diff.bearing_cap_lh",
+    "raxle.diff.bearing_cap_rh",
+    "raxle.lh.axle_shaft",
+    "raxle.rh.axle_shaft"
+   ],
+   "truck": [],
+   "carries": [
+    "raxle.diff.ring_gear",
+    "raxle.diff.pinion_gear",
+    "raxle.diff.side_gear",
+    "raxle.diff.bearing_lh",
+    "raxle.diff.bearing_rh",
+    "raxle.diff.shim_lh",
+    "raxle.diff.shim_rh"
+   ],
+   "why": "Differential case, with both shafts out",
+   "conf": "B",
+   "src": [
+    "S701"
+   ]
+  },
+  "raxle.lh.adjuster_lever": {
+   "first": [
+    "raxle.lh.drum"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Brake shoes",
+   "conf": "B",
+   "src": [
+    "S206"
+   ]
+  },
+  "raxle.rh.adjuster_lever": {
+   "first": [
+    "raxle.rh.drum"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Brake shoes",
+   "conf": "B",
+   "src": [
+    "S206"
+   ]
+  },
+  "raxle.lh.adjuster_spring": {
+   "first": [
+    "raxle.lh.drum"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Brake shoes",
+   "conf": "B",
+   "src": [
+    "S206"
+   ]
+  },
+  "raxle.rh.adjuster_spring": {
+   "first": [
+    "raxle.rh.drum"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Brake shoes",
+   "conf": "B",
+   "src": [
+    "S206"
+   ]
+  },
+  "raxle.lh.spring_secondary": {
+   "first": [
+    "raxle.lh.drum"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Brake shoes: the secondary spring first",
+   "conf": "B",
+   "src": [
+    "S206"
+   ]
+  },
+  "raxle.rh.spring_secondary": {
+   "first": [
+    "raxle.rh.drum"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Brake shoes: the secondary spring first",
+   "conf": "B",
+   "src": [
+    "S206"
+   ]
+  },
+  "raxle.lh.spring_primary": {
+   "first": [
+    "raxle.lh.spring_secondary"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Brake shoes: then the primary",
+   "conf": "B",
+   "src": [
+    "S206"
+   ]
+  },
+  "raxle.rh.spring_primary": {
+   "first": [
+    "raxle.rh.spring_secondary"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Brake shoes: then the primary",
+   "conf": "B",
+   "src": [
+    "S206"
+   ]
+  },
+  "raxle.lh.anchor_plate": {
+   "first": [
+    "raxle.lh.spring_primary",
+    "raxle.lh.adjuster_lever"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Brake shoes: cable anchor, anchor pin plate and cable guide",
+   "conf": "B",
+   "src": [
+    "S206"
+   ]
+  },
+  "raxle.rh.anchor_plate": {
+   "first": [
+    "raxle.rh.spring_primary",
+    "raxle.rh.adjuster_lever"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Brake shoes: cable anchor, anchor pin plate and cable guide",
+   "conf": "B",
+   "src": [
+    "S206"
+   ]
+  },
+  "raxle.lh.hold_down": {
+   "first": [
+    "raxle.lh.drum"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Brake shoes",
+   "conf": "B",
+   "src": [
+    "S206"
+   ]
+  },
+  "raxle.rh.hold_down": {
+   "first": [
+    "raxle.rh.drum"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Brake shoes",
+   "conf": "B",
+   "src": [
+    "S206"
+   ]
+  },
+  "raxle.lh.shoe_primary": {
+   "first": [
+    "raxle.lh.hold_down",
+    "raxle.lh.spring_primary",
+    "raxle.lh.anchor_plate",
+    "raxle.lh.adjuster_spring",
+    "raxle.lh.adjuster_lever"
+   ],
+   "truck": [],
+   "carries": [
+    "raxle.lh.adjuster"
+   ],
+   "why": "Brake shoes: both shoes lift off with the adjusting screw",
+   "conf": "B",
+   "src": [
+    "S206"
+   ]
+  },
+  "raxle.rh.shoe_primary": {
+   "first": [
+    "raxle.rh.hold_down",
+    "raxle.rh.spring_primary",
+    "raxle.rh.anchor_plate",
+    "raxle.rh.adjuster_spring",
+    "raxle.rh.adjuster_lever"
+   ],
+   "truck": [],
+   "carries": [
+    "raxle.rh.adjuster"
+   ],
+   "why": "Brake shoes: both shoes lift off with the adjusting screw",
+   "conf": "B",
+   "src": [
+    "S206"
+   ]
+  },
+  "raxle.lh.shoe_secondary": {
+   "first": [
+    "raxle.lh.hold_down",
+    "raxle.lh.spring_secondary",
+    "raxle.lh.anchor_plate",
+    "raxle.lh.adjuster_spring",
+    "raxle.lh.adjuster_lever"
+   ],
+   "truck": [],
+   "carries": [
+    "raxle.lh.parking_lever",
+    "raxle.lh.parking_lever_retainer"
+   ],
+   "why": "Brake shoes: the parking lever stays on the secondary shoe until it is transferred",
+   "conf": "B",
+   "src": [
+    "S206"
+   ]
+  },
+  "raxle.rh.shoe_secondary": {
+   "first": [
+    "raxle.rh.hold_down",
+    "raxle.rh.spring_secondary",
+    "raxle.rh.anchor_plate",
+    "raxle.rh.adjuster_spring",
+    "raxle.rh.adjuster_lever"
+   ],
+   "truck": [],
+   "carries": [
+    "raxle.rh.parking_lever",
+    "raxle.rh.parking_lever_retainer"
+   ],
+   "why": "Brake shoes: the parking lever stays on the secondary shoe until it is transferred",
+   "conf": "B",
+   "src": [
+    "S206"
+   ]
+  },
+  "raxle.lh.parking_strut": {
+   "first": [
+    "raxle.lh.shoe_primary",
+    "raxle.lh.shoe_secondary"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Brake shoes: the parking brake link and spring after the shoes",
+   "conf": "B",
+   "src": [
+    "S206"
+   ]
+  },
+  "raxle.rh.parking_strut": {
+   "first": [
+    "raxle.rh.shoe_primary",
+    "raxle.rh.shoe_secondary"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Brake shoes: the parking brake link and spring after the shoes",
+   "conf": "B",
+   "src": [
+    "S206"
+   ]
+  },
+  "raxle.lh.u_bolt": {
+   "first": [
+    "raxle.lh.spring_plate.nut"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Leaf spring: the U-bolt nuts off, the U-bolts driven out of the plate",
+   "conf": "B",
+   "src": [
+    "S603",
+    "S205"
+   ]
+  },
+  "raxle.rh.u_bolt": {
+   "first": [
+    "raxle.rh.spring_plate.nut"
+   ],
+   "truck": [],
+   "carries": [],
+   "why": "Leaf spring: the U-bolt nuts off, the U-bolts driven out of the plate",
+   "conf": "B",
+   "src": [
+    "S603",
+    "S205"
+   ]
+  },
+  "raxle.lh.leaf_spring": {
+   "first": [
+    "raxle.lh.spring_plate",
+    "raxle.lh.u_bolt",
+    "raxle.lh.aux_spring",
+    "raxle.lh.spacer_block",
+    "raxle.lh.shackle.spring_bolt",
+    "raxle.lh.shackle.frame_bolt"
+   ],
+   "truck": [],
+   "carries": [
+    "raxle.lh.shackle"
+   ],
+   "why": "Leaf spring: U-bolts, overload leaf and spacer block off, then the front eye bolt and both shackle bolts",
+   "conf": "B",
+   "src": [
+    "S603",
+    "S205"
+   ]
+  },
+  "raxle.rh.leaf_spring": {
+   "first": [
+    "raxle.rh.spring_plate",
+    "raxle.rh.u_bolt",
+    "raxle.rh.aux_spring",
+    "raxle.rh.spacer_block",
+    "raxle.rh.shackle.spring_bolt",
+    "raxle.rh.shackle.frame_bolt"
+   ],
+   "truck": [],
+   "carries": [
+    "raxle.rh.shackle"
+   ],
+   "why": "Leaf spring: U-bolts, overload leaf and spacer block off, then the front eye bolt and both shackle bolts",
+   "conf": "B",
+   "src": [
+    "S603",
+    "S205"
+   ]
+  }
+ },
+ "dimensions": [
+  {
+   "id": "raxle.ring_gear_diameter",
+   "label": "Ring gear outside diameter",
+   "text": "8.8 in",
+   "conf": "A",
+   "src": [
+    "S701",
+    "S703"
+   ],
+   "value": 8.8,
+   "unit": "in"
+  },
+  {
+   "id": "raxle.cross_shaft_diameter",
+   "label": "Differential pinion shaft diameter. The two axle shafts butt against it, so the width over the axle shaft flange faces is drawn as the two shaft lengths plus this figure: 65.03 in",
+   "text": "0.750 in",
+   "conf": "B",
+   "src": [
+    "S717"
+   ],
+   "value": 0.75,
+   "unit": "in"
+  },
+  {
+   "id": "raxle.shaft_splines",
+   "label": "Axle shaft splines",
+   "text": "31 teeth",
+   "conf": "A",
+   "src": [
+    "S703"
+   ],
+   "value": 31,
+   "unit": "teeth"
+  },
+  {
+   "id": "raxle.shaft_spline_diameter",
+   "label": "Axle shaft diameter at the splines (printed for 31-spline 8.8 axles in general)",
+   "text": "1.32 in",
+   "conf": "C",
+   "src": [
+    "S720"
+   ],
+   "value": 1.32,
+   "unit": "in"
+  },
+  {
+   "id": "raxle.shaft_pilot_diameter",
+   "label": "Brake drum pilot on the axle shaft flange, 1983–86 shaft",
+   "text": "2.774 in",
+   "conf": "B",
+   "src": [
+    "S717"
+   ],
+   "value": 2.774,
+   "unit": "in"
+  },
+  {
+   "id": "raxle.shaft_bearing_diameter",
+   "label": "Axle shaft diameter at the wheel bearing and seal",
+   "text": "1.619 in",
+   "conf": "B",
+   "src": [
+    "S717"
+   ],
+   "value": 1.619,
+   "unit": "in"
+  },
+  {
+   "id": "raxle.wheel_bearing_od",
+   "label": "Wheel bearing outside diameter",
+   "text": "2.532 in",
+   "conf": "B",
+   "src": [
+    "S717"
+   ],
+   "value": 2.532,
+   "unit": "in"
+  },
+  {
+   "id": "raxle.wheel_bearing_width",
+   "label": "Wheel bearing width",
+   "text": "0.823 in",
+   "conf": "B",
+   "src": [
+    "S717"
+   ],
+   "value": 0.823,
+   "unit": "in"
+  },
+  {
+   "id": "raxle.axle_seal_od",
+   "label": "Axle seal outside diameter",
+   "text": "2.580 in",
+   "conf": "B",
+   "src": [
+    "S717"
+   ],
+   "value": 2.58,
+   "unit": "in"
+  },
+  {
+   "id": "raxle.axle_seal_width",
+   "label": "Axle seal width",
+   "text": "0.500 in",
+   "conf": "B",
+   "src": [
+    "S717"
+   ],
+   "value": 0.5,
+   "unit": "in"
+  },
+  {
+   "id": "raxle.wheel_stud_length",
+   "label": "Rear wheel stud length under the head",
+   "text": "1.813 in",
+   "conf": "B",
+   "src": [
+    "S717"
+   ],
+   "value": 1.813,
+   "unit": "in"
+  },
+  {
+   "id": "raxle.side_bearing_bore",
+   "label": "Differential side bearing bore (LM603049 cone, LM603012 cup)",
+   "text": "1.7812 in",
+   "conf": "A",
+   "src": [
+    "S718",
+    "S703"
+   ],
+   "value": 1.7812,
+   "unit": "in"
+  },
+  {
+   "id": "raxle.side_bearing_od",
+   "label": "Differential side bearing cup outside diameter",
+   "text": "3.0625 in",
+   "conf": "A",
+   "src": [
+    "S718",
+    "S703"
+   ],
+   "value": 3.0625,
+   "unit": "in"
+  },
+  {
+   "id": "raxle.side_bearing_width",
+   "label": "Differential side bearing assembled width",
+   "text": "0.8437 in",
+   "conf": "A",
+   "src": [
+    "S718",
+    "S703"
+   ],
+   "value": 0.8437,
+   "unit": "in"
+  },
+  {
+   "id": "raxle.pinion_rear_bearing_bore",
+   "label": "Rear (gear end) pinion bearing bore (M802048 cone, M802011 cup)",
+   "text": "1.6250 in",
+   "conf": "A",
+   "src": [
+    "S718",
+    "S703"
+   ],
+   "value": 1.625,
+   "unit": "in"
+  },
+  {
+   "id": "raxle.pinion_rear_bearing_od",
+   "label": "Rear pinion bearing cup outside diameter",
+   "text": "3.2500 in",
+   "conf": "A",
+   "src": [
+    "S718",
+    "S703"
+   ],
+   "value": 3.25,
+   "unit": "in"
+  },
+  {
+   "id": "raxle.pinion_rear_bearing_width",
+   "label": "Rear pinion bearing assembled width",
+   "text": "1.0450 in",
+   "conf": "A",
+   "src": [
+    "S718",
+    "S703"
+   ],
+   "value": 1.045,
+   "unit": "in"
+  },
+  {
+   "id": "raxle.pinion_front_bearing_bore",
+   "label": "Front (flange end) pinion bearing bore (M88048 cone, M88010 cup)",
+   "text": "1.3125 in",
+   "conf": "A",
+   "src": [
+    "S718",
+    "S703"
+   ],
+   "value": 1.3125,
+   "unit": "in"
+  },
+  {
+   "id": "raxle.pinion_front_bearing_od",
+   "label": "Front pinion bearing cup outside diameter",
+   "text": "2.6875 in",
+   "conf": "A",
+   "src": [
+    "S718",
+    "S703"
+   ],
+   "value": 2.6875,
+   "unit": "in"
+  },
+  {
+   "id": "raxle.pinion_front_bearing_width",
+   "label": "Front pinion bearing assembled width",
+   "text": "0.875 in",
+   "conf": "A",
+   "src": [
+    "S718",
+    "S703"
+   ],
+   "value": 0.875,
+   "unit": "in"
+  },
+  {
+   "id": "raxle.pinion_splines",
+   "label": "Drive pinion splines at the flange. Three yoke makers and one specialist page say 30; two gear-set listings say 28.",
+   "text": "30 teeth",
+   "conf": "C",
+   "src": [
+    "S717",
+    "S720"
+   ],
+   "value": 30,
+   "unit": "teeth"
+  },
+  {
+   "id": "raxle.tube_diameter",
+   "label": "Axle tube outside diameter (printed for 31-spline 8.8 axles in general; the U-bolts catalogued for this truck are 3-1/4 in inside)",
+   "text": "3.25 in",
+   "conf": "C",
+   "src": [
+    "S720",
+    "S717"
+   ],
+   "value": 3.25,
+   "unit": "in"
+  },
+  {
+   "id": "raxle.shoe_width",
+   "label": "Brake shoe width",
+   "text": "2.25 in",
+   "conf": "A",
+   "src": [
+    "S706"
+   ],
+   "value": 2.25,
+   "unit": "in"
+  },
+  {
+   "id": "raxle.drum_outside_diameter",
+   "label": "Drum outside diameter (replacement drum for the 1983–86 shaft; other makers print 12.75 in)",
+   "text": "12.72 in",
+   "conf": "B",
+   "src": [
+    "S717"
+   ],
+   "value": 12.72,
+   "unit": "in"
+  },
+  {
+   "id": "raxle.drum_height",
+   "label": "Drum overall height, face to open edge",
+   "text": "3.63 in",
+   "conf": "B",
+   "src": [
+    "S717"
+   ],
+   "value": 3.63,
+   "unit": "in"
+  },
+  {
+   "id": "raxle.drum_surface_width",
+   "label": "Drum braking surface width",
+   "text": "2.8 in",
+   "conf": "B",
+   "src": [
+    "S717"
+   ],
+   "value": 2.8,
+   "unit": "in"
+  },
+  {
+   "id": "raxle.drum_centre_hole",
+   "label": "Drum centre hole",
+   "text": "2.87 in",
+   "conf": "B",
+   "src": [
+    "S717"
+   ],
+   "value": 2.87,
+   "unit": "in"
+  },
+  {
+   "id": "raxle.spring_width",
+   "label": "Leaf spring width, 4x4",
+   "text": "3 in",
+   "conf": "B",
+   "src": [
+    "S719",
+    "S707"
+   ],
+   "value": 3,
+   "unit": "in"
+  },
+  {
+   "id": "raxle.spring_front",
+   "label": "Main leaf, centre bolt to the front (fixed) eye: Ford's size chart and every replacement spring listed for a 1980–96 F-150 4x4",
+   "text": "25 in",
+   "conf": "B",
+   "src": [
+    "S722",
+    "S719"
+   ],
+   "value": 25,
+   "unit": "in"
+  },
+  {
+   "id": "raxle.spring_rear",
+   "label": "Main leaf, centre bolt to the rear (shackle) eye, on every row of Ford's size chart that was read. One replacement spring is listed at 32 in. Which spring the truck carries is on its door label.",
+   "text": "31 in",
+   "conf": "B",
+   "src": [
+    "S722",
+    "S719"
+   ],
+   "value": 31,
+   "unit": "in"
+  },
+  {
+   "id": "raxle.leaf_thickness",
+   "label": "Thickness of each of the three first-stage leaves (5/16 in on Ford's chart rows; 0.307 in on a replacement spring)",
+   "text": "0.3125 in",
+   "conf": "B",
+   "src": [
+    "S722",
+    "S719"
+   ],
+   "value": 0.3125,
+   "unit": "in"
+  },
+  {
+   "id": "raxle.second_stage_thickness",
+   "label": "Thickness of the single second-stage leaf at the bottom of the pack (5/8 in on two of Ford's chart rows, 19/32 in on a third)",
+   "text": "0.625 in",
+   "conf": "B",
+   "src": [
+    "S722",
+    "S719"
+   ],
+   "value": 0.625,
+   "unit": "in"
+  },
+  {
+   "id": "raxle.u_bolt_diameter",
+   "label": "Spring U-bolt rod diameter (9/16-18 thread, 3-1/4 in inside, round bend)",
+   "text": "0.5625 in",
+   "conf": "B",
+   "src": [
+    "S717"
+   ],
+   "value": 0.5625,
+   "unit": "in"
+  },
+  {
+   "id": "raxle.shock_extended",
+   "label": "Rear shock extended length, between mounts (a second maker prints 23.7 in)",
+   "text": "24.63 in",
+   "conf": "B",
+   "src": [
+    "S717"
+   ],
+   "value": 24.63,
+   "unit": "in"
+  },
+  {
+   "id": "raxle.shock_compressed",
+   "label": "Rear shock compressed length (a second maker prints 13.98 in)",
+   "text": "14.97 in",
+   "conf": "B",
+   "src": [
+    "S717"
+   ],
+   "value": 14.97,
+   "unit": "in"
+  },
+  {
+   "id": "raxle.layout.pinion_offset",
+   "label": "Drive pinion centreline below the axle centreline (1.50 in is printed for the Ranger and Explorer 8.8)",
+   "text": "1.5 in",
+   "conf": "U",
+   "src": [],
+   "value": 1.5,
+   "unit": "in"
+  },
+  {
+   "id": "raxle.layout.ring_teeth",
+   "label": "Ring gear teeth as drawn. The truck's ratio is on the axle tag; the model shows a 3.55 axle",
+   "text": "39 teeth",
+   "conf": "U",
+   "src": [],
+   "value": 39,
+   "unit": "teeth"
+  },
+  {
+   "id": "raxle.layout.pinion_teeth",
+   "label": "Drive pinion teeth as drawn",
+   "text": "11 teeth",
+   "conf": "U",
+   "src": [],
+   "value": 11,
+   "unit": "teeth"
+  },
+  {
+   "id": "raxle.layout.brake_offset",
+   "label": "Housing end flange face to the axle shaft flange face",
+   "text": "2.36 in",
+   "conf": "U",
+   "src": [],
+   "value": 2.36,
+   "unit": "in"
+  },
+  {
+   "id": "raxle.layout.flange_diameter",
+   "label": "Axle shaft flange outside diameter",
+   "text": "6.6 in",
+   "conf": "U",
+   "src": [],
+   "value": 6.6,
+   "unit": "in"
+  },
+  {
+   "id": "raxle.layout.spring_centres",
+   "label": "Distance between the left and right spring centres",
+   "text": "41 in",
+   "conf": "U",
+   "src": [],
+   "value": 41,
+   "unit": "in"
+  },
+  {
+   "id": "raxle.layout.spacer_block_height",
+   "label": "Spring spacer block height",
+   "text": "2 in",
+   "conf": "U",
+   "src": [],
+   "value": 2,
+   "unit": "in"
+  },
+  {
+   "id": "raxle.rating",
+   "label": "Rear axle maximum rating",
+   "text": "3750 lb",
+   "conf": "A",
+   "src": [
+    "S802"
+   ],
+   "value": 3750,
+   "unit": "lb"
+  },
+  {
+   "id": "raxle.wheel_bolt_circle",
+   "label": "Wheel bolt circle, 5 studs",
+   "text": "5.50 in",
+   "conf": "A",
+   "src": [
+    "S708"
+   ],
+   "value": 5.5,
+   "unit": "in"
+  },
+  {
+   "id": "raxle.wheel_diameter",
+   "label": "Wheel diameter (rim width 6.0 in)",
+   "text": "15 in",
+   "conf": "A",
+   "src": [
+    "S708",
+    "S802"
+   ],
+   "value": 15,
+   "unit": "in"
+  },
+  {
+   "id": "raxle.shaft_length_rh",
+   "label": "Right rear axle shaft, catalog dimension A (axle tags WDR-A to -G, 800A, 804P, 806A, 808A, 810P)",
+   "text": "31.0625 in",
+   "conf": "A",
+   "src": [
+    "S703"
+   ],
+   "value": 31.0625,
+   "unit": "in"
+  },
+  {
+   "id": "raxle.shaft_length_lh",
+   "label": "Left rear axle shaft, catalog dimension A (same axle tags)",
+   "text": "33.21875 in",
+   "conf": "A",
+   "src": [
+    "S703"
+   ],
+   "value": 33.21875,
+   "unit": "in"
+  },
+  {
+   "id": "raxle.drum_diameter",
+   "label": "Rear drum inside diameter, new",
+   "text": "11.03 in",
+   "conf": "B",
+   "src": [
+    "S603"
+   ],
+   "value": 11.03,
+   "unit": "in"
+  }
+ ],
+ "supplies": [
+  {
+   "id": "gear_oil_rear",
+   "when": [
+    "raxle.cover"
+   ],
+   "kind": "fluid",
+   "item": "Hypoid gear oil SAE 90, 5.5 US pt (rear)",
+   "conf": "A",
+   "src": [
+    "S701",
+    "S705"
+   ]
+  },
+  {
+   "id": "seal_rear_cover",
+   "when": [
+    "raxle.cover"
+   ],
+   "kind": "sealant",
+   "item": "RTV silicone, rear cover",
+   "conf": "A",
+   "src": [
+    "S701"
+   ]
+  },
+  {
+   "id": "flange_holder",
+   "when": [
+    "raxle.pinion.flange.nut",
+    "faxle.diff.yoke.nut"
+   ],
+   "kind": "tool",
+   "item": "Flange holder T57T-4851-B",
+   "conf": "A",
+   "src": [
+    "S602"
+   ]
+  }
+ ]
+}

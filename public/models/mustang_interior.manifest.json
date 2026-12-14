@@ -1,0 +1,4534 @@
+{
+  "asset": "mustang_interior",
+  "blender": "4.2.23 LTS",
+  "units": "metres",
+  "axes": "glTF: +Y up, +Z vehicle front, +X vehicle left (driver side)",
+  "totals": {
+    "nodes": 488,
+    "meshNodes": 476,
+    "uniqueMeshes": 205,
+    "trianglesDrawn": 119728,
+    "materials": 21
+  },
+  "nodes": [
+    {
+      "id": "cabin",
+      "kind": "assembly",
+      "label": "Interior",
+      "parent": null
+    },
+    {
+      "id": "cabin.belt_front_lh",
+      "kind": "part",
+      "label": "Left front seat belt",
+      "parent": "cabin",
+      "mesh": "cabin_belt_front_lh",
+      "tris": 796
+    },
+    {
+      "id": "cabin.belt_front_lh.bolt.01",
+      "kind": "fastener",
+      "label": "Left front seat belt bolt 1",
+      "parent": "cabin.belt_front_lh",
+      "group": "cabin.belt_front_lh.bolt",
+      "seq": 1,
+      "mesh": "cabin_hex_0.75x0.8_zinc_plated",
+      "tris": 116
+    },
+    {
+      "id": "cabin.belt_front_lh.bolt.02",
+      "kind": "fastener",
+      "label": "Left front seat belt bolt 2",
+      "parent": "cabin.belt_front_lh",
+      "group": "cabin.belt_front_lh.bolt",
+      "seq": 2,
+      "mesh": "cabin_hex_0.75x0.8_zinc_plated",
+      "tris": 116
+    },
+    {
+      "id": "cabin.belt_front_rh",
+      "kind": "part",
+      "label": "Right front seat belt",
+      "parent": "cabin",
+      "mesh": "cabin_belt_front_rh",
+      "tris": 796
+    },
+    {
+      "id": "cabin.belt_front_rh.bolt.01",
+      "kind": "fastener",
+      "label": "Right front seat belt bolt 1",
+      "parent": "cabin.belt_front_rh",
+      "group": "cabin.belt_front_rh.bolt",
+      "seq": 1,
+      "mesh": "cabin_hex_0.75x0.8_zinc_plated",
+      "tris": 116
+    },
+    {
+      "id": "cabin.belt_front_rh.bolt.02",
+      "kind": "fastener",
+      "label": "Right front seat belt bolt 2",
+      "parent": "cabin.belt_front_rh",
+      "group": "cabin.belt_front_rh.bolt",
+      "seq": 2,
+      "mesh": "cabin_hex_0.75x0.8_zinc_plated",
+      "tris": 116
+    },
+    {
+      "id": "cabin.belt_rear_lh",
+      "kind": "part",
+      "label": "Left rear seat belt",
+      "parent": "cabin",
+      "mesh": "cabin_belt_rear_lh",
+      "tris": 740
+    },
+    {
+      "id": "cabin.belt_rear_lh.bolt.01",
+      "kind": "fastener",
+      "label": "Left rear seat belt bolt 1",
+      "parent": "cabin.belt_rear_lh",
+      "group": "cabin.belt_rear_lh.bolt",
+      "seq": 1,
+      "mesh": "cabin_hex_0.75x0.8_zinc_plated",
+      "tris": 116
+    },
+    {
+      "id": "cabin.belt_rear_lh.bolt.02",
+      "kind": "fastener",
+      "label": "Left rear seat belt bolt 2",
+      "parent": "cabin.belt_rear_lh",
+      "group": "cabin.belt_rear_lh.bolt",
+      "seq": 2,
+      "mesh": "cabin_hex_0.75x0.8_zinc_plated",
+      "tris": 116
+    },
+    {
+      "id": "cabin.belt_rear_rh",
+      "kind": "part",
+      "label": "Right rear seat belt",
+      "parent": "cabin",
+      "mesh": "cabin_belt_rear_rh",
+      "tris": 740
+    },
+    {
+      "id": "cabin.belt_rear_rh.bolt.01",
+      "kind": "fastener",
+      "label": "Right rear seat belt bolt 1",
+      "parent": "cabin.belt_rear_rh",
+      "group": "cabin.belt_rear_rh.bolt",
+      "seq": 1,
+      "mesh": "cabin_hex_0.75x0.8_zinc_plated",
+      "tris": 116
+    },
+    {
+      "id": "cabin.belt_rear_rh.bolt.02",
+      "kind": "fastener",
+      "label": "Right rear seat belt bolt 2",
+      "parent": "cabin.belt_rear_rh",
+      "group": "cabin.belt_rear_rh.bolt",
+      "seq": 2,
+      "mesh": "cabin_hex_0.75x0.8_zinc_plated",
+      "tris": 116
+    },
+    {
+      "id": "cabin.belt_shoulder_lh",
+      "kind": "part",
+      "label": "Left shoulder belt",
+      "parent": "cabin",
+      "mesh": "cabin_belt_shoulder_lh",
+      "tris": 308
+    },
+    {
+      "id": "cabin.belt_shoulder_lh.bolt.01",
+      "kind": "fastener",
+      "label": "Left shoulder belt bolt 1",
+      "parent": "cabin.belt_shoulder_lh",
+      "group": "cabin.belt_shoulder_lh.bolt",
+      "seq": 1,
+      "mesh": "cabin_hex_0.75x0.8_zinc_plated",
+      "tris": 116
+    },
+    {
+      "id": "cabin.belt_shoulder_rh",
+      "kind": "part",
+      "label": "Right shoulder belt",
+      "parent": "cabin",
+      "mesh": "cabin_belt_shoulder_rh",
+      "tris": 308
+    },
+    {
+      "id": "cabin.belt_shoulder_rh.bolt.01",
+      "kind": "fastener",
+      "label": "Right shoulder belt bolt 1",
+      "parent": "cabin.belt_shoulder_rh",
+      "group": "cabin.belt_shoulder_rh.bolt",
+      "seq": 1,
+      "mesh": "cabin_hex_0.75x0.8_zinc_plated",
+      "tris": 116
+    },
+    {
+      "id": "cabin.carpet",
+      "kind": "part",
+      "label": "Carpet",
+      "parent": "cabin",
+      "mesh": "cabin_carpet",
+      "tris": 2742
+    },
+    {
+      "id": "cabin.column",
+      "kind": "assembly",
+      "label": "Steering column",
+      "parent": "cabin"
+    },
+    {
+      "id": "cabin.column.bearing_insulator",
+      "kind": "part",
+      "label": "Upper bearing insulator",
+      "parent": "cabin.column",
+      "mesh": "cabin_column_bearing_insulator",
+      "tris": 224
+    },
+    {
+      "id": "cabin.column.bearing_sleeve",
+      "kind": "part",
+      "label": "Bearing centering sleeve",
+      "parent": "cabin.column",
+      "mesh": "cabin_column_bearing_sleeve",
+      "tris": 192
+    },
+    {
+      "id": "cabin.column.bearing_spring",
+      "kind": "part",
+      "label": "Upper bearing spring",
+      "parent": "cabin.column",
+      "mesh": "cabin_column_bearing_spring",
+      "tris": 368
+    },
+    {
+      "id": "cabin.column.flasher_knob",
+      "kind": "part",
+      "label": "Hazard flasher knob",
+      "parent": "cabin.column",
+      "mesh": "cabin_column_flasher_knob",
+      "tris": 164
+    },
+    {
+      "id": "cabin.column.floor_plate",
+      "kind": "part",
+      "label": "Column floor plate",
+      "parent": "cabin.column",
+      "mesh": "cabin_column_floor_plate",
+      "tris": 208
+    },
+    {
+      "id": "cabin.column.floor_plate.screw.01",
+      "kind": "fastener",
+      "label": "Column floor plate screw 1",
+      "parent": "cabin.column.floor_plate",
+      "group": "cabin.column.floor_plate.screw",
+      "seq": 1,
+      "mesh": "cabin_hex_0.375x0.5_zinc_plated",
+      "tris": 116
+    },
+    {
+      "id": "cabin.column.floor_plate.screw.02",
+      "kind": "fastener",
+      "label": "Column floor plate screw 2",
+      "parent": "cabin.column.floor_plate",
+      "group": "cabin.column.floor_plate.screw",
+      "seq": 2,
+      "mesh": "cabin_hex_0.375x0.5_zinc_plated",
+      "tris": 116
+    },
+    {
+      "id": "cabin.column.floor_plate.screw.03",
+      "kind": "fastener",
+      "label": "Column floor plate screw 3",
+      "parent": "cabin.column.floor_plate",
+      "group": "cabin.column.floor_plate.screw",
+      "seq": 3,
+      "mesh": "cabin_hex_0.375x0.5_zinc_plated",
+      "tris": 116
+    },
+    {
+      "id": "cabin.column.floor_plate.screw.04",
+      "kind": "fastener",
+      "label": "Column floor plate screw 4",
+      "parent": "cabin.column.floor_plate",
+      "group": "cabin.column.floor_plate.screw",
+      "seq": 4,
+      "mesh": "cabin_hex_0.375x0.5_zinc_plated",
+      "tris": 116
+    },
+    {
+      "id": "cabin.column.floor_seal",
+      "kind": "gasket",
+      "label": "Column floor seal",
+      "parent": "cabin.column",
+      "mesh": "cabin_column_floor_seal",
+      "tris": 384
+    },
+    {
+      "id": "cabin.column.lower_bearing",
+      "kind": "part",
+      "label": "Lower bearing",
+      "parent": "cabin.column",
+      "mesh": "cabin_column_lower_bearing",
+      "tris": 224
+    },
+    {
+      "id": "cabin.column.nut.01",
+      "kind": "fastener",
+      "label": "Column clamp nut 1",
+      "parent": "cabin.column",
+      "group": "cabin.column.nut",
+      "seq": 1,
+      "mesh": "cabin_hex_0.5x0_zinc_plated",
+      "tris": 88
+    },
+    {
+      "id": "cabin.column.nut.02",
+      "kind": "fastener",
+      "label": "Column clamp nut 2",
+      "parent": "cabin.column",
+      "group": "cabin.column.nut",
+      "seq": 2,
+      "mesh": "cabin_hex_0.5x0_zinc_plated",
+      "tris": 88
+    },
+    {
+      "id": "cabin.column.shaft",
+      "kind": "part",
+      "label": "Steering shaft",
+      "parent": "cabin.column",
+      "mesh": "cabin_column_shaft",
+      "tris": 408
+    },
+    {
+      "id": "cabin.column.shroud",
+      "kind": "part",
+      "label": "Column lower cover",
+      "parent": "cabin.column",
+      "mesh": "cabin_column_shroud",
+      "tris": 416
+    },
+    {
+      "id": "cabin.column.shroud.screw.01",
+      "kind": "fastener",
+      "label": "Column lower cover screw 1",
+      "parent": "cabin.column.shroud",
+      "group": "cabin.column.shroud.screw",
+      "seq": 1,
+      "mesh": "cabin_screw_0.14x0.4_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.column.shroud.screw.02",
+      "kind": "fastener",
+      "label": "Column lower cover screw 2",
+      "parent": "cabin.column.shroud",
+      "group": "cabin.column.shroud.screw",
+      "seq": 2,
+      "mesh": "cabin_screw_0.14x0.4_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.column.tube",
+      "kind": "part",
+      "label": "Column tube",
+      "parent": "cabin.column",
+      "mesh": "cabin_column_tube",
+      "tris": 1072
+    },
+    {
+      "id": "cabin.column.turn_lever",
+      "kind": "part",
+      "label": "Turn signal lever, with the speed control button",
+      "parent": "cabin.column",
+      "threaded": true,
+      "mesh": "cabin_column_turn_lever",
+      "tris": 396
+    },
+    {
+      "id": "cabin.column.turn_switch",
+      "kind": "part",
+      "label": "Turn signal switch",
+      "parent": "cabin.column",
+      "mesh": "cabin_column_turn_switch",
+      "tris": 540
+    },
+    {
+      "id": "cabin.column.turn_switch.screw.01",
+      "kind": "fastener",
+      "label": "Turn signal switch screw 1",
+      "parent": "cabin.column.turn_switch",
+      "group": "cabin.column.turn_switch.screw",
+      "seq": 1,
+      "mesh": "cabin_screw_0.13x0.6_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.column.turn_switch.screw.02",
+      "kind": "fastener",
+      "label": "Turn signal switch screw 2",
+      "parent": "cabin.column.turn_switch",
+      "group": "cabin.column.turn_switch.screw",
+      "seq": 2,
+      "mesh": "cabin_screw_0.13x0.6_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.column.turn_switch.screw.03",
+      "kind": "fastener",
+      "label": "Turn signal switch screw 3",
+      "parent": "cabin.column.turn_switch",
+      "group": "cabin.column.turn_switch.screw",
+      "seq": 3,
+      "mesh": "cabin_screw_0.13x0.6_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.column.upper_bearing",
+      "kind": "part",
+      "label": "Upper bearing",
+      "parent": "cabin.column",
+      "mesh": "cabin_column_upper_bearing",
+      "tris": 224
+    },
+    {
+      "id": "cabin.console",
+      "kind": "assembly",
+      "label": "Console",
+      "parent": "cabin"
+    },
+    {
+      "id": "cabin.console.ash_tray",
+      "kind": "part",
+      "label": "Ash tray",
+      "parent": "cabin.console",
+      "mesh": "cabin_console_ash_tray",
+      "tris": 456
+    },
+    {
+      "id": "cabin.console.ash_tray.screw.01",
+      "kind": "fastener",
+      "label": "Ash tray screw 1",
+      "parent": "cabin.console.ash_tray",
+      "group": "cabin.console.ash_tray.screw",
+      "seq": 1,
+      "mesh": "cabin_screw_0.12x0.3_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.console.ash_tray.screw.02",
+      "kind": "fastener",
+      "label": "Ash tray screw 2",
+      "parent": "cabin.console.ash_tray",
+      "group": "cabin.console.ash_tray.screw",
+      "seq": 2,
+      "mesh": "cabin_screw_0.12x0.3_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.console.base",
+      "kind": "part",
+      "label": "Console base",
+      "parent": "cabin.console",
+      "mesh": "cabin_console_base",
+      "tris": 696
+    },
+    {
+      "id": "cabin.console.box",
+      "kind": "part",
+      "label": "Console box liner",
+      "parent": "cabin.console",
+      "mesh": "cabin_console_box",
+      "tris": 124
+    },
+    {
+      "id": "cabin.console.box.screw.01",
+      "kind": "fastener",
+      "label": "Console box liner screw 1",
+      "parent": "cabin.console.box",
+      "group": "cabin.console.box.screw",
+      "seq": 1,
+      "mesh": "cabin_screw_0.13x0.35_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.console.box.screw.02",
+      "kind": "fastener",
+      "label": "Console box liner screw 2",
+      "parent": "cabin.console.box",
+      "group": "cabin.console.box.screw",
+      "seq": 2,
+      "mesh": "cabin_screw_0.13x0.35_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.console.box.screw.03",
+      "kind": "fastener",
+      "label": "Console box liner screw 3",
+      "parent": "cabin.console.box",
+      "group": "cabin.console.box.screw",
+      "seq": 3,
+      "mesh": "cabin_screw_0.13x0.35_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.console.box.screw.04",
+      "kind": "fastener",
+      "label": "Console box liner screw 4",
+      "parent": "cabin.console.box",
+      "group": "cabin.console.box.screw",
+      "seq": 4,
+      "mesh": "cabin_screw_0.13x0.35_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.console.box.screw.05",
+      "kind": "fastener",
+      "label": "Console box liner screw 5",
+      "parent": "cabin.console.box",
+      "group": "cabin.console.box.screw",
+      "seq": 5,
+      "mesh": "cabin_screw_0.13x0.35_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.console.box.screw.06",
+      "kind": "fastener",
+      "label": "Console box liner screw 6",
+      "parent": "cabin.console.box",
+      "group": "cabin.console.box.screw",
+      "seq": 6,
+      "mesh": "cabin_screw_0.13x0.35_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.console.lid",
+      "kind": "part",
+      "label": "Padded armrest lid",
+      "parent": "cabin.console",
+      "mesh": "cabin_console_lid",
+      "tris": 672
+    },
+    {
+      "id": "cabin.console.lid.screw.01",
+      "kind": "fastener",
+      "label": "Armrest lid to hinge screw 1",
+      "parent": "cabin.console.lid",
+      "group": "cabin.console.lid.screw",
+      "seq": 1,
+      "mesh": "cabin_screw_0.13x0.4_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.console.lid.screw.02",
+      "kind": "fastener",
+      "label": "Armrest lid to hinge screw 2",
+      "parent": "cabin.console.lid",
+      "group": "cabin.console.lid.screw",
+      "seq": 2,
+      "mesh": "cabin_screw_0.13x0.4_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.console.lid.screw.03",
+      "kind": "fastener",
+      "label": "Armrest lid to hinge screw 3",
+      "parent": "cabin.console.lid",
+      "group": "cabin.console.lid.screw",
+      "seq": 3,
+      "mesh": "cabin_screw_0.13x0.4_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.console.screw.01",
+      "kind": "fastener",
+      "label": "Console screw 1",
+      "parent": "cabin.console",
+      "group": "cabin.console.screw",
+      "seq": 1,
+      "mesh": "cabin_screw_0.2x0.7_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.console.screw.02",
+      "kind": "fastener",
+      "label": "Console screw 2",
+      "parent": "cabin.console",
+      "group": "cabin.console.screw",
+      "seq": 2,
+      "mesh": "cabin_screw_0.2x0.7_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.console.screw.03",
+      "kind": "fastener",
+      "label": "Console screw 3",
+      "parent": "cabin.console",
+      "group": "cabin.console.screw",
+      "seq": 3,
+      "mesh": "cabin_screw_0.2x0.7_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.console.screw.04",
+      "kind": "fastener",
+      "label": "Console screw 4",
+      "parent": "cabin.console",
+      "group": "cabin.console.screw",
+      "seq": 4,
+      "mesh": "cabin_screw_0.2x0.7_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.console.screw.05",
+      "kind": "fastener",
+      "label": "Console screw 5",
+      "parent": "cabin.console",
+      "group": "cabin.console.screw",
+      "seq": 5,
+      "mesh": "cabin_screw_0.2x0.7_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.console.screw.06",
+      "kind": "fastener",
+      "label": "Console screw 6",
+      "parent": "cabin.console",
+      "group": "cabin.console.screw",
+      "seq": 6,
+      "mesh": "cabin_screw_0.2x0.7_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.console.screw.07",
+      "kind": "fastener",
+      "label": "Console screw 7",
+      "parent": "cabin.console",
+      "group": "cabin.console.screw",
+      "seq": 7,
+      "mesh": "cabin_screw_0.2x0.7_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.console.screw.08",
+      "kind": "fastener",
+      "label": "Console screw 8",
+      "parent": "cabin.console",
+      "group": "cabin.console.screw",
+      "seq": 8,
+      "mesh": "cabin_screw_0.2x0.7_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.console.trim_plate",
+      "kind": "part",
+      "label": "Console top plate",
+      "parent": "cabin.console",
+      "mesh": "cabin_console_trim_plate",
+      "tris": 602
+    },
+    {
+      "id": "cabin.dash",
+      "kind": "assembly",
+      "label": "Dash",
+      "parent": "cabin"
+    },
+    {
+      "id": "cabin.dash.ac_control",
+      "kind": "part",
+      "label": "Heater and A/C control",
+      "parent": "cabin.dash",
+      "mesh": "cabin_dash_ac_control",
+      "tris": 760
+    },
+    {
+      "id": "cabin.dash.ac_control.face",
+      "kind": "part",
+      "label": "Control face",
+      "parent": "cabin.dash.ac_control",
+      "mesh": "cabin_dash_ac_control_face",
+      "tris": 76
+    },
+    {
+      "id": "cabin.dash.ac_control.lever",
+      "kind": "part",
+      "label": "Temperature lever",
+      "parent": "cabin.dash.ac_control",
+      "mesh": "cabin_dash_ac_control_lever",
+      "tris": 168
+    },
+    {
+      "id": "cabin.dash.ac_control.screw.01",
+      "kind": "fastener",
+      "label": "Heater and A/C control screw 1",
+      "parent": "cabin.dash.ac_control",
+      "group": "cabin.dash.ac_control.screw",
+      "seq": 1,
+      "mesh": "cabin_screw_0.11x0.35_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.dash.ac_control.screw.02",
+      "kind": "fastener",
+      "label": "Heater and A/C control screw 2",
+      "parent": "cabin.dash.ac_control",
+      "group": "cabin.dash.ac_control.screw",
+      "seq": 2,
+      "mesh": "cabin_screw_0.11x0.35_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.dash.ac_control.screw.03",
+      "kind": "fastener",
+      "label": "Heater and A/C control screw 3",
+      "parent": "cabin.dash.ac_control",
+      "group": "cabin.dash.ac_control.screw",
+      "seq": 3,
+      "mesh": "cabin_screw_0.11x0.35_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.dash.ac_control.screw.04",
+      "kind": "fastener",
+      "label": "Heater and A/C control screw 4",
+      "parent": "cabin.dash.ac_control",
+      "group": "cabin.dash.ac_control.screw",
+      "seq": 4,
+      "mesh": "cabin_screw_0.11x0.35_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.dash.ac_control.screw.05",
+      "kind": "fastener",
+      "label": "Heater and A/C control screw 5",
+      "parent": "cabin.dash.ac_control",
+      "group": "cabin.dash.ac_control.screw",
+      "seq": 5,
+      "mesh": "cabin_screw_0.11x0.35_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.dash.ac_control.screw.06",
+      "kind": "fastener",
+      "label": "Heater and A/C control screw 6",
+      "parent": "cabin.dash.ac_control",
+      "group": "cabin.dash.ac_control.screw",
+      "seq": 6,
+      "mesh": "cabin_screw_0.11x0.35_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.dash.badge",
+      "kind": "part",
+      "label": "Passenger's dash badge",
+      "parent": "cabin.dash",
+      "mesh": "cabin_dash_badge",
+      "tris": 212
+    },
+    {
+      "id": "cabin.dash.center_bezel",
+      "kind": "part",
+      "label": "Radio and climate control bezel",
+      "parent": "cabin.dash",
+      "mesh": "cabin_dash_center_bezel",
+      "tris": 564
+    },
+    {
+      "id": "cabin.dash.center_bezel.nut.01",
+      "kind": "fastener",
+      "label": "Radio and climate control bezel nut 1",
+      "parent": "cabin.dash.center_bezel",
+      "group": "cabin.dash.center_bezel.nut",
+      "seq": 1,
+      "mesh": "cabin_hex_0.375x0_steel_black_oxide.001",
+      "tris": 88
+    },
+    {
+      "id": "cabin.dash.center_bezel.nut.02",
+      "kind": "fastener",
+      "label": "Radio and climate control bezel nut 2",
+      "parent": "cabin.dash.center_bezel",
+      "group": "cabin.dash.center_bezel.nut",
+      "seq": 2,
+      "mesh": "cabin_hex_0.375x0_steel_black_oxide.001",
+      "tris": 88
+    },
+    {
+      "id": "cabin.dash.clock",
+      "kind": "part",
+      "label": "Clock",
+      "parent": "cabin.dash",
+      "mesh": "cabin_dash_clock",
+      "tris": 1722
+    },
+    {
+      "id": "cabin.dash.clock.hour_hand",
+      "kind": "part",
+      "label": "Clock hour hand",
+      "parent": "cabin.dash.clock",
+      "mesh": "cabin_dash_clock_hour_hand",
+      "tris": 168
+    },
+    {
+      "id": "cabin.dash.clock.minute_hand",
+      "kind": "part",
+      "label": "Clock minute hand",
+      "parent": "cabin.dash.clock",
+      "mesh": "cabin_dash_clock_minute_hand",
+      "tris": 168
+    },
+    {
+      "id": "cabin.dash.clock.second_hand",
+      "kind": "part",
+      "label": "Clock second hand",
+      "parent": "cabin.dash.clock",
+      "mesh": "cabin_dash_clock_second_hand",
+      "tris": 168
+    },
+    {
+      "id": "cabin.dash.cluster",
+      "kind": "assembly",
+      "label": "Instrument cluster",
+      "parent": "cabin.dash"
+    },
+    {
+      "id": "cabin.dash.cluster.circuit",
+      "kind": "part",
+      "label": "Printed circuit",
+      "parent": "cabin.dash.cluster",
+      "mesh": "cabin_dash_cluster_circuit",
+      "tris": 60
+    },
+    {
+      "id": "cabin.dash.cluster.fuel",
+      "kind": "part",
+      "label": "Fuel gauge",
+      "parent": "cabin.dash.cluster",
+      "mesh": "cabin_dash_cluster_fuel",
+      "tris": 688
+    },
+    {
+      "id": "cabin.dash.cluster.fuel.needle",
+      "kind": "part",
+      "label": "Fuel needle",
+      "parent": "cabin.dash.cluster.fuel",
+      "mesh": "cabin_dash_cluster_fuel_needle",
+      "tris": 168
+    },
+    {
+      "id": "cabin.dash.cluster.fuel.nut.01",
+      "kind": "fastener",
+      "label": "Fuel gauge nut 1",
+      "parent": "cabin.dash.cluster.fuel",
+      "group": "cabin.dash.cluster.fuel.nut",
+      "seq": 1,
+      "mesh": "cabin_hex_0.375x0_zinc_plated",
+      "tris": 88
+    },
+    {
+      "id": "cabin.dash.cluster.fuel.nut.02",
+      "kind": "fastener",
+      "label": "Fuel gauge nut 2",
+      "parent": "cabin.dash.cluster.fuel",
+      "group": "cabin.dash.cluster.fuel.nut",
+      "seq": 2,
+      "mesh": "cabin_hex_0.375x0_zinc_plated",
+      "tris": 88
+    },
+    {
+      "id": "cabin.dash.cluster.housing",
+      "kind": "part",
+      "label": "Cluster housing",
+      "parent": "cabin.dash.cluster",
+      "mesh": "cabin_dash_cluster_housing",
+      "tris": 2584
+    },
+    {
+      "id": "cabin.dash.cluster.lamp_alt",
+      "kind": "part",
+      "label": "ALT lamp",
+      "parent": "cabin.dash.cluster",
+      "mesh": "cabin_dash_cluster_lamp_alt",
+      "tris": 60
+    },
+    {
+      "id": "cabin.dash.cluster.lamp_brake",
+      "kind": "part",
+      "label": "BRAKE lamp",
+      "parent": "cabin.dash.cluster",
+      "mesh": "cabin_dash_cluster_lamp_brake",
+      "tris": 60
+    },
+    {
+      "id": "cabin.dash.cluster.lamp_high_beam",
+      "kind": "part",
+      "label": "High beam lamp",
+      "parent": "cabin.dash.cluster",
+      "mesh": "cabin_dash_cluster_lamp_high_beam",
+      "tris": 124
+    },
+    {
+      "id": "cabin.dash.cluster.lamp_oil",
+      "kind": "part",
+      "label": "OIL lamp",
+      "parent": "cabin.dash.cluster",
+      "mesh": "cabin_dash_cluster_lamp_oil",
+      "tris": 60
+    },
+    {
+      "id": "cabin.dash.cluster.lamp_turn_lh",
+      "kind": "part",
+      "label": "Left turn signal arrow",
+      "parent": "cabin.dash.cluster",
+      "mesh": "cabin_dash_cluster_lamp_turn_lh",
+      "tris": 8
+    },
+    {
+      "id": "cabin.dash.cluster.lamp_turn_rh",
+      "kind": "part",
+      "label": "Right turn signal arrow",
+      "parent": "cabin.dash.cluster",
+      "mesh": "cabin_dash_cluster_lamp_turn_rh",
+      "tris": 8
+    },
+    {
+      "id": "cabin.dash.cluster.lens",
+      "kind": "part",
+      "label": "Cluster lenses",
+      "parent": "cabin.dash.cluster",
+      "mesh": "cabin_dash_cluster_lens",
+      "tris": 1280
+    },
+    {
+      "id": "cabin.dash.cluster.screw.01",
+      "kind": "fastener",
+      "label": "Instrument cluster screw 1",
+      "parent": "cabin.dash.cluster",
+      "group": "cabin.dash.cluster.screw",
+      "seq": 1,
+      "mesh": "cabin_screw_0.13x0.5_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.dash.cluster.screw.02",
+      "kind": "fastener",
+      "label": "Instrument cluster screw 2",
+      "parent": "cabin.dash.cluster",
+      "group": "cabin.dash.cluster.screw",
+      "seq": 2,
+      "mesh": "cabin_screw_0.13x0.5_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.dash.cluster.screw.03",
+      "kind": "fastener",
+      "label": "Instrument cluster screw 3",
+      "parent": "cabin.dash.cluster",
+      "group": "cabin.dash.cluster.screw",
+      "seq": 3,
+      "mesh": "cabin_screw_0.13x0.5_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.dash.cluster.screw.04",
+      "kind": "fastener",
+      "label": "Instrument cluster screw 4",
+      "parent": "cabin.dash.cluster",
+      "group": "cabin.dash.cluster.screw",
+      "seq": 4,
+      "mesh": "cabin_screw_0.13x0.5_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.dash.cluster.speedometer",
+      "kind": "part",
+      "label": "Speedometer",
+      "parent": "cabin.dash.cluster",
+      "mesh": "cabin_dash_cluster_speedometer",
+      "tris": 1726
+    },
+    {
+      "id": "cabin.dash.cluster.speedometer.needle",
+      "kind": "part",
+      "label": "Speedometer needle",
+      "parent": "cabin.dash.cluster.speedometer",
+      "mesh": "cabin_dash_cluster_speedometer_needle",
+      "tris": 168
+    },
+    {
+      "id": "cabin.dash.cluster.speedometer.odometer",
+      "kind": "part",
+      "label": "Odometer drums",
+      "parent": "cabin.dash.cluster.speedometer",
+      "mesh": "cabin_dash_cluster_speedometer_odometer",
+      "tris": 312
+    },
+    {
+      "id": "cabin.dash.cluster.tachometer",
+      "kind": "part",
+      "label": "Tachometer",
+      "parent": "cabin.dash.cluster",
+      "mesh": "cabin_dash_cluster_tachometer",
+      "tris": 1306
+    },
+    {
+      "id": "cabin.dash.cluster.tachometer.needle",
+      "kind": "part",
+      "label": "Tachometer needle",
+      "parent": "cabin.dash.cluster.tachometer",
+      "mesh": "cabin_dash_cluster_tachometer_needle",
+      "tris": 168
+    },
+    {
+      "id": "cabin.dash.cluster.temp",
+      "kind": "part",
+      "label": "Temperature gauge",
+      "parent": "cabin.dash.cluster",
+      "mesh": "cabin_dash_cluster_temp",
+      "tris": 698
+    },
+    {
+      "id": "cabin.dash.cluster.temp.needle",
+      "kind": "part",
+      "label": "Temperature needle",
+      "parent": "cabin.dash.cluster.temp",
+      "mesh": "cabin_dash_cluster_temp_needle",
+      "tris": 168
+    },
+    {
+      "id": "cabin.dash.cluster.temp.nut.01",
+      "kind": "fastener",
+      "label": "Temperature gauge nut 1",
+      "parent": "cabin.dash.cluster.temp",
+      "group": "cabin.dash.cluster.temp.nut",
+      "seq": 1,
+      "mesh": "cabin_hex_0.375x0_zinc_plated",
+      "tris": 88
+    },
+    {
+      "id": "cabin.dash.cluster.temp.nut.02",
+      "kind": "fastener",
+      "label": "Temperature gauge nut 2",
+      "parent": "cabin.dash.cluster.temp",
+      "group": "cabin.dash.cluster.temp.nut",
+      "seq": 2,
+      "mesh": "cabin_hex_0.375x0_zinc_plated",
+      "tris": 88
+    },
+    {
+      "id": "cabin.dash.cluster_bezel",
+      "kind": "part",
+      "label": "Gauge panel, woodgrain",
+      "parent": "cabin.dash",
+      "mesh": "cabin_dash_cluster_bezel",
+      "tris": 2268
+    },
+    {
+      "id": "cabin.dash.cluster_bezel.screw.01",
+      "kind": "fastener",
+      "label": "Gauge panel screw 1",
+      "parent": "cabin.dash.cluster_bezel",
+      "group": "cabin.dash.cluster_bezel.screw",
+      "seq": 1,
+      "mesh": "cabin_screw_0.13x0.45_chrome",
+      "tris": 56
+    },
+    {
+      "id": "cabin.dash.cluster_bezel.screw.02",
+      "kind": "fastener",
+      "label": "Gauge panel screw 2",
+      "parent": "cabin.dash.cluster_bezel",
+      "group": "cabin.dash.cluster_bezel.screw",
+      "seq": 2,
+      "mesh": "cabin_screw_0.13x0.45_chrome",
+      "tris": 56
+    },
+    {
+      "id": "cabin.dash.cluster_bezel.screw.03",
+      "kind": "fastener",
+      "label": "Gauge panel screw 3",
+      "parent": "cabin.dash.cluster_bezel",
+      "group": "cabin.dash.cluster_bezel.screw",
+      "seq": 3,
+      "mesh": "cabin_screw_0.13x0.45_chrome",
+      "tris": 56
+    },
+    {
+      "id": "cabin.dash.cluster_bezel.screw.04",
+      "kind": "fastener",
+      "label": "Gauge panel screw 4",
+      "parent": "cabin.dash.cluster_bezel",
+      "group": "cabin.dash.cluster_bezel.screw",
+      "seq": 4,
+      "mesh": "cabin_screw_0.13x0.45_chrome",
+      "tris": 56
+    },
+    {
+      "id": "cabin.dash.cluster_bezel.screw.05",
+      "kind": "fastener",
+      "label": "Gauge panel screw 5",
+      "parent": "cabin.dash.cluster_bezel",
+      "group": "cabin.dash.cluster_bezel.screw",
+      "seq": 5,
+      "mesh": "cabin_screw_0.13x0.45_chrome",
+      "tris": 56
+    },
+    {
+      "id": "cabin.dash.frame",
+      "kind": "part",
+      "label": "Dash frame",
+      "parent": "cabin.dash",
+      "mesh": "cabin_dash_frame",
+      "tris": 1090
+    },
+    {
+      "id": "cabin.dash.glove_box",
+      "kind": "part",
+      "label": "Glove box liner",
+      "parent": "cabin.dash",
+      "mesh": "cabin_dash_glove_box",
+      "tris": 60
+    },
+    {
+      "id": "cabin.dash.glove_box.screw.01",
+      "kind": "fastener",
+      "label": "Glove box liner screw 1",
+      "parent": "cabin.dash.glove_box",
+      "group": "cabin.dash.glove_box.screw",
+      "seq": 1,
+      "mesh": "cabin_screw_0.14x0.35_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.dash.glove_box.screw.02",
+      "kind": "fastener",
+      "label": "Glove box liner screw 2",
+      "parent": "cabin.dash.glove_box",
+      "group": "cabin.dash.glove_box.screw",
+      "seq": 2,
+      "mesh": "cabin_screw_0.14x0.35_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.dash.glove_box.screw.03",
+      "kind": "fastener",
+      "label": "Glove box liner screw 3",
+      "parent": "cabin.dash.glove_box",
+      "group": "cabin.dash.glove_box.screw",
+      "seq": 3,
+      "mesh": "cabin_screw_0.14x0.35_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.dash.glove_box.screw.04",
+      "kind": "fastener",
+      "label": "Glove box liner screw 4",
+      "parent": "cabin.dash.glove_box",
+      "group": "cabin.dash.glove_box.screw",
+      "seq": 4,
+      "mesh": "cabin_screw_0.14x0.35_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.dash.glove_box.screw.05",
+      "kind": "fastener",
+      "label": "Glove box liner screw 5",
+      "parent": "cabin.dash.glove_box",
+      "group": "cabin.dash.glove_box.screw",
+      "seq": 5,
+      "mesh": "cabin_screw_0.14x0.35_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.dash.glove_cable",
+      "kind": "part",
+      "label": "Glove box door cable",
+      "parent": "cabin.dash",
+      "mesh": "cabin_dash_glove_cable",
+      "tris": 284
+    },
+    {
+      "id": "cabin.dash.glove_catch",
+      "kind": "part",
+      "label": "Glove box catch",
+      "parent": "cabin.dash",
+      "mesh": "cabin_dash_glove_catch",
+      "tris": 24
+    },
+    {
+      "id": "cabin.dash.glove_catch.screw.01",
+      "kind": "fastener",
+      "label": "Glove box catch screw 1",
+      "parent": "cabin.dash.glove_catch",
+      "group": "cabin.dash.glove_catch.screw",
+      "seq": 1,
+      "mesh": "cabin_screw_0.1x0.3_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.dash.glove_catch.screw.02",
+      "kind": "fastener",
+      "label": "Glove box catch screw 2",
+      "parent": "cabin.dash.glove_catch",
+      "group": "cabin.dash.glove_catch.screw",
+      "seq": 2,
+      "mesh": "cabin_screw_0.1x0.3_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.dash.glove_door",
+      "kind": "part",
+      "label": "Glove box door",
+      "parent": "cabin.dash",
+      "mesh": "cabin_dash_glove_door",
+      "tris": 280
+    },
+    {
+      "id": "cabin.dash.glove_door.hinge_screw.01",
+      "kind": "fastener",
+      "label": "Glove box door hinge screw 1",
+      "parent": "cabin.dash.glove_door",
+      "group": "cabin.dash.glove_door.hinge_screw",
+      "seq": 1,
+      "mesh": "cabin_screw_0.14x0.35_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.dash.glove_door.hinge_screw.02",
+      "kind": "fastener",
+      "label": "Glove box door hinge screw 2",
+      "parent": "cabin.dash.glove_door",
+      "group": "cabin.dash.glove_door.hinge_screw",
+      "seq": 2,
+      "mesh": "cabin_screw_0.14x0.35_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.dash.glove_door.hinge_screw.03",
+      "kind": "fastener",
+      "label": "Glove box door hinge screw 3",
+      "parent": "cabin.dash.glove_door",
+      "group": "cabin.dash.glove_door.hinge_screw",
+      "seq": 3,
+      "mesh": "cabin_screw_0.14x0.35_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.dash.glove_door.hinge_screw.04",
+      "kind": "fastener",
+      "label": "Glove box door hinge screw 4",
+      "parent": "cabin.dash.glove_door",
+      "group": "cabin.dash.glove_door.hinge_screw",
+      "seq": 4,
+      "mesh": "cabin_screw_0.14x0.35_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.dash.glove_latch",
+      "kind": "part",
+      "label": "Glove box latch",
+      "parent": "cabin.dash",
+      "mesh": "cabin_dash_glove_latch",
+      "tris": 424
+    },
+    {
+      "id": "cabin.dash.glove_latch.screw.01",
+      "kind": "fastener",
+      "label": "Glove box latch screw 1",
+      "parent": "cabin.dash.glove_latch",
+      "group": "cabin.dash.glove_latch.screw",
+      "seq": 1,
+      "mesh": "cabin_screw_0.1x0.3_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.dash.glove_latch.screw.02",
+      "kind": "fastener",
+      "label": "Glove box latch screw 2",
+      "parent": "cabin.dash.glove_latch",
+      "group": "cabin.dash.glove_latch.screw",
+      "seq": 2,
+      "mesh": "cabin_screw_0.1x0.3_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.dash.ignition_bezel",
+      "kind": "part",
+      "label": "Ignition switch bezel and key",
+      "parent": "cabin.dash",
+      "mesh": "cabin_dash_ignition_bezel",
+      "tris": 514
+    },
+    {
+      "id": "cabin.dash.light_knob",
+      "kind": "part",
+      "label": "Headlight knob",
+      "parent": "cabin.dash",
+      "mesh": "cabin_dash_light_knob",
+      "tris": 426
+    },
+    {
+      "id": "cabin.dash.lighter",
+      "kind": "part",
+      "label": "Cigarette lighter",
+      "parent": "cabin.dash",
+      "mesh": "cabin_dash_lighter",
+      "tris": 502
+    },
+    {
+      "id": "cabin.dash.louver_center",
+      "kind": "part",
+      "label": "Center air louver",
+      "parent": "cabin.dash",
+      "mesh": "cabin_dash_louver_center",
+      "tris": 232
+    },
+    {
+      "id": "cabin.dash.louver_center.nut.01",
+      "kind": "fastener",
+      "label": "Center louver nut 1",
+      "parent": "cabin.dash.louver_center",
+      "group": "cabin.dash.louver_center.nut",
+      "seq": 1,
+      "mesh": "cabin_hex_0.375x0_steel_black_oxide",
+      "tris": 88
+    },
+    {
+      "id": "cabin.dash.louver_center.nut.02",
+      "kind": "fastener",
+      "label": "Center louver nut 2",
+      "parent": "cabin.dash.louver_center",
+      "group": "cabin.dash.louver_center.nut",
+      "seq": 2,
+      "mesh": "cabin_hex_0.375x0_steel_black_oxide",
+      "tris": 88
+    },
+    {
+      "id": "cabin.dash.louver_lh",
+      "kind": "part",
+      "label": "Left round air louver",
+      "parent": "cabin.dash",
+      "mesh": "cabin_dash_louver_lh",
+      "tris": 656
+    },
+    {
+      "id": "cabin.dash.louver_rh",
+      "kind": "part",
+      "label": "Right round air louver",
+      "parent": "cabin.dash",
+      "mesh": "cabin_dash_louver_rh",
+      "tris": 656
+    },
+    {
+      "id": "cabin.dash.lower_trim",
+      "kind": "part",
+      "label": "Lower dash trim",
+      "parent": "cabin.dash",
+      "mesh": "cabin_dash_lower_trim",
+      "tris": 1866
+    },
+    {
+      "id": "cabin.dash.pad",
+      "kind": "part",
+      "label": "Dash pad",
+      "parent": "cabin.dash",
+      "mesh": "cabin_dash_pad",
+      "tris": 5724
+    },
+    {
+      "id": "cabin.dash.pad.screw.01",
+      "kind": "fastener",
+      "label": "Dash pad screw 1",
+      "parent": "cabin.dash.pad",
+      "group": "cabin.dash.pad.screw",
+      "seq": 1,
+      "mesh": "cabin_screw_0.16x0.6_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.dash.pad.screw.02",
+      "kind": "fastener",
+      "label": "Dash pad screw 2",
+      "parent": "cabin.dash.pad",
+      "group": "cabin.dash.pad.screw",
+      "seq": 2,
+      "mesh": "cabin_screw_0.16x0.6_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.dash.pad.screw.03",
+      "kind": "fastener",
+      "label": "Dash pad screw 3",
+      "parent": "cabin.dash.pad",
+      "group": "cabin.dash.pad.screw",
+      "seq": 3,
+      "mesh": "cabin_screw_0.16x0.6_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.dash.pad.screw.04",
+      "kind": "fastener",
+      "label": "Dash pad screw 4",
+      "parent": "cabin.dash.pad",
+      "group": "cabin.dash.pad.screw",
+      "seq": 4,
+      "mesh": "cabin_screw_0.16x0.6_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.dash.pad.screw.05",
+      "kind": "fastener",
+      "label": "Dash pad screw 5",
+      "parent": "cabin.dash.pad",
+      "group": "cabin.dash.pad.screw",
+      "seq": 5,
+      "mesh": "cabin_screw_0.16x0.6_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.dash.pad.screw.06",
+      "kind": "fastener",
+      "label": "Dash pad screw 6",
+      "parent": "cabin.dash.pad",
+      "group": "cabin.dash.pad.screw",
+      "seq": 6,
+      "mesh": "cabin_screw_0.16x0.6_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.dash.pad.screw.07",
+      "kind": "fastener",
+      "label": "Dash pad screw 7",
+      "parent": "cabin.dash.pad",
+      "group": "cabin.dash.pad.screw",
+      "seq": 7,
+      "mesh": "cabin_screw_0.16x0.6_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.dash.pad.screw.08",
+      "kind": "fastener",
+      "label": "Dash pad screw 8",
+      "parent": "cabin.dash.pad",
+      "group": "cabin.dash.pad.screw",
+      "seq": 8,
+      "mesh": "cabin_screw_0.16x0.6_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.dash.pad.screw.09",
+      "kind": "fastener",
+      "label": "Dash pad screw 9",
+      "parent": "cabin.dash.pad",
+      "group": "cabin.dash.pad.screw",
+      "seq": 9,
+      "mesh": "cabin_screw_0.16x0.6_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.dash.pad.screw.10",
+      "kind": "fastener",
+      "label": "Dash pad screw 10",
+      "parent": "cabin.dash.pad",
+      "group": "cabin.dash.pad.screw",
+      "seq": 10,
+      "mesh": "cabin_screw_0.16x0.6_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.dash.pad.screw.11",
+      "kind": "fastener",
+      "label": "Dash pad screw 11",
+      "parent": "cabin.dash.pad",
+      "group": "cabin.dash.pad.screw",
+      "seq": 11,
+      "mesh": "cabin_screw_0.16x0.6_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.dash.passenger_panel",
+      "kind": "part",
+      "label": "Passenger's dash panel, woodgrain",
+      "parent": "cabin.dash",
+      "mesh": "cabin_dash_passenger_panel",
+      "tris": 658
+    },
+    {
+      "id": "cabin.dash.passenger_panel.screw.01",
+      "kind": "fastener",
+      "label": "Passenger's dash panel screw 1",
+      "parent": "cabin.dash.passenger_panel",
+      "group": "cabin.dash.passenger_panel.screw",
+      "seq": 1,
+      "mesh": "cabin_screw_0.13x0.45_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.dash.passenger_panel.screw.02",
+      "kind": "fastener",
+      "label": "Passenger's dash panel screw 2",
+      "parent": "cabin.dash.passenger_panel",
+      "group": "cabin.dash.passenger_panel.screw",
+      "seq": 2,
+      "mesh": "cabin_screw_0.13x0.45_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.dash.passenger_panel.screw.03",
+      "kind": "fastener",
+      "label": "Passenger's dash panel screw 3",
+      "parent": "cabin.dash.passenger_panel",
+      "group": "cabin.dash.passenger_panel.screw",
+      "seq": 3,
+      "mesh": "cabin_screw_0.13x0.45_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.dash.passenger_panel.screw.04",
+      "kind": "fastener",
+      "label": "Passenger's dash panel screw 4",
+      "parent": "cabin.dash.passenger_panel",
+      "group": "cabin.dash.passenger_panel.screw",
+      "seq": 4,
+      "mesh": "cabin_screw_0.13x0.45_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.dash.passenger_panel.screw.05",
+      "kind": "fastener",
+      "label": "Passenger's dash panel screw 5",
+      "parent": "cabin.dash.passenger_panel",
+      "group": "cabin.dash.passenger_panel.screw",
+      "seq": 5,
+      "mesh": "cabin_screw_0.13x0.45_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.dash.passenger_panel.screw.06",
+      "kind": "fastener",
+      "label": "Passenger's dash panel screw 6",
+      "parent": "cabin.dash.passenger_panel",
+      "group": "cabin.dash.passenger_panel.screw",
+      "seq": 6,
+      "mesh": "cabin_screw_0.13x0.45_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.dash.passenger_panel.screw.07",
+      "kind": "fastener",
+      "label": "Passenger's dash panel screw 7",
+      "parent": "cabin.dash.passenger_panel",
+      "group": "cabin.dash.passenger_panel.screw",
+      "seq": 7,
+      "mesh": "cabin_screw_0.13x0.45_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.dash.passenger_panel.screw.08",
+      "kind": "fastener",
+      "label": "Passenger's dash panel screw 8",
+      "parent": "cabin.dash.passenger_panel",
+      "group": "cabin.dash.passenger_panel.screw",
+      "seq": 8,
+      "mesh": "cabin_screw_0.13x0.45_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.dash.passenger_panel.screw.09",
+      "kind": "fastener",
+      "label": "Passenger's dash panel screw 9",
+      "parent": "cabin.dash.passenger_panel",
+      "group": "cabin.dash.passenger_panel.screw",
+      "seq": 9,
+      "mesh": "cabin_screw_0.13x0.45_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.dash.passenger_panel.screw.10",
+      "kind": "fastener",
+      "label": "Passenger's dash panel screw 10",
+      "parent": "cabin.dash.passenger_panel",
+      "group": "cabin.dash.passenger_panel.screw",
+      "seq": 10,
+      "mesh": "cabin_screw_0.13x0.45_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.dash.passenger_panel.screw.11",
+      "kind": "fastener",
+      "label": "Passenger's dash panel screw 11",
+      "parent": "cabin.dash.passenger_panel",
+      "group": "cabin.dash.passenger_panel.screw",
+      "seq": 11,
+      "mesh": "cabin_screw_0.13x0.45_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.dash.passenger_panel.screw.12",
+      "kind": "fastener",
+      "label": "Passenger's dash panel screw 12",
+      "parent": "cabin.dash.passenger_panel",
+      "group": "cabin.dash.passenger_panel.screw",
+      "seq": 12,
+      "mesh": "cabin_screw_0.13x0.45_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.dash.passenger_panel.screw.13",
+      "kind": "fastener",
+      "label": "Passenger's dash panel screw 13",
+      "parent": "cabin.dash.passenger_panel",
+      "group": "cabin.dash.passenger_panel.screw",
+      "seq": 13,
+      "mesh": "cabin_screw_0.13x0.45_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.dash.passenger_panel.screw.14",
+      "kind": "fastener",
+      "label": "Passenger's dash panel screw 14",
+      "parent": "cabin.dash.passenger_panel",
+      "group": "cabin.dash.passenger_panel.screw",
+      "seq": 14,
+      "mesh": "cabin_screw_0.13x0.45_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.dash.radio",
+      "kind": "unit",
+      "label": "AM radio",
+      "parent": "cabin.dash",
+      "mesh": "cabin_dash_radio",
+      "tris": 1816
+    },
+    {
+      "id": "cabin.dash.radio_cap_lh",
+      "kind": "part",
+      "label": "Left trim cap beside the radio",
+      "parent": "cabin.dash",
+      "mesh": "cabin_dash_radio_cap_lh",
+      "tris": 92
+    },
+    {
+      "id": "cabin.dash.radio_cap_lh.screw.01",
+      "kind": "fastener",
+      "label": "Left radio trim cap screw 1",
+      "parent": "cabin.dash.radio_cap_lh",
+      "group": "cabin.dash.radio_cap_lh.screw",
+      "seq": 1,
+      "mesh": "cabin_screw_0.13x0.4_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.dash.radio_cap_rh",
+      "kind": "part",
+      "label": "Right trim cap beside the radio",
+      "parent": "cabin.dash",
+      "mesh": "cabin_dash_radio_cap_rh",
+      "tris": 92
+    },
+    {
+      "id": "cabin.dash.radio_cap_rh.screw.01",
+      "kind": "fastener",
+      "label": "Right radio trim cap screw 1",
+      "parent": "cabin.dash.radio_cap_rh",
+      "group": "cabin.dash.radio_cap_rh.screw",
+      "seq": 1,
+      "mesh": "cabin_screw_0.13x0.4_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.dash.side_trim_lh",
+      "kind": "part",
+      "label": "Left dash end trim",
+      "parent": "cabin.dash",
+      "mesh": "cabin_dash_side_trim_lh",
+      "tris": 252
+    },
+    {
+      "id": "cabin.dash.side_trim_lh.screw.01",
+      "kind": "fastener",
+      "label": "Left dash end trim screw 1",
+      "parent": "cabin.dash.side_trim_lh",
+      "group": "cabin.dash.side_trim_lh.screw",
+      "seq": 1,
+      "mesh": "cabin_screw_0.15x0.4_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.dash.side_trim_lh.screw.02",
+      "kind": "fastener",
+      "label": "Left dash end trim screw 2",
+      "parent": "cabin.dash.side_trim_lh",
+      "group": "cabin.dash.side_trim_lh.screw",
+      "seq": 2,
+      "mesh": "cabin_screw_0.15x0.4_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.dash.side_trim_lh.screw.03",
+      "kind": "fastener",
+      "label": "Left dash end trim screw 3",
+      "parent": "cabin.dash.side_trim_lh",
+      "group": "cabin.dash.side_trim_lh.screw",
+      "seq": 3,
+      "mesh": "cabin_screw_0.15x0.4_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.dash.side_trim_lh.screw.04",
+      "kind": "fastener",
+      "label": "Left dash end trim screw 4",
+      "parent": "cabin.dash.side_trim_lh",
+      "group": "cabin.dash.side_trim_lh.screw",
+      "seq": 4,
+      "mesh": "cabin_screw_0.15x0.4_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.dash.side_trim_rh",
+      "kind": "part",
+      "label": "Right dash end trim",
+      "parent": "cabin.dash",
+      "mesh": "cabin_dash_side_trim_rh",
+      "tris": 252
+    },
+    {
+      "id": "cabin.dash.side_trim_rh.screw.01",
+      "kind": "fastener",
+      "label": "Right dash end trim screw 1",
+      "parent": "cabin.dash.side_trim_rh",
+      "group": "cabin.dash.side_trim_rh.screw",
+      "seq": 1,
+      "mesh": "cabin_screw_0.15x0.4_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.dash.side_trim_rh.screw.02",
+      "kind": "fastener",
+      "label": "Right dash end trim screw 2",
+      "parent": "cabin.dash.side_trim_rh",
+      "group": "cabin.dash.side_trim_rh.screw",
+      "seq": 2,
+      "mesh": "cabin_screw_0.15x0.4_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.dash.side_trim_rh.screw.03",
+      "kind": "fastener",
+      "label": "Right dash end trim screw 3",
+      "parent": "cabin.dash.side_trim_rh",
+      "group": "cabin.dash.side_trim_rh.screw",
+      "seq": 3,
+      "mesh": "cabin_screw_0.15x0.4_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.dash.side_trim_rh.screw.04",
+      "kind": "fastener",
+      "label": "Right dash end trim screw 4",
+      "parent": "cabin.dash.side_trim_rh",
+      "group": "cabin.dash.side_trim_rh.screw",
+      "seq": 4,
+      "mesh": "cabin_screw_0.15x0.4_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.dash.speaker",
+      "kind": "unit",
+      "label": "Dash speaker",
+      "parent": "cabin.dash",
+      "mesh": "cabin_dash_speaker",
+      "tris": 344
+    },
+    {
+      "id": "cabin.dash.vent_knob",
+      "kind": "part",
+      "label": "Fresh air vent knob",
+      "parent": "cabin.dash",
+      "mesh": "cabin_dash_vent_knob",
+      "tris": 402
+    },
+    {
+      "id": "cabin.dash.wiper_knob",
+      "kind": "part",
+      "label": "Wiper knob",
+      "parent": "cabin.dash",
+      "mesh": "cabin_dash_wiper_knob",
+      "tris": 426
+    },
+    {
+      "id": "cabin.door_panel_lh",
+      "kind": "assembly",
+      "label": "Left door panel",
+      "parent": "cabin"
+    },
+    {
+      "id": "cabin.door_panel_lh.armrest",
+      "kind": "part",
+      "label": "Armrest",
+      "parent": "cabin.door_panel_lh",
+      "mesh": "cabin_door_panel_lh_armrest",
+      "tris": 108
+    },
+    {
+      "id": "cabin.door_panel_lh.armrest.screw.01",
+      "kind": "fastener",
+      "label": "Left armrest screw 1",
+      "parent": "cabin.door_panel_lh.armrest",
+      "group": "cabin.door_panel_lh.armrest.screw",
+      "seq": 1,
+      "mesh": "cabin_screw_0.16x0.6_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.door_panel_lh.armrest.screw.02",
+      "kind": "fastener",
+      "label": "Left armrest screw 2",
+      "parent": "cabin.door_panel_lh.armrest",
+      "group": "cabin.door_panel_lh.armrest.screw",
+      "seq": 2,
+      "mesh": "cabin_screw_0.16x0.6_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.door_panel_lh.armrest.screw.03",
+      "kind": "fastener",
+      "label": "Left armrest screw 3",
+      "parent": "cabin.door_panel_lh.armrest",
+      "group": "cabin.door_panel_lh.armrest.screw",
+      "seq": 3,
+      "mesh": "cabin_screw_0.16x0.6_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.door_panel_lh.armrest.screw.04",
+      "kind": "fastener",
+      "label": "Left armrest screw 4",
+      "parent": "cabin.door_panel_lh.armrest",
+      "group": "cabin.door_panel_lh.armrest.screw",
+      "seq": 4,
+      "mesh": "cabin_screw_0.16x0.6_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.door_panel_lh.clip.01",
+      "kind": "fastener",
+      "label": "Left door panel clip 1",
+      "parent": "cabin.door_panel_lh",
+      "group": "cabin.door_panel_lh.clip",
+      "seq": 1,
+      "mesh": "cabin_clip_plastic_natural",
+      "tris": 62
+    },
+    {
+      "id": "cabin.door_panel_lh.clip.02",
+      "kind": "fastener",
+      "label": "Left door panel clip 2",
+      "parent": "cabin.door_panel_lh",
+      "group": "cabin.door_panel_lh.clip",
+      "seq": 2,
+      "mesh": "cabin_clip_plastic_natural",
+      "tris": 62
+    },
+    {
+      "id": "cabin.door_panel_lh.clip.03",
+      "kind": "fastener",
+      "label": "Left door panel clip 3",
+      "parent": "cabin.door_panel_lh",
+      "group": "cabin.door_panel_lh.clip",
+      "seq": 3,
+      "mesh": "cabin_clip_plastic_natural",
+      "tris": 62
+    },
+    {
+      "id": "cabin.door_panel_lh.clip.04",
+      "kind": "fastener",
+      "label": "Left door panel clip 4",
+      "parent": "cabin.door_panel_lh",
+      "group": "cabin.door_panel_lh.clip",
+      "seq": 4,
+      "mesh": "cabin_clip_plastic_natural",
+      "tris": 62
+    },
+    {
+      "id": "cabin.door_panel_lh.clip.05",
+      "kind": "fastener",
+      "label": "Left door panel clip 5",
+      "parent": "cabin.door_panel_lh",
+      "group": "cabin.door_panel_lh.clip",
+      "seq": 5,
+      "mesh": "cabin_clip_plastic_natural",
+      "tris": 62
+    },
+    {
+      "id": "cabin.door_panel_lh.clip.06",
+      "kind": "fastener",
+      "label": "Left door panel clip 6",
+      "parent": "cabin.door_panel_lh",
+      "group": "cabin.door_panel_lh.clip",
+      "seq": 6,
+      "mesh": "cabin_clip_plastic_natural",
+      "tris": 62
+    },
+    {
+      "id": "cabin.door_panel_lh.clip.07",
+      "kind": "fastener",
+      "label": "Left door panel clip 7",
+      "parent": "cabin.door_panel_lh",
+      "group": "cabin.door_panel_lh.clip",
+      "seq": 7,
+      "mesh": "cabin_clip_plastic_natural",
+      "tris": 62
+    },
+    {
+      "id": "cabin.door_panel_lh.clip.08",
+      "kind": "fastener",
+      "label": "Left door panel clip 8",
+      "parent": "cabin.door_panel_lh",
+      "group": "cabin.door_panel_lh.clip",
+      "seq": 8,
+      "mesh": "cabin_clip_plastic_natural",
+      "tris": 62
+    },
+    {
+      "id": "cabin.door_panel_lh.clip.09",
+      "kind": "fastener",
+      "label": "Left door panel clip 9",
+      "parent": "cabin.door_panel_lh",
+      "group": "cabin.door_panel_lh.clip",
+      "seq": 9,
+      "mesh": "cabin_clip_plastic_natural",
+      "tris": 62
+    },
+    {
+      "id": "cabin.door_panel_lh.clip.10",
+      "kind": "fastener",
+      "label": "Left door panel clip 10",
+      "parent": "cabin.door_panel_lh",
+      "group": "cabin.door_panel_lh.clip",
+      "seq": 10,
+      "mesh": "cabin_clip_plastic_natural",
+      "tris": 62
+    },
+    {
+      "id": "cabin.door_panel_lh.clip.11",
+      "kind": "fastener",
+      "label": "Left door panel clip 11",
+      "parent": "cabin.door_panel_lh",
+      "group": "cabin.door_panel_lh.clip",
+      "seq": 11,
+      "mesh": "cabin_clip_plastic_natural",
+      "tris": 62
+    },
+    {
+      "id": "cabin.door_panel_lh.clip.12",
+      "kind": "fastener",
+      "label": "Left door panel clip 12",
+      "parent": "cabin.door_panel_lh",
+      "group": "cabin.door_panel_lh.clip",
+      "seq": 12,
+      "mesh": "cabin_clip_plastic_natural",
+      "tris": 62
+    },
+    {
+      "id": "cabin.door_panel_lh.clip.13",
+      "kind": "fastener",
+      "label": "Left door panel clip 13",
+      "parent": "cabin.door_panel_lh",
+      "group": "cabin.door_panel_lh.clip",
+      "seq": 13,
+      "mesh": "cabin_clip_plastic_natural",
+      "tris": 62
+    },
+    {
+      "id": "cabin.door_panel_lh.clip.14",
+      "kind": "fastener",
+      "label": "Left door panel clip 14",
+      "parent": "cabin.door_panel_lh",
+      "group": "cabin.door_panel_lh.clip",
+      "seq": 14,
+      "mesh": "cabin_clip_plastic_natural",
+      "tris": 62
+    },
+    {
+      "id": "cabin.door_panel_lh.clip.15",
+      "kind": "fastener",
+      "label": "Left door panel clip 15",
+      "parent": "cabin.door_panel_lh",
+      "group": "cabin.door_panel_lh.clip",
+      "seq": 15,
+      "mesh": "cabin_clip_plastic_natural",
+      "tris": 62
+    },
+    {
+      "id": "cabin.door_panel_lh.crank",
+      "kind": "part",
+      "label": "Window crank",
+      "parent": "cabin.door_panel_lh",
+      "mesh": "cabin_door_panel_lh_crank",
+      "tris": 544
+    },
+    {
+      "id": "cabin.door_panel_lh.crank.screw.01",
+      "kind": "fastener",
+      "label": "Left window crank screw 1",
+      "parent": "cabin.door_panel_lh.crank",
+      "group": "cabin.door_panel_lh.crank.screw",
+      "seq": 1,
+      "mesh": "cabin_screw_0.22x0.625_chrome",
+      "tris": 56
+    },
+    {
+      "id": "cabin.door_panel_lh.emblem",
+      "kind": "part",
+      "label": "Running pony emblem",
+      "parent": "cabin.door_panel_lh",
+      "mesh": "cabin_door_panel_lh_emblem",
+      "tris": 108
+    },
+    {
+      "id": "cabin.door_panel_lh.handle",
+      "kind": "part",
+      "label": "Inside door handle",
+      "parent": "cabin.door_panel_lh",
+      "mesh": "cabin_door_panel_lh_handle",
+      "tris": 344
+    },
+    {
+      "id": "cabin.door_panel_lh.handle.screw.01",
+      "kind": "fastener",
+      "label": "Left inside handle screw 1",
+      "parent": "cabin.door_panel_lh.handle",
+      "group": "cabin.door_panel_lh.handle.screw",
+      "seq": 1,
+      "mesh": "cabin_screw_0.14x0.5_chrome",
+      "tris": 56
+    },
+    {
+      "id": "cabin.door_panel_lh.insert",
+      "kind": "part",
+      "label": "Woodgrain insert",
+      "parent": "cabin.door_panel_lh",
+      "mesh": "cabin_door_panel_lh_insert",
+      "tris": 476
+    },
+    {
+      "id": "cabin.door_panel_lh.lamp",
+      "kind": "part",
+      "label": "Door courtesy lamp",
+      "parent": "cabin.door_panel_lh",
+      "mesh": "cabin_door_panel_lh_lamp",
+      "tris": 184
+    },
+    {
+      "id": "cabin.door_panel_lh.lamp.screw.01",
+      "kind": "fastener",
+      "label": "Left door lamp screw 1",
+      "parent": "cabin.door_panel_lh.lamp",
+      "group": "cabin.door_panel_lh.lamp.screw",
+      "seq": 1,
+      "mesh": "cabin_screw_0.09x0.4_chrome",
+      "tris": 56
+    },
+    {
+      "id": "cabin.door_panel_lh.lamp.screw.02",
+      "kind": "fastener",
+      "label": "Left door lamp screw 2",
+      "parent": "cabin.door_panel_lh.lamp",
+      "group": "cabin.door_panel_lh.lamp.screw",
+      "seq": 2,
+      "mesh": "cabin_screw_0.09x0.4_chrome",
+      "tris": 56
+    },
+    {
+      "id": "cabin.door_panel_lh.lock_button",
+      "kind": "part",
+      "label": "Lock button",
+      "parent": "cabin.door_panel_lh",
+      "threaded": true,
+      "mesh": "cabin_door_panel_lh_lock_button",
+      "tris": 352
+    },
+    {
+      "id": "cabin.door_panel_lh.panel",
+      "kind": "part",
+      "label": "Panel",
+      "parent": "cabin.door_panel_lh",
+      "mesh": "cabin_door_panel_lh_panel",
+      "tris": 1084
+    },
+    {
+      "id": "cabin.door_panel_lh.rail",
+      "kind": "part",
+      "label": "Upper door rail",
+      "parent": "cabin.door_panel_lh",
+      "mesh": "cabin_door_panel_lh_rail",
+      "tris": 52
+    },
+    {
+      "id": "cabin.door_panel_lh.rail.screw.01",
+      "kind": "fastener",
+      "label": "Left upper door rail screw 1",
+      "parent": "cabin.door_panel_lh.rail",
+      "group": "cabin.door_panel_lh.rail.screw",
+      "seq": 1,
+      "mesh": "cabin_screw_0.13x0.5_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.door_panel_lh.rail.screw.02",
+      "kind": "fastener",
+      "label": "Left upper door rail screw 2",
+      "parent": "cabin.door_panel_lh.rail",
+      "group": "cabin.door_panel_lh.rail.screw",
+      "seq": 2,
+      "mesh": "cabin_screw_0.13x0.5_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.door_panel_lh.rail.screw.03",
+      "kind": "fastener",
+      "label": "Left upper door rail screw 3",
+      "parent": "cabin.door_panel_lh.rail",
+      "group": "cabin.door_panel_lh.rail.screw",
+      "seq": 3,
+      "mesh": "cabin_screw_0.13x0.5_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.door_panel_lh.rail.screw.04",
+      "kind": "fastener",
+      "label": "Left upper door rail screw 4",
+      "parent": "cabin.door_panel_lh.rail",
+      "group": "cabin.door_panel_lh.rail.screw",
+      "seq": 4,
+      "mesh": "cabin_screw_0.13x0.5_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.door_panel_rh",
+      "kind": "assembly",
+      "label": "Right door panel",
+      "parent": "cabin"
+    },
+    {
+      "id": "cabin.door_panel_rh.armrest",
+      "kind": "part",
+      "label": "Armrest",
+      "parent": "cabin.door_panel_rh",
+      "mesh": "cabin_door_panel_rh_armrest",
+      "tris": 108
+    },
+    {
+      "id": "cabin.door_panel_rh.armrest.screw.01",
+      "kind": "fastener",
+      "label": "Right armrest screw 1",
+      "parent": "cabin.door_panel_rh.armrest",
+      "group": "cabin.door_panel_rh.armrest.screw",
+      "seq": 1,
+      "mesh": "cabin_screw_0.16x0.6_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.door_panel_rh.armrest.screw.02",
+      "kind": "fastener",
+      "label": "Right armrest screw 2",
+      "parent": "cabin.door_panel_rh.armrest",
+      "group": "cabin.door_panel_rh.armrest.screw",
+      "seq": 2,
+      "mesh": "cabin_screw_0.16x0.6_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.door_panel_rh.armrest.screw.03",
+      "kind": "fastener",
+      "label": "Right armrest screw 3",
+      "parent": "cabin.door_panel_rh.armrest",
+      "group": "cabin.door_panel_rh.armrest.screw",
+      "seq": 3,
+      "mesh": "cabin_screw_0.16x0.6_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.door_panel_rh.armrest.screw.04",
+      "kind": "fastener",
+      "label": "Right armrest screw 4",
+      "parent": "cabin.door_panel_rh.armrest",
+      "group": "cabin.door_panel_rh.armrest.screw",
+      "seq": 4,
+      "mesh": "cabin_screw_0.16x0.6_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.door_panel_rh.clip.01",
+      "kind": "fastener",
+      "label": "Right door panel clip 1",
+      "parent": "cabin.door_panel_rh",
+      "group": "cabin.door_panel_rh.clip",
+      "seq": 1,
+      "mesh": "cabin_clip_plastic_natural",
+      "tris": 62
+    },
+    {
+      "id": "cabin.door_panel_rh.clip.02",
+      "kind": "fastener",
+      "label": "Right door panel clip 2",
+      "parent": "cabin.door_panel_rh",
+      "group": "cabin.door_panel_rh.clip",
+      "seq": 2,
+      "mesh": "cabin_clip_plastic_natural",
+      "tris": 62
+    },
+    {
+      "id": "cabin.door_panel_rh.clip.03",
+      "kind": "fastener",
+      "label": "Right door panel clip 3",
+      "parent": "cabin.door_panel_rh",
+      "group": "cabin.door_panel_rh.clip",
+      "seq": 3,
+      "mesh": "cabin_clip_plastic_natural",
+      "tris": 62
+    },
+    {
+      "id": "cabin.door_panel_rh.clip.04",
+      "kind": "fastener",
+      "label": "Right door panel clip 4",
+      "parent": "cabin.door_panel_rh",
+      "group": "cabin.door_panel_rh.clip",
+      "seq": 4,
+      "mesh": "cabin_clip_plastic_natural",
+      "tris": 62
+    },
+    {
+      "id": "cabin.door_panel_rh.clip.05",
+      "kind": "fastener",
+      "label": "Right door panel clip 5",
+      "parent": "cabin.door_panel_rh",
+      "group": "cabin.door_panel_rh.clip",
+      "seq": 5,
+      "mesh": "cabin_clip_plastic_natural",
+      "tris": 62
+    },
+    {
+      "id": "cabin.door_panel_rh.clip.06",
+      "kind": "fastener",
+      "label": "Right door panel clip 6",
+      "parent": "cabin.door_panel_rh",
+      "group": "cabin.door_panel_rh.clip",
+      "seq": 6,
+      "mesh": "cabin_clip_plastic_natural",
+      "tris": 62
+    },
+    {
+      "id": "cabin.door_panel_rh.clip.07",
+      "kind": "fastener",
+      "label": "Right door panel clip 7",
+      "parent": "cabin.door_panel_rh",
+      "group": "cabin.door_panel_rh.clip",
+      "seq": 7,
+      "mesh": "cabin_clip_plastic_natural",
+      "tris": 62
+    },
+    {
+      "id": "cabin.door_panel_rh.clip.08",
+      "kind": "fastener",
+      "label": "Right door panel clip 8",
+      "parent": "cabin.door_panel_rh",
+      "group": "cabin.door_panel_rh.clip",
+      "seq": 8,
+      "mesh": "cabin_clip_plastic_natural",
+      "tris": 62
+    },
+    {
+      "id": "cabin.door_panel_rh.clip.09",
+      "kind": "fastener",
+      "label": "Right door panel clip 9",
+      "parent": "cabin.door_panel_rh",
+      "group": "cabin.door_panel_rh.clip",
+      "seq": 9,
+      "mesh": "cabin_clip_plastic_natural",
+      "tris": 62
+    },
+    {
+      "id": "cabin.door_panel_rh.clip.10",
+      "kind": "fastener",
+      "label": "Right door panel clip 10",
+      "parent": "cabin.door_panel_rh",
+      "group": "cabin.door_panel_rh.clip",
+      "seq": 10,
+      "mesh": "cabin_clip_plastic_natural",
+      "tris": 62
+    },
+    {
+      "id": "cabin.door_panel_rh.clip.11",
+      "kind": "fastener",
+      "label": "Right door panel clip 11",
+      "parent": "cabin.door_panel_rh",
+      "group": "cabin.door_panel_rh.clip",
+      "seq": 11,
+      "mesh": "cabin_clip_plastic_natural",
+      "tris": 62
+    },
+    {
+      "id": "cabin.door_panel_rh.clip.12",
+      "kind": "fastener",
+      "label": "Right door panel clip 12",
+      "parent": "cabin.door_panel_rh",
+      "group": "cabin.door_panel_rh.clip",
+      "seq": 12,
+      "mesh": "cabin_clip_plastic_natural",
+      "tris": 62
+    },
+    {
+      "id": "cabin.door_panel_rh.clip.13",
+      "kind": "fastener",
+      "label": "Right door panel clip 13",
+      "parent": "cabin.door_panel_rh",
+      "group": "cabin.door_panel_rh.clip",
+      "seq": 13,
+      "mesh": "cabin_clip_plastic_natural",
+      "tris": 62
+    },
+    {
+      "id": "cabin.door_panel_rh.clip.14",
+      "kind": "fastener",
+      "label": "Right door panel clip 14",
+      "parent": "cabin.door_panel_rh",
+      "group": "cabin.door_panel_rh.clip",
+      "seq": 14,
+      "mesh": "cabin_clip_plastic_natural",
+      "tris": 62
+    },
+    {
+      "id": "cabin.door_panel_rh.clip.15",
+      "kind": "fastener",
+      "label": "Right door panel clip 15",
+      "parent": "cabin.door_panel_rh",
+      "group": "cabin.door_panel_rh.clip",
+      "seq": 15,
+      "mesh": "cabin_clip_plastic_natural",
+      "tris": 62
+    },
+    {
+      "id": "cabin.door_panel_rh.crank",
+      "kind": "part",
+      "label": "Window crank",
+      "parent": "cabin.door_panel_rh",
+      "mesh": "cabin_door_panel_rh_crank",
+      "tris": 544
+    },
+    {
+      "id": "cabin.door_panel_rh.crank.screw.01",
+      "kind": "fastener",
+      "label": "Right window crank screw 1",
+      "parent": "cabin.door_panel_rh.crank",
+      "group": "cabin.door_panel_rh.crank.screw",
+      "seq": 1,
+      "mesh": "cabin_screw_0.22x0.625_chrome",
+      "tris": 56
+    },
+    {
+      "id": "cabin.door_panel_rh.emblem",
+      "kind": "part",
+      "label": "Running pony emblem",
+      "parent": "cabin.door_panel_rh",
+      "mesh": "cabin_door_panel_rh_emblem",
+      "tris": 108
+    },
+    {
+      "id": "cabin.door_panel_rh.handle",
+      "kind": "part",
+      "label": "Inside door handle",
+      "parent": "cabin.door_panel_rh",
+      "mesh": "cabin_door_panel_rh_handle",
+      "tris": 344
+    },
+    {
+      "id": "cabin.door_panel_rh.handle.screw.01",
+      "kind": "fastener",
+      "label": "Right inside handle screw 1",
+      "parent": "cabin.door_panel_rh.handle",
+      "group": "cabin.door_panel_rh.handle.screw",
+      "seq": 1,
+      "mesh": "cabin_screw_0.14x0.5_chrome",
+      "tris": 56
+    },
+    {
+      "id": "cabin.door_panel_rh.insert",
+      "kind": "part",
+      "label": "Woodgrain insert",
+      "parent": "cabin.door_panel_rh",
+      "mesh": "cabin_door_panel_rh_insert",
+      "tris": 476
+    },
+    {
+      "id": "cabin.door_panel_rh.lamp",
+      "kind": "part",
+      "label": "Door courtesy lamp",
+      "parent": "cabin.door_panel_rh",
+      "mesh": "cabin_door_panel_rh_lamp",
+      "tris": 184
+    },
+    {
+      "id": "cabin.door_panel_rh.lamp.screw.01",
+      "kind": "fastener",
+      "label": "Right door lamp screw 1",
+      "parent": "cabin.door_panel_rh.lamp",
+      "group": "cabin.door_panel_rh.lamp.screw",
+      "seq": 1,
+      "mesh": "cabin_screw_0.09x0.4_chrome",
+      "tris": 56
+    },
+    {
+      "id": "cabin.door_panel_rh.lamp.screw.02",
+      "kind": "fastener",
+      "label": "Right door lamp screw 2",
+      "parent": "cabin.door_panel_rh.lamp",
+      "group": "cabin.door_panel_rh.lamp.screw",
+      "seq": 2,
+      "mesh": "cabin_screw_0.09x0.4_chrome",
+      "tris": 56
+    },
+    {
+      "id": "cabin.door_panel_rh.lock_button",
+      "kind": "part",
+      "label": "Lock button",
+      "parent": "cabin.door_panel_rh",
+      "threaded": true,
+      "mesh": "cabin_door_panel_rh_lock_button",
+      "tris": 352
+    },
+    {
+      "id": "cabin.door_panel_rh.panel",
+      "kind": "part",
+      "label": "Panel",
+      "parent": "cabin.door_panel_rh",
+      "mesh": "cabin_door_panel_rh_panel",
+      "tris": 1084
+    },
+    {
+      "id": "cabin.door_panel_rh.rail",
+      "kind": "part",
+      "label": "Upper door rail",
+      "parent": "cabin.door_panel_rh",
+      "mesh": "cabin_door_panel_rh_rail",
+      "tris": 52
+    },
+    {
+      "id": "cabin.door_panel_rh.rail.screw.01",
+      "kind": "fastener",
+      "label": "Right upper door rail screw 1",
+      "parent": "cabin.door_panel_rh.rail",
+      "group": "cabin.door_panel_rh.rail.screw",
+      "seq": 1,
+      "mesh": "cabin_screw_0.13x0.5_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.door_panel_rh.rail.screw.02",
+      "kind": "fastener",
+      "label": "Right upper door rail screw 2",
+      "parent": "cabin.door_panel_rh.rail",
+      "group": "cabin.door_panel_rh.rail.screw",
+      "seq": 2,
+      "mesh": "cabin_screw_0.13x0.5_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.door_panel_rh.rail.screw.03",
+      "kind": "fastener",
+      "label": "Right upper door rail screw 3",
+      "parent": "cabin.door_panel_rh.rail",
+      "group": "cabin.door_panel_rh.rail.screw",
+      "seq": 3,
+      "mesh": "cabin_screw_0.13x0.5_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.door_panel_rh.rail.screw.04",
+      "kind": "fastener",
+      "label": "Right upper door rail screw 4",
+      "parent": "cabin.door_panel_rh.rail",
+      "group": "cabin.door_panel_rh.rail.screw",
+      "seq": 4,
+      "mesh": "cabin_screw_0.13x0.5_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.header_moulding",
+      "kind": "part",
+      "label": "Windshield header moulding, inside",
+      "parent": "cabin",
+      "mesh": "cabin_header_moulding",
+      "tris": 248
+    },
+    {
+      "id": "cabin.header_moulding.screw.01",
+      "kind": "fastener",
+      "label": "Header moulding screw 1",
+      "parent": "cabin.header_moulding",
+      "group": "cabin.header_moulding.screw",
+      "seq": 1,
+      "mesh": "cabin_screw_0.13x0.5_chrome",
+      "tris": 56
+    },
+    {
+      "id": "cabin.header_moulding.screw.02",
+      "kind": "fastener",
+      "label": "Header moulding screw 2",
+      "parent": "cabin.header_moulding",
+      "group": "cabin.header_moulding.screw",
+      "seq": 2,
+      "mesh": "cabin_screw_0.13x0.5_chrome",
+      "tris": 56
+    },
+    {
+      "id": "cabin.header_moulding.screw.03",
+      "kind": "fastener",
+      "label": "Header moulding screw 3",
+      "parent": "cabin.header_moulding",
+      "group": "cabin.header_moulding.screw",
+      "seq": 3,
+      "mesh": "cabin_screw_0.13x0.5_chrome",
+      "tris": 56
+    },
+    {
+      "id": "cabin.header_moulding.screw.04",
+      "kind": "fastener",
+      "label": "Header moulding screw 4",
+      "parent": "cabin.header_moulding",
+      "group": "cabin.header_moulding.screw",
+      "seq": 4,
+      "mesh": "cabin_screw_0.13x0.5_chrome",
+      "tris": 56
+    },
+    {
+      "id": "cabin.headliner",
+      "kind": "part",
+      "label": "Headliner",
+      "parent": "cabin",
+      "mesh": "cabin_headliner",
+      "tris": 1542
+    },
+    {
+      "id": "cabin.headliner_retainer_lh",
+      "kind": "part",
+      "label": "Left headliner retainer, rear pillar",
+      "parent": "cabin",
+      "mesh": "cabin_headliner_retainer_lh",
+      "tris": 52
+    },
+    {
+      "id": "cabin.headliner_retainer_lh.screw.01",
+      "kind": "fastener",
+      "label": "Left headliner retainer screw 1",
+      "parent": "cabin.headliner_retainer_lh",
+      "group": "cabin.headliner_retainer_lh.screw",
+      "seq": 1,
+      "mesh": "cabin_screw_0.13x0.4_zinc_plated",
+      "tris": 56
+    },
+    {
+      "id": "cabin.headliner_retainer_lh.screw.02",
+      "kind": "fastener",
+      "label": "Left headliner retainer screw 2",
+      "parent": "cabin.headliner_retainer_lh",
+      "group": "cabin.headliner_retainer_lh.screw",
+      "seq": 2,
+      "mesh": "cabin_screw_0.13x0.4_zinc_plated",
+      "tris": 56
+    },
+    {
+      "id": "cabin.headliner_retainer_lh.screw.03",
+      "kind": "fastener",
+      "label": "Left headliner retainer screw 3",
+      "parent": "cabin.headliner_retainer_lh",
+      "group": "cabin.headliner_retainer_lh.screw",
+      "seq": 3,
+      "mesh": "cabin_screw_0.13x0.4_zinc_plated",
+      "tris": 56
+    },
+    {
+      "id": "cabin.headliner_retainer_rh",
+      "kind": "part",
+      "label": "Right headliner retainer, rear pillar",
+      "parent": "cabin",
+      "mesh": "cabin_headliner_retainer_rh",
+      "tris": 52
+    },
+    {
+      "id": "cabin.headliner_retainer_rh.screw.01",
+      "kind": "fastener",
+      "label": "Right headliner retainer screw 1",
+      "parent": "cabin.headliner_retainer_rh",
+      "group": "cabin.headliner_retainer_rh.screw",
+      "seq": 1,
+      "mesh": "cabin_screw_0.13x0.4_zinc_plated",
+      "tris": 56
+    },
+    {
+      "id": "cabin.headliner_retainer_rh.screw.02",
+      "kind": "fastener",
+      "label": "Right headliner retainer screw 2",
+      "parent": "cabin.headliner_retainer_rh",
+      "group": "cabin.headliner_retainer_rh.screw",
+      "seq": 2,
+      "mesh": "cabin_screw_0.13x0.4_zinc_plated",
+      "tris": 56
+    },
+    {
+      "id": "cabin.headliner_retainer_rh.screw.03",
+      "kind": "fastener",
+      "label": "Right headliner retainer screw 3",
+      "parent": "cabin.headliner_retainer_rh",
+      "group": "cabin.headliner_retainer_rh.screw",
+      "seq": 3,
+      "mesh": "cabin_screw_0.13x0.4_zinc_plated",
+      "tris": 56
+    },
+    {
+      "id": "cabin.headliner_strip",
+      "kind": "part",
+      "label": "Headliner tack strip, rear",
+      "parent": "cabin",
+      "mesh": "cabin_headliner_strip",
+      "tris": 68
+    },
+    {
+      "id": "cabin.headliner_strip.screw.01",
+      "kind": "fastener",
+      "label": "Headliner tack strip screw 1",
+      "parent": "cabin.headliner_strip",
+      "group": "cabin.headliner_strip.screw",
+      "seq": 1,
+      "mesh": "cabin_screw_0.14x0.4_zinc_plated",
+      "tris": 56
+    },
+    {
+      "id": "cabin.headliner_strip.screw.02",
+      "kind": "fastener",
+      "label": "Headliner tack strip screw 2",
+      "parent": "cabin.headliner_strip",
+      "group": "cabin.headliner_strip.screw",
+      "seq": 2,
+      "mesh": "cabin_screw_0.14x0.4_zinc_plated",
+      "tris": 56
+    },
+    {
+      "id": "cabin.headliner_strip.screw.03",
+      "kind": "fastener",
+      "label": "Headliner tack strip screw 3",
+      "parent": "cabin.headliner_strip",
+      "group": "cabin.headliner_strip.screw",
+      "seq": 3,
+      "mesh": "cabin_screw_0.14x0.4_zinc_plated",
+      "tris": 56
+    },
+    {
+      "id": "cabin.headliner_strip.screw.04",
+      "kind": "fastener",
+      "label": "Headliner tack strip screw 4",
+      "parent": "cabin.headliner_strip",
+      "group": "cabin.headliner_strip.screw",
+      "seq": 4,
+      "mesh": "cabin_screw_0.14x0.4_zinc_plated",
+      "tris": 56
+    },
+    {
+      "id": "cabin.headliner_strip.screw.05",
+      "kind": "fastener",
+      "label": "Headliner tack strip screw 5",
+      "parent": "cabin.headliner_strip",
+      "group": "cabin.headliner_strip.screw",
+      "seq": 5,
+      "mesh": "cabin_screw_0.14x0.4_zinc_plated",
+      "tris": 56
+    },
+    {
+      "id": "cabin.headliner_strip.screw.06",
+      "kind": "fastener",
+      "label": "Headliner tack strip screw 6",
+      "parent": "cabin.headliner_strip",
+      "group": "cabin.headliner_strip.screw",
+      "seq": 6,
+      "mesh": "cabin_screw_0.14x0.4_zinc_plated",
+      "tris": 56
+    },
+    {
+      "id": "cabin.kick_panel_lh",
+      "kind": "part",
+      "label": "Left kick panel",
+      "parent": "cabin",
+      "mesh": "cabin_kick_panel_lh",
+      "tris": 184
+    },
+    {
+      "id": "cabin.kick_panel_lh.screw.01",
+      "kind": "fastener",
+      "label": "Left kick panel screw 1",
+      "parent": "cabin.kick_panel_lh",
+      "group": "cabin.kick_panel_lh.screw",
+      "seq": 1,
+      "mesh": "cabin_screw_0.16x0.5_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.kick_panel_lh.screw.02",
+      "kind": "fastener",
+      "label": "Left kick panel screw 2",
+      "parent": "cabin.kick_panel_lh",
+      "group": "cabin.kick_panel_lh.screw",
+      "seq": 2,
+      "mesh": "cabin_screw_0.16x0.5_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.kick_panel_rh",
+      "kind": "part",
+      "label": "Right kick panel",
+      "parent": "cabin",
+      "mesh": "cabin_kick_panel_rh",
+      "tris": 184
+    },
+    {
+      "id": "cabin.kick_panel_rh.screw.01",
+      "kind": "fastener",
+      "label": "Right kick panel screw 1",
+      "parent": "cabin.kick_panel_rh",
+      "group": "cabin.kick_panel_rh.screw",
+      "seq": 1,
+      "mesh": "cabin_screw_0.16x0.5_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.kick_panel_rh.screw.02",
+      "kind": "fastener",
+      "label": "Right kick panel screw 2",
+      "parent": "cabin.kick_panel_rh",
+      "group": "cabin.kick_panel_rh.screw",
+      "seq": 2,
+      "mesh": "cabin_screw_0.16x0.5_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.mirror",
+      "kind": "part",
+      "label": "Inside mirror",
+      "parent": "cabin",
+      "mesh": "cabin_mirror",
+      "tris": 732
+    },
+    {
+      "id": "cabin.mirror.screw.01",
+      "kind": "fastener",
+      "label": "Inside mirror screw 1",
+      "parent": "cabin.mirror",
+      "group": "cabin.mirror.screw",
+      "seq": 1,
+      "mesh": "cabin_screw_0.12x0.5_chrome",
+      "tris": 56
+    },
+    {
+      "id": "cabin.mirror.screw.02",
+      "kind": "fastener",
+      "label": "Inside mirror screw 2",
+      "parent": "cabin.mirror",
+      "group": "cabin.mirror.screw",
+      "seq": 2,
+      "mesh": "cabin_screw_0.12x0.5_chrome",
+      "tris": 56
+    },
+    {
+      "id": "cabin.package_tray",
+      "kind": "part",
+      "label": "Package tray",
+      "parent": "cabin",
+      "mesh": "cabin_package_tray",
+      "tris": 308
+    },
+    {
+      "id": "cabin.package_tray.screw.01",
+      "kind": "fastener",
+      "label": "Package tray fastener 1",
+      "parent": "cabin.package_tray",
+      "group": "cabin.package_tray.screw",
+      "seq": 1,
+      "mesh": "cabin_clip_plastic_black",
+      "tris": 62
+    },
+    {
+      "id": "cabin.package_tray.screw.02",
+      "kind": "fastener",
+      "label": "Package tray fastener 2",
+      "parent": "cabin.package_tray",
+      "group": "cabin.package_tray.screw",
+      "seq": 2,
+      "mesh": "cabin_clip_plastic_black",
+      "tris": 62
+    },
+    {
+      "id": "cabin.package_tray.screw.03",
+      "kind": "fastener",
+      "label": "Package tray fastener 3",
+      "parent": "cabin.package_tray",
+      "group": "cabin.package_tray.screw",
+      "seq": 3,
+      "mesh": "cabin_clip_plastic_black",
+      "tris": 62
+    },
+    {
+      "id": "cabin.package_tray.screw.04",
+      "kind": "fastener",
+      "label": "Package tray fastener 4",
+      "parent": "cabin.package_tray",
+      "group": "cabin.package_tray.screw",
+      "seq": 4,
+      "mesh": "cabin_clip_plastic_black",
+      "tris": 62
+    },
+    {
+      "id": "cabin.package_tray.screw.05",
+      "kind": "fastener",
+      "label": "Package tray fastener 5",
+      "parent": "cabin.package_tray",
+      "group": "cabin.package_tray.screw",
+      "seq": 5,
+      "mesh": "cabin_clip_plastic_black",
+      "tris": 62
+    },
+    {
+      "id": "cabin.package_tray.screw.06",
+      "kind": "fastener",
+      "label": "Package tray fastener 6",
+      "parent": "cabin.package_tray",
+      "group": "cabin.package_tray.screw",
+      "seq": 6,
+      "mesh": "cabin_clip_plastic_black",
+      "tris": 62
+    },
+    {
+      "id": "cabin.package_tray.screw.07",
+      "kind": "fastener",
+      "label": "Package tray fastener 7",
+      "parent": "cabin.package_tray",
+      "group": "cabin.package_tray.screw",
+      "seq": 7,
+      "mesh": "cabin_clip_plastic_black",
+      "tris": 62
+    },
+    {
+      "id": "cabin.package_tray.screw.08",
+      "kind": "fastener",
+      "label": "Package tray fastener 8",
+      "parent": "cabin.package_tray",
+      "group": "cabin.package_tray.screw",
+      "seq": 8,
+      "mesh": "cabin_clip_plastic_black",
+      "tris": 62
+    },
+    {
+      "id": "cabin.package_tray.screw.09",
+      "kind": "fastener",
+      "label": "Package tray fastener 9",
+      "parent": "cabin.package_tray",
+      "group": "cabin.package_tray.screw",
+      "seq": 9,
+      "mesh": "cabin_clip_plastic_black",
+      "tris": 62
+    },
+    {
+      "id": "cabin.package_tray.screw.10",
+      "kind": "fastener",
+      "label": "Package tray fastener 10",
+      "parent": "cabin.package_tray",
+      "group": "cabin.package_tray.screw",
+      "seq": 10,
+      "mesh": "cabin_clip_plastic_black",
+      "tris": 62
+    },
+    {
+      "id": "cabin.package_tray.screw.11",
+      "kind": "fastener",
+      "label": "Package tray fastener 11",
+      "parent": "cabin.package_tray",
+      "group": "cabin.package_tray.screw",
+      "seq": 11,
+      "mesh": "cabin_clip_plastic_black",
+      "tris": 62
+    },
+    {
+      "id": "cabin.package_tray.screw.12",
+      "kind": "fastener",
+      "label": "Package tray fastener 12",
+      "parent": "cabin.package_tray",
+      "group": "cabin.package_tray.screw",
+      "seq": 12,
+      "mesh": "cabin_clip_plastic_black",
+      "tris": 62
+    },
+    {
+      "id": "cabin.package_tray.screw.13",
+      "kind": "fastener",
+      "label": "Package tray fastener 13",
+      "parent": "cabin.package_tray",
+      "group": "cabin.package_tray.screw",
+      "seq": 13,
+      "mesh": "cabin_clip_plastic_black",
+      "tris": 62
+    },
+    {
+      "id": "cabin.pedals",
+      "kind": "assembly",
+      "label": "Pedals",
+      "parent": "cabin"
+    },
+    {
+      "id": "cabin.pedals.assist_bracket",
+      "kind": "part",
+      "label": "Clutch assist spring bracket",
+      "parent": "cabin.pedals",
+      "mesh": "cabin_pedals_assist_bracket",
+      "tris": 104
+    },
+    {
+      "id": "cabin.pedals.assist_bracket.bolt.01",
+      "kind": "fastener",
+      "label": "Assist spring bracket lower bolt 1",
+      "parent": "cabin.pedals.assist_bracket",
+      "group": "cabin.pedals.assist_bracket.bolt",
+      "seq": 1,
+      "mesh": "cabin_hex_0.5x0.5_zinc_plated",
+      "tris": 116
+    },
+    {
+      "id": "cabin.pedals.assist_spring",
+      "kind": "part",
+      "label": "Clutch assist spring",
+      "parent": "cabin.pedals",
+      "mesh": "cabin_pedals_assist_spring",
+      "tris": 1112
+    },
+    {
+      "id": "cabin.pedals.brace",
+      "kind": "part",
+      "label": "Pedal support center brace",
+      "parent": "cabin.pedals",
+      "mesh": "cabin_pedals_brace",
+      "tris": 44
+    },
+    {
+      "id": "cabin.pedals.brace.screw.01",
+      "kind": "fastener",
+      "label": "Pedal support center brace screw 1",
+      "parent": "cabin.pedals.brace",
+      "group": "cabin.pedals.brace.screw",
+      "seq": 1,
+      "mesh": "cabin_hex_0.4375x0.5_zinc_plated",
+      "tris": 116
+    },
+    {
+      "id": "cabin.pedals.brace.screw.02",
+      "kind": "fastener",
+      "label": "Pedal support center brace screw 2",
+      "parent": "cabin.pedals.brace",
+      "group": "cabin.pedals.brace.screw",
+      "seq": 2,
+      "mesh": "cabin_hex_0.4375x0.5_zinc_plated",
+      "tris": 116
+    },
+    {
+      "id": "cabin.pedals.brace.screw.03",
+      "kind": "fastener",
+      "label": "Pedal support center brace screw 3",
+      "parent": "cabin.pedals.brace",
+      "group": "cabin.pedals.brace.screw",
+      "seq": 3,
+      "mesh": "cabin_hex_0.4375x0.5_zinc_plated",
+      "tris": 116
+    },
+    {
+      "id": "cabin.pedals.brake",
+      "kind": "part",
+      "label": "Brake pedal",
+      "parent": "cabin.pedals",
+      "mesh": "cabin_pedals_brake",
+      "tris": 500
+    },
+    {
+      "id": "cabin.pedals.brake.pad",
+      "kind": "part",
+      "label": "Brake pedal pad",
+      "parent": "cabin.pedals.brake",
+      "mesh": "cabin_pedals_brake_pad",
+      "tris": 472
+    },
+    {
+      "id": "cabin.pedals.brake_bushing_lh",
+      "kind": "part",
+      "label": "Brake pedal bushing, left",
+      "parent": "cabin.pedals",
+      "mesh": "cabin_pedals_brake_bushing_lh",
+      "tris": 320
+    },
+    {
+      "id": "cabin.pedals.brake_bushing_rh",
+      "kind": "part",
+      "label": "Brake pedal bushing, right",
+      "parent": "cabin.pedals",
+      "mesh": "cabin_pedals_brake_bushing_rh",
+      "tris": 320
+    },
+    {
+      "id": "cabin.pedals.brake_shaft",
+      "kind": "part",
+      "label": "Brake pedal shaft bolt",
+      "parent": "cabin.pedals",
+      "mesh": "cabin_pedals_brake_shaft",
+      "tris": 80
+    },
+    {
+      "id": "cabin.pedals.brake_shaft.nut.01",
+      "kind": "fastener",
+      "label": "Brake pedal shaft lock nut 1",
+      "parent": "cabin.pedals.brake_shaft",
+      "group": "cabin.pedals.brake_shaft.nut",
+      "seq": 1,
+      "mesh": "cabin_hex_0.75x0_zinc_plated",
+      "tris": 88
+    },
+    {
+      "id": "cabin.pedals.brake_spacer",
+      "kind": "part",
+      "label": "Brake pedal shaft sleeve",
+      "parent": "cabin.pedals",
+      "mesh": "cabin_pedals_brake_spacer",
+      "tris": 160
+    },
+    {
+      "id": "cabin.pedals.clutch",
+      "kind": "part",
+      "label": "Clutch pedal and its shaft",
+      "parent": "cabin.pedals",
+      "mesh": "cabin_pedals_clutch",
+      "tris": 644
+    },
+    {
+      "id": "cabin.pedals.clutch.clip.01",
+      "kind": "fastener",
+      "label": "Clutch pedal shaft clip 1",
+      "parent": "cabin.pedals.clutch",
+      "group": "cabin.pedals.clutch.clip",
+      "seq": 1,
+      "mesh": "cabin_shaft_clip",
+      "tris": 156
+    },
+    {
+      "id": "cabin.pedals.clutch.pad",
+      "kind": "part",
+      "label": "Clutch pedal pad",
+      "parent": "cabin.pedals.clutch",
+      "mesh": "cabin_pedals_clutch_pad",
+      "tris": 472
+    },
+    {
+      "id": "cabin.pedals.clutch_bumper",
+      "kind": "part",
+      "label": "Clutch pedal bumper",
+      "parent": "cabin.pedals",
+      "mesh": "cabin_pedals_clutch_bumper",
+      "tris": 140
+    },
+    {
+      "id": "cabin.pedals.clutch_bushing_lh",
+      "kind": "part",
+      "label": "Clutch pedal bushing, left",
+      "parent": "cabin.pedals",
+      "mesh": "cabin_pedals_clutch_bushing_lh",
+      "tris": 480
+    },
+    {
+      "id": "cabin.pedals.clutch_bushing_rh",
+      "kind": "part",
+      "label": "Clutch pedal bushing, right",
+      "parent": "cabin.pedals",
+      "mesh": "cabin_pedals_clutch_bushing_rh",
+      "tris": 480
+    },
+    {
+      "id": "cabin.pedals.gas",
+      "kind": "part",
+      "label": "Gas pedal arm",
+      "parent": "cabin.pedals",
+      "mesh": "cabin_pedals_gas",
+      "tris": 720
+    },
+    {
+      "id": "cabin.pedals.gas.pad",
+      "kind": "part",
+      "label": "Gas pedal pad",
+      "parent": "cabin.pedals.gas",
+      "mesh": "cabin_pedals_gas_pad",
+      "tris": 704
+    },
+    {
+      "id": "cabin.pedals.gas_bracket",
+      "kind": "part",
+      "label": "Gas pedal mount",
+      "parent": "cabin.pedals",
+      "mesh": "cabin_pedals_gas_bracket",
+      "tris": 224
+    },
+    {
+      "id": "cabin.pedals.gas_bracket.screw.01",
+      "kind": "fastener",
+      "label": "Gas pedal mount screw 1",
+      "parent": "cabin.pedals.gas_bracket",
+      "group": "cabin.pedals.gas_bracket.screw",
+      "seq": 1,
+      "mesh": "cabin_hex_0.4375x0.5_zinc_plated",
+      "tris": 116
+    },
+    {
+      "id": "cabin.pedals.gas_bracket.screw.02",
+      "kind": "fastener",
+      "label": "Gas pedal mount screw 2",
+      "parent": "cabin.pedals.gas_bracket",
+      "group": "cabin.pedals.gas_bracket.screw",
+      "seq": 2,
+      "mesh": "cabin_hex_0.4375x0.5_zinc_plated",
+      "tris": 116
+    },
+    {
+      "id": "cabin.pedals.gas_bracket.screw.03",
+      "kind": "fastener",
+      "label": "Gas pedal mount screw 3",
+      "parent": "cabin.pedals.gas_bracket",
+      "group": "cabin.pedals.gas_bracket.screw",
+      "seq": 3,
+      "mesh": "cabin_hex_0.4375x0.5_zinc_plated",
+      "tris": 116
+    },
+    {
+      "id": "cabin.pedals.support",
+      "kind": "part",
+      "label": "Pedal support bracket",
+      "parent": "cabin.pedals",
+      "mesh": "cabin_pedals_support",
+      "tris": 844
+    },
+    {
+      "id": "cabin.pedals.support.brace_screw.01",
+      "kind": "fastener",
+      "label": "Pedal support to cowl brace screw 1",
+      "parent": "cabin.pedals.support",
+      "group": "cabin.pedals.support.brace_screw",
+      "seq": 1,
+      "mesh": "cabin_hex_0.5x0.6_zinc_plated",
+      "tris": 116
+    },
+    {
+      "id": "cabin.pedals.support.brace_screw.02",
+      "kind": "fastener",
+      "label": "Pedal support to cowl brace screw 2",
+      "parent": "cabin.pedals.support",
+      "group": "cabin.pedals.support.brace_screw",
+      "seq": 2,
+      "mesh": "cabin_hex_0.5x0.6_zinc_plated",
+      "tris": 116
+    },
+    {
+      "id": "cabin.pedals.support.cowl_screw.01",
+      "kind": "fastener",
+      "label": "Pedal support to cowl bracket screw 1",
+      "parent": "cabin.pedals.support",
+      "group": "cabin.pedals.support.cowl_screw",
+      "seq": 1,
+      "mesh": "cabin_hex_0.5x0.7_zinc_plated",
+      "tris": 116
+    },
+    {
+      "id": "cabin.pedals.support.dash_screw.01",
+      "kind": "fastener",
+      "label": "Pedal support to firewall screw 1",
+      "parent": "cabin.pedals.support",
+      "group": "cabin.pedals.support.dash_screw",
+      "seq": 1,
+      "mesh": "cabin_hex_0.375x0.5_zinc_plated.001",
+      "tris": 116
+    },
+    {
+      "id": "cabin.pedals.support.dash_screw.02",
+      "kind": "fastener",
+      "label": "Pedal support to firewall screw 2",
+      "parent": "cabin.pedals.support",
+      "group": "cabin.pedals.support.dash_screw",
+      "seq": 2,
+      "mesh": "cabin_hex_0.375x0.5_zinc_plated.001",
+      "tris": 116
+    },
+    {
+      "id": "cabin.pedals.wave_washer",
+      "kind": "part",
+      "label": "Wave washer",
+      "parent": "cabin.pedals",
+      "mesh": "cabin_pedals_wave_washer",
+      "tris": 160
+    },
+    {
+      "id": "cabin.pillar_lamp_lh",
+      "kind": "part",
+      "label": "Left rear pillar lamp",
+      "parent": "cabin",
+      "mesh": "cabin_pillar_lamp_lh",
+      "tris": 392
+    },
+    {
+      "id": "cabin.pillar_lamp_rh",
+      "kind": "part",
+      "label": "Right rear pillar lamp",
+      "parent": "cabin",
+      "mesh": "cabin_pillar_lamp_rh",
+      "tris": 392
+    },
+    {
+      "id": "cabin.quarter_bracket_lh",
+      "kind": "part",
+      "label": "Left quarter trim brackets",
+      "parent": "cabin",
+      "mesh": "cabin_quarter_bracket_lh",
+      "tris": 36
+    },
+    {
+      "id": "cabin.quarter_bracket_lh.screw.01",
+      "kind": "fastener",
+      "label": "Left quarter trim bracket screw 1",
+      "parent": "cabin.quarter_bracket_lh",
+      "group": "cabin.quarter_bracket_lh.screw",
+      "seq": 1,
+      "mesh": "cabin_screw_0.15x0.4_zinc_plated",
+      "tris": 56
+    },
+    {
+      "id": "cabin.quarter_bracket_lh.screw.02",
+      "kind": "fastener",
+      "label": "Left quarter trim bracket screw 2",
+      "parent": "cabin.quarter_bracket_lh",
+      "group": "cabin.quarter_bracket_lh.screw",
+      "seq": 2,
+      "mesh": "cabin_screw_0.15x0.4_zinc_plated",
+      "tris": 56
+    },
+    {
+      "id": "cabin.quarter_bracket_lh.screw.03",
+      "kind": "fastener",
+      "label": "Left quarter trim bracket screw 3",
+      "parent": "cabin.quarter_bracket_lh",
+      "group": "cabin.quarter_bracket_lh.screw",
+      "seq": 3,
+      "mesh": "cabin_screw_0.15x0.4_zinc_plated",
+      "tris": 56
+    },
+    {
+      "id": "cabin.quarter_bracket_lh.screw.04",
+      "kind": "fastener",
+      "label": "Left quarter trim bracket screw 4",
+      "parent": "cabin.quarter_bracket_lh",
+      "group": "cabin.quarter_bracket_lh.screw",
+      "seq": 4,
+      "mesh": "cabin_screw_0.15x0.4_zinc_plated",
+      "tris": 56
+    },
+    {
+      "id": "cabin.quarter_bracket_lh.screw.05",
+      "kind": "fastener",
+      "label": "Left quarter trim bracket screw 5",
+      "parent": "cabin.quarter_bracket_lh",
+      "group": "cabin.quarter_bracket_lh.screw",
+      "seq": 5,
+      "mesh": "cabin_screw_0.15x0.4_zinc_plated",
+      "tris": 56
+    },
+    {
+      "id": "cabin.quarter_bracket_lh.screw.06",
+      "kind": "fastener",
+      "label": "Left quarter trim bracket screw 6",
+      "parent": "cabin.quarter_bracket_lh",
+      "group": "cabin.quarter_bracket_lh.screw",
+      "seq": 6,
+      "mesh": "cabin_screw_0.15x0.4_zinc_plated",
+      "tris": 56
+    },
+    {
+      "id": "cabin.quarter_bracket_lh.screw.07",
+      "kind": "fastener",
+      "label": "Left quarter trim bracket screw 7",
+      "parent": "cabin.quarter_bracket_lh",
+      "group": "cabin.quarter_bracket_lh.screw",
+      "seq": 7,
+      "mesh": "cabin_screw_0.15x0.4_zinc_plated",
+      "tris": 56
+    },
+    {
+      "id": "cabin.quarter_bracket_lh.screw.08",
+      "kind": "fastener",
+      "label": "Left quarter trim bracket screw 8",
+      "parent": "cabin.quarter_bracket_lh",
+      "group": "cabin.quarter_bracket_lh.screw",
+      "seq": 8,
+      "mesh": "cabin_screw_0.15x0.4_zinc_plated",
+      "tris": 56
+    },
+    {
+      "id": "cabin.quarter_bracket_lh.screw.09",
+      "kind": "fastener",
+      "label": "Left quarter trim bracket screw 9",
+      "parent": "cabin.quarter_bracket_lh",
+      "group": "cabin.quarter_bracket_lh.screw",
+      "seq": 9,
+      "mesh": "cabin_screw_0.15x0.4_zinc_plated",
+      "tris": 56
+    },
+    {
+      "id": "cabin.quarter_bracket_lh.screw.10",
+      "kind": "fastener",
+      "label": "Left quarter trim bracket screw 10",
+      "parent": "cabin.quarter_bracket_lh",
+      "group": "cabin.quarter_bracket_lh.screw",
+      "seq": 10,
+      "mesh": "cabin_screw_0.15x0.4_zinc_plated",
+      "tris": 56
+    },
+    {
+      "id": "cabin.quarter_bracket_lh.screw.11",
+      "kind": "fastener",
+      "label": "Left quarter trim bracket screw 11",
+      "parent": "cabin.quarter_bracket_lh",
+      "group": "cabin.quarter_bracket_lh.screw",
+      "seq": 11,
+      "mesh": "cabin_screw_0.15x0.4_zinc_plated",
+      "tris": 56
+    },
+    {
+      "id": "cabin.quarter_bracket_lh.screw.12",
+      "kind": "fastener",
+      "label": "Left quarter trim bracket screw 12",
+      "parent": "cabin.quarter_bracket_lh",
+      "group": "cabin.quarter_bracket_lh.screw",
+      "seq": 12,
+      "mesh": "cabin_screw_0.15x0.4_zinc_plated",
+      "tris": 56
+    },
+    {
+      "id": "cabin.quarter_bracket_rh",
+      "kind": "part",
+      "label": "Right quarter trim brackets",
+      "parent": "cabin",
+      "mesh": "cabin_quarter_bracket_rh",
+      "tris": 36
+    },
+    {
+      "id": "cabin.quarter_bracket_rh.screw.01",
+      "kind": "fastener",
+      "label": "Right quarter trim bracket screw 1",
+      "parent": "cabin.quarter_bracket_rh",
+      "group": "cabin.quarter_bracket_rh.screw",
+      "seq": 1,
+      "mesh": "cabin_screw_0.15x0.4_zinc_plated",
+      "tris": 56
+    },
+    {
+      "id": "cabin.quarter_bracket_rh.screw.02",
+      "kind": "fastener",
+      "label": "Right quarter trim bracket screw 2",
+      "parent": "cabin.quarter_bracket_rh",
+      "group": "cabin.quarter_bracket_rh.screw",
+      "seq": 2,
+      "mesh": "cabin_screw_0.15x0.4_zinc_plated",
+      "tris": 56
+    },
+    {
+      "id": "cabin.quarter_bracket_rh.screw.03",
+      "kind": "fastener",
+      "label": "Right quarter trim bracket screw 3",
+      "parent": "cabin.quarter_bracket_rh",
+      "group": "cabin.quarter_bracket_rh.screw",
+      "seq": 3,
+      "mesh": "cabin_screw_0.15x0.4_zinc_plated",
+      "tris": 56
+    },
+    {
+      "id": "cabin.quarter_bracket_rh.screw.04",
+      "kind": "fastener",
+      "label": "Right quarter trim bracket screw 4",
+      "parent": "cabin.quarter_bracket_rh",
+      "group": "cabin.quarter_bracket_rh.screw",
+      "seq": 4,
+      "mesh": "cabin_screw_0.15x0.4_zinc_plated",
+      "tris": 56
+    },
+    {
+      "id": "cabin.quarter_bracket_rh.screw.05",
+      "kind": "fastener",
+      "label": "Right quarter trim bracket screw 5",
+      "parent": "cabin.quarter_bracket_rh",
+      "group": "cabin.quarter_bracket_rh.screw",
+      "seq": 5,
+      "mesh": "cabin_screw_0.15x0.4_zinc_plated",
+      "tris": 56
+    },
+    {
+      "id": "cabin.quarter_bracket_rh.screw.06",
+      "kind": "fastener",
+      "label": "Right quarter trim bracket screw 6",
+      "parent": "cabin.quarter_bracket_rh",
+      "group": "cabin.quarter_bracket_rh.screw",
+      "seq": 6,
+      "mesh": "cabin_screw_0.15x0.4_zinc_plated",
+      "tris": 56
+    },
+    {
+      "id": "cabin.quarter_bracket_rh.screw.07",
+      "kind": "fastener",
+      "label": "Right quarter trim bracket screw 7",
+      "parent": "cabin.quarter_bracket_rh",
+      "group": "cabin.quarter_bracket_rh.screw",
+      "seq": 7,
+      "mesh": "cabin_screw_0.15x0.4_zinc_plated",
+      "tris": 56
+    },
+    {
+      "id": "cabin.quarter_bracket_rh.screw.08",
+      "kind": "fastener",
+      "label": "Right quarter trim bracket screw 8",
+      "parent": "cabin.quarter_bracket_rh",
+      "group": "cabin.quarter_bracket_rh.screw",
+      "seq": 8,
+      "mesh": "cabin_screw_0.15x0.4_zinc_plated",
+      "tris": 56
+    },
+    {
+      "id": "cabin.quarter_bracket_rh.screw.09",
+      "kind": "fastener",
+      "label": "Right quarter trim bracket screw 9",
+      "parent": "cabin.quarter_bracket_rh",
+      "group": "cabin.quarter_bracket_rh.screw",
+      "seq": 9,
+      "mesh": "cabin_screw_0.15x0.4_zinc_plated",
+      "tris": 56
+    },
+    {
+      "id": "cabin.quarter_bracket_rh.screw.10",
+      "kind": "fastener",
+      "label": "Right quarter trim bracket screw 10",
+      "parent": "cabin.quarter_bracket_rh",
+      "group": "cabin.quarter_bracket_rh.screw",
+      "seq": 10,
+      "mesh": "cabin_screw_0.15x0.4_zinc_plated",
+      "tris": 56
+    },
+    {
+      "id": "cabin.quarter_bracket_rh.screw.11",
+      "kind": "fastener",
+      "label": "Right quarter trim bracket screw 11",
+      "parent": "cabin.quarter_bracket_rh",
+      "group": "cabin.quarter_bracket_rh.screw",
+      "seq": 11,
+      "mesh": "cabin_screw_0.15x0.4_zinc_plated",
+      "tris": 56
+    },
+    {
+      "id": "cabin.quarter_bracket_rh.screw.12",
+      "kind": "fastener",
+      "label": "Right quarter trim bracket screw 12",
+      "parent": "cabin.quarter_bracket_rh",
+      "group": "cabin.quarter_bracket_rh.screw",
+      "seq": 12,
+      "mesh": "cabin_screw_0.15x0.4_zinc_plated",
+      "tris": 56
+    },
+    {
+      "id": "cabin.quarter_trim_lh",
+      "kind": "part",
+      "label": "Left rear quarter trim",
+      "parent": "cabin",
+      "mesh": "cabin_quarter_trim_lh",
+      "tris": 1060
+    },
+    {
+      "id": "cabin.quarter_trim_rh",
+      "kind": "part",
+      "label": "Right rear quarter trim",
+      "parent": "cabin",
+      "mesh": "cabin_quarter_trim_rh",
+      "tris": 1060
+    },
+    {
+      "id": "cabin.rear_seat",
+      "kind": "assembly",
+      "label": "Rear seat",
+      "parent": "cabin"
+    },
+    {
+      "id": "cabin.rear_seat.back",
+      "kind": "part",
+      "label": "Rear seat back",
+      "parent": "cabin.rear_seat",
+      "mesh": "cabin_rear_seat_back",
+      "tris": 3160
+    },
+    {
+      "id": "cabin.rear_seat.back.screw.01",
+      "kind": "fastener",
+      "label": "Rear seat back screw 1",
+      "parent": "cabin.rear_seat.back",
+      "group": "cabin.rear_seat.back.screw",
+      "seq": 1,
+      "mesh": "cabin_hex_0.4375x0.6_zinc_plated",
+      "tris": 116
+    },
+    {
+      "id": "cabin.rear_seat.back.screw.02",
+      "kind": "fastener",
+      "label": "Rear seat back screw 2",
+      "parent": "cabin.rear_seat.back",
+      "group": "cabin.rear_seat.back.screw",
+      "seq": 2,
+      "mesh": "cabin_hex_0.4375x0.6_zinc_plated",
+      "tris": 116
+    },
+    {
+      "id": "cabin.rear_seat.back.screw.03",
+      "kind": "fastener",
+      "label": "Rear seat back screw 3",
+      "parent": "cabin.rear_seat.back",
+      "group": "cabin.rear_seat.back.screw",
+      "seq": 3,
+      "mesh": "cabin_hex_0.4375x0.6_zinc_plated",
+      "tris": 116
+    },
+    {
+      "id": "cabin.rear_seat.back.screw.04",
+      "kind": "fastener",
+      "label": "Rear seat back screw 4",
+      "parent": "cabin.rear_seat.back",
+      "group": "cabin.rear_seat.back.screw",
+      "seq": 4,
+      "mesh": "cabin_hex_0.4375x0.6_zinc_plated",
+      "tris": 116
+    },
+    {
+      "id": "cabin.rear_seat.cushion",
+      "kind": "part",
+      "label": "Rear seat cushion",
+      "parent": "cabin.rear_seat",
+      "mesh": "cabin_rear_seat_cushion",
+      "tris": 2532
+    },
+    {
+      "id": "cabin.scuff_plate_lh",
+      "kind": "part",
+      "label": "Left door sill plate",
+      "parent": "cabin",
+      "mesh": "cabin_scuff_plate_lh",
+      "tris": 72
+    },
+    {
+      "id": "cabin.scuff_plate_lh.screw.01",
+      "kind": "fastener",
+      "label": "Left sill plate screw 1",
+      "parent": "cabin.scuff_plate_lh",
+      "group": "cabin.scuff_plate_lh.screw",
+      "seq": 1,
+      "mesh": "cabin_screw_0.15x0.5_chrome",
+      "tris": 56
+    },
+    {
+      "id": "cabin.scuff_plate_lh.screw.02",
+      "kind": "fastener",
+      "label": "Left sill plate screw 2",
+      "parent": "cabin.scuff_plate_lh",
+      "group": "cabin.scuff_plate_lh.screw",
+      "seq": 2,
+      "mesh": "cabin_screw_0.15x0.5_chrome",
+      "tris": 56
+    },
+    {
+      "id": "cabin.scuff_plate_lh.screw.03",
+      "kind": "fastener",
+      "label": "Left sill plate screw 3",
+      "parent": "cabin.scuff_plate_lh",
+      "group": "cabin.scuff_plate_lh.screw",
+      "seq": 3,
+      "mesh": "cabin_screw_0.15x0.5_chrome",
+      "tris": 56
+    },
+    {
+      "id": "cabin.scuff_plate_lh.screw.04",
+      "kind": "fastener",
+      "label": "Left sill plate screw 4",
+      "parent": "cabin.scuff_plate_lh",
+      "group": "cabin.scuff_plate_lh.screw",
+      "seq": 4,
+      "mesh": "cabin_screw_0.15x0.5_chrome",
+      "tris": 56
+    },
+    {
+      "id": "cabin.scuff_plate_rh",
+      "kind": "part",
+      "label": "Right door sill plate",
+      "parent": "cabin",
+      "mesh": "cabin_scuff_plate_rh",
+      "tris": 72
+    },
+    {
+      "id": "cabin.scuff_plate_rh.screw.01",
+      "kind": "fastener",
+      "label": "Right sill plate screw 1",
+      "parent": "cabin.scuff_plate_rh",
+      "group": "cabin.scuff_plate_rh.screw",
+      "seq": 1,
+      "mesh": "cabin_screw_0.15x0.5_chrome",
+      "tris": 56
+    },
+    {
+      "id": "cabin.scuff_plate_rh.screw.02",
+      "kind": "fastener",
+      "label": "Right sill plate screw 2",
+      "parent": "cabin.scuff_plate_rh",
+      "group": "cabin.scuff_plate_rh.screw",
+      "seq": 2,
+      "mesh": "cabin_screw_0.15x0.5_chrome",
+      "tris": 56
+    },
+    {
+      "id": "cabin.scuff_plate_rh.screw.03",
+      "kind": "fastener",
+      "label": "Right sill plate screw 3",
+      "parent": "cabin.scuff_plate_rh",
+      "group": "cabin.scuff_plate_rh.screw",
+      "seq": 3,
+      "mesh": "cabin_screw_0.15x0.5_chrome",
+      "tris": 56
+    },
+    {
+      "id": "cabin.scuff_plate_rh.screw.04",
+      "kind": "fastener",
+      "label": "Right sill plate screw 4",
+      "parent": "cabin.scuff_plate_rh",
+      "group": "cabin.scuff_plate_rh.screw",
+      "seq": 4,
+      "mesh": "cabin_screw_0.15x0.5_chrome",
+      "tris": 56
+    },
+    {
+      "id": "cabin.seat_lh",
+      "kind": "assembly",
+      "label": "Left front seat",
+      "parent": "cabin"
+    },
+    {
+      "id": "cabin.seat_lh.back",
+      "kind": "part",
+      "label": "High back",
+      "parent": "cabin.seat_lh",
+      "mesh": "cabin_seat_lh_back",
+      "tris": 2948
+    },
+    {
+      "id": "cabin.seat_lh.back_panel",
+      "kind": "part",
+      "label": "Seat back shell",
+      "parent": "cabin.seat_lh",
+      "mesh": "cabin_seat_lh_back_panel",
+      "tris": 568
+    },
+    {
+      "id": "cabin.seat_lh.back_panel.clip.01",
+      "kind": "fastener",
+      "label": "Left seat back shell clip 1",
+      "parent": "cabin.seat_lh.back_panel",
+      "group": "cabin.seat_lh.back_panel.clip",
+      "seq": 1,
+      "mesh": "cabin_clip_zinc_plated",
+      "tris": 62
+    },
+    {
+      "id": "cabin.seat_lh.back_panel.clip.02",
+      "kind": "fastener",
+      "label": "Left seat back shell clip 2",
+      "parent": "cabin.seat_lh.back_panel",
+      "group": "cabin.seat_lh.back_panel.clip",
+      "seq": 2,
+      "mesh": "cabin_clip_zinc_plated",
+      "tris": 62
+    },
+    {
+      "id": "cabin.seat_lh.back_panel.clip.03",
+      "kind": "fastener",
+      "label": "Left seat back shell clip 3",
+      "parent": "cabin.seat_lh.back_panel",
+      "group": "cabin.seat_lh.back_panel.clip",
+      "seq": 3,
+      "mesh": "cabin_clip_zinc_plated",
+      "tris": 62
+    },
+    {
+      "id": "cabin.seat_lh.back_panel.clip.04",
+      "kind": "fastener",
+      "label": "Left seat back shell clip 4",
+      "parent": "cabin.seat_lh.back_panel",
+      "group": "cabin.seat_lh.back_panel.clip",
+      "seq": 4,
+      "mesh": "cabin_clip_zinc_plated",
+      "tris": 62
+    },
+    {
+      "id": "cabin.seat_lh.back_panel.clip.05",
+      "kind": "fastener",
+      "label": "Left seat back shell clip 5",
+      "parent": "cabin.seat_lh.back_panel",
+      "group": "cabin.seat_lh.back_panel.clip",
+      "seq": 5,
+      "mesh": "cabin_clip_zinc_plated",
+      "tris": 62
+    },
+    {
+      "id": "cabin.seat_lh.back_panel.clip.06",
+      "kind": "fastener",
+      "label": "Left seat back shell clip 6",
+      "parent": "cabin.seat_lh.back_panel",
+      "group": "cabin.seat_lh.back_panel.clip",
+      "seq": 6,
+      "mesh": "cabin_clip_zinc_plated",
+      "tris": 62
+    },
+    {
+      "id": "cabin.seat_lh.cushion",
+      "kind": "part",
+      "label": "Seat cushion",
+      "parent": "cabin.seat_lh",
+      "mesh": "cabin_seat_lh_cushion",
+      "tris": 2208
+    },
+    {
+      "id": "cabin.seat_lh.floor_plugs",
+      "kind": "part",
+      "label": "Floor pan plugs over the seat nuts",
+      "parent": "cabin.seat_lh",
+      "mesh": "cabin_seat_lh_floor_plugs",
+      "tris": 632
+    },
+    {
+      "id": "cabin.seat_lh.hinge_cover",
+      "kind": "part",
+      "label": "Seat hinge covers",
+      "parent": "cabin.seat_lh",
+      "mesh": "cabin_seat_lh_hinge_cover",
+      "tris": 664
+    },
+    {
+      "id": "cabin.seat_lh.hinge_cover.screw.01",
+      "kind": "fastener",
+      "label": "Left seat hinge cover screw 1",
+      "parent": "cabin.seat_lh.hinge_cover",
+      "group": "cabin.seat_lh.hinge_cover.screw",
+      "seq": 1,
+      "mesh": "cabin_screw_0.15x0.5_chrome",
+      "tris": 56
+    },
+    {
+      "id": "cabin.seat_lh.hinge_cover.screw.02",
+      "kind": "fastener",
+      "label": "Left seat hinge cover screw 2",
+      "parent": "cabin.seat_lh.hinge_cover",
+      "group": "cabin.seat_lh.hinge_cover.screw",
+      "seq": 2,
+      "mesh": "cabin_screw_0.15x0.5_chrome",
+      "tris": 56
+    },
+    {
+      "id": "cabin.seat_lh.hinge_cover.screw.03",
+      "kind": "fastener",
+      "label": "Left seat hinge cover screw 3",
+      "parent": "cabin.seat_lh.hinge_cover",
+      "group": "cabin.seat_lh.hinge_cover.screw",
+      "seq": 3,
+      "mesh": "cabin_screw_0.15x0.5_chrome",
+      "tris": 56
+    },
+    {
+      "id": "cabin.seat_lh.hinge_cover.screw.04",
+      "kind": "fastener",
+      "label": "Left seat hinge cover screw 4",
+      "parent": "cabin.seat_lh.hinge_cover",
+      "group": "cabin.seat_lh.hinge_cover.screw",
+      "seq": 4,
+      "mesh": "cabin_screw_0.15x0.5_chrome",
+      "tris": 56
+    },
+    {
+      "id": "cabin.seat_lh.hinge_cover.screw.05",
+      "kind": "fastener",
+      "label": "Left seat hinge cover screw 5",
+      "parent": "cabin.seat_lh.hinge_cover",
+      "group": "cabin.seat_lh.hinge_cover.screw",
+      "seq": 5,
+      "mesh": "cabin_screw_0.15x0.5_chrome",
+      "tris": 56
+    },
+    {
+      "id": "cabin.seat_lh.hinge_cover.screw.06",
+      "kind": "fastener",
+      "label": "Left seat hinge cover screw 6",
+      "parent": "cabin.seat_lh.hinge_cover",
+      "group": "cabin.seat_lh.hinge_cover.screw",
+      "seq": 6,
+      "mesh": "cabin_screw_0.15x0.5_chrome",
+      "tris": 56
+    },
+    {
+      "id": "cabin.seat_lh.hinge_cover.screw.07",
+      "kind": "fastener",
+      "label": "Left seat hinge cover screw 7",
+      "parent": "cabin.seat_lh.hinge_cover",
+      "group": "cabin.seat_lh.hinge_cover.screw",
+      "seq": 7,
+      "mesh": "cabin_screw_0.15x0.5_chrome",
+      "tris": 56
+    },
+    {
+      "id": "cabin.seat_lh.nut.01",
+      "kind": "fastener",
+      "label": "Left front seat nut 1",
+      "parent": "cabin.seat_lh",
+      "group": "cabin.seat_lh.nut",
+      "seq": 1,
+      "mesh": "cabin_hex_0.5625x0_zinc_plated",
+      "tris": 88
+    },
+    {
+      "id": "cabin.seat_lh.nut.02",
+      "kind": "fastener",
+      "label": "Left front seat nut 2",
+      "parent": "cabin.seat_lh",
+      "group": "cabin.seat_lh.nut",
+      "seq": 2,
+      "mesh": "cabin_hex_0.5625x0_zinc_plated",
+      "tris": 88
+    },
+    {
+      "id": "cabin.seat_lh.nut.03",
+      "kind": "fastener",
+      "label": "Left front seat nut 3",
+      "parent": "cabin.seat_lh",
+      "group": "cabin.seat_lh.nut",
+      "seq": 3,
+      "mesh": "cabin_hex_0.5625x0_zinc_plated",
+      "tris": 88
+    },
+    {
+      "id": "cabin.seat_lh.nut.04",
+      "kind": "fastener",
+      "label": "Left front seat nut 4",
+      "parent": "cabin.seat_lh",
+      "group": "cabin.seat_lh.nut",
+      "seq": 4,
+      "mesh": "cabin_hex_0.5625x0_zinc_plated",
+      "tris": 88
+    },
+    {
+      "id": "cabin.seat_lh.release",
+      "kind": "part",
+      "label": "Seat back release",
+      "parent": "cabin.seat_lh",
+      "mesh": "cabin_seat_lh_release",
+      "tris": 312
+    },
+    {
+      "id": "cabin.seat_lh.stop",
+      "kind": "part",
+      "label": "Seat back stops",
+      "parent": "cabin.seat_lh",
+      "mesh": "cabin_seat_lh_stop",
+      "tris": 136
+    },
+    {
+      "id": "cabin.seat_lh.stop.screw.01",
+      "kind": "fastener",
+      "label": "Left seat back stop screw 1",
+      "parent": "cabin.seat_lh.stop",
+      "group": "cabin.seat_lh.stop.screw",
+      "seq": 1,
+      "mesh": "cabin_screw_0.18x0.5_zinc_plated",
+      "tris": 56
+    },
+    {
+      "id": "cabin.seat_lh.stop.screw.02",
+      "kind": "fastener",
+      "label": "Left seat back stop screw 2",
+      "parent": "cabin.seat_lh.stop",
+      "group": "cabin.seat_lh.stop.screw",
+      "seq": 2,
+      "mesh": "cabin_screw_0.18x0.5_zinc_plated",
+      "tris": 56
+    },
+    {
+      "id": "cabin.seat_lh.stop.screw.03",
+      "kind": "fastener",
+      "label": "Left seat back stop screw 3",
+      "parent": "cabin.seat_lh.stop",
+      "group": "cabin.seat_lh.stop.screw",
+      "seq": 3,
+      "mesh": "cabin_screw_0.18x0.5_zinc_plated",
+      "tris": 56
+    },
+    {
+      "id": "cabin.seat_lh.stop.screw.04",
+      "kind": "fastener",
+      "label": "Left seat back stop screw 4",
+      "parent": "cabin.seat_lh.stop",
+      "group": "cabin.seat_lh.stop.screw",
+      "seq": 4,
+      "mesh": "cabin_screw_0.18x0.5_zinc_plated",
+      "tris": 56
+    },
+    {
+      "id": "cabin.seat_lh.tracks",
+      "kind": "part",
+      "label": "Seat tracks and slide lever",
+      "parent": "cabin.seat_lh",
+      "mesh": "cabin_seat_lh_tracks",
+      "tris": 448
+    },
+    {
+      "id": "cabin.seat_lh.tracks.screw.01",
+      "kind": "fastener",
+      "label": "Left seat track to seat screw 1",
+      "parent": "cabin.seat_lh.tracks",
+      "group": "cabin.seat_lh.tracks.screw",
+      "seq": 1,
+      "mesh": "cabin_hex_0.5x0.6_zinc_plated.001",
+      "tris": 116
+    },
+    {
+      "id": "cabin.seat_lh.tracks.screw.02",
+      "kind": "fastener",
+      "label": "Left seat track to seat screw 2",
+      "parent": "cabin.seat_lh.tracks",
+      "group": "cabin.seat_lh.tracks.screw",
+      "seq": 2,
+      "mesh": "cabin_hex_0.5x0.6_zinc_plated.001",
+      "tris": 116
+    },
+    {
+      "id": "cabin.seat_lh.tracks.screw.03",
+      "kind": "fastener",
+      "label": "Left seat track to seat screw 3",
+      "parent": "cabin.seat_lh.tracks",
+      "group": "cabin.seat_lh.tracks.screw",
+      "seq": 3,
+      "mesh": "cabin_hex_0.5x0.6_zinc_plated.001",
+      "tris": 116
+    },
+    {
+      "id": "cabin.seat_lh.tracks.screw.04",
+      "kind": "fastener",
+      "label": "Left seat track to seat screw 4",
+      "parent": "cabin.seat_lh.tracks",
+      "group": "cabin.seat_lh.tracks.screw",
+      "seq": 4,
+      "mesh": "cabin_hex_0.5x0.6_zinc_plated.001",
+      "tris": 116
+    },
+    {
+      "id": "cabin.seat_rh",
+      "kind": "assembly",
+      "label": "Right front seat",
+      "parent": "cabin"
+    },
+    {
+      "id": "cabin.seat_rh.back",
+      "kind": "part",
+      "label": "High back",
+      "parent": "cabin.seat_rh",
+      "mesh": "cabin_seat_rh_back",
+      "tris": 2948
+    },
+    {
+      "id": "cabin.seat_rh.back_panel",
+      "kind": "part",
+      "label": "Seat back shell",
+      "parent": "cabin.seat_rh",
+      "mesh": "cabin_seat_rh_back_panel",
+      "tris": 568
+    },
+    {
+      "id": "cabin.seat_rh.back_panel.clip.01",
+      "kind": "fastener",
+      "label": "Right seat back shell clip 1",
+      "parent": "cabin.seat_rh.back_panel",
+      "group": "cabin.seat_rh.back_panel.clip",
+      "seq": 1,
+      "mesh": "cabin_clip_zinc_plated",
+      "tris": 62
+    },
+    {
+      "id": "cabin.seat_rh.back_panel.clip.02",
+      "kind": "fastener",
+      "label": "Right seat back shell clip 2",
+      "parent": "cabin.seat_rh.back_panel",
+      "group": "cabin.seat_rh.back_panel.clip",
+      "seq": 2,
+      "mesh": "cabin_clip_zinc_plated",
+      "tris": 62
+    },
+    {
+      "id": "cabin.seat_rh.back_panel.clip.03",
+      "kind": "fastener",
+      "label": "Right seat back shell clip 3",
+      "parent": "cabin.seat_rh.back_panel",
+      "group": "cabin.seat_rh.back_panel.clip",
+      "seq": 3,
+      "mesh": "cabin_clip_zinc_plated",
+      "tris": 62
+    },
+    {
+      "id": "cabin.seat_rh.back_panel.clip.04",
+      "kind": "fastener",
+      "label": "Right seat back shell clip 4",
+      "parent": "cabin.seat_rh.back_panel",
+      "group": "cabin.seat_rh.back_panel.clip",
+      "seq": 4,
+      "mesh": "cabin_clip_zinc_plated",
+      "tris": 62
+    },
+    {
+      "id": "cabin.seat_rh.back_panel.clip.05",
+      "kind": "fastener",
+      "label": "Right seat back shell clip 5",
+      "parent": "cabin.seat_rh.back_panel",
+      "group": "cabin.seat_rh.back_panel.clip",
+      "seq": 5,
+      "mesh": "cabin_clip_zinc_plated",
+      "tris": 62
+    },
+    {
+      "id": "cabin.seat_rh.back_panel.clip.06",
+      "kind": "fastener",
+      "label": "Right seat back shell clip 6",
+      "parent": "cabin.seat_rh.back_panel",
+      "group": "cabin.seat_rh.back_panel.clip",
+      "seq": 6,
+      "mesh": "cabin_clip_zinc_plated",
+      "tris": 62
+    },
+    {
+      "id": "cabin.seat_rh.cushion",
+      "kind": "part",
+      "label": "Seat cushion",
+      "parent": "cabin.seat_rh",
+      "mesh": "cabin_seat_rh_cushion",
+      "tris": 2208
+    },
+    {
+      "id": "cabin.seat_rh.floor_plugs",
+      "kind": "part",
+      "label": "Floor pan plugs over the seat nuts",
+      "parent": "cabin.seat_rh",
+      "mesh": "cabin_seat_rh_floor_plugs",
+      "tris": 632
+    },
+    {
+      "id": "cabin.seat_rh.hinge_cover",
+      "kind": "part",
+      "label": "Seat hinge covers",
+      "parent": "cabin.seat_rh",
+      "mesh": "cabin_seat_rh_hinge_cover",
+      "tris": 664
+    },
+    {
+      "id": "cabin.seat_rh.hinge_cover.screw.01",
+      "kind": "fastener",
+      "label": "Right seat hinge cover screw 1",
+      "parent": "cabin.seat_rh.hinge_cover",
+      "group": "cabin.seat_rh.hinge_cover.screw",
+      "seq": 1,
+      "mesh": "cabin_screw_0.15x0.5_chrome",
+      "tris": 56
+    },
+    {
+      "id": "cabin.seat_rh.hinge_cover.screw.02",
+      "kind": "fastener",
+      "label": "Right seat hinge cover screw 2",
+      "parent": "cabin.seat_rh.hinge_cover",
+      "group": "cabin.seat_rh.hinge_cover.screw",
+      "seq": 2,
+      "mesh": "cabin_screw_0.15x0.5_chrome",
+      "tris": 56
+    },
+    {
+      "id": "cabin.seat_rh.hinge_cover.screw.03",
+      "kind": "fastener",
+      "label": "Right seat hinge cover screw 3",
+      "parent": "cabin.seat_rh.hinge_cover",
+      "group": "cabin.seat_rh.hinge_cover.screw",
+      "seq": 3,
+      "mesh": "cabin_screw_0.15x0.5_chrome",
+      "tris": 56
+    },
+    {
+      "id": "cabin.seat_rh.hinge_cover.screw.04",
+      "kind": "fastener",
+      "label": "Right seat hinge cover screw 4",
+      "parent": "cabin.seat_rh.hinge_cover",
+      "group": "cabin.seat_rh.hinge_cover.screw",
+      "seq": 4,
+      "mesh": "cabin_screw_0.15x0.5_chrome",
+      "tris": 56
+    },
+    {
+      "id": "cabin.seat_rh.hinge_cover.screw.05",
+      "kind": "fastener",
+      "label": "Right seat hinge cover screw 5",
+      "parent": "cabin.seat_rh.hinge_cover",
+      "group": "cabin.seat_rh.hinge_cover.screw",
+      "seq": 5,
+      "mesh": "cabin_screw_0.15x0.5_chrome",
+      "tris": 56
+    },
+    {
+      "id": "cabin.seat_rh.hinge_cover.screw.06",
+      "kind": "fastener",
+      "label": "Right seat hinge cover screw 6",
+      "parent": "cabin.seat_rh.hinge_cover",
+      "group": "cabin.seat_rh.hinge_cover.screw",
+      "seq": 6,
+      "mesh": "cabin_screw_0.15x0.5_chrome",
+      "tris": 56
+    },
+    {
+      "id": "cabin.seat_rh.hinge_cover.screw.07",
+      "kind": "fastener",
+      "label": "Right seat hinge cover screw 7",
+      "parent": "cabin.seat_rh.hinge_cover",
+      "group": "cabin.seat_rh.hinge_cover.screw",
+      "seq": 7,
+      "mesh": "cabin_screw_0.15x0.5_chrome",
+      "tris": 56
+    },
+    {
+      "id": "cabin.seat_rh.nut.01",
+      "kind": "fastener",
+      "label": "Right front seat nut 1",
+      "parent": "cabin.seat_rh",
+      "group": "cabin.seat_rh.nut",
+      "seq": 1,
+      "mesh": "cabin_hex_0.5625x0_zinc_plated",
+      "tris": 88
+    },
+    {
+      "id": "cabin.seat_rh.nut.02",
+      "kind": "fastener",
+      "label": "Right front seat nut 2",
+      "parent": "cabin.seat_rh",
+      "group": "cabin.seat_rh.nut",
+      "seq": 2,
+      "mesh": "cabin_hex_0.5625x0_zinc_plated",
+      "tris": 88
+    },
+    {
+      "id": "cabin.seat_rh.nut.03",
+      "kind": "fastener",
+      "label": "Right front seat nut 3",
+      "parent": "cabin.seat_rh",
+      "group": "cabin.seat_rh.nut",
+      "seq": 3,
+      "mesh": "cabin_hex_0.5625x0_zinc_plated",
+      "tris": 88
+    },
+    {
+      "id": "cabin.seat_rh.nut.04",
+      "kind": "fastener",
+      "label": "Right front seat nut 4",
+      "parent": "cabin.seat_rh",
+      "group": "cabin.seat_rh.nut",
+      "seq": 4,
+      "mesh": "cabin_hex_0.5625x0_zinc_plated",
+      "tris": 88
+    },
+    {
+      "id": "cabin.seat_rh.release",
+      "kind": "part",
+      "label": "Seat back release",
+      "parent": "cabin.seat_rh",
+      "mesh": "cabin_seat_rh_release",
+      "tris": 312
+    },
+    {
+      "id": "cabin.seat_rh.stop",
+      "kind": "part",
+      "label": "Seat back stops",
+      "parent": "cabin.seat_rh",
+      "mesh": "cabin_seat_rh_stop",
+      "tris": 136
+    },
+    {
+      "id": "cabin.seat_rh.stop.screw.01",
+      "kind": "fastener",
+      "label": "Right seat back stop screw 1",
+      "parent": "cabin.seat_rh.stop",
+      "group": "cabin.seat_rh.stop.screw",
+      "seq": 1,
+      "mesh": "cabin_screw_0.18x0.5_zinc_plated",
+      "tris": 56
+    },
+    {
+      "id": "cabin.seat_rh.stop.screw.02",
+      "kind": "fastener",
+      "label": "Right seat back stop screw 2",
+      "parent": "cabin.seat_rh.stop",
+      "group": "cabin.seat_rh.stop.screw",
+      "seq": 2,
+      "mesh": "cabin_screw_0.18x0.5_zinc_plated",
+      "tris": 56
+    },
+    {
+      "id": "cabin.seat_rh.stop.screw.03",
+      "kind": "fastener",
+      "label": "Right seat back stop screw 3",
+      "parent": "cabin.seat_rh.stop",
+      "group": "cabin.seat_rh.stop.screw",
+      "seq": 3,
+      "mesh": "cabin_screw_0.18x0.5_zinc_plated",
+      "tris": 56
+    },
+    {
+      "id": "cabin.seat_rh.stop.screw.04",
+      "kind": "fastener",
+      "label": "Right seat back stop screw 4",
+      "parent": "cabin.seat_rh.stop",
+      "group": "cabin.seat_rh.stop.screw",
+      "seq": 4,
+      "mesh": "cabin_screw_0.18x0.5_zinc_plated",
+      "tris": 56
+    },
+    {
+      "id": "cabin.seat_rh.tracks",
+      "kind": "part",
+      "label": "Seat tracks and slide lever",
+      "parent": "cabin.seat_rh",
+      "mesh": "cabin_seat_rh_tracks",
+      "tris": 448
+    },
+    {
+      "id": "cabin.seat_rh.tracks.screw.01",
+      "kind": "fastener",
+      "label": "Right seat track to seat screw 1",
+      "parent": "cabin.seat_rh.tracks",
+      "group": "cabin.seat_rh.tracks.screw",
+      "seq": 1,
+      "mesh": "cabin_hex_0.5x0.6_zinc_plated.001",
+      "tris": 116
+    },
+    {
+      "id": "cabin.seat_rh.tracks.screw.02",
+      "kind": "fastener",
+      "label": "Right seat track to seat screw 2",
+      "parent": "cabin.seat_rh.tracks",
+      "group": "cabin.seat_rh.tracks.screw",
+      "seq": 2,
+      "mesh": "cabin_hex_0.5x0.6_zinc_plated.001",
+      "tris": 116
+    },
+    {
+      "id": "cabin.seat_rh.tracks.screw.03",
+      "kind": "fastener",
+      "label": "Right seat track to seat screw 3",
+      "parent": "cabin.seat_rh.tracks",
+      "group": "cabin.seat_rh.tracks.screw",
+      "seq": 3,
+      "mesh": "cabin_hex_0.5x0.6_zinc_plated.001",
+      "tris": 116
+    },
+    {
+      "id": "cabin.seat_rh.tracks.screw.04",
+      "kind": "fastener",
+      "label": "Right seat track to seat screw 4",
+      "parent": "cabin.seat_rh.tracks",
+      "group": "cabin.seat_rh.tracks.screw",
+      "seq": 4,
+      "mesh": "cabin_hex_0.5x0.6_zinc_plated.001",
+      "tris": 116
+    },
+    {
+      "id": "cabin.shift_boot",
+      "kind": "part",
+      "label": "Shift boot, upper and lower",
+      "parent": "cabin",
+      "mesh": "cabin_shift_boot",
+      "tris": 1288
+    },
+    {
+      "id": "cabin.shift_boot.screw.01",
+      "kind": "fastener",
+      "label": "Shift boot to floor screw 1",
+      "parent": "cabin.shift_boot",
+      "group": "cabin.shift_boot.screw",
+      "seq": 1,
+      "mesh": "cabin_screw_0.16x0.5_zinc_plated",
+      "tris": 56
+    },
+    {
+      "id": "cabin.shift_boot.screw.02",
+      "kind": "fastener",
+      "label": "Shift boot to floor screw 2",
+      "parent": "cabin.shift_boot",
+      "group": "cabin.shift_boot.screw",
+      "seq": 2,
+      "mesh": "cabin_screw_0.16x0.5_zinc_plated",
+      "tris": 56
+    },
+    {
+      "id": "cabin.shift_boot.screw.03",
+      "kind": "fastener",
+      "label": "Shift boot to floor screw 3",
+      "parent": "cabin.shift_boot",
+      "group": "cabin.shift_boot.screw",
+      "seq": 3,
+      "mesh": "cabin_screw_0.16x0.5_zinc_plated",
+      "tris": 56
+    },
+    {
+      "id": "cabin.shift_boot.screw.04",
+      "kind": "fastener",
+      "label": "Shift boot to floor screw 4",
+      "parent": "cabin.shift_boot",
+      "group": "cabin.shift_boot.screw",
+      "seq": 4,
+      "mesh": "cabin_screw_0.16x0.5_zinc_plated",
+      "tris": 56
+    },
+    {
+      "id": "cabin.visors",
+      "kind": "part",
+      "label": "Sun visors",
+      "parent": "cabin",
+      "mesh": "cabin_visors",
+      "tris": 1228
+    },
+    {
+      "id": "cabin.visors.screw.01",
+      "kind": "fastener",
+      "label": "Sun visor bracket screw 1",
+      "parent": "cabin.visors",
+      "group": "cabin.visors.screw",
+      "seq": 1,
+      "mesh": "cabin_screw_0.12x0.5_chrome",
+      "tris": 56
+    },
+    {
+      "id": "cabin.visors.screw.02",
+      "kind": "fastener",
+      "label": "Sun visor bracket screw 2",
+      "parent": "cabin.visors",
+      "group": "cabin.visors.screw",
+      "seq": 2,
+      "mesh": "cabin_screw_0.12x0.5_chrome",
+      "tris": 56
+    },
+    {
+      "id": "cabin.visors.screw.03",
+      "kind": "fastener",
+      "label": "Sun visor bracket screw 3",
+      "parent": "cabin.visors",
+      "group": "cabin.visors.screw",
+      "seq": 3,
+      "mesh": "cabin_screw_0.12x0.5_chrome",
+      "tris": 56
+    },
+    {
+      "id": "cabin.visors.screw.04",
+      "kind": "fastener",
+      "label": "Sun visor bracket screw 4",
+      "parent": "cabin.visors",
+      "group": "cabin.visors.screw",
+      "seq": 4,
+      "mesh": "cabin_screw_0.12x0.5_chrome",
+      "tris": 56
+    },
+    {
+      "id": "cabin.visors.screw.05",
+      "kind": "fastener",
+      "label": "Sun visor bracket screw 5",
+      "parent": "cabin.visors",
+      "group": "cabin.visors.screw",
+      "seq": 5,
+      "mesh": "cabin_screw_0.12x0.5_chrome",
+      "tris": 56
+    },
+    {
+      "id": "cabin.visors.screw.06",
+      "kind": "fastener",
+      "label": "Sun visor bracket screw 6",
+      "parent": "cabin.visors",
+      "group": "cabin.visors.screw",
+      "seq": 6,
+      "mesh": "cabin_screw_0.12x0.5_chrome",
+      "tris": 56
+    },
+    {
+      "id": "cabin.visors.screw.07",
+      "kind": "fastener",
+      "label": "Sun visor bracket screw 7",
+      "parent": "cabin.visors",
+      "group": "cabin.visors.screw",
+      "seq": 7,
+      "mesh": "cabin_screw_0.12x0.5_chrome",
+      "tris": 56
+    },
+    {
+      "id": "cabin.wheel",
+      "kind": "assembly",
+      "label": "Steering wheel",
+      "parent": "cabin"
+    },
+    {
+      "id": "cabin.wheel.cancel_cam",
+      "kind": "part",
+      "label": "Turn signal canceling cam",
+      "parent": "cabin.wheel",
+      "mesh": "cabin_wheel_cancel_cam",
+      "tris": 312
+    },
+    {
+      "id": "cabin.wheel.emblem",
+      "kind": "part",
+      "label": "Steering wheel emblem",
+      "parent": "cabin.wheel",
+      "mesh": "cabin_wheel_emblem",
+      "tris": 468
+    },
+    {
+      "id": "cabin.wheel.nut.01",
+      "kind": "fastener",
+      "label": "Steering wheel nut 1",
+      "parent": "cabin.wheel",
+      "group": "cabin.wheel.nut",
+      "seq": 1,
+      "mesh": "cabin_hex_0.9375x0_steel_black_oxide",
+      "tris": 88
+    },
+    {
+      "id": "cabin.wheel.pad",
+      "kind": "part",
+      "label": "Steering wheel pad",
+      "parent": "cabin.wheel",
+      "mesh": "cabin_wheel_pad",
+      "tris": 752
+    },
+    {
+      "id": "cabin.wheel.pad.screw.01",
+      "kind": "fastener",
+      "label": "Steering wheel pad screw 1",
+      "parent": "cabin.wheel.pad",
+      "group": "cabin.wheel.pad.screw",
+      "seq": 1,
+      "mesh": "cabin_screw_0.14x0.5_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.wheel.pad.screw.02",
+      "kind": "fastener",
+      "label": "Steering wheel pad screw 2",
+      "parent": "cabin.wheel.pad",
+      "group": "cabin.wheel.pad.screw",
+      "seq": 2,
+      "mesh": "cabin_screw_0.14x0.5_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.wheel.pad.screw.03",
+      "kind": "fastener",
+      "label": "Steering wheel pad screw 3",
+      "parent": "cabin.wheel.pad",
+      "group": "cabin.wheel.pad.screw",
+      "seq": 3,
+      "mesh": "cabin_screw_0.14x0.5_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.wheel.pad.screw.04",
+      "kind": "fastener",
+      "label": "Steering wheel pad screw 4",
+      "parent": "cabin.wheel.pad",
+      "group": "cabin.wheel.pad.screw",
+      "seq": 4,
+      "mesh": "cabin_screw_0.14x0.5_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.wheel.pad.screw.05",
+      "kind": "fastener",
+      "label": "Steering wheel pad screw 5",
+      "parent": "cabin.wheel.pad",
+      "group": "cabin.wheel.pad.screw",
+      "seq": 5,
+      "mesh": "cabin_screw_0.14x0.5_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.wheel.pad.screw.06",
+      "kind": "fastener",
+      "label": "Steering wheel pad screw 6",
+      "parent": "cabin.wheel.pad",
+      "group": "cabin.wheel.pad.screw",
+      "seq": 6,
+      "mesh": "cabin_screw_0.14x0.5_steel_black_oxide",
+      "tris": 56
+    },
+    {
+      "id": "cabin.wheel.rim",
+      "kind": "part",
+      "label": "Rim and hub",
+      "parent": "cabin.wheel",
+      "mesh": "cabin_wheel_rim",
+      "tris": 2048
+    },
+    {
+      "id": "cabin.wheel.rim_blow",
+      "kind": "part",
+      "label": "Rim-blow horn switch, in the rim",
+      "parent": "cabin.wheel",
+      "mesh": "cabin_wheel_rim_blow",
+      "tris": 1152
+    },
+    {
+      "id": "cabin.wheel.speed_switch_lh",
+      "kind": "part",
+      "label": "Speed control switch, on and off",
+      "parent": "cabin.wheel",
+      "mesh": "cabin_wheel_speed_switch_lh",
+      "tris": 492
+    },
+    {
+      "id": "cabin.wheel.speed_switch_rh",
+      "kind": "part",
+      "label": "Speed control switch, set and coast",
+      "parent": "cabin.wheel",
+      "mesh": "cabin_wheel_speed_switch_rh",
+      "tris": 492
+    },
+    {
+      "id": "cabin.wheel.spokes",
+      "kind": "part",
+      "label": "Spokes",
+      "parent": "cabin.wheel",
+      "mesh": "cabin_wheel_spokes",
+      "tris": 1048
+    }
+  ]
+}

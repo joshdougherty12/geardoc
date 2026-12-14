@@ -1,0 +1,774 @@
+{
+  "asset": "np435_4spd",
+  "blender": "4.2.23 LTS",
+  "units": "metres",
+  "axes": "glTF: +Y up, +Z vehicle front, +X vehicle left (driver side)",
+  "totals": {
+    "nodes": 92,
+    "meshNodes": 86,
+    "uniqueMeshes": 71,
+    "trianglesDrawn": 71400,
+    "materials": 14
+  },
+  "nodes": [
+    {
+      "id": "trans",
+      "kind": "assembly",
+      "label": "Clutch and NP435 transmission",
+      "parent": null
+    },
+    {
+      "id": "trans.case",
+      "kind": "assembly",
+      "label": "Case and gear train",
+      "parent": "trans"
+    },
+    {
+      "id": "trans.case.adapter",
+      "kind": "part",
+      "label": "Transfer case adapter housing",
+      "parent": "trans.case",
+      "mesh": "trans_case_adapter",
+      "tris": 1980
+    },
+    {
+      "id": "trans.case.counter_cap",
+      "kind": "part",
+      "label": "Countershaft rear bearing cap",
+      "parent": "trans.case",
+      "mesh": "trans_case_counter_cap",
+      "tris": 704
+    },
+    {
+      "id": "trans.case.counter_cap.bolt.01",
+      "kind": "fastener",
+      "label": "Countershaft bearing cap bolt 1",
+      "parent": "trans.case.counter_cap",
+      "group": "trans.case.counter_cap.bolt",
+      "seq": 1,
+      "mesh": "bolt_lock_3-8x0.75_af0.562_steel_black_oxide",
+      "tris": 368
+    },
+    {
+      "id": "trans.case.counter_cap.bolt.02",
+      "kind": "fastener",
+      "label": "Countershaft bearing cap bolt 2",
+      "parent": "trans.case.counter_cap",
+      "group": "trans.case.counter_cap.bolt",
+      "seq": 2,
+      "mesh": "bolt_lock_3-8x0.75_af0.562_steel_black_oxide",
+      "tris": 368
+    },
+    {
+      "id": "trans.case.counter_cap.bolt.03",
+      "kind": "fastener",
+      "label": "Countershaft bearing cap bolt 3",
+      "parent": "trans.case.counter_cap",
+      "group": "trans.case.counter_cap.bolt",
+      "seq": 3,
+      "mesh": "bolt_lock_3-8x0.75_af0.562_steel_black_oxide",
+      "tris": 368
+    },
+    {
+      "id": "trans.case.counter_cap.bolt.04",
+      "kind": "fastener",
+      "label": "Countershaft bearing cap bolt 4",
+      "parent": "trans.case.counter_cap",
+      "group": "trans.case.counter_cap.bolt",
+      "seq": 4,
+      "mesh": "bolt_lock_3-8x0.75_af0.562_steel_black_oxide",
+      "tris": 368
+    },
+    {
+      "id": "trans.case.counter_cap_gasket",
+      "kind": "gasket",
+      "label": "Countershaft rear cap gasket",
+      "parent": "trans.case",
+      "mesh": "trans_case_counter_cap_gasket",
+      "tris": 400
+    },
+    {
+      "id": "trans.case.counter_thrust_bearing",
+      "kind": "part",
+      "label": "Countershaft rear thrust bearing",
+      "parent": "trans.case",
+      "mesh": "trans_case_counter_thrust_bearing",
+      "tris": 1016
+    },
+    {
+      "id": "trans.case.counter_thrust_washer_front",
+      "kind": "part",
+      "label": "Countershaft front thrust washer",
+      "parent": "trans.case",
+      "mesh": "trans_case_counter_thrust_washer_front",
+      "tris": 256
+    },
+    {
+      "id": "trans.case.counter_thrust_washer_rear",
+      "kind": "part",
+      "label": "Countershaft rear thrust washer",
+      "parent": "trans.case",
+      "mesh": "trans_case_counter_thrust_washer_rear",
+      "tris": 256
+    },
+    {
+      "id": "trans.case.countershaft",
+      "kind": "part",
+      "label": "Countershaft cluster gear and bearings",
+      "parent": "trans.case",
+      "mesh": "trans_case_countershaft",
+      "tris": 7512
+    },
+    {
+      "id": "trans.case.drain_plug",
+      "kind": "part",
+      "label": "Drain plug",
+      "parent": "trans.case",
+      "threaded": true,
+      "mesh": "trans_pipe_plug",
+      "tris": 236
+    },
+    {
+      "id": "trans.case.fill_plug",
+      "kind": "part",
+      "label": "Filler plug",
+      "parent": "trans.case",
+      "threaded": true,
+      "mesh": "trans_pipe_plug",
+      "tris": 236
+    },
+    {
+      "id": "trans.case.front_retainer",
+      "kind": "part",
+      "label": "Input bearing retainer",
+      "parent": "trans.case",
+      "mesh": "trans_case_front_retainer",
+      "tris": 1440
+    },
+    {
+      "id": "trans.case.front_retainer_gasket",
+      "kind": "gasket",
+      "label": "Input bearing retainer gaskets",
+      "parent": "trans.case",
+      "mesh": "trans_case_front_retainer_gasket",
+      "tris": 384
+    },
+    {
+      "id": "trans.case.gear_1st",
+      "kind": "part",
+      "label": "First and reverse sliding gear",
+      "parent": "trans.case",
+      "mesh": "trans_case_gear_1st",
+      "tris": 2796
+    },
+    {
+      "id": "trans.case.gear_2nd",
+      "kind": "part",
+      "label": "Second-speed gear",
+      "parent": "trans.case",
+      "mesh": "trans_case_gear_2nd",
+      "tris": 2438
+    },
+    {
+      "id": "trans.case.gear_3rd",
+      "kind": "part",
+      "label": "Third-speed gear",
+      "parent": "trans.case",
+      "mesh": "trans_case_gear_3rd",
+      "tris": 2028
+    },
+    {
+      "id": "trans.case.housing",
+      "kind": "part",
+      "label": "Transmission case",
+      "parent": "trans.case",
+      "mesh": "trans_case_housing",
+      "tris": 3466
+    },
+    {
+      "id": "trans.case.idler_gear",
+      "kind": "part",
+      "label": "Reverse idler gear",
+      "parent": "trans.case",
+      "mesh": "trans_case_idler_gear",
+      "tris": 1852
+    },
+    {
+      "id": "trans.case.idler_shaft",
+      "kind": "part",
+      "label": "Reverse idler shaft",
+      "parent": "trans.case",
+      "mesh": "trans_case_idler_shaft",
+      "tris": 182
+    },
+    {
+      "id": "trans.case.input_shaft",
+      "kind": "part",
+      "label": "Input shaft and bearing",
+      "parent": "trans.case",
+      "mesh": "trans_case_input_shaft",
+      "tris": 3904
+    },
+    {
+      "id": "trans.case.lock_plate",
+      "kind": "part",
+      "label": "Countershaft and idler shaft lock plate",
+      "parent": "trans.case",
+      "mesh": "trans_case_lock_plate",
+      "tris": 92
+    },
+    {
+      "id": "trans.case.lock_plate.bolt.01",
+      "kind": "fastener",
+      "label": "Idler shaft lock plate bolt 1",
+      "parent": "trans.case.lock_plate",
+      "group": "trans.case.lock_plate.bolt",
+      "seq": 1,
+      "mesh": "bolt_lock_3-8x0.75_af0.562_steel_black_oxide",
+      "tris": 368
+    },
+    {
+      "id": "trans.case.magnet",
+      "kind": "part",
+      "label": "Case chip magnet",
+      "parent": "trans.case",
+      "mesh": "trans_case_magnet",
+      "tris": 256
+    },
+    {
+      "id": "trans.case.output_shaft",
+      "kind": "part",
+      "label": "Output shaft",
+      "parent": "trans.case",
+      "mesh": "trans_case_output_shaft",
+      "tris": 2800
+    },
+    {
+      "id": "trans.case.output_spacer",
+      "kind": "part",
+      "label": "Output shaft spacer",
+      "parent": "trans.case",
+      "mesh": "trans_case_output_spacer",
+      "tris": 256
+    },
+    {
+      "id": "trans.case.output_thrust_bearing",
+      "kind": "part",
+      "label": "Output shaft front roller thrust bearing",
+      "parent": "trans.case",
+      "mesh": "trans_case_output_thrust_bearing",
+      "tris": 796
+    },
+    {
+      "id": "trans.case.pilot_rollers",
+      "kind": "part",
+      "label": "Input pilot rollers, set of 14",
+      "parent": "trans.case",
+      "mesh": "trans_case_pilot_rollers",
+      "tris": 392
+    },
+    {
+      "id": "trans.case.pto_cover",
+      "kind": "part",
+      "label": "Power take-off cover",
+      "parent": "trans.case",
+      "mesh": "trans_case_pto_cover",
+      "tris": 352
+    },
+    {
+      "id": "trans.case.pto_cover.screw.01",
+      "kind": "fastener",
+      "label": "Power take-off cover screw 1",
+      "parent": "trans.case.pto_cover",
+      "group": "trans.case.pto_cover.screw",
+      "seq": 1,
+      "mesh": "hex_bolt_3-8x0.625_af0.562_steel_black_oxide",
+      "tris": 216
+    },
+    {
+      "id": "trans.case.pto_cover.screw.02",
+      "kind": "fastener",
+      "label": "Power take-off cover screw 2",
+      "parent": "trans.case.pto_cover",
+      "group": "trans.case.pto_cover.screw",
+      "seq": 2,
+      "mesh": "hex_bolt_3-8x0.625_af0.562_steel_black_oxide",
+      "tris": 216
+    },
+    {
+      "id": "trans.case.pto_cover.screw.03",
+      "kind": "fastener",
+      "label": "Power take-off cover screw 3",
+      "parent": "trans.case.pto_cover",
+      "group": "trans.case.pto_cover.screw",
+      "seq": 3,
+      "mesh": "hex_bolt_3-8x0.625_af0.562_steel_black_oxide",
+      "tris": 216
+    },
+    {
+      "id": "trans.case.pto_cover.screw.04",
+      "kind": "fastener",
+      "label": "Power take-off cover screw 4",
+      "parent": "trans.case.pto_cover",
+      "group": "trans.case.pto_cover.screw",
+      "seq": 4,
+      "mesh": "hex_bolt_3-8x0.625_af0.562_steel_black_oxide",
+      "tris": 216
+    },
+    {
+      "id": "trans.case.pto_cover.screw.05",
+      "kind": "fastener",
+      "label": "Power take-off cover screw 5",
+      "parent": "trans.case.pto_cover",
+      "group": "trans.case.pto_cover.screw",
+      "seq": 5,
+      "mesh": "hex_bolt_3-8x0.625_af0.562_steel_black_oxide",
+      "tris": 216
+    },
+    {
+      "id": "trans.case.pto_cover.screw.06",
+      "kind": "fastener",
+      "label": "Power take-off cover screw 6",
+      "parent": "trans.case.pto_cover",
+      "group": "trans.case.pto_cover.screw",
+      "seq": 6,
+      "mesh": "hex_bolt_3-8x0.625_af0.562_steel_black_oxide",
+      "tris": 216
+    },
+    {
+      "id": "trans.case.pto_gasket",
+      "kind": "gasket",
+      "label": "Power take-off cover gasket",
+      "parent": "trans.case",
+      "mesh": "trans_case_pto_gasket",
+      "tris": 448
+    },
+    {
+      "id": "trans.case.rear_bearing",
+      "kind": "part",
+      "label": "Output shaft rear bearing and snap ring",
+      "parent": "trans.case",
+      "mesh": "trans_case_rear_bearing",
+      "tris": 2080
+    },
+    {
+      "id": "trans.case.sync_2nd",
+      "kind": "part",
+      "label": "Second-speed synchronizer",
+      "parent": "trans.case",
+      "mesh": "trans_case_sync_2nd",
+      "tris": 868
+    },
+    {
+      "id": "trans.case.sync_34",
+      "kind": "part",
+      "label": "Third and fourth synchronizer",
+      "parent": "trans.case",
+      "mesh": "trans_case_sync_34",
+      "tris": 4492
+    },
+    {
+      "id": "trans.clutch",
+      "kind": "assembly",
+      "label": "Clutch and hydraulic control",
+      "parent": "trans"
+    },
+    {
+      "id": "trans.clutch.disc",
+      "kind": "part",
+      "label": "Clutch disc",
+      "parent": "trans.clutch",
+      "mesh": "trans_clutch_disc",
+      "tris": 2104
+    },
+    {
+      "id": "trans.clutch.dust_shield",
+      "kind": "part",
+      "label": "Clutch housing dust shield (boot at the release lever window)",
+      "parent": "trans.clutch",
+      "mesh": "trans_clutch_dust_shield",
+      "tris": 160
+    },
+    {
+      "id": "trans.clutch.housing",
+      "kind": "part",
+      "label": "Clutch housing",
+      "parent": "trans.clutch",
+      "mesh": "trans_clutch_housing",
+      "tris": 2366
+    },
+    {
+      "id": "trans.clutch.master",
+      "kind": "unit",
+      "label": "Clutch master cylinder and reservoir",
+      "parent": "trans.clutch",
+      "mesh": "trans_clutch_master",
+      "tris": 800
+    },
+    {
+      "id": "trans.clutch.master.nut.01",
+      "kind": "fastener",
+      "label": "Master cylinder nut 1",
+      "parent": "trans.clutch.master",
+      "group": "trans.clutch.master.nut",
+      "seq": 1,
+      "mesh": "hex_nut_5-16_af0.500_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "trans.clutch.master.nut.02",
+      "kind": "fastener",
+      "label": "Master cylinder nut 2",
+      "parent": "trans.clutch.master",
+      "group": "trans.clutch.master.nut",
+      "seq": 2,
+      "mesh": "hex_nut_5-16_af0.500_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "trans.clutch.pivot_stud",
+      "kind": "part",
+      "label": "Release lever pivot stud",
+      "parent": "trans.clutch",
+      "mesh": "trans_clutch_pivot_stud",
+      "tris": 448
+    },
+    {
+      "id": "trans.clutch.pressure_plate",
+      "kind": "part",
+      "label": "Pressure plate and cover",
+      "parent": "trans.clutch",
+      "mesh": "trans_clutch_pressure_plate",
+      "tris": 2304
+    },
+    {
+      "id": "trans.clutch.release_bearing",
+      "kind": "part",
+      "label": "Release bearing and hub",
+      "parent": "trans.clutch",
+      "mesh": "trans_clutch_release_bearing",
+      "tris": 1008
+    },
+    {
+      "id": "trans.clutch.release_lever",
+      "kind": "part",
+      "label": "Release lever",
+      "parent": "trans.clutch",
+      "mesh": "trans_clutch_release_lever",
+      "tris": 120
+    },
+    {
+      "id": "trans.clutch.slave",
+      "kind": "unit",
+      "label": "Clutch slave cylinder",
+      "parent": "trans.clutch",
+      "mesh": "trans_clutch_slave",
+      "tris": 356
+    },
+    {
+      "id": "trans.clutch.tube",
+      "kind": "part",
+      "label": "Clutch hydraulic tube",
+      "parent": "trans.clutch",
+      "mesh": "trans_clutch_tube",
+      "tris": 476
+    },
+    {
+      "id": "trans.shifter",
+      "kind": "assembly",
+      "label": "Shift lever",
+      "parent": "trans"
+    },
+    {
+      "id": "trans.shifter.boot",
+      "kind": "part",
+      "label": "Shift lever boot",
+      "parent": "trans.shifter",
+      "mesh": "trans_shifter_boot",
+      "tris": 1792
+    },
+    {
+      "id": "trans.shifter.cap",
+      "kind": "part",
+      "label": "Lever retaining cap",
+      "parent": "trans.shifter",
+      "mesh": "trans_shifter_cap",
+      "tris": 576
+    },
+    {
+      "id": "trans.shifter.lever",
+      "kind": "part",
+      "label": "Shift lever",
+      "parent": "trans.shifter",
+      "mesh": "trans_shifter_lever",
+      "tris": 1632
+    },
+    {
+      "id": "trans.shifter.spring",
+      "kind": "part",
+      "label": "Lever spring and seat",
+      "parent": "trans.shifter",
+      "mesh": "trans_shifter_spring",
+      "tris": 632
+    },
+    {
+      "id": "trans.support",
+      "kind": "assembly",
+      "label": "Rear support",
+      "parent": "trans"
+    },
+    {
+      "id": "trans.support.bracket",
+      "kind": "part",
+      "label": "Rear mount bracket",
+      "parent": "trans.support",
+      "mesh": "trans_support_bracket",
+      "tris": 168
+    },
+    {
+      "id": "trans.support.bracket.bolt.01",
+      "kind": "fastener",
+      "label": "Rear mount bracket bolt 1",
+      "parent": "trans.support.bracket",
+      "group": "trans.support.bracket.bolt",
+      "seq": 1,
+      "mesh": "hex_bolt_7-16x1_af0.625_steel_black_oxide",
+      "tris": 216
+    },
+    {
+      "id": "trans.support.bracket.bolt.02",
+      "kind": "fastener",
+      "label": "Rear mount bracket bolt 2",
+      "parent": "trans.support.bracket",
+      "group": "trans.support.bracket.bolt",
+      "seq": 2,
+      "mesh": "hex_bolt_7-16x1_af0.625_steel_black_oxide",
+      "tris": 216
+    },
+    {
+      "id": "trans.support.bracket.bolt.03",
+      "kind": "fastener",
+      "label": "Rear mount bracket bolt 3",
+      "parent": "trans.support.bracket",
+      "group": "trans.support.bracket.bolt",
+      "seq": 3,
+      "mesh": "hex_bolt_7-16x1_af0.625_steel_black_oxide",
+      "tris": 216
+    },
+    {
+      "id": "trans.support.crossmember",
+      "kind": "part",
+      "label": "Rear support crossmember",
+      "parent": "trans.support",
+      "mesh": "trans_support_crossmember",
+      "tris": 92
+    },
+    {
+      "id": "trans.support.damper",
+      "kind": "part",
+      "label": "Rear mount damper",
+      "parent": "trans.support",
+      "mesh": "trans_support_damper",
+      "tris": 44
+    },
+    {
+      "id": "trans.support.gusset_lh",
+      "kind": "part",
+      "label": "Left crossmember gusset",
+      "parent": "trans.support",
+      "mesh": "trans_support_gusset_lh",
+      "tris": 28
+    },
+    {
+      "id": "trans.support.gusset_rh",
+      "kind": "part",
+      "label": "Right crossmember gusset",
+      "parent": "trans.support",
+      "mesh": "trans_support_gusset_rh",
+      "tris": 28
+    },
+    {
+      "id": "trans.support.insulator",
+      "kind": "part",
+      "label": "Rear mount insulator",
+      "parent": "trans.support",
+      "mesh": "trans_support_insulator",
+      "tris": 88
+    },
+    {
+      "id": "trans.top",
+      "kind": "assembly",
+      "label": "Gearshift housing (top cover)",
+      "parent": "trans"
+    },
+    {
+      "id": "trans.top.backup_switch",
+      "kind": "part",
+      "label": "Back-up lamp switch",
+      "parent": "trans.top",
+      "threaded": true,
+      "mesh": "trans_top_backup_switch",
+      "tris": 436
+    },
+    {
+      "id": "trans.top.detent.1",
+      "kind": "part",
+      "label": "Detent ball and spring 1",
+      "parent": "trans.top",
+      "mesh": "trans_detent",
+      "tris": 752
+    },
+    {
+      "id": "trans.top.detent.2",
+      "kind": "part",
+      "label": "Detent ball and spring 2",
+      "parent": "trans.top",
+      "mesh": "trans_detent",
+      "tris": 752
+    },
+    {
+      "id": "trans.top.detent.3",
+      "kind": "part",
+      "label": "Detent ball and spring 3",
+      "parent": "trans.top",
+      "mesh": "trans_detent",
+      "tris": 752
+    },
+    {
+      "id": "trans.top.fork_12",
+      "kind": "part",
+      "label": "First and second shift fork",
+      "parent": "trans.top",
+      "mesh": "trans_top_fork_12",
+      "tris": 444
+    },
+    {
+      "id": "trans.top.fork_34",
+      "kind": "part",
+      "label": "Third and fourth shift fork",
+      "parent": "trans.top",
+      "mesh": "trans_top_fork_34",
+      "tris": 528
+    },
+    {
+      "id": "trans.top.fork_insert_12.1",
+      "kind": "part",
+      "label": "First and second fork insert 1",
+      "parent": "trans.top",
+      "mesh": "trans_top_fork_insert_12_1",
+      "tris": 12
+    },
+    {
+      "id": "trans.top.fork_insert_12.2",
+      "kind": "part",
+      "label": "First and second fork insert 2",
+      "parent": "trans.top",
+      "mesh": "trans_top_fork_insert_12_2",
+      "tris": 12
+    },
+    {
+      "id": "trans.top.fork_insert_34.1",
+      "kind": "part",
+      "label": "Third and fourth fork insert 1",
+      "parent": "trans.top",
+      "mesh": "trans_top_fork_insert_34_1",
+      "tris": 12
+    },
+    {
+      "id": "trans.top.fork_insert_34.2",
+      "kind": "part",
+      "label": "Third and fourth fork insert 2",
+      "parent": "trans.top",
+      "mesh": "trans_top_fork_insert_34_2",
+      "tris": 12
+    },
+    {
+      "id": "trans.top.gasket",
+      "kind": "gasket",
+      "label": "Gearshift housing gasket",
+      "parent": "trans.top",
+      "mesh": "trans_top_gasket",
+      "tris": 160
+    },
+    {
+      "id": "trans.top.gate_12",
+      "kind": "part",
+      "label": "First and second gate",
+      "parent": "trans.top",
+      "mesh": "trans_top_gate_12",
+      "tris": 246
+    },
+    {
+      "id": "trans.top.gate_rev",
+      "kind": "part",
+      "label": "Reverse gate, plunger and spring",
+      "parent": "trans.top",
+      "mesh": "trans_top_gate_rev",
+      "tris": 1006
+    },
+    {
+      "id": "trans.top.housing",
+      "kind": "part",
+      "label": "Gearshift housing",
+      "parent": "trans.top",
+      "mesh": "trans_top_housing",
+      "tris": 2054
+    },
+    {
+      "id": "trans.top.interlock_pin",
+      "kind": "part",
+      "label": "Interlock pin",
+      "parent": "trans.top",
+      "mesh": "trans_top_interlock_pin",
+      "tris": 28
+    },
+    {
+      "id": "trans.top.interlock_plunger.1",
+      "kind": "part",
+      "label": "Interlock plunger 1",
+      "parent": "trans.top",
+      "mesh": "trans_top_interlock_plunger_1",
+      "tris": 92
+    },
+    {
+      "id": "trans.top.interlock_plunger.2",
+      "kind": "part",
+      "label": "Interlock plunger 2",
+      "parent": "trans.top",
+      "mesh": "trans_top_interlock_plunger_2",
+      "tris": 92
+    },
+    {
+      "id": "trans.top.rail_12",
+      "kind": "part",
+      "label": "First and second shift rail",
+      "parent": "trans.top",
+      "mesh": "trans_top_rail_12",
+      "tris": 156
+    },
+    {
+      "id": "trans.top.rail_34",
+      "kind": "part",
+      "label": "Third and fourth shift rail",
+      "parent": "trans.top",
+      "mesh": "trans_top_rail_34",
+      "tris": 208
+    },
+    {
+      "id": "trans.top.rail_rev",
+      "kind": "part",
+      "label": "Reverse shift rail",
+      "parent": "trans.top",
+      "mesh": "trans_top_rail_rev",
+      "tris": 156
+    },
+    {
+      "id": "trans.top.reverse_arm",
+      "kind": "part",
+      "label": "Reverse fork arm",
+      "parent": "trans.top",
+      "mesh": "trans_top_reverse_arm",
+      "tris": 430
+    }
+  ]
+}

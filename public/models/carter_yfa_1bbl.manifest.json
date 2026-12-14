@@ -1,0 +1,415 @@
+{
+  "asset": "carter_yfa_1bbl",
+  "blender": "4.2.23 LTS",
+  "units": "metres",
+  "axes": "glTF: +Y up, +Z vehicle front, +X vehicle left (driver side)",
+  "totals": {
+    "nodes": 47,
+    "meshNodes": 45,
+    "uniqueMeshes": 36,
+    "trianglesDrawn": 17726,
+    "materials": 10
+  },
+  "nodes": [
+    {
+      "id": "eng.carb",
+      "kind": "assembly",
+      "label": "Carter YFA carburetor, 1981 non-feedback",
+      "parent": null
+    },
+    {
+      "id": "eng.carb.air_cleaner_bracket",
+      "kind": "part",
+      "label": "Air cleaner stud bracket",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_air_cleaner_bracket",
+      "tris": 104
+    },
+    {
+      "id": "eng.carb.air_horn",
+      "kind": "part",
+      "label": "Air horn (bowl cover)",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_air_horn",
+      "tris": 1636
+    },
+    {
+      "id": "eng.carb.air_horn_gasket",
+      "kind": "gasket",
+      "label": "Air horn gasket",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_air_horn_gasket",
+      "tris": 264
+    },
+    {
+      "id": "eng.carb.choke_cap",
+      "kind": "part",
+      "label": "Choke cap with electric assist",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_choke_cap",
+      "tris": 384
+    },
+    {
+      "id": "eng.carb.choke_housing",
+      "kind": "part",
+      "label": "Choke thermostat housing",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_choke_housing",
+      "tris": 380
+    },
+    {
+      "id": "eng.carb.choke_plate",
+      "kind": "part",
+      "label": "Choke plate",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_choke_plate",
+      "tris": 108
+    },
+    {
+      "id": "eng.carb.choke_shaft",
+      "kind": "part",
+      "label": "Choke shaft and lever",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_choke_shaft",
+      "tris": 228
+    },
+    {
+      "id": "eng.carb.dashpot",
+      "kind": "unit",
+      "label": "Dashpot / throttle solenoid and bracket",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_dashpot",
+      "tris": 370
+    },
+    {
+      "id": "eng.carb.dashpot.nut.01",
+      "kind": "fastener",
+      "label": "Dashpot locknut 1",
+      "parent": "eng.carb.dashpot",
+      "group": "eng.carb.dashpot.nut",
+      "seq": 1,
+      "mesh": "nut_jam_3-8_af0.562_steel_black_oxide",
+      "tris": 172
+    },
+    {
+      "id": "eng.carb.discharge_tube",
+      "kind": "part",
+      "label": "Pump discharge tube, check ball and weight",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_discharge_tube",
+      "tris": 156
+    },
+    {
+      "id": "eng.carb.fast_idle_cam",
+      "kind": "part",
+      "label": "Fast idle cam",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_fast_idle_cam",
+      "tris": 104
+    },
+    {
+      "id": "eng.carb.fast_idle_cam.screw.01",
+      "kind": "fastener",
+      "label": "Fast idle cam shoulder screw 1",
+      "parent": "eng.carb.fast_idle_cam",
+      "group": "eng.carb.fast_idle_cam.screw",
+      "seq": 1,
+      "mesh": "screw_round_12x0.375_zinc_plated",
+      "tris": 296
+    },
+    {
+      "id": "eng.carb.fast_idle_link",
+      "kind": "part",
+      "label": "Fast idle cam link",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_fast_idle_link",
+      "tris": 44
+    },
+    {
+      "id": "eng.carb.flange_gasket",
+      "kind": "gasket",
+      "label": "Body flange gasket",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_flange_gasket",
+      "tris": 298
+    },
+    {
+      "id": "eng.carb.float",
+      "kind": "part",
+      "label": "Float and lever",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_float",
+      "tris": 292
+    },
+    {
+      "id": "eng.carb.float_pin",
+      "kind": "part",
+      "label": "Float pin",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_float_pin",
+      "tris": 28
+    },
+    {
+      "id": "eng.carb.inlet_fitting",
+      "kind": "part",
+      "label": "Fuel inlet fitting",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_inlet_fitting",
+      "tris": 92
+    },
+    {
+      "id": "eng.carb.low_speed_jet",
+      "kind": "part",
+      "label": "Low-speed jet",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_low_speed_jet",
+      "tris": 28
+    },
+    {
+      "id": "eng.carb.main_body",
+      "kind": "part",
+      "label": "Main body and float bowl",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_main_body",
+      "tris": 792
+    },
+    {
+      "id": "eng.carb.main_jet",
+      "kind": "part",
+      "label": "Main metering jet",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_main_jet",
+      "tris": 20
+    },
+    {
+      "id": "eng.carb.metering_rod",
+      "kind": "part",
+      "label": "Metering rod and arm",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_metering_rod",
+      "tris": 56
+    },
+    {
+      "id": "eng.carb.mixture_screw",
+      "kind": "part",
+      "label": "Idle mixture screw, 10-32, and spring",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_mixture_screw",
+      "tris": 1620
+    },
+    {
+      "id": "eng.carb.mount_nut.01",
+      "kind": "fastener",
+      "label": "Carburetor mounting nut 1",
+      "parent": "eng.carb",
+      "group": "eng.carb.mount_nut",
+      "seq": 1,
+      "mesh": "nut_jam_3-8_af0.562_steel_black_oxide",
+      "tris": 172
+    },
+    {
+      "id": "eng.carb.mount_nut.02",
+      "kind": "fastener",
+      "label": "Carburetor mounting nut 2",
+      "parent": "eng.carb",
+      "group": "eng.carb.mount_nut",
+      "seq": 2,
+      "mesh": "nut_jam_3-8_af0.562_steel_black_oxide",
+      "tris": 172
+    },
+    {
+      "id": "eng.carb.needle_seat",
+      "kind": "part",
+      "label": "Inlet needle and seat",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_needle_seat",
+      "tris": 64
+    },
+    {
+      "id": "eng.carb.pulldown",
+      "kind": "unit",
+      "label": "Choke pulldown diaphragm and bracket",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_pulldown",
+      "tris": 356
+    },
+    {
+      "id": "eng.carb.pulldown.screw.01",
+      "kind": "fastener",
+      "label": "Choke pulldown bracket screw 1",
+      "parent": "eng.carb.pulldown",
+      "group": "eng.carb.pulldown.screw",
+      "seq": 1,
+      "mesh": "screw_fillister_8x0.3125_zinc_plated",
+      "tris": 264
+    },
+    {
+      "id": "eng.carb.pulldown.screw.02",
+      "kind": "fastener",
+      "label": "Choke pulldown bracket screw 2",
+      "parent": "eng.carb.pulldown",
+      "group": "eng.carb.pulldown.screw",
+      "seq": 2,
+      "mesh": "screw_fillister_8x0.3125_zinc_plated",
+      "tris": 264
+    },
+    {
+      "id": "eng.carb.pump_diaphragm",
+      "kind": "part",
+      "label": "Accelerator pump diaphragm, shaft and springs",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_pump_diaphragm",
+      "tris": 1900
+    },
+    {
+      "id": "eng.carb.pump_housing",
+      "kind": "part",
+      "label": "Pump diaphragm housing",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_pump_housing",
+      "tris": 432
+    },
+    {
+      "id": "eng.carb.pump_housing.screw.01",
+      "kind": "fastener",
+      "label": "Pump diaphragm housing screw 1",
+      "parent": "eng.carb.pump_housing",
+      "group": "eng.carb.pump_housing.screw",
+      "seq": 1,
+      "mesh": "screw_fillister_8x0.625_zinc_plated",
+      "tris": 328
+    },
+    {
+      "id": "eng.carb.pump_housing.screw.02",
+      "kind": "fastener",
+      "label": "Pump diaphragm housing screw 2",
+      "parent": "eng.carb.pump_housing",
+      "group": "eng.carb.pump_housing.screw",
+      "seq": 2,
+      "mesh": "screw_fillister_8x0.625_zinc_plated",
+      "tris": 328
+    },
+    {
+      "id": "eng.carb.pump_housing.screw.03",
+      "kind": "fastener",
+      "label": "Pump diaphragm housing screw 3",
+      "parent": "eng.carb.pump_housing",
+      "group": "eng.carb.pump_housing.screw",
+      "seq": 3,
+      "mesh": "screw_fillister_8x0.625_zinc_plated",
+      "tris": 328
+    },
+    {
+      "id": "eng.carb.pump_housing.screw.04",
+      "kind": "fastener",
+      "label": "Pump diaphragm housing screw 4",
+      "parent": "eng.carb.pump_housing",
+      "group": "eng.carb.pump_housing.screw",
+      "seq": 4,
+      "mesh": "screw_fillister_8x0.625_zinc_plated",
+      "tris": 328
+    },
+    {
+      "id": "eng.carb.pump_link",
+      "kind": "part",
+      "label": "Pump lifter link and connector link",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_pump_link",
+      "tris": 172
+    },
+    {
+      "id": "eng.carb.throttle_body",
+      "kind": "part",
+      "label": "Throttle body (flange)",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_throttle_body",
+      "tris": 1088
+    },
+    {
+      "id": "eng.carb.throttle_body.screw.01",
+      "kind": "fastener",
+      "label": "Main body to throttle body screw 1",
+      "parent": "eng.carb.throttle_body",
+      "group": "eng.carb.throttle_body.screw",
+      "seq": 1,
+      "mesh": "screw_fillister_10x0.75_zinc_plated",
+      "tris": 328
+    },
+    {
+      "id": "eng.carb.throttle_body.screw.02",
+      "kind": "fastener",
+      "label": "Main body to throttle body screw 2",
+      "parent": "eng.carb.throttle_body",
+      "group": "eng.carb.throttle_body.screw",
+      "seq": 2,
+      "mesh": "screw_fillister_10x0.75_zinc_plated",
+      "tris": 328
+    },
+    {
+      "id": "eng.carb.throttle_body.screw.03",
+      "kind": "fastener",
+      "label": "Main body to throttle body screw 3",
+      "parent": "eng.carb.throttle_body",
+      "group": "eng.carb.throttle_body.screw",
+      "seq": 3,
+      "mesh": "screw_fillister_10x0.75_zinc_plated",
+      "tris": 328
+    },
+    {
+      "id": "eng.carb.throttle_body.screw.04",
+      "kind": "fastener",
+      "label": "Main body to throttle body screw 4",
+      "parent": "eng.carb.throttle_body",
+      "group": "eng.carb.throttle_body.screw",
+      "seq": 4,
+      "mesh": "screw_fillister_10x0.75_zinc_plated",
+      "tris": 328
+    },
+    {
+      "id": "eng.carb.throttle_plate",
+      "kind": "part",
+      "label": "Throttle plate",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_throttle_plate",
+      "tris": 108
+    },
+    {
+      "id": "eng.carb.throttle_shaft",
+      "kind": "part",
+      "label": "Throttle shaft, lever and return spring",
+      "parent": "eng.carb",
+      "mesh": "eng_carb_throttle_shaft",
+      "tris": 1462
+    },
+    {
+      "id": "eng.carb_stack",
+      "kind": "assembly",
+      "label": "Carburetor mounting stack",
+      "parent": null
+    },
+    {
+      "id": "eng.carb_stack.lower_gasket",
+      "kind": "gasket",
+      "label": "Spacer-to-manifold gasket",
+      "parent": "eng.carb_stack",
+      "mesh": "eng_carb_stack_lower_gasket",
+      "tris": 392
+    },
+    {
+      "id": "eng.carb_stack.spacer",
+      "kind": "part",
+      "label": "Carburetor spacer (Ford's EGR spacer; on a stock truck, confirm on this one)",
+      "parent": "eng.carb_stack",
+      "mesh": "eng_carb_stack_spacer",
+      "tris": 392
+    },
+    {
+      "id": "eng.carb_stack.upper_gasket",
+      "kind": "gasket",
+      "label": "Carburetor-to-spacer gasket",
+      "parent": "eng.carb_stack",
+      "mesh": "eng_carb_stack_upper_gasket",
+      "tris": 392
+    }
+  ]
+}

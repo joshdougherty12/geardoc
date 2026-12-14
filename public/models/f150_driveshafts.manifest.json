@@ -1,0 +1,69 @@
+{
+  "asset": "f150_driveshafts",
+  "blender": "4.2.23 LTS",
+  "units": "metres",
+  "axes": "glTF: +Y up, +Z vehicle front, +X vehicle left (driver side)",
+  "totals": {
+    "nodes": 7,
+    "meshNodes": 6,
+    "uniqueMeshes": 6,
+    "trianglesDrawn": 8200,
+    "materials": 2
+  },
+  "nodes": [
+    {
+      "id": "driveline",
+      "kind": "assembly",
+      "label": "Driveshafts",
+      "parent": null
+    },
+    {
+      "id": "driveline.front_joint_axle",
+      "kind": "part",
+      "label": "Front driveshaft universal joint, axle end",
+      "parent": "driveline",
+      "mesh": "driveline_front_joint_axle",
+      "tris": 1088
+    },
+    {
+      "id": "driveline.front_joint_case",
+      "kind": "part",
+      "label": "Front driveshaft universal joint, transfer case end",
+      "parent": "driveline",
+      "mesh": "driveline_front_joint_case",
+      "tris": 1088
+    },
+    {
+      "id": "driveline.front_shaft",
+      "kind": "part",
+      "label": "Front driveshaft with slip yoke",
+      "parent": "driveline",
+      "mesh": "driveline_front_shaft",
+      "tris": 1924
+    },
+    {
+      "id": "driveline.rear_joint_axle",
+      "kind": "part",
+      "label": "Rear driveshaft universal joint, axle end",
+      "parent": "driveline",
+      "mesh": "driveline_rear_joint_axle",
+      "tris": 1088
+    },
+    {
+      "id": "driveline.rear_joint_case",
+      "kind": "part",
+      "label": "Rear driveshaft universal joint, transfer case end",
+      "parent": "driveline",
+      "mesh": "driveline_rear_joint_case",
+      "tris": 1088
+    },
+    {
+      "id": "driveline.rear_shaft",
+      "kind": "part",
+      "label": "Rear driveshaft with slip yoke",
+      "parent": "driveline",
+      "mesh": "driveline_rear_shaft",
+      "tris": 1924
+    }
+  ]
+}

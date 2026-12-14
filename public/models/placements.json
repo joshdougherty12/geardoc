@@ -1,0 +1,185 @@
+{
+  "units": "metres",
+  "axes": "glTF: +Y up, +Z vehicle front, +X vehicle left (driver side)",
+  "origin": "ground under the middle of the front axle",
+  "vehicles": {
+    "1986_ford_f150_4wd": {
+      "wheelbase": 2.96672,
+      "placements": {
+        "300_i6": {
+          "position": [
+            -0.04572,
+            0.5715,
+            -0.57785
+          ],
+          "rotationX": -0.095993
+        },
+        "bw1345_tcase": {
+          "position": [
+            -0.04572,
+            0.571317,
+            -0.579746
+          ],
+          "rotationX": -0.095993
+        },
+        "carter_yfa_1bbl": {
+          "position": [
+            -0.04572,
+            0.5715,
+            -0.57785
+          ],
+          "rotationX": -0.095993
+        },
+        "chassis_body": {
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotationX": 0.0
+        },
+        "dana44_ttb": {
+          "position": [
+            0.0,
+            0.366776,
+            0.0
+          ],
+          "rotationX": 0.0
+        },
+        "f150_driveshafts": {
+          "position": [
+            -0.04572,
+            0.571317,
+            -0.579746
+          ],
+          "rotationX": -0.095993
+        },
+        "ford_1986_stock_options": {
+          "position": [
+            -0.04572,
+            0.5715,
+            -0.57785
+          ],
+          "rotationX": -0.095993
+        },
+        "ford_88_rear": {
+          "position": [
+            0.0,
+            0.366776,
+            -2.96672
+          ],
+          "rotationX": 0.0
+        },
+        "np435_4spd": {
+          "position": [
+            -0.04572,
+            0.571317,
+            -0.579746
+          ],
+          "rotationX": -0.095993
+        }
+      }
+    },
+    "1969_ford_mustang_gt": {
+      "wheelbase": 2.7432,
+      "placements": {
+        "351w_accessories": {
+          "position": [
+            0.0,
+            0.37592,
+            -0.3048
+          ],
+          "rotationX": -0.071908
+        },
+        "351w_induction": {
+          "position": [
+            0.0,
+            0.37592,
+            -0.3048
+          ],
+          "rotationX": -0.071908
+        },
+        "351w_v8": {
+          "position": [
+            0.0,
+            0.37592,
+            -0.3048
+          ],
+          "rotationX": -0.071908
+        },
+        "autolite_4300_4v": {
+          "position": [
+            0.0,
+            0.37592,
+            -0.3048
+          ],
+          "rotationX": -0.071908
+        },
+        "ford_9in_rear": {
+          "position": [
+            0.0,
+            0.3302,
+            -2.7432
+          ],
+          "rotationX": 0.0
+        },
+        "ford_toploader_4spd": {
+          "position": [
+            0.0,
+            0.375774,
+            -0.306827
+          ],
+          "rotationX": -0.071908
+        },
+        "mustang_body": {
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotationX": 0.0
+        },
+        "mustang_chassis": {
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotationX": 0.0
+        },
+        "mustang_cooling": {
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotationX": 0.0
+        },
+        "mustang_electrical": {
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotationX": 0.0
+        },
+        "mustang_front_end": {
+          "position": [
+            0.0,
+            0.3302,
+            0.0
+          ],
+          "rotationX": 0.0
+        },
+        "mustang_interior": {
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotationX": 0.0
+        }
+      }
+    }
+  }
+}

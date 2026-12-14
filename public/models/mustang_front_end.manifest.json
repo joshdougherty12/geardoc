@@ -1,0 +1,3269 @@
+{
+  "asset": "mustang_front_end",
+  "blender": "4.2.23 LTS",
+  "units": "metres",
+  "axes": "glTF: +Y up, +Z vehicle front, +X vehicle left (driver side)",
+  "totals": {
+    "nodes": 374,
+    "meshNodes": 358,
+    "uniqueMeshes": 211,
+    "trianglesDrawn": 169728,
+    "materials": 20
+  },
+  "nodes": [
+    {
+      "id": "faxle",
+      "kind": "assembly",
+      "label": "Front suspension and brakes",
+      "parent": null
+    },
+    {
+      "id": "faxle.lh",
+      "kind": "assembly",
+      "label": "Left front wheel end",
+      "parent": "faxle"
+    },
+    {
+      "id": "faxle.lh.bleeder_screw",
+      "kind": "part",
+      "label": "Caliper bleeder screw",
+      "parent": "faxle.lh.caliper",
+      "threaded": true,
+      "mesh": "fe_bleeder",
+      "tris": 266
+    },
+    {
+      "id": "faxle.lh.brake_hose",
+      "kind": "hose",
+      "label": "Left front brake hose",
+      "parent": "faxle.lh",
+      "mesh": "faxle_lh_brake_hose",
+      "tris": 960
+    },
+    {
+      "id": "faxle.lh.brake_hose.bolt.01",
+      "kind": "fastener",
+      "label": "Left brake hose bolt 1",
+      "parent": "faxle.lh.brake_hose",
+      "group": "faxle.lh.brake_hose.bolt",
+      "seq": 1,
+      "mesh": "hex_bolt_3-8x1_af0.562_zinc_plated",
+      "tris": 216
+    },
+    {
+      "id": "faxle.lh.brake_hose.bracket_bolt.01",
+      "kind": "fastener",
+      "label": "Left brake hose block bolt 1",
+      "parent": "faxle.lh.brake_hose",
+      "group": "faxle.lh.brake_hose.bracket_bolt",
+      "seq": 1,
+      "mesh": "hex_bolt_5-16x0.6_af0.500_zinc_plated",
+      "tris": 216
+    },
+    {
+      "id": "faxle.lh.brake_hose_washer.1",
+      "kind": "part",
+      "label": "Brake hose copper washer 1",
+      "parent": "faxle.lh",
+      "mesh": "fe_copper_washer",
+      "tris": 112
+    },
+    {
+      "id": "faxle.lh.brake_hose_washer.2",
+      "kind": "part",
+      "label": "Brake hose copper washer 2",
+      "parent": "faxle.lh",
+      "mesh": "fe_copper_washer",
+      "tris": 112
+    },
+    {
+      "id": "faxle.lh.caliper",
+      "kind": "assembly",
+      "label": "Left brake caliper and anchor plate",
+      "parent": "faxle.lh"
+    },
+    {
+      "id": "faxle.lh.caliper.anchor_plate",
+      "kind": "part",
+      "label": "Anchor plate",
+      "parent": "faxle.lh.caliper",
+      "mesh": "faxle_lh_caliper_anchor_plate",
+      "tris": 1188
+    },
+    {
+      "id": "faxle.lh.caliper.anchor_plate.locating_pin.01",
+      "kind": "fastener",
+      "label": "Left caliper locating pin 1",
+      "parent": "faxle.lh.caliper.anchor_plate",
+      "group": "faxle.lh.caliper.anchor_plate.locating_pin",
+      "seq": 1,
+      "mesh": "fe_locating_pin",
+      "tris": 284
+    },
+    {
+      "id": "faxle.lh.caliper.anchor_plate.locating_pin.02",
+      "kind": "fastener",
+      "label": "Left caliper locating pin 2",
+      "parent": "faxle.lh.caliper.anchor_plate",
+      "group": "faxle.lh.caliper.anchor_plate.locating_pin",
+      "seq": 2,
+      "mesh": "fe_locating_pin",
+      "tris": 284
+    },
+    {
+      "id": "faxle.lh.caliper.housing",
+      "kind": "part",
+      "label": "Caliper housing",
+      "parent": "faxle.lh.caliper",
+      "mesh": "faxle_lh_caliper_housing",
+      "tris": 1348
+    },
+    {
+      "id": "faxle.lh.caliper.insulator.1",
+      "kind": "part",
+      "label": "Locating pin insulator 1",
+      "parent": "faxle.lh.caliper",
+      "mesh": "fe_pin_insulator",
+      "tris": 192
+    },
+    {
+      "id": "faxle.lh.caliper.insulator.2",
+      "kind": "part",
+      "label": "Locating pin insulator 2",
+      "parent": "faxle.lh.caliper",
+      "mesh": "fe_pin_insulator",
+      "tris": 192
+    },
+    {
+      "id": "faxle.lh.caliper.lower_bolt.01",
+      "kind": "fastener",
+      "label": "Left caliper lower bolt 1",
+      "parent": "faxle.lh.caliper",
+      "group": "faxle.lh.caliper.lower_bolt",
+      "seq": 1,
+      "mesh": "bolt_washer_7-16x1_af0.625_steel_black_oxide",
+      "tris": 388
+    },
+    {
+      "id": "faxle.lh.caliper.piston",
+      "kind": "part",
+      "label": "Caliper piston",
+      "parent": "faxle.lh.caliper",
+      "mesh": "faxle_lh_caliper_piston",
+      "tris": 220
+    },
+    {
+      "id": "faxle.lh.caliper.piston_boot",
+      "kind": "part",
+      "label": "Piston dust boot",
+      "parent": "faxle.lh.caliper",
+      "mesh": "faxle_lh_caliper_piston_boot",
+      "tris": 364
+    },
+    {
+      "id": "faxle.lh.caliper.piston_seal",
+      "kind": "part",
+      "label": "Piston seal",
+      "parent": "faxle.lh.caliper",
+      "mesh": "faxle_lh_caliper_piston_seal",
+      "tris": 208
+    },
+    {
+      "id": "faxle.lh.caliper.shoe_clip_lower",
+      "kind": "part",
+      "label": "Lower inner shoe hold-down clip",
+      "parent": "faxle.lh.caliper",
+      "mesh": "faxle_lh_caliper_shoe_clip_lower",
+      "tris": 88
+    },
+    {
+      "id": "faxle.lh.caliper.shoe_clip_lower.screw.01",
+      "kind": "fastener",
+      "label": "Left lower shoe clip screw 1",
+      "parent": "faxle.lh.caliper.shoe_clip_lower",
+      "group": "faxle.lh.caliper.shoe_clip_lower.screw",
+      "seq": 1,
+      "mesh": "screw_pan_10x0.4_zinc_plated",
+      "tris": 256
+    },
+    {
+      "id": "faxle.lh.caliper.shoe_clip_upper",
+      "kind": "part",
+      "label": "Upper inner shoe hold-down clip",
+      "parent": "faxle.lh.caliper",
+      "mesh": "faxle_lh_caliper_shoe_clip_upper",
+      "tris": 88
+    },
+    {
+      "id": "faxle.lh.caliper.shoe_clip_upper.screw.01",
+      "kind": "fastener",
+      "label": "Left upper shoe clip screw 1",
+      "parent": "faxle.lh.caliper.shoe_clip_upper",
+      "group": "faxle.lh.caliper.shoe_clip_upper.screw",
+      "seq": 1,
+      "mesh": "screw_pan_10x0.4_zinc_plated",
+      "tris": 256
+    },
+    {
+      "id": "faxle.lh.caliper.shoe_pin.1",
+      "kind": "part",
+      "label": "Outer shoe pin 1",
+      "parent": "faxle.lh.caliper",
+      "mesh": "fe_shoe_pin",
+      "tris": 136
+    },
+    {
+      "id": "faxle.lh.caliper.shoe_pin.2",
+      "kind": "part",
+      "label": "Outer shoe pin 2",
+      "parent": "faxle.lh.caliper",
+      "mesh": "fe_shoe_pin",
+      "tris": 136
+    },
+    {
+      "id": "faxle.lh.caliper.shoe_pin_clip.1",
+      "kind": "part",
+      "label": "Outer shoe pin clip 1",
+      "parent": "faxle.lh.caliper",
+      "mesh": "fe_shoe_pin_clip",
+      "tris": 216
+    },
+    {
+      "id": "faxle.lh.caliper.shoe_pin_clip.2",
+      "kind": "part",
+      "label": "Outer shoe pin clip 2",
+      "parent": "faxle.lh.caliper",
+      "mesh": "fe_shoe_pin_clip",
+      "tris": 216
+    },
+    {
+      "id": "faxle.lh.caliper.stabilizer",
+      "kind": "part",
+      "label": "Caliper stabilizer",
+      "parent": "faxle.lh.caliper",
+      "mesh": "faxle_lh_caliper_stabilizer",
+      "tris": 44
+    },
+    {
+      "id": "faxle.lh.caliper.stabilizer.bolt.01",
+      "kind": "fastener",
+      "label": "Left stabilizer bolt 1",
+      "parent": "faxle.lh.caliper.stabilizer",
+      "group": "faxle.lh.caliper.stabilizer.bolt",
+      "seq": 1,
+      "mesh": "hex_bolt_1-4x0.45_af0.438_zinc_plated",
+      "tris": 216
+    },
+    {
+      "id": "faxle.lh.caliper.stabilizer.bolt.02",
+      "kind": "fastener",
+      "label": "Left stabilizer bolt 2",
+      "parent": "faxle.lh.caliper.stabilizer",
+      "group": "faxle.lh.caliper.stabilizer.bolt",
+      "seq": 2,
+      "mesh": "hex_bolt_1-4x0.45_af0.438_zinc_plated",
+      "tris": 216
+    },
+    {
+      "id": "faxle.lh.caliper.upper_bolt.01",
+      "kind": "fastener",
+      "label": "Left caliper upper bolt 1",
+      "parent": "faxle.lh.caliper",
+      "group": "faxle.lh.caliper.upper_bolt",
+      "seq": 1,
+      "mesh": "bolt_washer_1-2x2.75_af0.750_steel_black_oxide",
+      "tris": 448
+    },
+    {
+      "id": "faxle.lh.camber_cam",
+      "kind": "part",
+      "label": "Camber cam, rear",
+      "parent": "faxle.lh",
+      "mesh": "faxle_lh_camber_cam",
+      "tris": 178
+    },
+    {
+      "id": "faxle.lh.coil_spring",
+      "kind": "part",
+      "label": "Left front coil spring",
+      "parent": "faxle.lh",
+      "mesh": "faxle_lh_coil_spring",
+      "tris": 1996
+    },
+    {
+      "id": "faxle.lh.grease_cap",
+      "kind": "part",
+      "label": "Grease cap",
+      "parent": "faxle.lh",
+      "mesh": "faxle_lh_grease_cap",
+      "tris": 510
+    },
+    {
+      "id": "faxle.lh.grease_seal",
+      "kind": "part",
+      "label": "Hub grease seal",
+      "parent": "faxle.lh",
+      "mesh": "fe_hub_seal",
+      "tris": 512
+    },
+    {
+      "id": "faxle.lh.hub_rotor",
+      "kind": "part",
+      "label": "Left hub, rotor and wheel studs",
+      "parent": "faxle.lh",
+      "mesh": "faxle_lh_hub_rotor",
+      "tris": 4104
+    },
+    {
+      "id": "faxle.lh.hub_rotor.bearing_nut.01",
+      "kind": "fastener",
+      "label": "Left wheel bearing nut 1",
+      "parent": "faxle.lh.hub_rotor",
+      "group": "faxle.lh.hub_rotor.bearing_nut",
+      "seq": 1,
+      "mesh": "hex_nut_3-4_af1.120_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "faxle.lh.inner_bearing",
+      "kind": "part",
+      "label": "Inner wheel bearing",
+      "parent": "faxle.lh",
+      "mesh": "fe_inner_cone",
+      "tris": 580
+    },
+    {
+      "id": "faxle.lh.inner_cup",
+      "kind": "part",
+      "label": "Inner wheel bearing cup",
+      "parent": "faxle.lh",
+      "mesh": "fe_inner_cup",
+      "tris": 192
+    },
+    {
+      "id": "faxle.lh.jounce_bumper",
+      "kind": "part",
+      "label": "Jounce bumper",
+      "parent": "faxle.lh",
+      "mesh": "faxle_lh_jounce_bumper",
+      "tris": 340
+    },
+    {
+      "id": "faxle.lh.jounce_bumper.nut.01",
+      "kind": "fastener",
+      "label": "Left jounce bumper nut 1",
+      "parent": "faxle.lh.jounce_bumper",
+      "group": "faxle.lh.jounce_bumper.nut",
+      "seq": 1,
+      "mesh": "nut_lock_3-8_af0.562_steel_black_oxide",
+      "tris": 348
+    },
+    {
+      "id": "faxle.lh.lower_arm",
+      "kind": "assembly",
+      "label": "Left lower control arm",
+      "parent": "faxle.lh"
+    },
+    {
+      "id": "faxle.lh.lower_arm.arm",
+      "kind": "part",
+      "label": "Lower arm pressing",
+      "parent": "faxle.lh.lower_arm",
+      "mesh": "faxle_lh_lower_arm_arm",
+      "tris": 874
+    },
+    {
+      "id": "faxle.lh.lower_arm.bushing",
+      "kind": "part",
+      "label": "Lower arm pivot bushing",
+      "parent": "faxle.lh.lower_arm",
+      "mesh": "faxle_lh_lower_arm_bushing",
+      "tris": 560
+    },
+    {
+      "id": "faxle.lh.lower_arm.pivot_bolt.01",
+      "kind": "fastener",
+      "label": "Left lower arm pivot bolt 1",
+      "parent": "faxle.lh.lower_arm",
+      "group": "faxle.lh.lower_arm.pivot_bolt",
+      "seq": 1,
+      "mesh": "fe_pivot_bolt",
+      "tris": 476
+    },
+    {
+      "id": "faxle.lh.lower_ball_joint",
+      "kind": "part",
+      "label": "Lower ball joint",
+      "parent": "faxle.lh.lower_arm",
+      "mesh": "fe_lower_ball_joint",
+      "tris": 732
+    },
+    {
+      "id": "faxle.lh.nut_lock",
+      "kind": "part",
+      "label": "Adjusting nut lock",
+      "parent": "faxle.lh",
+      "mesh": "fe_nut_lock",
+      "tris": 432
+    },
+    {
+      "id": "faxle.lh.outer_bearing",
+      "kind": "part",
+      "label": "Outer wheel bearing",
+      "parent": "faxle.lh",
+      "mesh": "fe_outer_cone",
+      "tris": 580
+    },
+    {
+      "id": "faxle.lh.outer_cup",
+      "kind": "part",
+      "label": "Outer wheel bearing cup",
+      "parent": "faxle.lh",
+      "mesh": "fe_outer_cup",
+      "tris": 192
+    },
+    {
+      "id": "faxle.lh.pad_inner",
+      "kind": "part",
+      "label": "Inner brake shoe",
+      "parent": "faxle.lh.caliper",
+      "mesh": "faxle_lh_pad_inner",
+      "tris": 352
+    },
+    {
+      "id": "faxle.lh.pad_outer",
+      "kind": "part",
+      "label": "Outer brake shoe",
+      "parent": "faxle.lh.caliper",
+      "mesh": "faxle_lh_pad_outer",
+      "tris": 264
+    },
+    {
+      "id": "faxle.lh.shield_gasket",
+      "kind": "gasket",
+      "label": "Splash shield gasket",
+      "parent": "faxle.lh",
+      "mesh": "faxle_lh_shield_gasket",
+      "tris": 224
+    },
+    {
+      "id": "faxle.lh.shock",
+      "kind": "unit",
+      "label": "Left front shock absorber",
+      "parent": "faxle.lh",
+      "mesh": "faxle_lh_shock",
+      "tris": 1088
+    },
+    {
+      "id": "faxle.lh.shock.lower_nut.01",
+      "kind": "fastener",
+      "label": "Left shock lower nut 1",
+      "parent": "faxle.lh.shock",
+      "group": "faxle.lh.shock.lower_nut",
+      "seq": 1,
+      "mesh": "hex_nut_5-16_af0.500_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "faxle.lh.shock.lower_nut.02",
+      "kind": "fastener",
+      "label": "Left shock lower nut 2",
+      "parent": "faxle.lh.shock",
+      "group": "faxle.lh.shock.lower_nut",
+      "seq": 2,
+      "mesh": "hex_nut_5-16_af0.500_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "faxle.lh.shock.upper_nut.01",
+      "kind": "fastener",
+      "label": "Left shock upper nut 1",
+      "parent": "faxle.lh.shock",
+      "group": "faxle.lh.shock.upper_nut",
+      "seq": 1,
+      "mesh": "hex_nut_3-8_af0.562_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "faxle.lh.shock_bracket",
+      "kind": "part",
+      "label": "Left shock absorber upper bracket",
+      "parent": "faxle.lh",
+      "mesh": "faxle_lh_shock_bracket",
+      "tris": 1180
+    },
+    {
+      "id": "faxle.lh.shock_bracket.nut.01",
+      "kind": "fastener",
+      "label": "Left shock bracket nut 1",
+      "parent": "faxle.lh.shock_bracket",
+      "group": "faxle.lh.shock_bracket.nut",
+      "seq": 1,
+      "mesh": "hex_nut_5-16_af0.500_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "faxle.lh.shock_bracket.nut.02",
+      "kind": "fastener",
+      "label": "Left shock bracket nut 2",
+      "parent": "faxle.lh.shock_bracket",
+      "group": "faxle.lh.shock_bracket.nut",
+      "seq": 2,
+      "mesh": "hex_nut_5-16_af0.500_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "faxle.lh.shock_bracket.nut.03",
+      "kind": "fastener",
+      "label": "Left shock bracket nut 3",
+      "parent": "faxle.lh.shock_bracket",
+      "group": "faxle.lh.shock_bracket.nut",
+      "seq": 3,
+      "mesh": "hex_nut_5-16_af0.500_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "faxle.lh.shock_lower_bushing",
+      "kind": "part",
+      "label": "Shock lower insulators and washers (set)",
+      "parent": "faxle.lh",
+      "mesh": "faxle_lh_shock_lower_bushing",
+      "tris": 576
+    },
+    {
+      "id": "faxle.lh.shock_upper_bushing",
+      "kind": "part",
+      "label": "Shock upper bushings and washer (set)",
+      "parent": "faxle.lh",
+      "mesh": "faxle_lh_shock_upper_bushing",
+      "tris": 528
+    },
+    {
+      "id": "faxle.lh.spindle",
+      "kind": "part",
+      "label": "Left spindle and steering arm",
+      "parent": "faxle.lh",
+      "mesh": "faxle_lh_spindle",
+      "tris": 2694
+    },
+    {
+      "id": "faxle.lh.spindle.lower_ball_joint_nut.01",
+      "kind": "fastener",
+      "label": "Left lower ball joint nut 1",
+      "parent": "faxle.lh.spindle",
+      "group": "faxle.lh.spindle.lower_ball_joint_nut",
+      "seq": 1,
+      "mesh": "fe_castle_nut_9-16",
+      "tris": 200
+    },
+    {
+      "id": "faxle.lh.spindle.upper_ball_joint_nut.01",
+      "kind": "fastener",
+      "label": "Left upper ball joint nut 1",
+      "parent": "faxle.lh.spindle",
+      "group": "faxle.lh.spindle.upper_ball_joint_nut",
+      "seq": 1,
+      "mesh": "fe_castle_nut_9-16",
+      "tris": 200
+    },
+    {
+      "id": "faxle.lh.spindle_cotter",
+      "kind": "part",
+      "label": "Spindle cotter pin",
+      "parent": "faxle.lh",
+      "mesh": "faxle_lh_spindle_cotter",
+      "tris": 212
+    },
+    {
+      "id": "faxle.lh.spindle_washer",
+      "kind": "part",
+      "label": "Outer bearing washer",
+      "parent": "faxle.lh",
+      "mesh": "fe_spindle_washer",
+      "tris": 204
+    },
+    {
+      "id": "faxle.lh.splash_shield",
+      "kind": "part",
+      "label": "Left splash shield",
+      "parent": "faxle.lh",
+      "mesh": "faxle_lh_splash_shield",
+      "tris": 832
+    },
+    {
+      "id": "faxle.lh.splash_shield.bolt.01",
+      "kind": "fastener",
+      "label": "Left splash shield bolt 1",
+      "parent": "faxle.lh.splash_shield",
+      "group": "faxle.lh.splash_shield.bolt",
+      "seq": 1,
+      "mesh": "hex_bolt_5-16x0.5_af0.500_zinc_plated",
+      "tris": 216
+    },
+    {
+      "id": "faxle.lh.splash_shield.bolt.02",
+      "kind": "fastener",
+      "label": "Left splash shield bolt 2",
+      "parent": "faxle.lh.splash_shield",
+      "group": "faxle.lh.splash_shield.bolt",
+      "seq": 2,
+      "mesh": "hex_bolt_5-16x0.5_af0.500_zinc_plated",
+      "tris": 216
+    },
+    {
+      "id": "faxle.lh.splash_shield.bolt.03",
+      "kind": "fastener",
+      "label": "Left splash shield bolt 3",
+      "parent": "faxle.lh.splash_shield",
+      "group": "faxle.lh.splash_shield.bolt",
+      "seq": 3,
+      "mesh": "hex_bolt_5-16x0.5_af0.500_zinc_plated",
+      "tris": 216
+    },
+    {
+      "id": "faxle.lh.spring_cover",
+      "kind": "part",
+      "label": "Left spring cover and bumper plate",
+      "parent": "faxle.lh",
+      "mesh": "faxle_lh_spring_cover",
+      "tris": 140
+    },
+    {
+      "id": "faxle.lh.spring_cover.screw.01",
+      "kind": "fastener",
+      "label": "Left spring cover screw 1",
+      "parent": "faxle.lh.spring_cover",
+      "group": "faxle.lh.spring_cover.screw",
+      "seq": 1,
+      "mesh": "hex_bolt_1-4x0.5_af0.438_zinc_plated",
+      "tris": 216
+    },
+    {
+      "id": "faxle.lh.spring_cover.screw.02",
+      "kind": "fastener",
+      "label": "Left spring cover screw 2",
+      "parent": "faxle.lh.spring_cover",
+      "group": "faxle.lh.spring_cover.screw",
+      "seq": 2,
+      "mesh": "hex_bolt_1-4x0.5_af0.438_zinc_plated",
+      "tris": 216
+    },
+    {
+      "id": "faxle.lh.spring_cover.screw.03",
+      "kind": "fastener",
+      "label": "Left spring cover screw 3",
+      "parent": "faxle.lh.spring_cover",
+      "group": "faxle.lh.spring_cover.screw",
+      "seq": 3,
+      "mesh": "hex_bolt_1-4x0.5_af0.438_zinc_plated",
+      "tris": 216
+    },
+    {
+      "id": "faxle.lh.spring_cover.screw.04",
+      "kind": "fastener",
+      "label": "Left spring cover screw 4",
+      "parent": "faxle.lh.spring_cover",
+      "group": "faxle.lh.spring_cover.screw",
+      "seq": 4,
+      "mesh": "hex_bolt_1-4x0.5_af0.438_zinc_plated",
+      "tris": 216
+    },
+    {
+      "id": "faxle.lh.spring_cover.screw.05",
+      "kind": "fastener",
+      "label": "Left spring cover screw 5",
+      "parent": "faxle.lh.spring_cover",
+      "group": "faxle.lh.spring_cover.screw",
+      "seq": 5,
+      "mesh": "hex_bolt_1-4x0.5_af0.438_zinc_plated",
+      "tris": 216
+    },
+    {
+      "id": "faxle.lh.spring_cover.screw.06",
+      "kind": "fastener",
+      "label": "Left spring cover screw 6",
+      "parent": "faxle.lh.spring_cover",
+      "group": "faxle.lh.spring_cover.screw",
+      "seq": 6,
+      "mesh": "hex_bolt_1-4x0.5_af0.438_zinc_plated",
+      "tris": 216
+    },
+    {
+      "id": "faxle.lh.spring_insulator",
+      "kind": "part",
+      "label": "Coil spring upper insulator",
+      "parent": "faxle.lh",
+      "mesh": "faxle_lh_spring_insulator",
+      "tris": 240
+    },
+    {
+      "id": "faxle.lh.spring_seat",
+      "kind": "part",
+      "label": "Coil spring seat",
+      "parent": "faxle.lh.upper_arm",
+      "mesh": "faxle_lh_spring_seat",
+      "tris": 1703
+    },
+    {
+      "id": "faxle.lh.spring_seat.nut.01",
+      "kind": "fastener",
+      "label": "Left spring seat nut 1",
+      "parent": "faxle.lh.spring_seat",
+      "group": "faxle.lh.spring_seat.nut",
+      "seq": 1,
+      "mesh": "hex_nut_7-16_af0.688_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "faxle.lh.spring_seat.nut.02",
+      "kind": "fastener",
+      "label": "Left spring seat nut 2",
+      "parent": "faxle.lh.spring_seat",
+      "group": "faxle.lh.spring_seat.nut",
+      "seq": 2,
+      "mesh": "hex_nut_7-16_af0.688_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "faxle.lh.strut",
+      "kind": "part",
+      "label": "Left strut rod",
+      "parent": "faxle.lh",
+      "mesh": "faxle_lh_strut",
+      "tris": 296
+    },
+    {
+      "id": "faxle.lh.strut.adjusting_nut.01",
+      "kind": "fastener",
+      "label": "Left strut rod adjusting nut 1",
+      "parent": "faxle.lh.strut",
+      "group": "faxle.lh.strut.adjusting_nut",
+      "seq": 1,
+      "mesh": "hex_nut_5-8_af0.938_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "faxle.lh.strut.arm_bolt.01",
+      "kind": "fastener",
+      "label": "Left strut rod bolt 1",
+      "parent": "faxle.lh.strut",
+      "group": "faxle.lh.strut.arm_bolt",
+      "seq": 1,
+      "mesh": "bolt_nut_1-2x1.5_g0.46_steel_black_oxide",
+      "tris": 444
+    },
+    {
+      "id": "faxle.lh.strut.arm_bolt.02",
+      "kind": "fastener",
+      "label": "Left strut rod bolt 2",
+      "parent": "faxle.lh.strut",
+      "group": "faxle.lh.strut.arm_bolt",
+      "seq": 2,
+      "mesh": "bolt_nut_1-2x1.5_g0.46_steel_black_oxide",
+      "tris": 444
+    },
+    {
+      "id": "faxle.lh.strut.slotted_nut.01",
+      "kind": "fastener",
+      "label": "Left strut rod slotted nut 1",
+      "parent": "faxle.lh.strut",
+      "group": "faxle.lh.strut.slotted_nut",
+      "seq": 1,
+      "mesh": "fe_slotted_nut",
+      "tris": 180
+    },
+    {
+      "id": "faxle.lh.strut_bushing_front",
+      "kind": "part",
+      "label": "Strut rod front bushing, washer and sleeve",
+      "parent": "faxle.lh",
+      "mesh": "faxle_lh_strut_bushing_front",
+      "tris": 576
+    },
+    {
+      "id": "faxle.lh.strut_bushing_rear",
+      "kind": "part",
+      "label": "Strut rod rear bushing, washer and sleeve",
+      "parent": "faxle.lh",
+      "mesh": "faxle_lh_strut_bushing_rear",
+      "tris": 576
+    },
+    {
+      "id": "faxle.lh.strut_cotter",
+      "kind": "part",
+      "label": "Strut rod cotter pin",
+      "parent": "faxle.lh",
+      "mesh": "faxle_lh_strut_cotter",
+      "tris": 148
+    },
+    {
+      "id": "faxle.lh.strut_rear_nut",
+      "kind": "part",
+      "label": "Strut rod rear adjusting nut",
+      "parent": "faxle.lh",
+      "threaded": true,
+      "mesh": "hex_nut_5-8_af0.938_steel_black_oxide.001",
+      "tris": 68
+    },
+    {
+      "id": "faxle.lh.sway_link",
+      "kind": "part",
+      "label": "Sway bar link bolt",
+      "parent": "faxle.lh",
+      "mesh": "hex_bolt_3-8x4.5_af0.562_steel_black_oxide.001",
+      "tris": 280
+    },
+    {
+      "id": "faxle.lh.sway_link.nut.01",
+      "kind": "fastener",
+      "label": "Left sway bar link nut 1",
+      "parent": "faxle.lh.sway_link",
+      "group": "faxle.lh.sway_link.nut",
+      "seq": 1,
+      "mesh": "hex_nut_3-8_af0.562_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "faxle.lh.sway_link_bushing.1",
+      "kind": "part",
+      "label": "Sway bar link bushing 1",
+      "parent": "faxle.lh",
+      "mesh": "fe_link_bushing",
+      "tris": 168
+    },
+    {
+      "id": "faxle.lh.sway_link_bushing.2",
+      "kind": "part",
+      "label": "Sway bar link bushing 2",
+      "parent": "faxle.lh",
+      "mesh": "fe_link_bushing",
+      "tris": 168
+    },
+    {
+      "id": "faxle.lh.sway_link_bushing.3",
+      "kind": "part",
+      "label": "Sway bar link bushing 3",
+      "parent": "faxle.lh",
+      "mesh": "fe_link_bushing",
+      "tris": 168
+    },
+    {
+      "id": "faxle.lh.sway_link_bushing.4",
+      "kind": "part",
+      "label": "Sway bar link bushing 4",
+      "parent": "faxle.lh",
+      "mesh": "fe_link_bushing",
+      "tris": 168
+    },
+    {
+      "id": "faxle.lh.sway_link_spacer",
+      "kind": "part",
+      "label": "Sway bar link spacer",
+      "parent": "faxle.lh",
+      "mesh": "faxle_lh_sway_link_spacer",
+      "tris": 144
+    },
+    {
+      "id": "faxle.lh.sway_link_washer.1",
+      "kind": "part",
+      "label": "Sway bar link washer 1",
+      "parent": "faxle.lh",
+      "mesh": "fe_link_washer",
+      "tris": 112
+    },
+    {
+      "id": "faxle.lh.sway_link_washer.2",
+      "kind": "part",
+      "label": "Sway bar link washer 2",
+      "parent": "faxle.lh",
+      "mesh": "fe_link_washer",
+      "tris": 112
+    },
+    {
+      "id": "faxle.lh.sway_link_washer.3",
+      "kind": "part",
+      "label": "Sway bar link washer 3",
+      "parent": "faxle.lh",
+      "mesh": "fe_link_washer",
+      "tris": 112
+    },
+    {
+      "id": "faxle.lh.sway_link_washer.4",
+      "kind": "part",
+      "label": "Sway bar link washer 4",
+      "parent": "faxle.lh",
+      "mesh": "fe_link_washer",
+      "tris": 112
+    },
+    {
+      "id": "faxle.lh.upper_arm",
+      "kind": "assembly",
+      "label": "Left upper control arm",
+      "parent": "faxle.lh"
+    },
+    {
+      "id": "faxle.lh.upper_arm.arm",
+      "kind": "part",
+      "label": "Upper arm pressing",
+      "parent": "faxle.lh.upper_arm",
+      "mesh": "faxle_lh_upper_arm_arm",
+      "tris": 552
+    },
+    {
+      "id": "faxle.lh.upper_arm.bushing_front",
+      "kind": "part",
+      "label": "Upper arm front bushing",
+      "parent": "faxle.lh.upper_arm",
+      "threaded": true,
+      "mesh": "fe_upper_arm_bushing",
+      "tris": 304
+    },
+    {
+      "id": "faxle.lh.upper_arm.bushing_rear",
+      "kind": "part",
+      "label": "Upper arm rear bushing",
+      "parent": "faxle.lh.upper_arm",
+      "threaded": true,
+      "mesh": "fe_upper_arm_bushing",
+      "tris": 304
+    },
+    {
+      "id": "faxle.lh.upper_arm.bushing_seal.1",
+      "kind": "part",
+      "label": "Upper arm bushing O-ring 1",
+      "parent": "faxle.lh.upper_arm",
+      "mesh": "fe_upper_arm_o_ring",
+      "tris": 192
+    },
+    {
+      "id": "faxle.lh.upper_arm.bushing_seal.2",
+      "kind": "part",
+      "label": "Upper arm bushing O-ring 2",
+      "parent": "faxle.lh.upper_arm",
+      "mesh": "fe_upper_arm_o_ring",
+      "tris": 192
+    },
+    {
+      "id": "faxle.lh.upper_arm.shaft",
+      "kind": "part",
+      "label": "Upper arm shaft and bolts",
+      "parent": "faxle.lh.upper_arm",
+      "mesh": "faxle_lh_upper_arm_shaft",
+      "tris": 688
+    },
+    {
+      "id": "faxle.lh.upper_arm.shaft_nut.01",
+      "kind": "fastener",
+      "label": "Left upper arm shaft nut 1",
+      "parent": "faxle.lh.upper_arm",
+      "group": "faxle.lh.upper_arm.shaft_nut",
+      "seq": 1,
+      "mesh": "nut_washer_1-2_af0.750_steel_black_oxide",
+      "tris": 368
+    },
+    {
+      "id": "faxle.lh.upper_arm.shaft_nut.02",
+      "kind": "fastener",
+      "label": "Left upper arm shaft nut 2",
+      "parent": "faxle.lh.upper_arm",
+      "group": "faxle.lh.upper_arm.shaft_nut",
+      "seq": 2,
+      "mesh": "nut_washer_1-2_af0.750_steel_black_oxide",
+      "tris": 368
+    },
+    {
+      "id": "faxle.lh.upper_ball_joint",
+      "kind": "part",
+      "label": "Upper ball joint",
+      "parent": "faxle.lh.upper_arm",
+      "mesh": "fe_upper_ball_joint",
+      "tris": 868
+    },
+    {
+      "id": "faxle.lh.upper_ball_joint.rivet.01",
+      "kind": "fastener",
+      "label": "Left upper ball joint rivet 1",
+      "parent": "faxle.lh.upper_ball_joint",
+      "group": "faxle.lh.upper_ball_joint.rivet",
+      "seq": 1,
+      "mesh": "fe_rivet",
+      "tris": 140
+    },
+    {
+      "id": "faxle.lh.upper_ball_joint.rivet.02",
+      "kind": "fastener",
+      "label": "Left upper ball joint rivet 2",
+      "parent": "faxle.lh.upper_ball_joint",
+      "group": "faxle.lh.upper_ball_joint.rivet",
+      "seq": 2,
+      "mesh": "fe_rivet",
+      "tris": 140
+    },
+    {
+      "id": "faxle.lh.upper_ball_joint.rivet.03",
+      "kind": "fastener",
+      "label": "Left upper ball joint rivet 3",
+      "parent": "faxle.lh.upper_ball_joint",
+      "group": "faxle.lh.upper_ball_joint.rivet",
+      "seq": 3,
+      "mesh": "fe_rivet",
+      "tris": 140
+    },
+    {
+      "id": "faxle.lh.wheel",
+      "kind": "part",
+      "label": "Left front wheel, tire and GT cap",
+      "parent": "faxle.lh",
+      "mesh": "mustang_road_wheel",
+      "tris": 15332
+    },
+    {
+      "id": "faxle.lh.wheel.lug_nut.01",
+      "kind": "fastener",
+      "label": "Left front wheel lug nut 1",
+      "parent": "faxle.lh.wheel",
+      "group": "faxle.lh.wheel.lug_nut",
+      "seq": 1,
+      "mesh": "mustang_lug_nut_chrome",
+      "tris": 158
+    },
+    {
+      "id": "faxle.lh.wheel.lug_nut.02",
+      "kind": "fastener",
+      "label": "Left front wheel lug nut 2",
+      "parent": "faxle.lh.wheel",
+      "group": "faxle.lh.wheel.lug_nut",
+      "seq": 2,
+      "mesh": "mustang_lug_nut_chrome",
+      "tris": 158
+    },
+    {
+      "id": "faxle.lh.wheel.lug_nut.03",
+      "kind": "fastener",
+      "label": "Left front wheel lug nut 3",
+      "parent": "faxle.lh.wheel",
+      "group": "faxle.lh.wheel.lug_nut",
+      "seq": 3,
+      "mesh": "mustang_lug_nut_chrome",
+      "tris": 158
+    },
+    {
+      "id": "faxle.lh.wheel.lug_nut.04",
+      "kind": "fastener",
+      "label": "Left front wheel lug nut 4",
+      "parent": "faxle.lh.wheel",
+      "group": "faxle.lh.wheel.lug_nut",
+      "seq": 4,
+      "mesh": "mustang_lug_nut_chrome",
+      "tris": 158
+    },
+    {
+      "id": "faxle.lh.wheel.lug_nut.05",
+      "kind": "fastener",
+      "label": "Left front wheel lug nut 5",
+      "parent": "faxle.lh.wheel",
+      "group": "faxle.lh.wheel.lug_nut",
+      "seq": 5,
+      "mesh": "mustang_lug_nut_chrome",
+      "tris": 158
+    },
+    {
+      "id": "faxle.rh",
+      "kind": "assembly",
+      "label": "Right front wheel end",
+      "parent": "faxle"
+    },
+    {
+      "id": "faxle.rh.bleeder_screw",
+      "kind": "part",
+      "label": "Caliper bleeder screw",
+      "parent": "faxle.rh.caliper",
+      "threaded": true,
+      "mesh": "fe_bleeder",
+      "tris": 266
+    },
+    {
+      "id": "faxle.rh.brake_hose",
+      "kind": "hose",
+      "label": "Right front brake hose",
+      "parent": "faxle.rh",
+      "mesh": "faxle_rh_brake_hose",
+      "tris": 960
+    },
+    {
+      "id": "faxle.rh.brake_hose.bolt.01",
+      "kind": "fastener",
+      "label": "Right brake hose bolt 1",
+      "parent": "faxle.rh.brake_hose",
+      "group": "faxle.rh.brake_hose.bolt",
+      "seq": 1,
+      "mesh": "hex_bolt_3-8x1_af0.562_zinc_plated",
+      "tris": 216
+    },
+    {
+      "id": "faxle.rh.brake_hose.bracket_bolt.01",
+      "kind": "fastener",
+      "label": "Right brake hose block bolt 1",
+      "parent": "faxle.rh.brake_hose",
+      "group": "faxle.rh.brake_hose.bracket_bolt",
+      "seq": 1,
+      "mesh": "hex_bolt_5-16x0.6_af0.500_zinc_plated",
+      "tris": 216
+    },
+    {
+      "id": "faxle.rh.brake_hose_washer.1",
+      "kind": "part",
+      "label": "Brake hose copper washer 1",
+      "parent": "faxle.rh",
+      "mesh": "fe_copper_washer",
+      "tris": 112
+    },
+    {
+      "id": "faxle.rh.brake_hose_washer.2",
+      "kind": "part",
+      "label": "Brake hose copper washer 2",
+      "parent": "faxle.rh",
+      "mesh": "fe_copper_washer",
+      "tris": 112
+    },
+    {
+      "id": "faxle.rh.caliper",
+      "kind": "assembly",
+      "label": "Right brake caliper and anchor plate",
+      "parent": "faxle.rh"
+    },
+    {
+      "id": "faxle.rh.caliper.anchor_plate",
+      "kind": "part",
+      "label": "Anchor plate",
+      "parent": "faxle.rh.caliper",
+      "mesh": "faxle_rh_caliper_anchor_plate",
+      "tris": 1188
+    },
+    {
+      "id": "faxle.rh.caliper.anchor_plate.locating_pin.01",
+      "kind": "fastener",
+      "label": "Right caliper locating pin 1",
+      "parent": "faxle.rh.caliper.anchor_plate",
+      "group": "faxle.rh.caliper.anchor_plate.locating_pin",
+      "seq": 1,
+      "mesh": "fe_locating_pin",
+      "tris": 284
+    },
+    {
+      "id": "faxle.rh.caliper.anchor_plate.locating_pin.02",
+      "kind": "fastener",
+      "label": "Right caliper locating pin 2",
+      "parent": "faxle.rh.caliper.anchor_plate",
+      "group": "faxle.rh.caliper.anchor_plate.locating_pin",
+      "seq": 2,
+      "mesh": "fe_locating_pin",
+      "tris": 284
+    },
+    {
+      "id": "faxle.rh.caliper.housing",
+      "kind": "part",
+      "label": "Caliper housing",
+      "parent": "faxle.rh.caliper",
+      "mesh": "faxle_rh_caliper_housing",
+      "tris": 1348
+    },
+    {
+      "id": "faxle.rh.caliper.insulator.1",
+      "kind": "part",
+      "label": "Locating pin insulator 1",
+      "parent": "faxle.rh.caliper",
+      "mesh": "fe_pin_insulator",
+      "tris": 192
+    },
+    {
+      "id": "faxle.rh.caliper.insulator.2",
+      "kind": "part",
+      "label": "Locating pin insulator 2",
+      "parent": "faxle.rh.caliper",
+      "mesh": "fe_pin_insulator",
+      "tris": 192
+    },
+    {
+      "id": "faxle.rh.caliper.lower_bolt.01",
+      "kind": "fastener",
+      "label": "Right caliper lower bolt 1",
+      "parent": "faxle.rh.caliper",
+      "group": "faxle.rh.caliper.lower_bolt",
+      "seq": 1,
+      "mesh": "bolt_washer_7-16x1_af0.625_steel_black_oxide",
+      "tris": 388
+    },
+    {
+      "id": "faxle.rh.caliper.piston",
+      "kind": "part",
+      "label": "Caliper piston",
+      "parent": "faxle.rh.caliper",
+      "mesh": "faxle_rh_caliper_piston",
+      "tris": 220
+    },
+    {
+      "id": "faxle.rh.caliper.piston_boot",
+      "kind": "part",
+      "label": "Piston dust boot",
+      "parent": "faxle.rh.caliper",
+      "mesh": "faxle_rh_caliper_piston_boot",
+      "tris": 364
+    },
+    {
+      "id": "faxle.rh.caliper.piston_seal",
+      "kind": "part",
+      "label": "Piston seal",
+      "parent": "faxle.rh.caliper",
+      "mesh": "faxle_rh_caliper_piston_seal",
+      "tris": 208
+    },
+    {
+      "id": "faxle.rh.caliper.shoe_clip_lower",
+      "kind": "part",
+      "label": "Lower inner shoe hold-down clip",
+      "parent": "faxle.rh.caliper",
+      "mesh": "faxle_rh_caliper_shoe_clip_lower",
+      "tris": 88
+    },
+    {
+      "id": "faxle.rh.caliper.shoe_clip_lower.screw.01",
+      "kind": "fastener",
+      "label": "Right lower shoe clip screw 1",
+      "parent": "faxle.rh.caliper.shoe_clip_lower",
+      "group": "faxle.rh.caliper.shoe_clip_lower.screw",
+      "seq": 1,
+      "mesh": "screw_pan_10x0.4_zinc_plated",
+      "tris": 256
+    },
+    {
+      "id": "faxle.rh.caliper.shoe_clip_upper",
+      "kind": "part",
+      "label": "Upper inner shoe hold-down clip",
+      "parent": "faxle.rh.caliper",
+      "mesh": "faxle_rh_caliper_shoe_clip_upper",
+      "tris": 88
+    },
+    {
+      "id": "faxle.rh.caliper.shoe_clip_upper.screw.01",
+      "kind": "fastener",
+      "label": "Right upper shoe clip screw 1",
+      "parent": "faxle.rh.caliper.shoe_clip_upper",
+      "group": "faxle.rh.caliper.shoe_clip_upper.screw",
+      "seq": 1,
+      "mesh": "screw_pan_10x0.4_zinc_plated",
+      "tris": 256
+    },
+    {
+      "id": "faxle.rh.caliper.shoe_pin.1",
+      "kind": "part",
+      "label": "Outer shoe pin 1",
+      "parent": "faxle.rh.caliper",
+      "mesh": "fe_shoe_pin",
+      "tris": 136
+    },
+    {
+      "id": "faxle.rh.caliper.shoe_pin.2",
+      "kind": "part",
+      "label": "Outer shoe pin 2",
+      "parent": "faxle.rh.caliper",
+      "mesh": "fe_shoe_pin",
+      "tris": 136
+    },
+    {
+      "id": "faxle.rh.caliper.shoe_pin_clip.1",
+      "kind": "part",
+      "label": "Outer shoe pin clip 1",
+      "parent": "faxle.rh.caliper",
+      "mesh": "fe_shoe_pin_clip",
+      "tris": 216
+    },
+    {
+      "id": "faxle.rh.caliper.shoe_pin_clip.2",
+      "kind": "part",
+      "label": "Outer shoe pin clip 2",
+      "parent": "faxle.rh.caliper",
+      "mesh": "fe_shoe_pin_clip",
+      "tris": 216
+    },
+    {
+      "id": "faxle.rh.caliper.stabilizer",
+      "kind": "part",
+      "label": "Caliper stabilizer",
+      "parent": "faxle.rh.caliper",
+      "mesh": "faxle_rh_caliper_stabilizer",
+      "tris": 44
+    },
+    {
+      "id": "faxle.rh.caliper.stabilizer.bolt.01",
+      "kind": "fastener",
+      "label": "Right stabilizer bolt 1",
+      "parent": "faxle.rh.caliper.stabilizer",
+      "group": "faxle.rh.caliper.stabilizer.bolt",
+      "seq": 1,
+      "mesh": "hex_bolt_1-4x0.45_af0.438_zinc_plated",
+      "tris": 216
+    },
+    {
+      "id": "faxle.rh.caliper.stabilizer.bolt.02",
+      "kind": "fastener",
+      "label": "Right stabilizer bolt 2",
+      "parent": "faxle.rh.caliper.stabilizer",
+      "group": "faxle.rh.caliper.stabilizer.bolt",
+      "seq": 2,
+      "mesh": "hex_bolt_1-4x0.45_af0.438_zinc_plated",
+      "tris": 216
+    },
+    {
+      "id": "faxle.rh.caliper.upper_bolt.01",
+      "kind": "fastener",
+      "label": "Right caliper upper bolt 1",
+      "parent": "faxle.rh.caliper",
+      "group": "faxle.rh.caliper.upper_bolt",
+      "seq": 1,
+      "mesh": "bolt_washer_1-2x2.75_af0.750_steel_black_oxide",
+      "tris": 448
+    },
+    {
+      "id": "faxle.rh.camber_cam",
+      "kind": "part",
+      "label": "Camber cam, rear",
+      "parent": "faxle.rh",
+      "mesh": "faxle_rh_camber_cam",
+      "tris": 178
+    },
+    {
+      "id": "faxle.rh.coil_spring",
+      "kind": "part",
+      "label": "Right front coil spring",
+      "parent": "faxle.rh",
+      "mesh": "faxle_rh_coil_spring",
+      "tris": 1996
+    },
+    {
+      "id": "faxle.rh.grease_cap",
+      "kind": "part",
+      "label": "Grease cap",
+      "parent": "faxle.rh",
+      "mesh": "faxle_rh_grease_cap",
+      "tris": 510
+    },
+    {
+      "id": "faxle.rh.grease_seal",
+      "kind": "part",
+      "label": "Hub grease seal",
+      "parent": "faxle.rh",
+      "mesh": "fe_hub_seal",
+      "tris": 512
+    },
+    {
+      "id": "faxle.rh.hub_rotor",
+      "kind": "part",
+      "label": "Right hub, rotor and wheel studs",
+      "parent": "faxle.rh",
+      "mesh": "faxle_rh_hub_rotor",
+      "tris": 4104
+    },
+    {
+      "id": "faxle.rh.hub_rotor.bearing_nut.01",
+      "kind": "fastener",
+      "label": "Right wheel bearing nut 1",
+      "parent": "faxle.rh.hub_rotor",
+      "group": "faxle.rh.hub_rotor.bearing_nut",
+      "seq": 1,
+      "mesh": "hex_nut_3-4_af1.120_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "faxle.rh.inner_bearing",
+      "kind": "part",
+      "label": "Inner wheel bearing",
+      "parent": "faxle.rh",
+      "mesh": "fe_inner_cone",
+      "tris": 580
+    },
+    {
+      "id": "faxle.rh.inner_cup",
+      "kind": "part",
+      "label": "Inner wheel bearing cup",
+      "parent": "faxle.rh",
+      "mesh": "fe_inner_cup",
+      "tris": 192
+    },
+    {
+      "id": "faxle.rh.jounce_bumper",
+      "kind": "part",
+      "label": "Jounce bumper",
+      "parent": "faxle.rh",
+      "mesh": "faxle_rh_jounce_bumper",
+      "tris": 340
+    },
+    {
+      "id": "faxle.rh.jounce_bumper.nut.01",
+      "kind": "fastener",
+      "label": "Right jounce bumper nut 1",
+      "parent": "faxle.rh.jounce_bumper",
+      "group": "faxle.rh.jounce_bumper.nut",
+      "seq": 1,
+      "mesh": "nut_lock_3-8_af0.562_steel_black_oxide",
+      "tris": 348
+    },
+    {
+      "id": "faxle.rh.lower_arm",
+      "kind": "assembly",
+      "label": "Right lower control arm",
+      "parent": "faxle.rh"
+    },
+    {
+      "id": "faxle.rh.lower_arm.arm",
+      "kind": "part",
+      "label": "Lower arm pressing",
+      "parent": "faxle.rh.lower_arm",
+      "mesh": "faxle_rh_lower_arm_arm",
+      "tris": 874
+    },
+    {
+      "id": "faxle.rh.lower_arm.bushing",
+      "kind": "part",
+      "label": "Lower arm pivot bushing",
+      "parent": "faxle.rh.lower_arm",
+      "mesh": "faxle_rh_lower_arm_bushing",
+      "tris": 560
+    },
+    {
+      "id": "faxle.rh.lower_arm.pivot_bolt.01",
+      "kind": "fastener",
+      "label": "Right lower arm pivot bolt 1",
+      "parent": "faxle.rh.lower_arm",
+      "group": "faxle.rh.lower_arm.pivot_bolt",
+      "seq": 1,
+      "mesh": "fe_pivot_bolt",
+      "tris": 476
+    },
+    {
+      "id": "faxle.rh.lower_ball_joint",
+      "kind": "part",
+      "label": "Lower ball joint",
+      "parent": "faxle.rh.lower_arm",
+      "mesh": "fe_lower_ball_joint",
+      "tris": 732
+    },
+    {
+      "id": "faxle.rh.nut_lock",
+      "kind": "part",
+      "label": "Adjusting nut lock",
+      "parent": "faxle.rh",
+      "mesh": "fe_nut_lock",
+      "tris": 432
+    },
+    {
+      "id": "faxle.rh.outer_bearing",
+      "kind": "part",
+      "label": "Outer wheel bearing",
+      "parent": "faxle.rh",
+      "mesh": "fe_outer_cone",
+      "tris": 580
+    },
+    {
+      "id": "faxle.rh.outer_cup",
+      "kind": "part",
+      "label": "Outer wheel bearing cup",
+      "parent": "faxle.rh",
+      "mesh": "fe_outer_cup",
+      "tris": 192
+    },
+    {
+      "id": "faxle.rh.pad_inner",
+      "kind": "part",
+      "label": "Inner brake shoe",
+      "parent": "faxle.rh.caliper",
+      "mesh": "faxle_rh_pad_inner",
+      "tris": 352
+    },
+    {
+      "id": "faxle.rh.pad_outer",
+      "kind": "part",
+      "label": "Outer brake shoe",
+      "parent": "faxle.rh.caliper",
+      "mesh": "faxle_rh_pad_outer",
+      "tris": 264
+    },
+    {
+      "id": "faxle.rh.shield_gasket",
+      "kind": "gasket",
+      "label": "Splash shield gasket",
+      "parent": "faxle.rh",
+      "mesh": "faxle_rh_shield_gasket",
+      "tris": 224
+    },
+    {
+      "id": "faxle.rh.shock",
+      "kind": "unit",
+      "label": "Right front shock absorber",
+      "parent": "faxle.rh",
+      "mesh": "faxle_rh_shock",
+      "tris": 1088
+    },
+    {
+      "id": "faxle.rh.shock.lower_nut.01",
+      "kind": "fastener",
+      "label": "Right shock lower nut 1",
+      "parent": "faxle.rh.shock",
+      "group": "faxle.rh.shock.lower_nut",
+      "seq": 1,
+      "mesh": "hex_nut_5-16_af0.500_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "faxle.rh.shock.lower_nut.02",
+      "kind": "fastener",
+      "label": "Right shock lower nut 2",
+      "parent": "faxle.rh.shock",
+      "group": "faxle.rh.shock.lower_nut",
+      "seq": 2,
+      "mesh": "hex_nut_5-16_af0.500_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "faxle.rh.shock.upper_nut.01",
+      "kind": "fastener",
+      "label": "Right shock upper nut 1",
+      "parent": "faxle.rh.shock",
+      "group": "faxle.rh.shock.upper_nut",
+      "seq": 1,
+      "mesh": "hex_nut_3-8_af0.562_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "faxle.rh.shock_bracket",
+      "kind": "part",
+      "label": "Right shock absorber upper bracket",
+      "parent": "faxle.rh",
+      "mesh": "faxle_rh_shock_bracket",
+      "tris": 1180
+    },
+    {
+      "id": "faxle.rh.shock_bracket.nut.01",
+      "kind": "fastener",
+      "label": "Right shock bracket nut 1",
+      "parent": "faxle.rh.shock_bracket",
+      "group": "faxle.rh.shock_bracket.nut",
+      "seq": 1,
+      "mesh": "hex_nut_5-16_af0.500_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "faxle.rh.shock_bracket.nut.02",
+      "kind": "fastener",
+      "label": "Right shock bracket nut 2",
+      "parent": "faxle.rh.shock_bracket",
+      "group": "faxle.rh.shock_bracket.nut",
+      "seq": 2,
+      "mesh": "hex_nut_5-16_af0.500_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "faxle.rh.shock_bracket.nut.03",
+      "kind": "fastener",
+      "label": "Right shock bracket nut 3",
+      "parent": "faxle.rh.shock_bracket",
+      "group": "faxle.rh.shock_bracket.nut",
+      "seq": 3,
+      "mesh": "hex_nut_5-16_af0.500_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "faxle.rh.shock_lower_bushing",
+      "kind": "part",
+      "label": "Shock lower insulators and washers (set)",
+      "parent": "faxle.rh",
+      "mesh": "faxle_rh_shock_lower_bushing",
+      "tris": 576
+    },
+    {
+      "id": "faxle.rh.shock_upper_bushing",
+      "kind": "part",
+      "label": "Shock upper bushings and washer (set)",
+      "parent": "faxle.rh",
+      "mesh": "faxle_rh_shock_upper_bushing",
+      "tris": 528
+    },
+    {
+      "id": "faxle.rh.spindle",
+      "kind": "part",
+      "label": "Right spindle and steering arm",
+      "parent": "faxle.rh",
+      "mesh": "faxle_rh_spindle",
+      "tris": 2694
+    },
+    {
+      "id": "faxle.rh.spindle.lower_ball_joint_nut.01",
+      "kind": "fastener",
+      "label": "Right lower ball joint nut 1",
+      "parent": "faxle.rh.spindle",
+      "group": "faxle.rh.spindle.lower_ball_joint_nut",
+      "seq": 1,
+      "mesh": "fe_castle_nut_9-16",
+      "tris": 200
+    },
+    {
+      "id": "faxle.rh.spindle.upper_ball_joint_nut.01",
+      "kind": "fastener",
+      "label": "Right upper ball joint nut 1",
+      "parent": "faxle.rh.spindle",
+      "group": "faxle.rh.spindle.upper_ball_joint_nut",
+      "seq": 1,
+      "mesh": "fe_castle_nut_9-16",
+      "tris": 200
+    },
+    {
+      "id": "faxle.rh.spindle_cotter",
+      "kind": "part",
+      "label": "Spindle cotter pin",
+      "parent": "faxle.rh",
+      "mesh": "faxle_rh_spindle_cotter",
+      "tris": 212
+    },
+    {
+      "id": "faxle.rh.spindle_washer",
+      "kind": "part",
+      "label": "Outer bearing washer",
+      "parent": "faxle.rh",
+      "mesh": "fe_spindle_washer",
+      "tris": 204
+    },
+    {
+      "id": "faxle.rh.splash_shield",
+      "kind": "part",
+      "label": "Right splash shield",
+      "parent": "faxle.rh",
+      "mesh": "faxle_rh_splash_shield",
+      "tris": 832
+    },
+    {
+      "id": "faxle.rh.splash_shield.bolt.01",
+      "kind": "fastener",
+      "label": "Right splash shield bolt 1",
+      "parent": "faxle.rh.splash_shield",
+      "group": "faxle.rh.splash_shield.bolt",
+      "seq": 1,
+      "mesh": "hex_bolt_5-16x0.5_af0.500_zinc_plated",
+      "tris": 216
+    },
+    {
+      "id": "faxle.rh.splash_shield.bolt.02",
+      "kind": "fastener",
+      "label": "Right splash shield bolt 2",
+      "parent": "faxle.rh.splash_shield",
+      "group": "faxle.rh.splash_shield.bolt",
+      "seq": 2,
+      "mesh": "hex_bolt_5-16x0.5_af0.500_zinc_plated",
+      "tris": 216
+    },
+    {
+      "id": "faxle.rh.splash_shield.bolt.03",
+      "kind": "fastener",
+      "label": "Right splash shield bolt 3",
+      "parent": "faxle.rh.splash_shield",
+      "group": "faxle.rh.splash_shield.bolt",
+      "seq": 3,
+      "mesh": "hex_bolt_5-16x0.5_af0.500_zinc_plated",
+      "tris": 216
+    },
+    {
+      "id": "faxle.rh.spring_cover",
+      "kind": "part",
+      "label": "Right spring cover and bumper plate",
+      "parent": "faxle.rh",
+      "mesh": "faxle_rh_spring_cover",
+      "tris": 140
+    },
+    {
+      "id": "faxle.rh.spring_cover.screw.01",
+      "kind": "fastener",
+      "label": "Right spring cover screw 1",
+      "parent": "faxle.rh.spring_cover",
+      "group": "faxle.rh.spring_cover.screw",
+      "seq": 1,
+      "mesh": "hex_bolt_1-4x0.5_af0.438_zinc_plated",
+      "tris": 216
+    },
+    {
+      "id": "faxle.rh.spring_cover.screw.02",
+      "kind": "fastener",
+      "label": "Right spring cover screw 2",
+      "parent": "faxle.rh.spring_cover",
+      "group": "faxle.rh.spring_cover.screw",
+      "seq": 2,
+      "mesh": "hex_bolt_1-4x0.5_af0.438_zinc_plated",
+      "tris": 216
+    },
+    {
+      "id": "faxle.rh.spring_cover.screw.03",
+      "kind": "fastener",
+      "label": "Right spring cover screw 3",
+      "parent": "faxle.rh.spring_cover",
+      "group": "faxle.rh.spring_cover.screw",
+      "seq": 3,
+      "mesh": "hex_bolt_1-4x0.5_af0.438_zinc_plated",
+      "tris": 216
+    },
+    {
+      "id": "faxle.rh.spring_cover.screw.04",
+      "kind": "fastener",
+      "label": "Right spring cover screw 4",
+      "parent": "faxle.rh.spring_cover",
+      "group": "faxle.rh.spring_cover.screw",
+      "seq": 4,
+      "mesh": "hex_bolt_1-4x0.5_af0.438_zinc_plated",
+      "tris": 216
+    },
+    {
+      "id": "faxle.rh.spring_cover.screw.05",
+      "kind": "fastener",
+      "label": "Right spring cover screw 5",
+      "parent": "faxle.rh.spring_cover",
+      "group": "faxle.rh.spring_cover.screw",
+      "seq": 5,
+      "mesh": "hex_bolt_1-4x0.5_af0.438_zinc_plated",
+      "tris": 216
+    },
+    {
+      "id": "faxle.rh.spring_cover.screw.06",
+      "kind": "fastener",
+      "label": "Right spring cover screw 6",
+      "parent": "faxle.rh.spring_cover",
+      "group": "faxle.rh.spring_cover.screw",
+      "seq": 6,
+      "mesh": "hex_bolt_1-4x0.5_af0.438_zinc_plated",
+      "tris": 216
+    },
+    {
+      "id": "faxle.rh.spring_insulator",
+      "kind": "part",
+      "label": "Coil spring upper insulator",
+      "parent": "faxle.rh",
+      "mesh": "faxle_rh_spring_insulator",
+      "tris": 240
+    },
+    {
+      "id": "faxle.rh.spring_seat",
+      "kind": "part",
+      "label": "Coil spring seat",
+      "parent": "faxle.rh.upper_arm",
+      "mesh": "faxle_rh_spring_seat",
+      "tris": 1703
+    },
+    {
+      "id": "faxle.rh.spring_seat.nut.01",
+      "kind": "fastener",
+      "label": "Right spring seat nut 1",
+      "parent": "faxle.rh.spring_seat",
+      "group": "faxle.rh.spring_seat.nut",
+      "seq": 1,
+      "mesh": "hex_nut_7-16_af0.688_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "faxle.rh.spring_seat.nut.02",
+      "kind": "fastener",
+      "label": "Right spring seat nut 2",
+      "parent": "faxle.rh.spring_seat",
+      "group": "faxle.rh.spring_seat.nut",
+      "seq": 2,
+      "mesh": "hex_nut_7-16_af0.688_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "faxle.rh.strut",
+      "kind": "part",
+      "label": "Right strut rod",
+      "parent": "faxle.rh",
+      "mesh": "faxle_rh_strut",
+      "tris": 296
+    },
+    {
+      "id": "faxle.rh.strut.adjusting_nut.01",
+      "kind": "fastener",
+      "label": "Right strut rod adjusting nut 1",
+      "parent": "faxle.rh.strut",
+      "group": "faxle.rh.strut.adjusting_nut",
+      "seq": 1,
+      "mesh": "hex_nut_5-8_af0.938_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "faxle.rh.strut.arm_bolt.01",
+      "kind": "fastener",
+      "label": "Right strut rod bolt 1",
+      "parent": "faxle.rh.strut",
+      "group": "faxle.rh.strut.arm_bolt",
+      "seq": 1,
+      "mesh": "bolt_nut_1-2x1.5_g0.46_steel_black_oxide",
+      "tris": 444
+    },
+    {
+      "id": "faxle.rh.strut.arm_bolt.02",
+      "kind": "fastener",
+      "label": "Right strut rod bolt 2",
+      "parent": "faxle.rh.strut",
+      "group": "faxle.rh.strut.arm_bolt",
+      "seq": 2,
+      "mesh": "bolt_nut_1-2x1.5_g0.46_steel_black_oxide",
+      "tris": 444
+    },
+    {
+      "id": "faxle.rh.strut.slotted_nut.01",
+      "kind": "fastener",
+      "label": "Right strut rod slotted nut 1",
+      "parent": "faxle.rh.strut",
+      "group": "faxle.rh.strut.slotted_nut",
+      "seq": 1,
+      "mesh": "fe_slotted_nut",
+      "tris": 180
+    },
+    {
+      "id": "faxle.rh.strut_bushing_front",
+      "kind": "part",
+      "label": "Strut rod front bushing, washer and sleeve",
+      "parent": "faxle.rh",
+      "mesh": "faxle_rh_strut_bushing_front",
+      "tris": 576
+    },
+    {
+      "id": "faxle.rh.strut_bushing_rear",
+      "kind": "part",
+      "label": "Strut rod rear bushing, washer and sleeve",
+      "parent": "faxle.rh",
+      "mesh": "faxle_rh_strut_bushing_rear",
+      "tris": 576
+    },
+    {
+      "id": "faxle.rh.strut_cotter",
+      "kind": "part",
+      "label": "Strut rod cotter pin",
+      "parent": "faxle.rh",
+      "mesh": "faxle_rh_strut_cotter",
+      "tris": 148
+    },
+    {
+      "id": "faxle.rh.strut_rear_nut",
+      "kind": "part",
+      "label": "Strut rod rear adjusting nut",
+      "parent": "faxle.rh",
+      "threaded": true,
+      "mesh": "hex_nut_5-8_af0.938_steel_black_oxide.002",
+      "tris": 68
+    },
+    {
+      "id": "faxle.rh.sway_link",
+      "kind": "part",
+      "label": "Sway bar link bolt",
+      "parent": "faxle.rh",
+      "mesh": "hex_bolt_3-8x4.5_af0.562_steel_black_oxide.001",
+      "tris": 280
+    },
+    {
+      "id": "faxle.rh.sway_link.nut.01",
+      "kind": "fastener",
+      "label": "Right sway bar link nut 1",
+      "parent": "faxle.rh.sway_link",
+      "group": "faxle.rh.sway_link.nut",
+      "seq": 1,
+      "mesh": "hex_nut_3-8_af0.562_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "faxle.rh.sway_link_bushing.1",
+      "kind": "part",
+      "label": "Sway bar link bushing 1",
+      "parent": "faxle.rh",
+      "mesh": "fe_link_bushing",
+      "tris": 168
+    },
+    {
+      "id": "faxle.rh.sway_link_bushing.2",
+      "kind": "part",
+      "label": "Sway bar link bushing 2",
+      "parent": "faxle.rh",
+      "mesh": "fe_link_bushing",
+      "tris": 168
+    },
+    {
+      "id": "faxle.rh.sway_link_bushing.3",
+      "kind": "part",
+      "label": "Sway bar link bushing 3",
+      "parent": "faxle.rh",
+      "mesh": "fe_link_bushing",
+      "tris": 168
+    },
+    {
+      "id": "faxle.rh.sway_link_bushing.4",
+      "kind": "part",
+      "label": "Sway bar link bushing 4",
+      "parent": "faxle.rh",
+      "mesh": "fe_link_bushing",
+      "tris": 168
+    },
+    {
+      "id": "faxle.rh.sway_link_spacer",
+      "kind": "part",
+      "label": "Sway bar link spacer",
+      "parent": "faxle.rh",
+      "mesh": "faxle_rh_sway_link_spacer",
+      "tris": 144
+    },
+    {
+      "id": "faxle.rh.sway_link_washer.1",
+      "kind": "part",
+      "label": "Sway bar link washer 1",
+      "parent": "faxle.rh",
+      "mesh": "fe_link_washer",
+      "tris": 112
+    },
+    {
+      "id": "faxle.rh.sway_link_washer.2",
+      "kind": "part",
+      "label": "Sway bar link washer 2",
+      "parent": "faxle.rh",
+      "mesh": "fe_link_washer",
+      "tris": 112
+    },
+    {
+      "id": "faxle.rh.sway_link_washer.3",
+      "kind": "part",
+      "label": "Sway bar link washer 3",
+      "parent": "faxle.rh",
+      "mesh": "fe_link_washer",
+      "tris": 112
+    },
+    {
+      "id": "faxle.rh.sway_link_washer.4",
+      "kind": "part",
+      "label": "Sway bar link washer 4",
+      "parent": "faxle.rh",
+      "mesh": "fe_link_washer",
+      "tris": 112
+    },
+    {
+      "id": "faxle.rh.upper_arm",
+      "kind": "assembly",
+      "label": "Right upper control arm",
+      "parent": "faxle.rh"
+    },
+    {
+      "id": "faxle.rh.upper_arm.arm",
+      "kind": "part",
+      "label": "Upper arm pressing",
+      "parent": "faxle.rh.upper_arm",
+      "mesh": "faxle_rh_upper_arm_arm",
+      "tris": 552
+    },
+    {
+      "id": "faxle.rh.upper_arm.bushing_front",
+      "kind": "part",
+      "label": "Upper arm front bushing",
+      "parent": "faxle.rh.upper_arm",
+      "threaded": true,
+      "mesh": "fe_upper_arm_bushing",
+      "tris": 304
+    },
+    {
+      "id": "faxle.rh.upper_arm.bushing_rear",
+      "kind": "part",
+      "label": "Upper arm rear bushing",
+      "parent": "faxle.rh.upper_arm",
+      "threaded": true,
+      "mesh": "fe_upper_arm_bushing",
+      "tris": 304
+    },
+    {
+      "id": "faxle.rh.upper_arm.bushing_seal.1",
+      "kind": "part",
+      "label": "Upper arm bushing O-ring 1",
+      "parent": "faxle.rh.upper_arm",
+      "mesh": "fe_upper_arm_o_ring",
+      "tris": 192
+    },
+    {
+      "id": "faxle.rh.upper_arm.bushing_seal.2",
+      "kind": "part",
+      "label": "Upper arm bushing O-ring 2",
+      "parent": "faxle.rh.upper_arm",
+      "mesh": "fe_upper_arm_o_ring",
+      "tris": 192
+    },
+    {
+      "id": "faxle.rh.upper_arm.shaft",
+      "kind": "part",
+      "label": "Upper arm shaft and bolts",
+      "parent": "faxle.rh.upper_arm",
+      "mesh": "faxle_rh_upper_arm_shaft",
+      "tris": 688
+    },
+    {
+      "id": "faxle.rh.upper_arm.shaft_nut.01",
+      "kind": "fastener",
+      "label": "Right upper arm shaft nut 1",
+      "parent": "faxle.rh.upper_arm",
+      "group": "faxle.rh.upper_arm.shaft_nut",
+      "seq": 1,
+      "mesh": "nut_washer_1-2_af0.750_steel_black_oxide",
+      "tris": 368
+    },
+    {
+      "id": "faxle.rh.upper_arm.shaft_nut.02",
+      "kind": "fastener",
+      "label": "Right upper arm shaft nut 2",
+      "parent": "faxle.rh.upper_arm",
+      "group": "faxle.rh.upper_arm.shaft_nut",
+      "seq": 2,
+      "mesh": "nut_washer_1-2_af0.750_steel_black_oxide",
+      "tris": 368
+    },
+    {
+      "id": "faxle.rh.upper_ball_joint",
+      "kind": "part",
+      "label": "Upper ball joint",
+      "parent": "faxle.rh.upper_arm",
+      "mesh": "fe_upper_ball_joint",
+      "tris": 868
+    },
+    {
+      "id": "faxle.rh.upper_ball_joint.rivet.01",
+      "kind": "fastener",
+      "label": "Right upper ball joint rivet 1",
+      "parent": "faxle.rh.upper_ball_joint",
+      "group": "faxle.rh.upper_ball_joint.rivet",
+      "seq": 1,
+      "mesh": "fe_rivet",
+      "tris": 140
+    },
+    {
+      "id": "faxle.rh.upper_ball_joint.rivet.02",
+      "kind": "fastener",
+      "label": "Right upper ball joint rivet 2",
+      "parent": "faxle.rh.upper_ball_joint",
+      "group": "faxle.rh.upper_ball_joint.rivet",
+      "seq": 2,
+      "mesh": "fe_rivet",
+      "tris": 140
+    },
+    {
+      "id": "faxle.rh.upper_ball_joint.rivet.03",
+      "kind": "fastener",
+      "label": "Right upper ball joint rivet 3",
+      "parent": "faxle.rh.upper_ball_joint",
+      "group": "faxle.rh.upper_ball_joint.rivet",
+      "seq": 3,
+      "mesh": "fe_rivet",
+      "tris": 140
+    },
+    {
+      "id": "faxle.rh.wheel",
+      "kind": "part",
+      "label": "Right front wheel, tire and GT cap",
+      "parent": "faxle.rh",
+      "mesh": "mustang_road_wheel",
+      "tris": 15332
+    },
+    {
+      "id": "faxle.rh.wheel.lug_nut.01",
+      "kind": "fastener",
+      "label": "Right front wheel lug nut 1",
+      "parent": "faxle.rh.wheel",
+      "group": "faxle.rh.wheel.lug_nut",
+      "seq": 1,
+      "mesh": "mustang_lug_nut_chrome",
+      "tris": 158
+    },
+    {
+      "id": "faxle.rh.wheel.lug_nut.02",
+      "kind": "fastener",
+      "label": "Right front wheel lug nut 2",
+      "parent": "faxle.rh.wheel",
+      "group": "faxle.rh.wheel.lug_nut",
+      "seq": 2,
+      "mesh": "mustang_lug_nut_chrome",
+      "tris": 158
+    },
+    {
+      "id": "faxle.rh.wheel.lug_nut.03",
+      "kind": "fastener",
+      "label": "Right front wheel lug nut 3",
+      "parent": "faxle.rh.wheel",
+      "group": "faxle.rh.wheel.lug_nut",
+      "seq": 3,
+      "mesh": "mustang_lug_nut_chrome",
+      "tris": 158
+    },
+    {
+      "id": "faxle.rh.wheel.lug_nut.04",
+      "kind": "fastener",
+      "label": "Right front wheel lug nut 4",
+      "parent": "faxle.rh.wheel",
+      "group": "faxle.rh.wheel.lug_nut",
+      "seq": 4,
+      "mesh": "mustang_lug_nut_chrome",
+      "tris": 158
+    },
+    {
+      "id": "faxle.rh.wheel.lug_nut.05",
+      "kind": "fastener",
+      "label": "Right front wheel lug nut 5",
+      "parent": "faxle.rh.wheel",
+      "group": "faxle.rh.wheel.lug_nut",
+      "seq": 5,
+      "mesh": "mustang_lug_nut_chrome",
+      "tris": 158
+    },
+    {
+      "id": "faxle.sway_bar",
+      "kind": "part",
+      "label": "Front sway bar",
+      "parent": "faxle",
+      "mesh": "faxle_sway_bar",
+      "tris": 886
+    },
+    {
+      "id": "faxle.sway_bar_bracket_lh",
+      "kind": "part",
+      "label": "Left sway bar bracket",
+      "parent": "faxle",
+      "mesh": "faxle_sway_bar_bracket_lh",
+      "tris": 68
+    },
+    {
+      "id": "faxle.sway_bar_bracket_lh.bolt.01",
+      "kind": "fastener",
+      "label": "Left sway bar bracket bolt 1",
+      "parent": "faxle.sway_bar_bracket_lh",
+      "group": "faxle.sway_bar_bracket_lh.bolt",
+      "seq": 1,
+      "mesh": "hex_bolt_3-8x1_af0.562_steel_black_oxide",
+      "tris": 216
+    },
+    {
+      "id": "faxle.sway_bar_bracket_lh.bolt.02",
+      "kind": "fastener",
+      "label": "Left sway bar bracket bolt 2",
+      "parent": "faxle.sway_bar_bracket_lh",
+      "group": "faxle.sway_bar_bracket_lh.bolt",
+      "seq": 2,
+      "mesh": "hex_bolt_3-8x1_af0.562_steel_black_oxide",
+      "tris": 216
+    },
+    {
+      "id": "faxle.sway_bar_bracket_rh",
+      "kind": "part",
+      "label": "Right sway bar bracket",
+      "parent": "faxle",
+      "mesh": "faxle_sway_bar_bracket_rh",
+      "tris": 68
+    },
+    {
+      "id": "faxle.sway_bar_bracket_rh.bolt.01",
+      "kind": "fastener",
+      "label": "Right sway bar bracket bolt 1",
+      "parent": "faxle.sway_bar_bracket_rh",
+      "group": "faxle.sway_bar_bracket_rh.bolt",
+      "seq": 1,
+      "mesh": "hex_bolt_3-8x1_af0.562_steel_black_oxide",
+      "tris": 216
+    },
+    {
+      "id": "faxle.sway_bar_bracket_rh.bolt.02",
+      "kind": "fastener",
+      "label": "Right sway bar bracket bolt 2",
+      "parent": "faxle.sway_bar_bracket_rh",
+      "group": "faxle.sway_bar_bracket_rh.bolt",
+      "seq": 2,
+      "mesh": "hex_bolt_3-8x1_af0.562_steel_black_oxide",
+      "tris": 216
+    },
+    {
+      "id": "faxle.sway_bar_bushing_lh",
+      "kind": "part",
+      "label": "Left sway bar bushing",
+      "parent": "faxle",
+      "mesh": "faxle_sway_bar_bushing_lh",
+      "tris": 108
+    },
+    {
+      "id": "faxle.sway_bar_bushing_rh",
+      "kind": "part",
+      "label": "Right sway bar bushing",
+      "parent": "faxle",
+      "mesh": "faxle_sway_bar_bushing_rh",
+      "tris": 108
+    },
+    {
+      "id": "steering",
+      "kind": "assembly",
+      "label": "Steering gear, linkage and power assist",
+      "parent": null
+    },
+    {
+      "id": "steering.assist_cylinder",
+      "kind": "assembly",
+      "label": "Power steering assist cylinder",
+      "parent": "steering"
+    },
+    {
+      "id": "steering.assist_cylinder.body",
+      "kind": "part",
+      "label": "Cylinder body and ball stud",
+      "parent": "steering.assist_cylinder",
+      "mesh": "steering_assist_cylinder_body",
+      "tris": 1298
+    },
+    {
+      "id": "steering.assist_cylinder.rod",
+      "kind": "part",
+      "label": "Cylinder rod and piston",
+      "parent": "steering.assist_cylinder",
+      "mesh": "steering_assist_cylinder_rod",
+      "tris": 288
+    },
+    {
+      "id": "steering.assist_cylinder.rod_lock_nut.01",
+      "kind": "fastener",
+      "label": "Assist cylinder rod locknut 1",
+      "parent": "steering.assist_cylinder",
+      "group": "steering.assist_cylinder.rod_lock_nut",
+      "seq": 1,
+      "mesh": "nut_jam_7-16_af0.688_steel_black_oxide",
+      "tris": 174
+    },
+    {
+      "id": "steering.assist_cylinder.rod_nut.01",
+      "kind": "fastener",
+      "label": "Assist cylinder rod nut 1",
+      "parent": "steering.assist_cylinder",
+      "group": "steering.assist_cylinder.rod_nut",
+      "seq": 1,
+      "mesh": "hex_nut_7-16_af0.688_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "steering.assist_cylinder.scraper",
+      "kind": "part",
+      "label": "Rod scraper",
+      "parent": "steering.assist_cylinder",
+      "mesh": "steering_assist_cylinder_scraper",
+      "tris": 176
+    },
+    {
+      "id": "steering.assist_cylinder.seal_inner",
+      "kind": "part",
+      "label": "Rod inner seal",
+      "parent": "steering.assist_cylinder",
+      "mesh": "steering_assist_cylinder_seal_inner",
+      "tris": 176
+    },
+    {
+      "id": "steering.assist_cylinder.seal_insert",
+      "kind": "part",
+      "label": "Rod seal insert",
+      "parent": "steering.assist_cylinder",
+      "mesh": "steering_assist_cylinder_seal_insert",
+      "tris": 176
+    },
+    {
+      "id": "steering.assist_cylinder.seal_outer",
+      "kind": "part",
+      "label": "Rod outer seal",
+      "parent": "steering.assist_cylinder",
+      "mesh": "steering_assist_cylinder_seal_outer",
+      "tris": 176
+    },
+    {
+      "id": "steering.assist_cylinder.seal_retainer",
+      "kind": "part",
+      "label": "Rod seal retainer",
+      "parent": "steering.assist_cylinder",
+      "mesh": "steering_assist_cylinder_seal_retainer",
+      "tris": 176
+    },
+    {
+      "id": "steering.assist_cylinder.snap_ring",
+      "kind": "part",
+      "label": "Cylinder snap ring",
+      "parent": "steering.assist_cylinder",
+      "mesh": "fe_cylinder_snap_ring",
+      "tris": 344
+    },
+    {
+      "id": "steering.assist_cylinder.stud_nut.01",
+      "kind": "fastener",
+      "label": "Assist cylinder ball stud nut 1",
+      "parent": "steering.assist_cylinder",
+      "group": "steering.assist_cylinder.stud_nut",
+      "seq": 1,
+      "mesh": "fe_castle_nut_9-16",
+      "tris": 200
+    },
+    {
+      "id": "steering.assist_cylinder.tube_seat.1",
+      "kind": "part",
+      "label": "Cylinder hose seat 1",
+      "parent": "steering.assist_cylinder",
+      "mesh": "steering_assist_cylinder_tube_seat_1",
+      "tris": 140
+    },
+    {
+      "id": "steering.assist_cylinder.tube_seat.2",
+      "kind": "part",
+      "label": "Cylinder hose seat 2",
+      "parent": "steering.assist_cylinder",
+      "mesh": "steering_assist_cylinder_tube_seat_2",
+      "tris": 140
+    },
+    {
+      "id": "steering.assist_cylinder.wiper",
+      "kind": "part",
+      "label": "Rod wiper",
+      "parent": "steering.assist_cylinder",
+      "mesh": "steering_assist_cylinder_wiper",
+      "tris": 176
+    },
+    {
+      "id": "steering.center_link",
+      "kind": "part",
+      "label": "Center link",
+      "parent": "steering",
+      "mesh": "steering_center_link",
+      "tris": 1816
+    },
+    {
+      "id": "steering.control_valve",
+      "kind": "assembly",
+      "label": "Power steering control valve",
+      "parent": "steering"
+    },
+    {
+      "id": "steering.control_valve.adapter",
+      "kind": "part",
+      "label": "Centering spring adapter",
+      "parent": "steering.control_valve",
+      "mesh": "steering_control_valve_adapter",
+      "tris": 264
+    },
+    {
+      "id": "steering.control_valve.ball_socket",
+      "kind": "part",
+      "label": "Ball stud socket",
+      "parent": "steering.control_valve",
+      "mesh": "steering_control_valve_ball_socket",
+      "tris": 152
+    },
+    {
+      "id": "steering.control_valve.ball_stud",
+      "kind": "part",
+      "label": "Ball stud",
+      "parent": "steering.control_valve",
+      "mesh": "steering_control_valve_ball_stud",
+      "tris": 484
+    },
+    {
+      "id": "steering.control_valve.bumper",
+      "kind": "part",
+      "label": "Ball stud bumper and spring",
+      "parent": "steering.control_valve",
+      "mesh": "steering_control_valve_bumper",
+      "tris": 184
+    },
+    {
+      "id": "steering.control_valve.centering_spring",
+      "kind": "part",
+      "label": "Centering spring, seats and spacer",
+      "parent": "steering.control_valve",
+      "mesh": "steering_control_valve_centering_spring",
+      "tris": 798
+    },
+    {
+      "id": "steering.control_valve.centering_spring.nut.01",
+      "kind": "fastener",
+      "label": "Valve centering spring nut 1",
+      "parent": "steering.control_valve.centering_spring",
+      "group": "steering.control_valve.centering_spring.nut",
+      "seq": 1,
+      "mesh": "hex_nut_5-16_af0.500_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "steering.control_valve.dust_shield",
+      "kind": "part",
+      "label": "Ball stud dust shield and clamp",
+      "parent": "steering.control_valve",
+      "mesh": "steering_control_valve_dust_shield",
+      "tris": 704
+    },
+    {
+      "id": "steering.control_valve.housing",
+      "kind": "part",
+      "label": "Valve housing",
+      "parent": "steering.control_valve",
+      "mesh": "steering_control_valve_housing",
+      "tris": 936
+    },
+    {
+      "id": "steering.control_valve.housing.bolt.01",
+      "kind": "fastener",
+      "label": "Valve housing bolt 1",
+      "parent": "steering.control_valve.housing",
+      "group": "steering.control_valve.housing.bolt",
+      "seq": 1,
+      "mesh": "hex_bolt_5-16x0.75_af0.500_steel_black_oxide",
+      "tris": 216
+    },
+    {
+      "id": "steering.control_valve.housing.bolt.02",
+      "kind": "fastener",
+      "label": "Valve housing bolt 2",
+      "parent": "steering.control_valve.housing",
+      "group": "steering.control_valve.housing.bolt",
+      "seq": 2,
+      "mesh": "hex_bolt_5-16x0.75_af0.500_steel_black_oxide",
+      "tris": 216
+    },
+    {
+      "id": "steering.control_valve.lube_plug",
+      "kind": "part",
+      "label": "Valve sleeve lube plug",
+      "parent": "steering.control_valve",
+      "threaded": true,
+      "mesh": "steering_control_valve_lube_plug",
+      "tris": 220
+    },
+    {
+      "id": "steering.control_valve.reaction_valve",
+      "kind": "part",
+      "label": "Reaction limiting valve, spring and plug",
+      "parent": "steering.control_valve",
+      "mesh": "steering_control_valve_reaction_valve",
+      "tris": 220
+    },
+    {
+      "id": "steering.control_valve.relief_valve",
+      "kind": "part",
+      "label": "Return port relief valve and hose seat",
+      "parent": "steering.control_valve",
+      "mesh": "steering_control_valve_relief_valve",
+      "tris": 112
+    },
+    {
+      "id": "steering.control_valve.roll_pin",
+      "kind": "part",
+      "label": "Valve sleeve roll pin",
+      "parent": "steering.control_valve",
+      "mesh": "steering_control_valve_roll_pin",
+      "tris": 80
+    },
+    {
+      "id": "steering.control_valve.sleeve",
+      "kind": "part",
+      "label": "Valve sleeve",
+      "parent": "steering.control_valve",
+      "mesh": "steering_control_valve_sleeve",
+      "tris": 638
+    },
+    {
+      "id": "steering.control_valve.sleeve_clamp",
+      "kind": "part",
+      "label": "Valve sleeve clamp",
+      "parent": "steering.control_valve",
+      "mesh": "steering_control_valve_sleeve_clamp",
+      "tris": 312
+    },
+    {
+      "id": "steering.control_valve.sleeve_clamp.bolt.01",
+      "kind": "fastener",
+      "label": "Valve sleeve clamp bolt 1",
+      "parent": "steering.control_valve.sleeve_clamp",
+      "group": "steering.control_valve.sleeve_clamp.bolt",
+      "seq": 1,
+      "mesh": "bolt_nut_5-16x1.1_g0.46_steel_black_oxide",
+      "tris": 440
+    },
+    {
+      "id": "steering.control_valve.spool",
+      "kind": "part",
+      "label": "Valve spool",
+      "parent": "steering.control_valve",
+      "mesh": "steering_control_valve_spool",
+      "tris": 704
+    },
+    {
+      "id": "steering.control_valve.spool_bolt",
+      "kind": "part",
+      "label": "Valve spool bolt",
+      "parent": "steering.control_valve",
+      "mesh": "steering_control_valve_spool_bolt",
+      "tris": 64
+    },
+    {
+      "id": "steering.control_valve.spool_bushing.1",
+      "kind": "part",
+      "label": "Valve spool seal bushing 1",
+      "parent": "steering.control_valve",
+      "mesh": "steering_control_valve_spool_bushing_1",
+      "tris": 176
+    },
+    {
+      "id": "steering.control_valve.spool_bushing.2",
+      "kind": "part",
+      "label": "Valve spool seal bushing 2",
+      "parent": "steering.control_valve",
+      "mesh": "steering_control_valve_spool_bushing_2",
+      "tris": 176
+    },
+    {
+      "id": "steering.control_valve.spool_seal.1",
+      "kind": "part",
+      "label": "Valve spool seal 1",
+      "parent": "steering.control_valve",
+      "mesh": "steering_control_valve_spool_seal_1",
+      "tris": 176
+    },
+    {
+      "id": "steering.control_valve.spool_seal.2",
+      "kind": "part",
+      "label": "Valve spool seal 2",
+      "parent": "steering.control_valve",
+      "mesh": "steering_control_valve_spool_seal_2",
+      "tris": 176
+    },
+    {
+      "id": "steering.control_valve.spring_cap",
+      "kind": "part",
+      "label": "Centering spring cap",
+      "parent": "steering.control_valve",
+      "mesh": "steering_control_valve_spring_cap",
+      "tris": 346
+    },
+    {
+      "id": "steering.control_valve.spring_cap.screw.01",
+      "kind": "fastener",
+      "label": "Spring cap screw 1",
+      "parent": "steering.control_valve.spring_cap",
+      "group": "steering.control_valve.spring_cap.screw",
+      "seq": 1,
+      "mesh": "hex_bolt_1-4x0.5_af0.438_zinc_plated",
+      "tris": 216
+    },
+    {
+      "id": "steering.control_valve.spring_cap.screw.02",
+      "kind": "fastener",
+      "label": "Spring cap screw 2",
+      "parent": "steering.control_valve.spring_cap",
+      "group": "steering.control_valve.spring_cap.screw",
+      "seq": 2,
+      "mesh": "hex_bolt_1-4x0.5_af0.438_zinc_plated",
+      "tris": 216
+    },
+    {
+      "id": "steering.control_valve.stop_pin",
+      "kind": "part",
+      "label": "Travel regulator stop pin",
+      "parent": "steering.control_valve",
+      "mesh": "steering_control_valve_stop_pin",
+      "tris": 28
+    },
+    {
+      "id": "steering.control_valve.stud_nut.01",
+      "kind": "fastener",
+      "label": "Control valve ball stud nut 1",
+      "parent": "steering.control_valve",
+      "group": "steering.control_valve.stud_nut",
+      "seq": 1,
+      "mesh": "fe_castle_nut_9-16",
+      "tris": 200
+    },
+    {
+      "id": "steering.control_valve.stud_seat_inner",
+      "kind": "part",
+      "label": "Ball stud inner seat",
+      "parent": "steering.control_valve",
+      "mesh": "steering_control_valve_stud_seat_inner",
+      "tris": 200
+    },
+    {
+      "id": "steering.control_valve.stud_seat_outer",
+      "kind": "part",
+      "label": "Ball stud outer seat",
+      "parent": "steering.control_valve",
+      "mesh": "steering_control_valve_stud_seat_outer",
+      "tris": 200
+    },
+    {
+      "id": "steering.control_valve.travel_stop",
+      "kind": "part",
+      "label": "Travel regulator stop",
+      "parent": "steering.control_valve",
+      "mesh": "steering_control_valve_travel_stop",
+      "tris": 264
+    },
+    {
+      "id": "steering.cylinder_bracket",
+      "kind": "part",
+      "label": "Assist cylinder bracket",
+      "parent": "steering",
+      "mesh": "steering_cylinder_bracket",
+      "tris": 302
+    },
+    {
+      "id": "steering.cylinder_bracket.bottom_bolt.01",
+      "kind": "fastener",
+      "label": "Cylinder bracket bottom bolt 1",
+      "parent": "steering.cylinder_bracket",
+      "group": "steering.cylinder_bracket.bottom_bolt",
+      "seq": 1,
+      "mesh": "bolt_washer_3-8x0.75_af0.562_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "steering.cylinder_bracket.side_bolt.01",
+      "kind": "fastener",
+      "label": "Cylinder bracket side bolt 1",
+      "parent": "steering.cylinder_bracket",
+      "group": "steering.cylinder_bracket.side_bolt",
+      "seq": 1,
+      "mesh": "bolt_washer_3-8x0.75_af0.562_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "steering.cylinder_hose_lower",
+      "kind": "hose",
+      "label": "Valve to cylinder hose, lower",
+      "parent": "steering",
+      "mesh": "steering_cylinder_hose_lower",
+      "tris": 680
+    },
+    {
+      "id": "steering.cylinder_hose_lower.cylinder_nut.01",
+      "kind": "fastener",
+      "label": "Lower cylinder hose nut at cylinder 1",
+      "parent": "steering.cylinder_hose_lower",
+      "group": "steering.cylinder_hose_lower.cylinder_nut",
+      "seq": 1,
+      "mesh": "fe_tube_nut_0.6875",
+      "tris": 152
+    },
+    {
+      "id": "steering.cylinder_hose_lower.valve_nut.01",
+      "kind": "fastener",
+      "label": "Lower cylinder hose nut at valve 1",
+      "parent": "steering.cylinder_hose_lower",
+      "group": "steering.cylinder_hose_lower.valve_nut",
+      "seq": 1,
+      "mesh": "fe_tube_nut_0.6875",
+      "tris": 152
+    },
+    {
+      "id": "steering.cylinder_hose_upper",
+      "kind": "hose",
+      "label": "Valve to cylinder hose, upper",
+      "parent": "steering",
+      "mesh": "steering_cylinder_hose_upper",
+      "tris": 680
+    },
+    {
+      "id": "steering.cylinder_hose_upper.cylinder_nut.01",
+      "kind": "fastener",
+      "label": "Upper cylinder hose nut at cylinder 1",
+      "parent": "steering.cylinder_hose_upper",
+      "group": "steering.cylinder_hose_upper.cylinder_nut",
+      "seq": 1,
+      "mesh": "fe_tube_nut_0.6875",
+      "tris": 152
+    },
+    {
+      "id": "steering.cylinder_hose_upper.valve_nut.01",
+      "kind": "fastener",
+      "label": "Upper cylinder hose nut at valve 1",
+      "parent": "steering.cylinder_hose_upper",
+      "group": "steering.cylinder_hose_upper.valve_nut",
+      "seq": 1,
+      "mesh": "fe_tube_nut_0.6875",
+      "tris": 152
+    },
+    {
+      "id": "steering.cylinder_insulator_inner",
+      "kind": "part",
+      "label": "Cylinder rod inner insulator, washer and sleeve",
+      "parent": "steering",
+      "mesh": "steering_cylinder_insulator_inner",
+      "tris": 440
+    },
+    {
+      "id": "steering.cylinder_insulator_outer",
+      "kind": "part",
+      "label": "Cylinder rod outer insulator and washer",
+      "parent": "steering",
+      "mesh": "steering_cylinder_insulator_outer",
+      "tris": 440
+    },
+    {
+      "id": "steering.flex_coupling",
+      "kind": "part",
+      "label": "Flexible coupling",
+      "parent": "steering",
+      "mesh": "steering_flex_coupling",
+      "tris": 1460
+    },
+    {
+      "id": "steering.flex_coupling.gear_bolt.01",
+      "kind": "fastener",
+      "label": "Coupling to steering gear bolt 1",
+      "parent": "steering.flex_coupling",
+      "group": "steering.flex_coupling.gear_bolt",
+      "seq": 1,
+      "mesh": "bolt_nut_5-16x1_g0.52_steel_black_oxide",
+      "tris": 440
+    },
+    {
+      "id": "steering.flex_coupling.shaft_bolt.01",
+      "kind": "fastener",
+      "label": "Coupling to steering shaft bolt 1",
+      "parent": "steering.flex_coupling",
+      "group": "steering.flex_coupling.shaft_bolt",
+      "seq": 1,
+      "mesh": "bolt_nut_5-16x1_g0.52_steel_black_oxide",
+      "tris": 440
+    },
+    {
+      "id": "steering.gear",
+      "kind": "assembly",
+      "label": "Steering gear",
+      "parent": "steering"
+    },
+    {
+      "id": "steering.gear.ball_guide.1",
+      "kind": "part",
+      "label": "Ball return guide 1",
+      "parent": "steering.gear",
+      "mesh": "steering_gear_ball_guide_1",
+      "tris": 268
+    },
+    {
+      "id": "steering.gear.ball_guide.2",
+      "kind": "part",
+      "label": "Ball return guide 2",
+      "parent": "steering.gear",
+      "mesh": "steering_gear_ball_guide_2",
+      "tris": 268
+    },
+    {
+      "id": "steering.gear.ball_guide_clamp",
+      "kind": "part",
+      "label": "Ball return guide clamp",
+      "parent": "steering.gear",
+      "mesh": "steering_gear_ball_guide_clamp",
+      "tris": 12
+    },
+    {
+      "id": "steering.gear.ball_guide_clamp.screw.01",
+      "kind": "fastener",
+      "label": "Ball guide clamp screw 1",
+      "parent": "steering.gear.ball_guide_clamp",
+      "group": "steering.gear.ball_guide_clamp.screw",
+      "seq": 1,
+      "mesh": "screw_pan_8x0.3_zinc_plated",
+      "tris": 256
+    },
+    {
+      "id": "steering.gear.ball_nut",
+      "kind": "part",
+      "label": "Ball nut",
+      "parent": "steering.gear",
+      "mesh": "steering_gear_ball_nut",
+      "tris": 296
+    },
+    {
+      "id": "steering.gear.balls",
+      "kind": "part",
+      "label": "Recirculating balls (set)",
+      "parent": "steering.gear",
+      "mesh": "steering_gear_balls",
+      "tris": 504
+    },
+    {
+      "id": "steering.gear.bolt.01",
+      "kind": "fastener",
+      "label": "Steering gear bolt 1",
+      "parent": "steering.gear",
+      "group": "steering.gear.bolt",
+      "seq": 1,
+      "mesh": "bolt_washer_7-16x3.9_af0.625_steel_black_oxide",
+      "tris": 452
+    },
+    {
+      "id": "steering.gear.bolt.02",
+      "kind": "fastener",
+      "label": "Steering gear bolt 2",
+      "parent": "steering.gear",
+      "group": "steering.gear.bolt",
+      "seq": 2,
+      "mesh": "bolt_washer_7-16x3.9_af0.625_steel_black_oxide",
+      "tris": 452
+    },
+    {
+      "id": "steering.gear.bolt.03",
+      "kind": "fastener",
+      "label": "Steering gear bolt 3",
+      "parent": "steering.gear",
+      "group": "steering.gear.bolt",
+      "seq": 3,
+      "mesh": "bolt_washer_7-16x3.9_af0.625_steel_black_oxide",
+      "tris": 452
+    },
+    {
+      "id": "steering.gear.cover_gasket",
+      "kind": "gasket",
+      "label": "Sector shaft cover gasket",
+      "parent": "steering.gear",
+      "mesh": "steering_gear_cover_gasket",
+      "tris": 284
+    },
+    {
+      "id": "steering.gear.filler_plug",
+      "kind": "part",
+      "label": "Steering gear filler plug",
+      "parent": "steering.gear",
+      "threaded": true,
+      "mesh": "steering_gear_filler_plug",
+      "tris": 220
+    },
+    {
+      "id": "steering.gear.housing",
+      "kind": "part",
+      "label": "Steering gear housing",
+      "parent": "steering.gear",
+      "mesh": "steering_gear_housing",
+      "tris": 2368
+    },
+    {
+      "id": "steering.gear.mesh_screw",
+      "kind": "part",
+      "label": "Sector shaft adjusting screw and shim",
+      "parent": "steering.gear",
+      "mesh": "steering_gear_mesh_screw",
+      "tris": 168
+    },
+    {
+      "id": "steering.gear.mesh_screw.lock_nut.01",
+      "kind": "fastener",
+      "label": "Sector adjusting screw locknut 1",
+      "parent": "steering.gear.mesh_screw",
+      "group": "steering.gear.mesh_screw.lock_nut",
+      "seq": 1,
+      "mesh": "hex_nut_7-16_af0.688_steel_black_oxide",
+      "tris": 68
+    },
+    {
+      "id": "steering.gear.sector_bearing_lower",
+      "kind": "part",
+      "label": "Sector shaft lower bearing",
+      "parent": "steering.gear",
+      "mesh": "steering_gear_sector_bearing_lower",
+      "tris": 312
+    },
+    {
+      "id": "steering.gear.sector_bearing_upper",
+      "kind": "part",
+      "label": "Sector shaft upper bearing",
+      "parent": "steering.gear",
+      "mesh": "steering_gear_sector_bearing_upper",
+      "tris": 312
+    },
+    {
+      "id": "steering.gear.sector_cover",
+      "kind": "part",
+      "label": "Sector shaft cover",
+      "parent": "steering.gear",
+      "mesh": "steering_gear_sector_cover",
+      "tris": 340
+    },
+    {
+      "id": "steering.gear.sector_cover.bolt.01",
+      "kind": "fastener",
+      "label": "Sector cover bolt 1",
+      "parent": "steering.gear.sector_cover",
+      "group": "steering.gear.sector_cover.bolt",
+      "seq": 1,
+      "mesh": "hex_bolt_3-8x0.75_af0.562_steel_black_oxide",
+      "tris": 216
+    },
+    {
+      "id": "steering.gear.sector_cover.bolt.02",
+      "kind": "fastener",
+      "label": "Sector cover bolt 2",
+      "parent": "steering.gear.sector_cover",
+      "group": "steering.gear.sector_cover.bolt",
+      "seq": 2,
+      "mesh": "hex_bolt_3-8x0.75_af0.562_steel_black_oxide",
+      "tris": 216
+    },
+    {
+      "id": "steering.gear.sector_cover.bolt.03",
+      "kind": "fastener",
+      "label": "Sector cover bolt 3",
+      "parent": "steering.gear.sector_cover",
+      "group": "steering.gear.sector_cover.bolt",
+      "seq": 3,
+      "mesh": "hex_bolt_3-8x0.75_af0.562_steel_black_oxide",
+      "tris": 216
+    },
+    {
+      "id": "steering.gear.sector_seal",
+      "kind": "part",
+      "label": "Sector shaft seal",
+      "parent": "steering.gear",
+      "mesh": "steering_gear_sector_seal",
+      "tris": 512
+    },
+    {
+      "id": "steering.gear.sector_shaft",
+      "kind": "part",
+      "label": "Sector shaft",
+      "parent": "steering.gear",
+      "mesh": "steering_gear_sector_shaft",
+      "tris": 876
+    },
+    {
+      "id": "steering.gear.worm",
+      "kind": "part",
+      "label": "Worm and input shaft",
+      "parent": "steering.gear",
+      "mesh": "steering_gear_worm",
+      "tris": 1464
+    },
+    {
+      "id": "steering.gear.worm_adjuster",
+      "kind": "part",
+      "label": "Worm bearing adjuster and seal",
+      "parent": "steering.gear",
+      "mesh": "steering_gear_worm_adjuster",
+      "tris": 536
+    },
+    {
+      "id": "steering.gear.worm_adjuster.lock_nut.01",
+      "kind": "fastener",
+      "label": "Worm adjuster locknut 1",
+      "parent": "steering.gear.worm_adjuster",
+      "group": "steering.gear.worm_adjuster.lock_nut",
+      "seq": 1,
+      "mesh": "fe_gear_ring_nut",
+      "tris": 236
+    },
+    {
+      "id": "steering.gear.worm_bearing_lower",
+      "kind": "part",
+      "label": "Worm lower bearing and cup",
+      "parent": "steering.gear",
+      "mesh": "steering_gear_worm_bearing_lower",
+      "tris": 794
+    },
+    {
+      "id": "steering.gear.worm_bearing_upper",
+      "kind": "part",
+      "label": "Worm upper bearing and cup",
+      "parent": "steering.gear",
+      "mesh": "steering_gear_worm_bearing_upper",
+      "tris": 794
+    },
+    {
+      "id": "steering.hose_clamp",
+      "kind": "part",
+      "label": "Hose clamp at the valve",
+      "parent": "steering",
+      "mesh": "steering_hose_clamp",
+      "tris": 316
+    },
+    {
+      "id": "steering.hose_retainer",
+      "kind": "part",
+      "label": "Hose retainer and insulator, frame rail",
+      "parent": "steering",
+      "mesh": "steering_hose_retainer",
+      "tris": 356
+    },
+    {
+      "id": "steering.hose_retainer.bolt.01",
+      "kind": "fastener",
+      "label": "Hose retainer bolt 1",
+      "parent": "steering.hose_retainer",
+      "group": "steering.hose_retainer.bolt",
+      "seq": 1,
+      "mesh": "bolt_washer_5-16x0.5_af0.500_zinc_plated",
+      "tris": 384
+    },
+    {
+      "id": "steering.idler",
+      "kind": "assembly",
+      "label": "Idler arm and bracket",
+      "parent": "steering"
+    },
+    {
+      "id": "steering.idler.arm",
+      "kind": "part",
+      "label": "Idler arm",
+      "parent": "steering.idler",
+      "mesh": "steering_idler_arm",
+      "tris": 1016
+    },
+    {
+      "id": "steering.idler.bolt.01",
+      "kind": "fastener",
+      "label": "Idler bracket bolt 1",
+      "parent": "steering.idler",
+      "group": "steering.idler.bolt",
+      "seq": 1,
+      "mesh": "bolt_washer_3-8x1_af0.562_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "steering.idler.bolt.02",
+      "kind": "fastener",
+      "label": "Idler bracket bolt 2",
+      "parent": "steering.idler",
+      "group": "steering.idler.bolt",
+      "seq": 2,
+      "mesh": "bolt_washer_3-8x1_af0.562_steel_black_oxide",
+      "tris": 384
+    },
+    {
+      "id": "steering.idler.bracket",
+      "kind": "part",
+      "label": "Idler arm bracket",
+      "parent": "steering.idler",
+      "mesh": "steering_idler_bracket",
+      "tris": 332
+    },
+    {
+      "id": "steering.idler.link_nut.01",
+      "kind": "fastener",
+      "label": "Idler arm to center link nut 1",
+      "parent": "steering.idler",
+      "group": "steering.idler.link_nut",
+      "seq": 1,
+      "mesh": "fe_castle_nut_9-16",
+      "tris": 200
+    },
+    {
+      "id": "steering.pitman_arm",
+      "kind": "part",
+      "label": "Pitman arm",
+      "parent": "steering",
+      "mesh": "steering_pitman_arm",
+      "tris": 788
+    },
+    {
+      "id": "steering.pitman_arm.nut.01",
+      "kind": "fastener",
+      "label": "Pitman arm nut 1",
+      "parent": "steering.pitman_arm",
+      "group": "steering.pitman_arm.nut",
+      "seq": 1,
+      "mesh": "nut_lock_3-4_af1.125_steel_black_oxide",
+      "tris": 348
+    },
+    {
+      "id": "steering.pressure_hose",
+      "kind": "hose",
+      "label": "Power steering pressure hose",
+      "parent": "steering",
+      "mesh": "steering_pressure_hose",
+      "tris": 1240
+    },
+    {
+      "id": "steering.pressure_hose.pump_nut.01",
+      "kind": "fastener",
+      "label": "Pressure hose nut at pump 1",
+      "parent": "steering.pressure_hose",
+      "group": "steering.pressure_hose.pump_nut",
+      "seq": 1,
+      "mesh": "fe_tube_nut_0.75",
+      "tris": 152
+    },
+    {
+      "id": "steering.pressure_hose.valve_nut.01",
+      "kind": "fastener",
+      "label": "Pressure hose nut at valve 1",
+      "parent": "steering.pressure_hose",
+      "group": "steering.pressure_hose.valve_nut",
+      "seq": 1,
+      "mesh": "fe_tube_nut_0.75",
+      "tris": 152
+    },
+    {
+      "id": "steering.return_hose",
+      "kind": "hose",
+      "label": "Power steering return hose",
+      "parent": "steering",
+      "mesh": "steering_return_hose",
+      "tris": 1148
+    },
+    {
+      "id": "steering.return_hose.clamp.01",
+      "kind": "fastener",
+      "label": "Return hose clamp 1",
+      "parent": "steering.return_hose",
+      "group": "steering.return_hose.clamp",
+      "seq": 1,
+      "mesh": "fe_hose_clamp",
+      "tris": 224
+    },
+    {
+      "id": "steering.return_hose.valve_nut.01",
+      "kind": "fastener",
+      "label": "Return hose nut at valve 1",
+      "parent": "steering.return_hose",
+      "group": "steering.return_hose.valve_nut",
+      "seq": 1,
+      "mesh": "fe_tube_nut_0.75",
+      "tris": 152
+    },
+    {
+      "id": "steering.tie_rod_lh",
+      "kind": "assembly",
+      "label": "Left tie rod",
+      "parent": "steering"
+    },
+    {
+      "id": "steering.tie_rod_lh.end",
+      "kind": "part",
+      "label": "Tie rod outer end",
+      "parent": "steering.tie_rod_lh",
+      "mesh": "steering_tie_rod_lh_end",
+      "tris": 832
+    },
+    {
+      "id": "steering.tie_rod_lh.inner",
+      "kind": "part",
+      "label": "Tie rod inner end",
+      "parent": "steering.tie_rod_lh",
+      "mesh": "steering_tie_rod_lh_inner",
+      "tris": 832
+    },
+    {
+      "id": "steering.tie_rod_lh.inner_nut.01",
+      "kind": "fastener",
+      "label": "Left tie rod inner nut 1",
+      "parent": "steering.tie_rod_lh",
+      "group": "steering.tie_rod_lh.inner_nut",
+      "seq": 1,
+      "mesh": "fe_castle_nut_1-2",
+      "tris": 196
+    },
+    {
+      "id": "steering.tie_rod_lh.outer_nut.01",
+      "kind": "fastener",
+      "label": "Left tie rod outer nut 1",
+      "parent": "steering.tie_rod_lh",
+      "group": "steering.tie_rod_lh.outer_nut",
+      "seq": 1,
+      "mesh": "fe_castle_nut_1-2",
+      "tris": 196
+    },
+    {
+      "id": "steering.tie_rod_lh.sleeve",
+      "kind": "part",
+      "label": "Tie rod adjusting sleeve and clamps",
+      "parent": "steering.tie_rod_lh",
+      "mesh": "steering_tie_rod_lh_sleeve",
+      "tris": 704
+    },
+    {
+      "id": "steering.tie_rod_lh.sleeve.clamp_bolt.01",
+      "kind": "fastener",
+      "label": "Left tie rod clamp bolt 1",
+      "parent": "steering.tie_rod_lh.sleeve",
+      "group": "steering.tie_rod_lh.sleeve.clamp_bolt",
+      "seq": 1,
+      "mesh": "bolt_nut_5-16x1.1_g0.46_steel_black_oxide",
+      "tris": 440
+    },
+    {
+      "id": "steering.tie_rod_lh.sleeve.clamp_bolt.02",
+      "kind": "fastener",
+      "label": "Left tie rod clamp bolt 2",
+      "parent": "steering.tie_rod_lh.sleeve",
+      "group": "steering.tie_rod_lh.sleeve.clamp_bolt",
+      "seq": 2,
+      "mesh": "bolt_nut_5-16x1.1_g0.46_steel_black_oxide",
+      "tris": 440
+    },
+    {
+      "id": "steering.tie_rod_rh",
+      "kind": "assembly",
+      "label": "Right tie rod",
+      "parent": "steering"
+    },
+    {
+      "id": "steering.tie_rod_rh.end",
+      "kind": "part",
+      "label": "Tie rod outer end",
+      "parent": "steering.tie_rod_rh",
+      "mesh": "steering_tie_rod_rh_end",
+      "tris": 832
+    },
+    {
+      "id": "steering.tie_rod_rh.inner",
+      "kind": "part",
+      "label": "Tie rod inner end",
+      "parent": "steering.tie_rod_rh",
+      "mesh": "steering_tie_rod_rh_inner",
+      "tris": 832
+    },
+    {
+      "id": "steering.tie_rod_rh.inner_nut.01",
+      "kind": "fastener",
+      "label": "Right tie rod inner nut 1",
+      "parent": "steering.tie_rod_rh",
+      "group": "steering.tie_rod_rh.inner_nut",
+      "seq": 1,
+      "mesh": "fe_castle_nut_1-2",
+      "tris": 196
+    },
+    {
+      "id": "steering.tie_rod_rh.outer_nut.01",
+      "kind": "fastener",
+      "label": "Right tie rod outer nut 1",
+      "parent": "steering.tie_rod_rh",
+      "group": "steering.tie_rod_rh.outer_nut",
+      "seq": 1,
+      "mesh": "fe_castle_nut_1-2",
+      "tris": 196
+    },
+    {
+      "id": "steering.tie_rod_rh.sleeve",
+      "kind": "part",
+      "label": "Tie rod adjusting sleeve and clamps",
+      "parent": "steering.tie_rod_rh",
+      "mesh": "steering_tie_rod_rh_sleeve",
+      "tris": 704
+    },
+    {
+      "id": "steering.tie_rod_rh.sleeve.clamp_bolt.01",
+      "kind": "fastener",
+      "label": "Right tie rod clamp bolt 1",
+      "parent": "steering.tie_rod_rh.sleeve",
+      "group": "steering.tie_rod_rh.sleeve.clamp_bolt",
+      "seq": 1,
+      "mesh": "bolt_nut_5-16x1.1_g0.46_steel_black_oxide",
+      "tris": 440
+    },
+    {
+      "id": "steering.tie_rod_rh.sleeve.clamp_bolt.02",
+      "kind": "fastener",
+      "label": "Right tie rod clamp bolt 2",
+      "parent": "steering.tie_rod_rh.sleeve",
+      "group": "steering.tie_rod_rh.sleeve.clamp_bolt",
+      "seq": 2,
+      "mesh": "bolt_nut_5-16x1.1_g0.46_steel_black_oxide",
+      "tris": 440
+    }
+  ]
+}
